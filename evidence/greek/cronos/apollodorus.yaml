@@ -20,6 +20,10 @@ search:
       harvested earlier; the numbers in the Greek margin were read on
       the images of six pages (apollodorus-1, 68, 76, 98, 126;
       apollodorus-2, 54, 298)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-1-1-2).
 coverage: full
 unread: ""
 
@@ -211,6 +215,26 @@ passages:
       - text: "to Cronus and Philyra was born Chiron, a centaur of double form"
         page: 77
     names: [Cronus, Philyra, Chiron]
+
+  - id: l-1-1-2
+    work: library
+    passage: "1.1.2"
+    volume: apollodorus-1
+    pages: [67, 69]
+    topics: [parents, siblings]
+    says: >-
+      After the Hundred-handed, Earth bears Sky the Cyclopes Arges, Steropes
+      and Brontes, each with one eye on his forehead. Sky binds them and
+      casts them into Tartarus, a gloomy place in Hades.
+    quotes:
+      - text: "Earth bore him the Cyclopes"
+        page: 67
+      - text: "But them Sky bound and cast into Tartarus"
+        page: 69
+    names: [Earth, Cyclopes, Arges, Steropes, Brontes, Sky, Tartarus, Hades]
+    note: >-
+      Cronos is not named here. He frees them and binds them again in
+      1.1.4–5 (a3, a4).
 
 silent:
   - topic: names

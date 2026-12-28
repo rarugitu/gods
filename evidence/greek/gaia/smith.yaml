@@ -12,6 +12,10 @@ search:
   - how: "node tools/sources/find.ts greek/gaia --source smith: 44 sure hits and 167 to read"
   - how: "The article GAEA was read whole (smith-2, scan pages 209-210), and the articles Titan, Zeus, Gigantes, Hera, Themis, Daphne, Orion, Poseidon and Eurysternos as far as they speak of her"
   - how: "All other hits of Ge and Gaea were seen with about 110 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (musae-1, styx-1).
 coverage: partial
 unread: >-
   The hits outside the articles named were seen in a line or two only. Most of
@@ -474,6 +478,40 @@ passages:
         page: 713
     names: [Ge, Demeter]
     note: "Ref: Paus. i. 22. § 3. The article does not explain Curotrophos."
+
+  - id: musae-1
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [children, variant]
+    says: >-
+      The most common account makes the Muses daughters of Zeus and
+      Mnemosyne. Some call them daughters of Uranus and Gaea.
+    quotes:
+      - text: "they were the daughters of Zeus and Mnemosyne"
+        page: 1139
+      - text: "some call them the daughters of Uranus and Gaea"
+        page: 1139
+    names: [Muses, Zeus, Mnemosyne, Uranus, Gaea]
+    note: >-
+      The writers disagree on the parents. Refs for Gaea: Schol. ad Pind.
+      Nem. iii. 16; Paus. ix. 29. § 2; Diod. iv. 7; Arnob. adv. Gent. iii.
+      37.
+
+  - id: styx-1
+    passage: "Styx"
+    volume: smith-3
+    pages: [942]
+    topics: [other]
+    says: >-
+      Styx is the name of the principal river in the nether world.
+    quotes:
+      - text: "is the name of the principal river in the nether world"
+        page: 942
+    names: [Styx]
+    note: >-
+      The article begins "STYX". It does not speak of Gaea; the page cites
+      it for the river of the oath.
 
 silent:
   - topic: festivals

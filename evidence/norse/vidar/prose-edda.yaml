@@ -8,6 +8,10 @@ search:
   - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
   - how: "Kept out: 'Vidar' among the men of Troy in the Afterword to Brage's Talk (p. 168)"
   - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (gy-30, gy-55, pd-p188).
 coverage: full
 unread: ""
 
@@ -161,6 +165,65 @@ passages:
         page: 195
     names: [Vidar]
     note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees."
+
+  - id: gy-30
+    work: gylfe
+    passage: "30"
+    volume: prose-edda
+    pages: [97]
+    topics: [parents]
+    says: >-
+      Ale, or Vale, is the son of Odin and Rind. He is daring in combat and
+      a good shot.
+    quotes:
+      - text: "Ale, or Vale, is the son of Odin and Rind."
+        page: 97
+    names: [Ale, Vale, Odin, Rind]
+    note: >-
+      Cross-check: juengere-edda gylfaginning 30 (scan page 82) agrees.
+      Vidar is not named; the page cites it for Vale, another son of Odin.
+
+  - id: gy-55
+    work: gylfe
+    passage: "55"
+    volume: prose-edda
+    pages: [148, 150]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      Ganglere asks about Ragnarok. First comes the Fimbul-winter. In the
+      end the asas and the einherjes arm themselves and ride to the
+      battle-field, Odin first, and he advances against the Fenris-wolf.
+    quotes:
+      - text: "RAGNAROK. 55. Then said Ganglere: What tidings are to be told of"
+        page: 148
+      - text: "he advances against the Fenris-wolf."
+        page: 150
+      - text: "First, there is a winter called the Fimbul-winter"
+        page: 148
+    names: [Ganglere, Odin, Fenris-wolf, Ygdrasil]
+    note: >-
+      Cross-check: juengere-edda gylfaginning 51 (scan pages 117, 118)
+      agrees as far as it was compared, from the winter to the field Vigrid.
+      Vidar is named only in the next chapter (56).
+
+  - id: pd-p188
+    work: poetical-diction
+    passage: "p. 188"
+    volume: prose-edda
+    pages: [196]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      At Æger's feast Loke quarrels with all the gods and kills Æger's
+      servant Fimafeng.
+    quotes:
+      - text: "Then Loke bandied hasty words wdth all the gods"
+        page: 196
+    names: [Loke, Æger, Fimafeng, Elder]
+    note: >-
+      Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees.
+      Vidar is named among the guests on the page before (p. 187).
 
 silent:
   - topic: worship

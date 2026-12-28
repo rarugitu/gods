@@ -6,6 +6,10 @@ search:
   - how: "node tools/sources/find.ts greek/fates --source bulfinch --content text: 11 hits, all read in context. In 7 p. 83 and 22 p. 233 the Fates forbid something and may be only a word for destiny"
   - how: "Chapter 1 was read whole (scan pages 23–35), chapter 2 too (36–44)"
   - how: "Left out: the three Destinies at the birth of Meleager (18 p. 191), and Venus reproaching the Fates for Adonis (8 p. 97), as Ovid tells it"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b1-20c).
 coverage: full
 unread: ""
 
@@ -61,6 +65,23 @@ passages:
       - text: "The condition imposed by the Fates had been met, and the decree was irrevocable."
         page: 260
     names: ["Admetus", "Apollo", "Fates", "Alcestis"]
+
+  - id: b1-20c
+    passage: "1 p. 20"
+    volume: bulfinch
+    pages: [32]
+    topics: [other]
+    says: >-
+      The Erinnyes, or Furies, were three goddesses who punished by their
+      secret stings the crimes of those who escaped or defied public
+      justice.
+    quotes:
+      - text: "The Erinnyes, or Furies, were three goddesses"
+        page: 32
+    names: [Erinnyes, Furies]
+    note: >-
+      It follows the lines on the Fates (b1-20a, b1-20b), which do not say
+      that the two groups are akin.
 
 silent:
   - topic: consorts

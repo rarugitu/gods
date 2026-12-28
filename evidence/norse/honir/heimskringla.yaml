@@ -5,6 +5,10 @@ harvested: 2026-12-28
 search:
   - how: "node tools/sources/find.ts norse/honir --source heimskringla --content text: 3 hits (3 sure), all read in context. All three stand on scan page 242, each misread in another way: \"HsBuer\", \"Hsener\", \"HaBner\" for Hæner."
   - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes. After chapter 4 he is not named again."
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (ys-2, ys-1).
 coverage: full
 unread: ""
 
@@ -73,6 +77,44 @@ passages:
       What became of Hæner is not told. Compare prose-edda gylfe 23, where
       Honer is the hostage given for Njord and peace is made; it has no
       Mimir and no deceit.
+
+  - id: ys-2
+    work: ynglinga-saga
+    passage: "2"
+    volume: heimskringla-1
+    pages: [241]
+    topics: [other]
+    says: >-
+      The land east of the Tanaquisl in Asia was called Asaland or Asaheim,
+      and its chief city Asgaard. In that city was a chief called Odin, and
+      it was a great place for sacrifice. Twelve temple priests directed the
+      sacrifices and judged the people.
+    quotes:
+      - text: "called Asaland, or Asaheim, and the chief city in that"
+        page: 241
+      - text: "called Odin, and it was a great place for sacrifice."
+        page: 241
+    names: [Asaland, Asaheim, Asgaard, Odin, Diars, Drotners, Tanaquisl]
+    note: >-
+      The notes in the margin are mixed into the stored text. Hönir (here
+      Hæner) is not named; he comes in chapter 4.
+
+  - id: ys-1
+    work: ynglinga-saga
+    passage: "1"
+    volume: heimskringla-1
+    pages: [241]
+    topics: [other]
+    says: >-
+      The land of the people on the Vanaquisl was called Vanaland or
+      Vanaheim. The river separates the parts of the world, Asia in the east
+      and Europe in the west.
+    quotes:
+      - text: "The country of the people on the Vana- quisl was called Yanaland, or Yanaheim"
+        page: 241
+    names: [Vanaquisl, Vanaland, Vanaheim, Asia, Europe]
+    note: >-
+      The stored text prints "Yanaland, or Yanaheim".
 
 silent:
   - topic: names

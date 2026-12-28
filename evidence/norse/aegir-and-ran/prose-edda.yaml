@@ -10,6 +10,10 @@ search:
   - how: "Anderson's book speaks of 'nine daughters, as has before been written' but nowhere gives their names: the chapter that lists them is not among his extracts. The names are in juengere-edda"
   - how: "'Æger's helmet' (p. 196, scan page 204), which Fafner wears, is kept as a variant: the German book has only a helmet of terror"
   - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (pd-p194).
 coverage: full
 unread: ""
 
@@ -183,6 +187,28 @@ passages:
         page: 204
     names: [Æger, Fafner, Hreidmar]
     note: "Cross-check: juengere-edda skaldskaparmal 40 (scan pages 193, 194) disagrees: there the helmet is the 'Schrederhelm', the helmet of terror, before which all that lives trembles; Aegir is not named. No other passage of the book gives Æger a helmet, so this may be Anderson's reading of the word and is no safe ground for a statement about the god."
+
+  - id: pd-p194
+    work: poetical-diction
+    passage: "p. 194"
+    volume: prose-edda
+    pages: [202]
+    topics: [myth, variant]
+    story: andvaris-gold
+    says: >-
+      Odin sends Loke to the home of the swarthy elves. Loke catches the
+      dwarf Andvare, who lives in the water as a fish, in his hands and
+      demands all his gold as a ransom for his life. The dwarf hides a small
+      ring, but Loke makes him give it up.
+    quotes:
+      - text: "he came to the dwarf whose name is Andvare, and who lived as a fish, in the water. Loke caught him in his hands"
+        page: 202
+    names: [Odin, Loke, Andvare, Hreidmar]
+    note: >-
+      Cross-check: juengere-edda skaldskaparmal 39 (scan page 192) agrees;
+      it says only that Loke seized him ("griff ihn"). Disagrees with the
+      prose of the Reginsmol, where Loki catches him with the net of Ron.
+      Ran is not named here.
 
 silent:
   - topic: worship

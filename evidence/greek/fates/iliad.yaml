@@ -9,6 +9,10 @@ search:
   - how: "Two hits are not the Fates: 18.535, kept with a note, and noise of the recognition on iliad-2 scan page 251"
   - how: "\"Clotho\", \"Lachesis\" and \"Atropos\": no hit"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b20-112, b20-125).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -176,6 +180,43 @@ passages:
         page: 611
     names: ["the gods"]
     note: "Achilles speaks to Priam. Elsewhere in the poem Fate spins (20.127–128, 24.209–210)."
+
+  - id: b20-112
+    passage: "20.112–114"
+    volume: iliad-2
+    pages: [389]
+    topics: [other]
+    says: >-
+      White-armed Hera sees the son of Anchises go out to face the son of
+      Peleus. She gathers the gods and speaks among them.
+    quotes:
+      - text: "unseen of white-armed Hera"
+        page: 389
+      - text: "she gathered the gods together, and spake among them"
+        page: 389
+    names: [Anchises, Hera, Peleus, Poseidon, Athene, Aeneas]
+    note: >-
+      Fate is not named here. The lines say who speaks 20.127–128 (b20-127):
+      Hera.
+
+  - id: b20-125
+    passage: "20.125–128"
+    volume: iliad-2
+    pages: [389, 391]
+    topics: [domains]
+    says: >-
+      The gods have come down so that Achilles takes no hurt this day.
+      Afterwards he will suffer whatever Fate spun for him with her thread
+      at his birth.
+    quotes:
+      - text: "that Achilles take no hurt among the Trojans for this day’s space"
+        page: 389
+      - text: "he suffer whatever Fate spun for him with her thread at his birth, when his mother bare him"
+        page: 391
+    names: [Olympus, Achilles, Trojans, Fate]
+    note: >-
+      Hera speaks to Poseidon and Athene (20.112–115). The end is also
+      b20-127.
 
 silent:
   - topic: names

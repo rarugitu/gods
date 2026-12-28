@@ -7,6 +7,10 @@ search:
   - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
   - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
   - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (gy-2).
 coverage: full
 unread: ""
 
@@ -132,6 +136,27 @@ passages:
         page: 108
     names: [Skuld, Gud, Rosta]
     note: "Cross-check: juengere-edda gylfaginning 36 (scan page 89) agrees except: the second rider is 'Rota' there. The one passage of the book that puts a norn among those who choose the slain."
+
+  - id: gy-2
+    work: gylfe
+    passage: "2"
+    volume: prose-edda
+    pages: [59, 60]
+    topics: [other]
+    says: >-
+      King Gylfe, wise and skilled in the black art, travels to Asgard in
+      secret, in the likeness of an old man. The asas foresee it and deceive
+      his eyes. At the hall he says that his name is Ganglere.
+    quotes:
+      - text: "He therefore undertook a journey to Asgard. He went secret- ly, having assumed the likeness of an old man"
+        page: 59
+      - text: "Gylfe answered that his name was Ganglere"
+        page: 60
+    names: [Gylfe, Asgard, Ganglere]
+    note: >-
+      Cross-check: juengere-edda gylfaginning 2 (scan pages 56, 57) agrees
+      (prose; the stanza there is excluded). It tells who asks the questions
+      in the book; the Norns are not named.
 
 silent:
   - topic: worship

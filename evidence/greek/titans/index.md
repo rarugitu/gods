@@ -8,8 +8,9 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-28 | full | 29 | 58 | `symbols`, `worship`, `festivals` |
-| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 14 | 22 | `symbols`, `parents`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
+| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-28 | full | 39 | 93 | `symbols`, `worship`, `festivals` |
+| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 18 | 30 | `symbols`, `parents`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
+| 3 | `iliada` | [iliada.yaml](iliada.yaml) | 2026-12-28 | partial | 1 | 1 | – |
 | 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-28 | full | 5 | 6 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-28 | full | 10 | 11 | `names`, `symbols`, `birth`, `worship`, `festivals`, `appearance` |
 | 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 25 | 37 | `symbols`, `birth`, `festivals`, `appearance` |
@@ -21,10 +22,11 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 Not read, where the coverage is partial:
 
+- `iliada`: Everything but the passages below.
 - `edition-notes`: Frazer’s notes apart from the pages cited and the hits of the name search, and the rest of the introductions and indexes. The notes in the Polish editions. The footnotes under the text in hesiod-hymns, the Iliad, the Odyssey and the Metamorphoses were read where the leads name them, but they have no address in edition-notes and are not recorded; where an index says the same, the index is cited. The notes of Hyginus settle only readings and are left out.
 - `smith`: The hits outside the articles named were seen in a line or two only: among them the many daughters of Oceanus and Tethys, the daughters of Themis, helpers and foes of the Titans (Arce, Acheron, Campe, Styx and Nice), Aega, and the books on the Titanomachia. The part of the article Rhea on Cybele in Asia and at Rome is left to the page of Cybele. Cronus has a file of his own.
 
-No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `przemiany`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `odyseja`, `przemiany`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -37,6 +39,7 @@ No topic is one that every source above is silent on.
 - `hesiod#th20` `theogony 687–710`: Zeus used all his strength and hurled lightning without pause. Hot vapour wrapped the earthborn Titans, and the glare of the thunder stone and…
 - `iliad#b8-480` `8.480`: Hyperion stands beside the name of Helios, as a name of the sun: "the rays of Helios Hyperion".
 - `iliad#b14-271` `14.271–279`: Hera swears an oath to Sleep with the gods that are below with Cronos as witnesses. She calls by name on all the gods below Tartarus, that are called…
+- `iliad#b14-197` `14.197–201`: Hera says that she is going to visit Oceanus, from whom the gods are sprung, and mother Tethys at the limits of the earth.
 - `odyssey#b1-8` `1.8`: Hyperion stands beside the name of Helios, as a name of the sun: "the kine of Helios Hyperion".
 - `apollodorus#a1` `library 1.1.3`: The group. Sky begets by Earth the Titans: Ocean, Coeus, Hyperion, Crius, Iapetus and, youngest of all, Cronus; and seven daughters, called the…
 - `apollodorus#a16` `library 1.3.1`: Mnemosyne. By Memory (Mnemosyne) Zeus has the Muses, nine of whom are named.
@@ -115,6 +118,7 @@ Silent:
 - `hesiod#th1` `theogony 132–138`: Earth lay with Heaven and bore deep-swirling Oceanus, Coeus, Crius, Hyperion and Iapetus, Theia and Rhea, Themis and Mnemosyne, gold-crowned Phoebe…
 - `hesiod#th2` `theogony 154–172`: Heaven hid his children away in a secret place of Earth as soon as each was born. Earth made a great sickle and asked her sons to punish their father.…
 - `hesiod#th3` `theogony 207–210`: Great Heaven used to call these sons of his Titans, which the translation explains as Strainers, in reproach: he said that they strained and did a…
+- `hesiod#th-126` `theogony 126–138`: Earth first bears starry Heaven, equal to herself. Then she lies with Heaven and bears Oceanus, Coeus, Crius, Hyperion, Iapetus, Theia, Rhea, Themis…
 - `homeric-hymns#hm10` `31.2–7`: Hyperion, the Son of Earth and starry Heaven, wedded glorious Euryphaessa, his own sister, who bore him Eos, Selene and Helios.
 - `apollodorus#a1` `library 1.1.3`: The group. Sky begets by Earth the Titans: Ocean, Coeus, Hyperion, Crius, Iapetus and, youngest of all, Cronus; and seven daughters, called the…
 - `apollodorus#a14` `library 1.3.1`: Themis. By Themis, daughter of Sky, Zeus has as daughters the Seasons, Peace, Order and Justice, and the Fates, Clotho, Lachesis and Atropus.
@@ -146,6 +150,8 @@ Silent:
 ### `siblings`
 
 - `hesiod#th1` `theogony 132–138`: Earth lay with Heaven and bore deep-swirling Oceanus, Coeus, Crius, Hyperion and Iapetus, Theia and Rhea, Themis and Mnemosyne, gold-crowned Phoebe…
+- `hesiod#th-126` `theogony 126–138`: Earth first bears starry Heaven, equal to herself. Then she lies with Heaven and bears Oceanus, Coeus, Crius, Hyperion, Iapetus, Theia, Rhea, Themis…
+- `hesiod#th-147` `theogony 147–152`: Three more sons are born of Earth and Heaven: Cottus, Briareos and Gyes. A hundred arms spring from their shoulders, and each has fifty heads.
 - `homeric-hymns#hm10` `31.2–7`: Hyperion, the Son of Earth and starry Heaven, wedded glorious Euryphaessa, his own sister, who bore him Eos, Selene and Helios.
 - `apollodorus#a1` `library 1.1.3`: The group. Sky begets by Earth the Titans: Ocean, Coeus, Hyperion, Crius, Iapetus and, youngest of all, Cronus; and seven daughters, called the…
 - `metamorphoses#b9-497` `9.497–499`: The gods have loved their sisters: Saturn married Ops, his blood-kin, and Oceanus married Tethys.
@@ -168,6 +174,7 @@ Silent:
 - `hesiod#th16` `theogony 507–511`: Iapetus took to wife Clymene, daughter of Ocean, and she bore him Atlas, Menoetius, Prometheus and Epimetheus.
 - `hesiod#th28` `theogony 901–906`: Zeus married bright Themis second. She bore the Horae (Hours), Eunomia (Order), Dike (Justice) and Eirene (Peace), and the Moerae (Fates), Clotho…
 - `hesiod#th29` `theogony 915–917`: Zeus loved Mnemosyne with the beautiful hair, and of her the nine gold-crowned Muses were born.
+- `hesiod#th-404` `theogony 404–412`: Phoebe comes to the embrace of Coeus and bears dark-gowned Leto and Asteria. Perses leads Asteria to his house as his wife, and she bears Hecate, whom…
 - `iliad#b14-301` `14.301–306`: Oceanus and mother Tethys live at the limits of the earth. They have long kept apart from each other, from the marriage-bed and from love, because…
 - `iliad#b15-187` `15.187–188`: Rhea bore three brothers, whom Cronos begot: Zeus, Poseidon and Hades.
 - `homeric-hymns#hm8` `5.40–44`: Wily Cronos and Rhea are the parents of Hera.
@@ -230,6 +237,9 @@ Silent:
 - `hesiod#th23` `theogony 775–779`: Terrible Styx, eldest daughter of back-flowing Ocean, lives apart from the gods in a house vaulted with great rocks and propped up with silver…
 - `hesiod#th28` `theogony 901–906`: Zeus married bright Themis second. She bore the Horae (Hours), Eunomia (Order), Dike (Justice) and Eirene (Peace), and the Moerae (Fates), Clotho…
 - `hesiod#th29` `theogony 915–917`: Zeus loved Mnemosyne with the beautiful hair, and of her the nine gold-crowned Muses were born.
+- `hesiod#th-404` `theogony 404–412`: Phoebe comes to the embrace of Coeus and bears dark-gowned Leto and Asteria. Perses leads Asteria to his house as his wife, and she bears Hecate, whom…
+- `hesiod#th-514` `theogony 514–516`: Zeus strikes outrageous Menoetius with a lurid thunderbolt and sends him down to Erebus, because of his mad presumption and pride.
+- `hesiod#th-517` `theogony 517–520`: Atlas is forced to hold up the wide heaven with his head and arms. He stands at the borders of the earth, before the Hesperides. Zeus assigned him…
 - `iliad#b14-200` `14.200–204`: Oceanus, from whom the gods are sprung, and mother Tethys took Hera from Rhea when Zeus thrust Cronos down beneath the earth and the sea. They nursed…
 - `iliad#b15-187` `15.187–188`: Rhea bore three brothers, whom Cronos begot: Zeus, Poseidon and Hades.
 - `iliad#b18-398` `18.398–403`: Oceanus is the father of Eurynome, who with Thetis saved Hephaestus. The stream of Oceanus flowed, murmuring with foam, around the cave where they hid…
@@ -310,7 +320,7 @@ Silent:
 
 ### `myth`
 
-72 passages in 30 stories: under "By story" below.
+79 passages in 30 stories: under "By story" below.
 
 Silent:
 
@@ -375,6 +385,8 @@ Silent:
 
 - `iliad#b8-480` `8.480`: Hyperion stands beside the name of Helios, as a name of the sun: "the rays of Helios Hyperion". Note: Disagrees with Hesiod, Theogony 371–374, where Hyperion is the father of Helius. The poem has the name once more, alone: Achilles gleams "like the…
 - `iliad#b14-200a` `14.200–201`: The gods are sprung from Oceanus. Note: Disagrees with Hesiod, Theogony 132–133 (hesiod-hymns, scan page 145), where Oceanus himself is a child of Earth and Heaven.
+- `iliad#b14-197` `14.197–201`: Hera says that she is going to visit Oceanus, from whom the gods are sprung, and mother Tethys at the limits of the earth. Note: Hera speaks to Aphrodite. Disagrees with hesiod#th1, where Earth and Heaven are the parents of the elder gods. The end is also b14-200a.
+- `iliad#b14-242` `14.242–246`: Sleep answers Hera that he could lull any other of the gods to sleep, even the river Oceanus, from whom they all are sprung, but not Zeus. Note: Sleep speaks. Disagrees with hesiod#th1, where Earth and Heaven are the parents of the elder gods.
 - `odyssey#b1-8` `1.8`: Hyperion stands beside the name of Helios, as a name of the sun: "the kine of Helios Hyperion". Note: Disagrees with Hesiod, Theogony 371–374, where Hyperion is the father of Helius. The same at 12.133, 12.176, 12.263, 12.346 and 12.374; alone, of the…
 - `apollodorus#a8` `library 1.2.2`: Ocean and Tethys. To them are born the Oceanids: Asia, Styx, Electra, Doris, Eurynome, Amphitrite and Metis. Note: Amphitrite is also in the list of the Nereids, the daughters of Nereus and Doris (1.2.7, scan page 79). In the Greek on scan page 76 her name stands…
 - `apollodorus#a23` `library 3.12.6`: Ocean and Tethys. The river Asopus is their son, or, as Acusilaus says, a son of Pero and Poseidon, or, according to some, of Zeus and Eurynome. Note: The passage itself gives three pairs of parents for Asopus.
@@ -393,10 +405,12 @@ Silent:
 ### `other`
 
 - `hesiod#th25` `theogony 813–814`: Beyond, away from all the gods, live the Titans, beyond gloomy Chaos.
+- `hesiod#th-211` `theogony 211–222`: Night, though she lies with nobody, bears Doom, Death, Sleep, Blame, Woe and the Hesperides. She also bears the Destinies and the ruthless avenging…
 - `iliad#b7-421` `7.421–423`: Oceanus: the sun rises from him in the morning and climbs the heavens. His stream glides softly and flows deep.
 - `iliad#b8-478` `8.478–481`: Iapetus lives with Cronos at the nethermost bounds of earth and sea. They have no joy in the rays of Helios Hyperion nor in any breeze; deep Tartarus…
 - `iliad#b15-224` `15.224–225`: There are gods in the world below with Cronos; they would have heard the strife of Zeus and Poseidon.
 - `iliad#b18-607` `18.607–608`: On the shield of Achilles Hephaestus sets the great might of the river Oceanus around the uttermost rim.
+- `iliad#b14-242` `14.242–246`: Sleep answers Hera that he could lull any other of the gods to sleep, even the river Oceanus, from whom they all are sprung, but not Zeus.
 - `odyssey#b11-13` `11.13–19`: Deep-flowing Oceanus bounds the earth. There lies the land of the Cimmerians, wrapped in mist and cloud, where the sun never shines.
 - `metamorphoses#b7-398` `7.398`: The dragons that carry Medea to Athens sprang from the blood of Titans.
 - `smith#titan-7` `Titan`: Ancient writers sometimes confuse the war of the Titans with that of the Gigantes.
@@ -465,6 +479,7 @@ Silent:
 ### `castration-of-sky`
 
 - `hesiod#th2` `theogony 154–172`: Heaven hid his children away in a secret place of Earth as soon as each was born. Earth made a great sickle and asked her sons to punish their father.…
+- `hesiod#th-168` `theogony 168–182`: Cronos takes courage and tells his mother that he will do the deed. Earth hides him in an ambush. From there he stretches out his left hand, takes the…
 - `apollodorus#a2` `library 1.1.4`: The group, and Ocean. Persuaded by Earth, the Titans attack their father Sky, all but Ocean; Cronus cuts off his genitals with an adamantine sickle.
 - `apollodorus#a3` `library 1.1.4`: The group. Having dethroned their father, the Titans bring up their brethren from Tartarus and commit the sovereignty to Cronus.
 - `edition-notes#ew-xxi` `hesiod-hymns p. xxi`: Earth bears to Heaven the Titans, the Cyclopes and the hundred-handed giants. The Titans, oppressed by their father, revolt at the instigation of…
@@ -478,6 +493,9 @@ Silent:
 ### `deception-of-zeus`
 
 - `iliad#b14-271` `14.271–279`: Hera swears an oath to Sleep with the gods that are below with Cronos as witnesses. She calls by name on all the gods below Tartarus, that are called…
+- `iliad#b14-231` `14.231`: On Lemnos she meets Sleep, the brother of Death.
+- `iliad#b14-270` `14.270–279`: Sleep is glad and asks Hera to swear by the water of Styx, with the gods who are below with Cronos as witnesses. She swears as he bids and calls by…
+- `iliada#b14-279` `14.279–280`: Juno readily does as he wishes and names the gods of hell, the Titans.
 
 ### `demeter-at-eleusis`
 
@@ -537,6 +555,8 @@ Silent:
 - `hesiod#th21` `theogony 713–721`: Cottus, Briareos and Gyes threw three hundred rocks, one upon another, and overshadowed the Titans with them. They hurled the Titans beneath the earth…
 - `hesiod#th22` `theogony 729–735`: By the counsel of Zeus the Titan gods are hidden under misty gloom in a dank place at the ends of the earth. They may not go out: Poseidon fixed gates…
 - `hesiod#th27` `theogony 881–885`: When the gods had settled by force their struggle for honours with the Titans, they pressed Zeus to reign over them, by Earth's prompting, and he…
+- `hesiod#th-713` `theogony 713–731`: The beaten Titans are bound in bitter chains beneath the earth. A bronze anvil that fell from heaven would reach the earth on the tenth day, and one…
+- `hesiod#th-383` `theogony 383–403`: Styx, daughter of Ocean, bears Pallas Zelus, Nike, Cratos and Bia, who dwell always with Zeus. For on the day when Zeus promised that whoever fought…
 - `iliad#b14-200` `14.200–204`: Oceanus, from whom the gods are sprung, and mother Tethys took Hera from Rhea when Zeus thrust Cronos down beneath the earth and the sea. They nursed…
 - `apollodorus#a6` `library 1.2.1`: The group. With the children whom Cronus has disgorged Zeus wages war against Cronus and the Titans for ten years. Earth prophesies victory to Zeus if…
 - `apollodorus#a7` `library 1.2.1`: The group. Armed with the thunderbolt, the helmet and the trident that the Cyclopes gave them, the gods overcome the Titans, shut them up in Tartarus…
@@ -556,6 +576,7 @@ Silent:
 ### `typhoeus`
 
 - `hesiod#th26` `theogony 850–852`: When Zeus fights Typhoeus, Hades trembles, and so do the Titans under Tartarus who live with Cronos.
+- `hesiod#th-850` `theogony 850–858`: As Zeus fights Typhoeus, Hades trembles, and so do the Titans under Tartarus who live with Cronos. Zeus burns all the heads of the monster and hurls…
 
 ### `wanderings-of-dionysus`
 

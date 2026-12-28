@@ -9,6 +9,10 @@ search:
   - how: "Six of the hits are the German word 'wider' (against) or a name of Odin ('Widrir'), not the god"
   - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
   - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (gy-29).
 coverage: full
 unread: ""
 
@@ -78,6 +82,23 @@ passages:
         page: 121
     names: [Widar, Wali]
     note: "Confirms prose-edda gylfe 58."
+
+  - id: gy-29
+    work: gylfaginning
+    passage: "29"
+    volume: juengere-edda
+    pages: [82]
+    topics: [names, domains, symbols]
+    says: >-
+      Vidar is the silent god with the thick shoe. He is almost as strong as
+      Thor, and the gods have good protection in him in every distress.
+    quotes:
+      - text: "Starfift er, faft wie Thor"
+        page: 82
+    names: [Widar, Thor]
+    note: >-
+      German text; the opening letter of the name is lost in the stored text
+      ("idar"). prose-edda gylfe 29 (scan page 97) says the same.
 
 silent:
   - topic: festivals

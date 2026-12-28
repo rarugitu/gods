@@ -7,6 +7,10 @@ search:
   - how: "The hits outside the phrase \"son of Cronos\" were read with their scene. The hits inside it were read one by one in a window of a line or two: one son means Zeus each time, and once the \"sons\" are Zeus and Poseidon (13.345). \"Daughter of great Cronos\" is Hera (5.721, 8.383, 14.194, 14.243)"
   - how: "Scenes read whole: 4.50–72; 8.453–483; 13.345–360; 14.188–351; 15.184–235"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b14-197, b8-470).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -120,6 +124,49 @@ passages:
         page: 133
     names: ["Cronos"]
     note: "Zeus speaks to Apollo."
+
+  - id: b14-197
+    passage: "14.197–204"
+    volume: iliad-2
+    pages: [91]
+    topics: [myth, consorts]
+    story: deception-of-zeus
+    says: >-
+      Hera, asking Aphrodite for love and desire, says that Oceanus and
+      Tethys cherished her in their halls. They had taken her from Rhea when
+      Zeus thrust Cronos down to dwell beneath the earth and the unresting
+      sea.
+    quotes:
+      - text: "Then with crafty thought spake to her queenly Hera"
+        page: 91
+      - text: "Zeus, whose voice is borne afar, thrust Cronos down to dwell beneath earth and the unresting sea"
+        page: 91
+      - text: "when they had taken me from Rhea"
+        page: 91
+    names: [Hera, Oceanus, Tethys, Rhea, Zeus, Cronos]
+    note: >-
+      Hera speaks, and her tale is a pretext. The same lines as b14-200,
+      with the speaker named.
+
+  - id: b8-470
+    passage: "8.470–481"
+    volume: iliad-1
+    pages: [399, 401]
+    topics: [other]
+    says: >-
+      Zeus tells Hera that her anger would not trouble him even if she went
+      to the nethermost bounds of earth and sea, where Iapetus and Cronos
+      live without sunlight or wind, with deep Tartarus round about them.
+    quotes:
+      - text: "Then in answer spake to her Zeus"
+        page: 399
+      - text: "the nethermost bounds of earth and sea, where abide Iapetus and Cronos, and have"
+        page: 399
+      - text: "joy neither in the rays of Helios Hyperion nor in any breeze, but deep Tartarus is round about them"
+        page: 401
+    names: [Zeus, Hera, Iapetus, Cronos, Helios Hyperion, Tartarus]
+    note: >-
+      Zeus speaks to Hera. The same place as b8-478, with the speaker named.
 
 silent:
   - topic: domains

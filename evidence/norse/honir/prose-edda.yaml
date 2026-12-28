@@ -7,6 +7,10 @@ search:
   - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
   - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
   - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (br-3, gy-6, gy-9).
 coverage: full
 unread: ""
 
@@ -106,6 +110,70 @@ passages:
         page: 203
     names: [Odin, Honer, Loke, Hreidmar]
     note: "Cross-check: juengere-edda skaldskaparmal 39 (scan pages 192, 193) agrees. Honer is named only at the start."
+
+  - id: br-3
+    work: brage
+    passage: "3"
+    volume: prose-edda
+    pages: [168]
+    topics: [myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      The gods had a war with the people called vans. They met to make peace
+      and settled the dispute by both going to a jar and spitting into it.
+      The gods shaped the mark of peace into a man, Kvaser.
+    quotes:
+      - text: "the gods had a war with the people that are called vans."
+        page: 168
+      - text: "the gods had a war with the people that are called vans. They agreed to hold a meeting for the purpose of making peace"
+        page: 168
+    names: [Kvaser, Brage, Æger]
+    note: >-
+      Cross-check: juengere-edda skaldskaparmal 1 (scan page 127) agrees.
+      Brage tells it to Æger. Honer is not named; the exchange of hostages
+      is in gylfe 23.
+
+  - id: gy-6
+    work: gylfe
+    passage: "6"
+    volume: prose-edda
+    pages: [68]
+    topics: [other]
+    says: >-
+      Bor marries Bestla, the daughter of the giant Bolthorn, and they have
+      three sons: Odin, Vile and Ve.
+    quotes:
+      - text: "This Bor married a wo- man whose name was Bestla, the daughter of the giant Bolthorn; they had three sons, — the one hight Odin, the other Vile, and the third Ve."
+        page: 68
+    names: [Bure, Bor, Bestla, Bolthorn, Odin, Vile, Ve]
+    note: >-
+      Cross-check: juengere-edda gylfaginning 6 (scan page 61) agrees. Honer
+      is not named: here the brothers of Odin are Vile and Ve.
+
+  - id: gy-9
+    work: gylfe
+    passage: "9"
+    volume: prose-edda
+    pages: [72]
+    topics: [myth, variant]
+    story: first-humans
+    says: >-
+      Bor's sons walk along the shore, find two trees and make people of
+      them. The first gives them spirit and life, the second reason and
+      movement, the third form, speech, hearing and sight. They call the man
+      Ask and the woman Embla, and from them all mankind is descended.
+    quotes:
+      - text: "As Bor's sons went along the sea-strand, they found two trees. These trees they took up and made men of them."
+        page: 72
+      - text: "From them all mankind is descended"
+        page: 72
+      - text: "The first gave them spirit and life; the second en- dowed them with reason and power of motion"
+        page: 72
+    names: [Bor, Ask, Embla, Midgard]
+    note: >-
+      Cross-check: juengere-edda gylfaginning 9 (scan page 64) agrees.
+      Disagrees with Voluspo 17–18, where Othin, Hönir and Lothur give the
+      gifts.
 
 silent:
   - topic: worship

@@ -12,6 +12,10 @@ search:
   - how: "node tools/sources/find.ts greek/hecate --source smith: 52 hits, all to read"
   - how: "The article HECATE was read whole (smith-2, scan page 378), and Perses, Empusa, Galinthias, Brimo, Pheraea and Phosphorus; Demeter, Medeia, Iphigeneia, Alcamenes, Scylla and Circe as far as they speak of her"
   - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (phorcus-1, scylla-1, alcamenes-2, iphigeneia-2).
 coverage: partial
 unread: >-
   The hits outside the articles named were seen in a line or two only: further
@@ -401,6 +405,76 @@ passages:
         page: 378
     names: []
     note: "Refs: Aristoph. Plut. 596; Plut. Sympos. vii. 6, Quaest. Rom. 49; Schol. ad Theocrit. ii. 12; Apollon. Rhod. iii. 1032."
+
+  - id: phorcus-1
+    passage: "Phorcus"
+    volume: smith-3
+    pages: [357]
+    topics: [children, variant]
+    says: >-
+      Phorcus is an old man ruling over the sea, "the old man of the sea" of
+      the Homeric poems. By Hecate or Cratais he is the father of Scylla.
+    quotes:
+      - text: "the old man of the sea"
+        page: 357
+      - text: "by Hecate or Cratais, he was the father of Scylla"
+        page: 357
+    names: [Phorcus, Phorcys, Hecate, Cratais, Scylla]
+    note: >-
+      The writers disagree on the mother. Refs: Schol. ad Apollon. Rhod. iv.
+      828; Eustath. ad Hom. p. 1714; Tzetz. ad Lycoph. 45.
+
+  - id: scylla-1
+    passage: "Scylla"
+    volume: smith-3
+    pages: [774]
+    topics: [children, variant]
+    says: >-
+      In Homer, Scylla, a daughter of Crataeis, is a fearful monster who
+      barks like a dog and lives in a rock between Italy and Sicily. Later
+      traditions make her a daughter of Phorcys or Phorbas by Hecate
+      Crataeis; others name still other parents.
+    quotes:
+      - text: "according to Homer, Scylla, a daughter of Crataeis, a fearful monster, barking like a dog"
+        page: 774
+      - text: "by Hecate Crataeis"
+        page: 774
+    names: [Homer, Scylla, Crataeis, Phorcys, Phorbas, Hecate Crataeis, Lamia, Triton, Poseidon, Typhon, Echidna]
+    note: >-
+      The writers disagree on both parents. Refs: Hom. Od. xii. 73; Apollon.
+      Rhod. iv. 828, with the Scholiast; Eustath. ad Hom. p. 1714; Hygin.
+      Fab. praef.
+
+  - id: alcamenes-2
+    passage: "Alcamenes"
+    volume: smith-1
+    pages: [114]
+    topics: [other]
+    says: >-
+      Alcamenes was a distinguished sculptor, a native of Athens.
+    quotes:
+      - text: "a distinguished statuary and sculptor, a native of Athens"
+        page: 114
+    names: [Alcamenes, Athens]
+    note: >-
+      The article begins on this page; alcamenes-1 is its later part. Ref:
+      Plin. H. N. xxxvi. 5. s. 4.
+
+  - id: iphigeneia-2
+    passage: "Iphigeneia"
+    volume: smith-2
+    pages: [632]
+    topics: [other]
+    says: >-
+      By the most common tradition Iphigeneia is a daughter of Agamemnon and
+      Clytaemnestra, by others of Theseus and Helena.
+    quotes:
+      - text: "a daughter of Agamemnon and Clytaemnestra"
+        page: 632
+    names: [Iphigeneia, Agamemnon, Clytaemnestra, Theseus, Helena]
+    note: >-
+      The article begins on this page; iphigeneia-1, where she becomes
+      Hecate, is its later part.
 
 silent:
   - topic: siblings

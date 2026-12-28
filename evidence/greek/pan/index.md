@@ -9,19 +9,21 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-28 | full | 6 | 12 | `siblings`, `consorts`, `children`, `worship`, `festivals` |
-| 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 2 | 3 | `names`, `symbols`, `siblings`, `consorts`, `children`, `myth`, `worship`, `festivals`, `appearance` |
+| 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 3 | 4 | `names`, `symbols`, `siblings`, `consorts`, `children`, `myth`, `worship`, `festivals`, `appearance` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | full | 7 | 14 | `parents`, `children`, `birth`, `festivals` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 4 | 7 | – |
-| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 35 | 49 | – |
+| 12 | `przemiany` | [przemiany.yaml](przemiany.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 5 | 8 | – |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 37 | 53 | – |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 6 | 7 | `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-28 | full | 7 | 8 | `domains`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `przemiany`: Everything but the passages below.
 - `edition-notes`: Frazer’s notes apart from the pages cited and the hits of the name search, and the rest of the introductions and indexes. The notes in the Polish editions. The footnotes under the text in hesiod-hymns, the Iliad, the Odyssey and the Metamorphoses were read where the leads name them, but they have no address in edition-notes and are not recorded; where an index says the same, the index is cited. The notes of Hyginus settle only readings and are left out.
 - `smith`: The hits outside the articles named were seen in a line or two only: his surnames (Aegocerus, Nomius), altars shared with other gods, Pan at the restoring of Pelops, Pan's advice to Terambus, Silenus as his son, the cult that Evander brought to Italy, statues and paintings, and a poem by Simonides for his statue. The article Faunus is left to the Roman page.
 
-No evidence file here yet, of the sources that cover this pantheon: `hesiod`, `iliad`, `iliada`, `odyssey`, `odyseja`, `przemiany`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `hesiod`, `iliad`, `iliada`, `odyssey`, `odyseja`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -33,10 +35,12 @@ No topic is one that every source above is silent on.
 - `homeric-hymns#hm6` `19.38–47`: The nurse saw his uncouth face and full beard, was afraid and fled. Hermes took him in his arms, wrapped him in skins of mountain hares and carried…
 - `metamorphoses#b11-150` `11.150–171`: On Mount Tmolus Pan, singing to the nymphs and playing on his reeds, dares to slight the music of Apollo and enters an unequal contest, with old…
 - `edition-notes#mi-456` `metamorphoses-2 p. 456`: Faunus, a woodland god of flocks and fields, is identified with the Greek Pan.
+- `edition-notes#aeneid-2-526` `aeneid-2 p. 526`: Faunus, son of Picus and father of Latinus, is also identified with the Greek Pan and, in the plural, with the Satyrs.
 - `smith#pan-1` `Pan`: Pan is the great god of flocks and shepherds among the Greeks. Smith connects his name with a word for grazing, and leaves aside the later idea that…
 - `smith#lyterius-1` `Lyterius`: At Troezen he had a sanctuary as Lyterius, the Deliverer, because during a plague he was believed to have shown in dreams how to cure it.
 - `smith#lycaeus-1` `Lycaeus`: He was called the Lycaean because he was born on Mount Lycaeon in Arcadia and had a sanctuary there.
 - `smith#aegipan-1` `Aegipan`: Aegipan, "Goat-Pan", is by some a separate being and by others Pan himself. He is a son of Zeus and a goat, or of Zeus and Aega, Pan's wife. Others…
+- `smith#faunus-1` `Faunus`: The idea of many fauns arose, monsters that are half goat and have horns. So Faunus gradually came to be identified with the Arcadian Pan, and the…
 - `bulfinch#b22-229b` `22 p. 229`: People who had to cross the woods at night feared Pan, for the dark and the loneliness make the mind fearful. So a sudden fright without a visible…
 - `bulfinch#b22-229c` `22 p. 229`: Because the god's name means 'all', Pan came to be seen as a symbol of the universe and of Nature, and later as standing for all the gods and for…
 - `hyginus#f196b` `fabulae 196 p. 125–126`: By the will of the gods, because by his advice they had escaped the violence of Typhon, Pan was received into the number of the stars; and because at…
@@ -76,6 +80,7 @@ Silent:
 - `metamorphoses#b1-689` `1.689–701`: On the cool slopes of Arcadia lives Syrinx, a nymph whom satyrs and gods pursue and who keeps to a maiden's life like Diana. Pan, his head crowned…
 - `metamorphoses#b1-701` `1.701–712`: Syrinx flees from his prayers to the river Ladon and begs her sisters of the stream to change her. Pan, thinking he has caught her, holds only marsh…
 - `metamorphoses#b11-150` `11.150–171`: On Mount Tmolus Pan, singing to the nymphs and playing on his reeds, dares to slight the music of Apollo and enters an unequal contest, with old…
+- `przemiany#b1-717` `1.717–718`: At last Pan joins uneven reeds with wax and calls the flute by the name of the maiden.
 - `edition-notes#mi-479` `metamorphoses-2 p. 479`: Pan is the god of woods and shepherds. He is half goat in form, lives in mountain caves and wears a wreath of pine-needles. Of the reeds into which…
 - `smith#pan-11` `Pan`: He loved music and invented the syrinx, the shepherd's flute. He played it like a master and taught others, Daphnis among them.
 - `smith#syrinx-1` `Syrinx`: He pursued the Arcadian nymph Syrinx. She fled into the river Ladon and was turned, at her own wish, into a reed, from which Pan made his flute.
@@ -121,6 +126,7 @@ Silent:
 
 - `smith#syrinx-1` `Syrinx`: He pursued the Arcadian nymph Syrinx. She fled into the river Ladon and was turned, at her own wish, into a reed, from which Pan made his flute.
 - `smith#pan-12` `Pan`: In his forests he fell in love with Echo. By her, or by Peitho, he became the father of Iynx.
+- `smith#iynx-1` `Iynx`: Iynx was a daughter of Pan and Peitho, or of Echo. She tried to charm Zeus, or by magic to make him fall in love with Io. For this Hera turned her…
 - `smith#pitys-1` `Pitys`: The nymph Pitys, whom he loved, was turned into a fir tree.
 - `smith#selene-1` `Selene`: He is said to have made love to the moon goddess Selene in the shape of a white ram.
 - `hyginus#f224b` `fabulae 224 p. 132`: Crotus, son of Pan and Eupheme, foster brother of the Muses, was set among the stars as Sagittarius.
@@ -134,7 +140,7 @@ Silent:
 ### `children`
 
 - `smith#pan-12` `Pan`: In his forests he fell in love with Echo. By her, or by Peitho, he became the father of Iynx.
-- `smith#iynx-1` `Iynx`: His daughter Iynx tried to win Zeus by magic, for herself or for Io, and Hera turned her into the bird that bears her name.
+- `smith#iynx-1` `Iynx`: Iynx was a daughter of Pan and Peitho, or of Echo. She tried to charm Zeus, or by magic to make him fall in love with Io. For this Hera turned her…
 - `smith#crotus-1` `Crotus`: Crotus, his son by Eupheme, the nurse of the Muses, grew up with them. At their wish he was set among the stars as Sagittarius, for he had been a good…
 - `hyginus#f224b` `fabulae 224 p. 132`: Crotus, son of Pan and Eupheme, foster brother of the Muses, was set among the stars as Sagittarius.
 
@@ -163,7 +169,7 @@ Silent:
 
 ### `myth`
 
-25 passages in 13 stories: under "By story" below.
+27 passages in 13 stories: under "By story" below.
 
 Silent:
 
@@ -230,12 +236,14 @@ Silent:
 
 ### `other`
 
+- `apollodorus#l-3-10-6` `library 3.10.6`: Icarius and Periboea, a Naiad nymph, have five sons and a daughter Penelope, whom Ulysses married.
 - `smith#heracles-1` `Heracles`: Heracles, Dionysus and Pan were held to be the youngest of the gods.
 - `smith#pan-9` `Pan`: In the heat of midday he slept, and he was very angry when anyone disturbed him.
 - `smith#pan-16` `Pan`: Because he loved noise and riot he was seen as the servant and companion of Cybele and Dionysus.
 - `smith#artemis-1` `Artemis`: He gave Artemis her dogs.
 - `smith#pan-18` `Pan`: He is said to have loved the poet Pindar and to have sung and danced his songs. Pindar built him a sanctuary in front of his house.
 - `smith#pan-21` `Pan`: The Romans identified their god Inuus with him, and sometimes Faunus.
+- `smith#faunus-1` `Faunus`: The idea of many fauns arose, monsters that are half goat and have horns. So Faunus gradually came to be identified with the Arcadian Pan, and the…
 - `bulfinch#b22-229c` `22 p. 229`: Because the god's name means 'all', Pan came to be seen as a symbol of the universe and of Nature, and later as standing for all the gods and for…
 - `bulfinch#b22-229d` `22 p. 229`: Sylvanus and Faunus were Latin gods so much like Pan that Bulfinch takes the three for different names of one figure.
 
@@ -255,6 +263,7 @@ Silent:
 ### `echo`
 
 - `smith#pan-12` `Pan`: In his forests he fell in love with Echo. By her, or by Peitho, he became the father of Iynx.
+- `smith#echo-1` `Echo`: Echo, an Oreade, kept Hera away with talk while Zeus played with the nymphs. Hera punished her by changing her into an echo, which can neither speak…
 
 ### `invention-of-the-pipes`
 
@@ -263,7 +272,7 @@ Silent:
 
 ### `iynx`
 
-- `smith#iynx-1` `Iynx`: His daughter Iynx tried to win Zeus by magic, for herself or for Io, and Hera turned her into the bird that bears her name.
+- `smith#iynx-1` `Iynx`: Iynx was a daughter of Pan and Peitho, or of Echo. She tried to charm Zeus, or by magic to make him fall in love with Io. For this Hera turned her…
 
 ### `midas`
 
@@ -289,6 +298,7 @@ Silent:
 
 - `metamorphoses#b1-689` `1.689–701`: On the cool slopes of Arcadia lives Syrinx, a nymph whom satyrs and gods pursue and who keeps to a maiden's life like Diana. Pan, his head crowned…
 - `metamorphoses#b1-701` `1.701–712`: Syrinx flees from his prayers to the river Ladon and begs her sisters of the stream to change her. Pan, thinking he has caught her, holds only marsh…
+- `przemiany#b1-717` `1.717–718`: At last Pan joins uneven reeds with wax and calls the flute by the name of the maiden.
 - `smith#syrinx-1` `Syrinx`: He pursued the Arcadian nymph Syrinx. She fled into the river Ladon and was turned, at her own wish, into a reed, from which Pan made his flute.
 
 ### `titanomachy`

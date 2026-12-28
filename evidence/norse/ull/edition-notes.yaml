@@ -17,6 +17,10 @@ search:
       among these hits.
   - how: >-
       Left out: two entries of Anderson (pp. 259, 288) that repeat the text.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (poetic-edda-84, poetic-edda-482).
 coverage: partial
 unread: >-
   Bellows's general introduction (scan pages 15–37) and his index; the
@@ -143,6 +147,43 @@ passages:
       Elton's words. The bracket stands in the text, the rest in the footnote.
       Settles the place of saxo#s3p98a and #s3p99a. The question mark is
       Elton's: he is not sure of the name, and he does not mention Ull.
+
+  - id: poetic-edda-84
+    work: poetic-edda
+    passage: "p. 84"
+    volume: poetic-edda
+    pages: [124]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      Othin, under the name of Grimnir, is tortured by King Geirröth by
+      mistake. Bound between two fires, he shows his wisdom to the king's
+      little son Agnar, who was kind to him. At last he tells his true
+      names, and Geirröth falls on his sword and dies.
+    quotes:
+      - text: "Othin, concealed under the name of Grimnir"
+        page: 124
+      - text: "Othin, concealed under the name of Grimnir, is through an error tortured by King Geirröth. Bound between two blazing fires, he begins to display his wisdom"
+        page: 124
+    names: [Othin, Grimnir, Geirröth, Agnar]
+    note: >-
+      Bellows's introduction to the Grimnismol.
+
+  - id: poetic-edda-482
+    work: poetic-edda
+    passage: "p. 482"
+    volume: poetic-edda
+    pages: [524]
+    topics: [other]
+    says: >-
+      Guthrun was married to Atli at the instigation of her brothers Gunnar
+      and Hogni.
+    quotes:
+      - text: "to Atli at the instigation of her brothers, Gunnar and Hogni"
+        page: 524
+    names: [Guthrun, Atli, Gunnar, Hogni, Erp, Eitil]
+    note: >-
+      Bellows's note on the opening prose of the Atlakvitha.
 
 silent:
   - topic: siblings

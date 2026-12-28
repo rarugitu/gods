@@ -21,6 +21,10 @@ search:
       heimskringla-2, 324; heimskringla-3, 15), which have no address in
       edition-notes, and the tale of Kara from the Hromundar saga
       (poetic-edda, p. 331), a book not on the list.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (poetic-edda-3).
 coverage: partial
 unread: >-
   Bellows's general introduction (scan pages 15–37) and his index; the
@@ -288,6 +292,26 @@ passages:
       paraphrases without saying who the four are. The names are badly stored
       ("Stöguls", "HlöPfs", "Gsndul"). On p. 149 a footnote likewise explains
       the battle-disir of stanza 68 as the Valkyries.
+
+  - id: poetic-edda-3
+    work: poetic-edda
+    passage: "p. 3"
+    volume: poetic-edda
+    pages: [43]
+    topics: [names, domains]
+    says: >-
+      The Volva, called upon by Othin, speaks in the poem; she belongs to
+      the race of the giants. Othin is called Valfather, Father of the
+      Slain, because the Valkyries, the Choosers of the Slain, brought the
+      slain warriors to him at Valhall.
+    quotes:
+      - text: "In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing."
+        page: 43
+      - text: "Valkyries (“Choosers of the Slain”)"
+        page: 43
+    names: [Volva, Othin, Valfather, Valhall, Valkyries]
+    note: >-
+      Bellows's note on Voluspo 1.
 
 silent:
   - topic: parents

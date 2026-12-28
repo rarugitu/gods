@@ -14,6 +14,10 @@ search:
       Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
       the two lays of Helgi Hundingsbane. The rest of the book was only
       searched.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (vaft-52, loka-6, loka-64, vaft-1).
 coverage: full
 unread: ""
 
@@ -129,6 +133,87 @@ passages:
     note: >-
       Speaker: Othin; the second quote is the prose after the stanza. Vithar
       himself does not speak in the poem.
+
+  - id: vaft-52
+    work: vafthruthnismol
+    passage: "52"
+    volume: poetic-edda
+    pages: [123]
+    topics: [myth, parents]
+    story: odin-and-vafthrudnir
+    says: >-
+      Othin asks what will bring him his death when the gods go to
+      destruction. Vafthruthnir answers that the wolf shall fell the father
+      of men, and that Vithar shall avenge this, tear the wolf's jaws apart
+      and kill him.
+    quotes:
+      - text: "What shall bring the doom of death to Othin"
+        page: 123
+      - text: "The wolf shall fell the father of men, And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay."
+        page: 123
+    names: [Othin, Vafthruthnir, Vithar]
+    note: >-
+      Othin asks in 52, the giant Vafthruthnir answers in 53 (va53).
+
+  - id: loka-6
+    work: lokasenna
+    passage: "6–7"
+    volume: poetic-edda
+    pages: [194, 195]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki, who calls himself Lopt, comes thirsty into the hall and asks the
+      gods for a drink of mead. They are silent. He asks them for a place
+      and a seat at the feast, or to tell him to go.
+    quotes:
+      - text: "Loki spake: 6. “Thirsty I come into this thine hall,"
+        page: 194
+      - text: "At your feast a place and a seat prepare me,"
+        page: 195
+    names: [Loki, Lopt]
+    note: >-
+      Loki speaks. Othin tells Vithar in 10 (scan page 195) to give him the
+      seat.
+
+  - id: loka-64
+    work: lokasenna
+    passage: "64"
+    volume: poetic-edda
+    pages: [212]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki says that he has told the gods and their sons what he had in
+      mind, but that he now goes out before Thor alone, because Thor is a
+      fighter.
+    quotes:
+      - text: "Loki spake: 64. “I have said to the gods and the sons of the gods The things that whetted my thoughts ;"
+        page: 212
+      - text: "But before thee alone do I now go forth"
+        page: 212
+    names: [Loki]
+    note: >-
+      Loki speaks to Thor, whose words end on the same page. Vithar is not
+      named.
+
+  - id: vaft-1
+    work: vafthruthnismol
+    passage: "1"
+    volume: poetic-edda
+    pages: [109]
+    topics: [myth]
+    story: odin-and-vafthrudnir
+    says: >-
+      Othin asks Frigg for counsel: he wants to visit Vafthruthnir and match
+      himself in old wisdom with the wise giant.
+    quotes:
+      - text: "And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match."
+        page: 109
+    names: [Othin, Frigg, Vafthruthnir]
+    note: >-
+      Othin speaks. It tells who gives the answers in the rest of the poem
+      (51, 53).
 
 silent:
   - topic: names

@@ -18,6 +18,10 @@ search:
   - how: >-
       Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
       the Homerica, the notes and the index) are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hm-2-387, hm-2-62, hm-2-324, hm-2-357).
 coverage: full
 unread: ""
 
@@ -326,6 +330,93 @@ passages:
       - text: "of her and of her daughter lovely Persephone"
         page: 493
     names: ["lovely Persephone", "Demeter"]
+
+  - id: hm-2-387
+    passage: "2.387–404"
+    volume: hesiod-hymns
+    pages: [373]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Persephone leaps from the chariot and falls on her mother's neck.
+      While Demeter still holds her, her heart fears a snare, and she asks
+      whether the girl has tasted food below. If she has, she must go back
+      beneath the earth for a third part of the seasons every year. When the
+      flowers of spring bloom she will come up again. Demeter asks how the
+      Host of Many beguiled her.
+    quotes:
+      - text: "while Demeter was still holding her dear child in her arms"
+        page: 373
+      - text: "if you have tasted food, you must go back again beneath the secret places of the earth, there to dwell a third part of the seasons every year"
+        page: 373
+      - text: "But when the earth shall bloom with the fragrant flowers of spring in every kind, then from the realm of darkness and gloom thou shalt come up once more to be a wonder for gods and mortal men."
+        page: 373
+    names: [Demeter, Persephone, Hades, Cronos, Host of Many]
+    note: >-
+      Demeter speaks to her daughter. The question is also hm10; this entry
+      has the embrace before it (387–392) and the last question (404).
+
+  - id: hm-2-62
+    passage: "2.62"
+    volume: hesiod-hymns
+    pages: [349]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      They come to Helios, who watches both gods and men.
+    quotes:
+      - text: "they came to Helios, who is watchman of both gods and men"
+        page: 349
+    names: [Helios]
+    note: >-
+      "They" are Demeter ("the daughter of rich-haired Rhea") and Hecate, in
+      the lines before (59–61, same page).
+
+  - id: hm-2-324
+    passage: "2.324–333"
+    volume: hesiod-hymns
+    pages: [369]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter's heart is not moved. Zeus sends all the gods with gifts, one
+      after the other, but nobody can persuade her. She vows not to set foot
+      on Olympus and to let no fruit spring from the ground until she sees
+      her daughter with her own eyes.
+    quotes:
+      - text: "But Demeter’s heart was not moved"
+        page: 369
+      - text: "nor let fruit spring out of the ground, until she beheld with her eyes her own fair-faced daughter"
+        page: 369
+    names: [Demeter, Olympus]
+    note: >-
+      "The father" who sends the gods is Zeus (321–323 and 334, same page).
+
+  - id: hm-2-357
+    passage: "2.357–372"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [myth, domains]
+    story: abduction-of-persephone
+    says: >-
+      Aidoneus, ruler over the dead, smiles grimly and obeys Zeus. He tells
+      Persephone to go to her mother and promises that she shall rule all
+      that lives and moves while she is with him. She springs up for
+      gladness, but he secretly gives her sweet pomegranate seed to eat.
+    quotes:
+      - text: "And Aidoneus, ruler over the dead, smiled grimly and obeyed the behest of Zeus"
+        page: 371
+      - text: "Go now, Persephone, to your dark-robed mother"
+        page: 371
+      - text: "while you are here, you shall rule all that lives and moves"
+        page: 371
+      - text: "wise Persephone was filled with joy and hastily sprang up for gladness"
+        page: 371
+      - text: "secretly gave her sweet pomegranate seed to eat"
+        page: 371
+    names: [Aidoneus, Zeus, Persephone, Demeter]
+    note: >-
+      The same scene as hm7 and hm8, from the lines that open it (357–359).
 
 silent:
   - topic: siblings

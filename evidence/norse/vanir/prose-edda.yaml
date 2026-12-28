@@ -8,6 +8,10 @@ search:
   - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
   - how: "What the book tells of Njord, Freyr and Freyja alone stands in the files of their own pages; here stands what it says of the vans as a people, of Kvaser and of Hnos"
   - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (gy-24).
 coverage: full
 unread: ""
 
@@ -178,6 +182,27 @@ passages:
         page: 169
     names: [Kvaser]
     note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 128) agrees."
+
+  - id: gy-24
+    work: gylfe
+    passage: "24"
+    volume: prose-edda
+    pages: [94]
+    topics: [names, domains]
+    says: >-
+      Frey is the most famous of the asas. He rules over rain and sunshine
+      and the fruits of the earth, and it is good to call on him for
+      harvests and peace. Freyja is the most famous of the goddesses.
+    quotes:
+      - text: "Frey is the most famous of the asas. He rules over rain and sunshine, and over . the fruits of the earth."
+        page: 94
+      - text: "Freyja is the most famous of the goddesses."
+        page: 94
+    names: [Frey, Freyja, Odin, Folkvang]
+    note: >-
+      Cross-check: juengere-edda gylfaginning 24 (scan page 80) agrees. The
+      passage counts Frey among the asas and does not call the two Vans;
+      they are the children of Njord.
 
 silent:
   - topic: worship

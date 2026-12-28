@@ -9,6 +9,10 @@ search:
   - how: "The places where Ocean is no more than the river (1.423, 3.5, 5.6, 8.485, 14.311, 16.151, 18.240, 18.489, 19.1, 23.205) were read and not kept"
   - how: "Scenes read whole: 8.453–483; 14.188–351; 15.76–103; 15.184–235; 18.394–409; 20.1–12; 21.184–199"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b14-231, b14-270, b14-197, b14-242).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -221,6 +225,79 @@ passages:
         page: 433
     names: ["Ocean"]
     note: "Achilles speaks over the dead Asteropaeus."
+
+  - id: b14-231
+    passage: "14.231"
+    volume: iliad-2
+    pages: [93]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      On Lemnos she meets Sleep, the brother of Death.
+    quotes:
+      - text: "met Sleep, the brother of Death"
+        page: 93
+    names: [Sleep, Death]
+    note: >-
+      "She" is Hera. The Titans are not named here; Sleep has her swear by
+      them (14.271–279).
+
+  - id: b14-270
+    passage: "14.270–279"
+    volume: iliad-2
+    pages: [97]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      Sleep is glad and asks Hera to swear by the water of Styx, with the
+      gods who are below with Cronos as witnesses. She swears as he bids and
+      calls by name on all the gods below Tartarus who are called Titans.
+    quotes:
+      - text: "So spake she, and Sleep waxed glad, and made answer saying"
+        page: 97
+      - text: "So spake he, and the goddess, white-armed Hera, failed not to hearken, but sware as he bade, and invoked by name all the gods below Tartarus, that are called Titans."
+        page: 97
+    names: [Sleep, Styx, Cronos, Pasithea, Hera, Tartarus, Titans]
+    note: >-
+      The same place as b14-271, with the line that names the speaker.
+
+  - id: b14-197
+    passage: "14.197–201"
+    volume: iliad-2
+    pages: [91]
+    topics: [names, variant]
+    says: >-
+      Hera says that she is going to visit Oceanus, from whom the gods are
+      sprung, and mother Tethys at the limits of the earth.
+    quotes:
+      - text: "Then with crafty thought spake to her queenly Hera"
+        page: 91
+      - text: "Oceanus, from whom the gods are sprung"
+        page: 91
+      - text: "and mother Tethys"
+        page: 91
+    names: [Hera, Oceanus, Tethys, Rhea]
+    note: >-
+      Hera speaks to Aphrodite. Disagrees with hesiod#th1, where Earth and
+      Heaven are the parents of the elder gods. The end is also b14-200a.
+
+  - id: b14-242
+    passage: "14.242–246"
+    volume: iliad-2
+    pages: [95]
+    topics: [variant, other]
+    says: >-
+      Sleep answers Hera that he could lull any other of the gods to sleep,
+      even the river Oceanus, from whom they all are sprung, but not Zeus.
+    quotes:
+      - text: "Then sweet Sleep made answer to her, saying"
+        page: 95
+      - text: "river Oceanus, from whom they all are sprung"
+        page: 95
+    names: [Sleep, Hera, Cronos, Oceanus, Zeus]
+    note: >-
+      Sleep speaks. Disagrees with hesiod#th1, where Earth and Heaven are
+      the parents of the elder gods.
 
 silent:
   - topic: symbols

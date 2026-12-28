@@ -20,6 +20,10 @@ search:
       Hits outside the two poems (the introduction, and the fragments and the
       Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
       have no address and are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-404, wd-667, th-956).
 coverage: full
 unread: ""
 
@@ -177,6 +181,66 @@ passages:
       - text: "she is a nurse of the young, and these are her"
         page: 169
     names: ["son of Cronos"]
+
+  - id: th-404
+    work: theogony
+    passage: "404–412"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [parents]
+    says: >-
+      Phoebe bears Coeus dark-gowned Leto, and also Asteria, whom Perses
+      once led to his great house to be called his dear wife. Asteria
+      conceives and bears Hecate, whom Zeus honours above all.
+    quotes:
+      - text: "Phoebe came to the desired embrace of Coeus"
+        page: 165
+      - text: "brought forth dark-gowned Leto"
+        page: 165
+      - text: "Also she bare Asteria of happy name, whom Perses once led to his great house to be called his dear wife. And she conceived and bare Hecate"
+        page: 165
+    names: [Phoebe, Coeus, Leto, Asteria, Perses, Hecate, Zeus, Cronos]
+    note: >-
+      The end is also th1.
+
+  - id: wd-667
+    work: works-and-days
+    passage: "667–669"
+    volume: hesiod-hymns
+    pages: [109]
+    topics: [other]
+    says: >-
+      Poseidon the Earth-Shaker is named beside Zeus as the one who may
+      wreck a ship at sea.
+    quotes:
+      - text: "Poseidon the Earth-Shaker"
+        page: 109
+    names: [Poseidon, Zeus]
+    note: >-
+      Hecate is not named. The page cites the lines for the by-name of
+      Poseidon, whom fishermen call on together with her (Theogony 441–443).
+
+  - id: th-956
+    work: theogony
+    passage: "956–962"
+    volume: hesiod-hymns
+    pages: [207]
+    topics: [other]
+    says: >-
+      Perseis, the daughter of Ocean, bears Helios Circe and Aeetes the
+      king. Aeetes marries Idyia, daughter of Ocean, by the will of the
+      gods, and she bears him Medea.
+    quotes:
+      - text: "Circe and Aeétes the king"
+        page: 207
+      - text: "Aeétes, the son of Helios who shows light to men, took to wife fair-cheeked Idyia, daughter of Ocean"
+        page: 207
+      - text: "bare him neat-ankled Medea"
+        page: 207
+    names: [Perseis, Ocean, Helios, Circe, Aeétes, Idyia, Medea]
+    note: >-
+      Hecate is not named. The lines give Circe and Medea parents who are
+      not Hecate.
 
 silent:
   - topic: names

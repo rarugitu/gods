@@ -17,6 +17,10 @@ search:
   - how: >-
       Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
       the Homerica, the notes and the index) are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hm-2-42, hm-2-59).
 coverage: full
 unread: ""
 
@@ -187,6 +191,48 @@ passages:
     names: ["Helios"]
     note: >-
       The god is named in the lines before (31.7).
+
+  - id: hm-2-42
+    passage: "2.42–58"
+    volume: hesiod-hymns
+    pages: [349]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter seeks her child over land and sea, and neither god nor man
+      will tell her the truth. On the tenth day Hecate meets her with a
+      torch and asks who has carried off Persephone; she has heard her voice
+      but has not seen who it was.
+    quotes:
+      - text: "seeking her child. But no one would tell her the truth, neither god nor mortal man"
+        page: 349
+      - text: "Queenly Demeter, bringer of seasons"
+        page: 349
+      - text: "has rapt away Persephone"
+        page: 349
+    names: [Deo, Hecate, Demeter, Persephone]
+    note: >-
+      Helios is not named yet; the two go to him in 2.59–63.
+
+  - id: hm-2-59
+    passage: "2.59–63"
+    volume: hesiod-hymns
+    pages: [349]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter does not answer Hecate but hurries on with her, torches in her
+      hands. They come to Helios, the watchman of gods and men, and stand in
+      front of his horses.
+    quotes:
+      - text: "So, then, said Hecate. And the daughter of rich- haired Rhea answered her not, but sped swiftly with her"
+        page: 349
+      - text: "So they came to Helios, who is watchman of both gods and men, and stood in front of his horses"
+        page: 349
+    names: [Hecate, Rhea, Helios]
+    note: >-
+      "The daughter of rich-haired Rhea" is Demeter, named in line 54. The
+      end is also hm2.
 
 silent:
   - topic: consorts

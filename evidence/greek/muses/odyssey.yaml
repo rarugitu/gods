@@ -6,6 +6,10 @@ search:
   - how: "node tools/sources/find.ts greek/muses --source odyssey --content text: 7 hits, all read in context"
   - how: "Scenes read whole: 1.1–10; 8.62–82; 8.471–498; 24.47–75"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b8-43, b24-15, b24-24, b24-35).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -95,6 +99,88 @@ passages:
         page: 419
     names: ["Muses", "the clear-toned Muse"]
     note: "The ghost of Agamemnon tells it to Achilles. The only place in the poem that gives their number; none is named."
+
+  - id: b8-43
+    passage: "8.43–45"
+    volume: odyssey-1
+    pages: [285]
+    topics: [other]
+    says: >-
+      The king who speaks has the divine minstrel Demodocus called. The god
+      has given him more skill in song than all others, to give delight as
+      his spirit prompts him.
+    quotes:
+      - text: "summon hither the divine minstrel, Demodocus"
+        page: 285
+      - text: "for to him above all others has the god granted skill in song"
+        page: 285
+    names: [Demodocus]
+    note: >-
+      Alcinous speaks (scan page 285). The lines say only "the god". That
+      the Muse gave him song stands at 8.62–64 (scan page 287).
+
+  - id: b24-15
+    passage: "24.15–22"
+    volume: odyssey-2
+    pages: [415]
+    topics: [other]
+    says: >-
+      They find in the mead of asphodel the spirit of Achilles, with
+      Patroclus, Antilochus and Aias. The spirit of Agamemnon draws near,
+      sorrowing, with those who were slain with him in the house of
+      Aegisthus.
+    quotes:
+      - text: "spirit of Achilles, son of Peleus"
+        page: 415
+      - text: "the spirit of Agamemnon, son of Atreus"
+        page: 415
+    names: [Achilles, Peleus, Patroclus, Antilochus, Aias, Agamemnon, Atreus, Aegisthus]
+    note: >-
+      "They" are the spirits that Hermes leads down (24.1–14, scan page
+      415). The Muses are not named. The lines set the scene in which
+      Agamemnon tells of their dirge (24.60–62).
+
+  - id: b24-24
+    passage: "24.24–27"
+    volume: odyssey-2
+    pages: [417]
+    topics: [other]
+    says: >-
+      The son of Atreus is told that he had been thought dear to Zeus above
+      all other heroes, because he was lord over many mighty men in the land
+      of the Trojans.
+    quotes:
+      - text: "Son of Atreus, we deemed that thou above all other heroes"
+        page: 417
+      - text: "thou wast lord over many mighty men in the land of the Trojans"
+        page: 417
+    names: [Atreus, Zeus, Trojans, Achaeans]
+    note: >-
+      Achilles speaks to Agamemnon: "the spirit of the son of Peleus was
+      first to" speak (24.23, scan page 415).
+
+  - id: b24-35
+    passage: "24.35–62"
+    volume: odyssey-2
+    pages: [417, 419]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      The spirit of Agamemnon tells Achilles how he was slain at Troy and
+      how the Greeks fought for his body. At the burial the daughters of the
+      old man of the sea wailed, and all nine Muses led the dirge, answering
+      one another.
+    quotes:
+      - text: "Then the spirit of the son of Atreus answered him: “Fortunate son of Peleus, godlike Achilles"
+        page: 417
+      - text: "And the Muses, nine in all, replying to one another with sweet voices, led the dirge"
+        page: 419
+      - text: "the daughters of the old man of the sea wailing piteously"
+        page: 419
+    names: [Atreus, Peleus, Achilles, Troy, Argos, Trojans, Achaeans, Muses]
+    note: >-
+      The whole speech, of which b24-60 gives the end. The daughters of the
+      old man of the sea are the sisters of Thetis.
 
 silent:
   - topic: symbols

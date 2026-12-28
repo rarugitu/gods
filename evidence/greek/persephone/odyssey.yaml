@@ -6,6 +6,10 @@ search:
   - how: "node tools/sources/find.ts greek/persephone --source odyssey --content text: 11 hits, all read in context"
   - how: "Scenes read whole: 10.490–545; 11.13–54; 11.192–232; 11.385–391; 11.614–640"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b11-225b, b11-377, b10-490b, b11-632).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -118,6 +122,96 @@ passages:
       - text: "lest august Persephone might send forth upon me from out the house of Hades the head of the Gorgon, that awful monster"
         page: 453
     names: ["august Persephone", "Gorgon"]
+
+  - id: b11-225b
+    passage: "11.225–229"
+    volume: odyssey-1
+    pages: [425]
+    topics: [myth]
+    story: odysseus-in-the-underworld
+    says: >-
+      Persephone sends the women forth, wives and daughters of chieftains.
+      They flock about the dark blood, and Odysseus considers how to
+      question each.
+    quotes:
+      - text: "women came, for august Persephone sent them forth, even all those that had been the wives and the daughters of chieftains"
+        page: 425
+      - text: "I considered how I might question each"
+        page: 425
+    names: [Persephone]
+    note: >-
+      Odysseus tells the tale. The same place as b11-225, with the two lines
+      after it.
+
+  - id: b11-377
+    passage: "11.377–386"
+    volume: odyssey-1
+    pages: [435]
+    topics: [myth]
+    story: odysseus-in-the-underworld
+    says: >-
+      Odysseus tells Alcinous that he will go on with his tale. When
+      Persephone had scattered the spirits of the women this way and that,
+      the spirit of Agamemnon came up.
+    quotes:
+      - text: "Then Odysseus of many wiles answered him"
+        page: 435
+      - text: "When then holy Persephone had scattered this way and that the spirits of the women"
+        page: 435
+    names: [Odysseus, Alcinous, Persephone, Agamemnon, Atreus]
+    note: >-
+      It names the speaker of b11-385.
+
+  - id: b10-490b
+    passage: "10.490–512"
+    volume: odyssey-1
+    pages: [403]
+    topics: [myth, domains]
+    story: odysseus-in-the-underworld
+    says: >-
+      Circe tells Odysseus that he must go to the house of Hades and dread
+      Persephone to ask the spirit of the blind seer Teiresias, to whom
+      Persephone has granted reason even in death. He weeps and asks who
+      will guide him. She answers that the North Wind will bear his ship
+      across Oceanus, to a level shore and the groves of Persephone.
+    quotes:
+      - text: "come to the house of Hades and dread Persephone"
+        page: 403
+      - text: "the spirit of Theban Teiresias, the blind seer"
+        page: 403
+      - text: "To him even in death Persephone has granted reason, that he alone should have understanding ; but the others flit about as shadows"
+        page: 403
+      - text: "Q Circe, who will guide us on this journey"
+        page: 403
+      - text: "the beautiful goddess straightway made answer"
+        page: 403
+      - text: "when in thy ship thou hast now crossed the stream of Oceanus, where is a level shore and the groves of Perse- phone—tall poplars, and willows"
+        page: 403
+    names: [Hades, Persephone, Teiresias, Circe, Laertes, Zeus, Odysseus, North Wind, Oceanus]
+    note: >-
+      Odysseus tells the tale; "the beautiful goddess" is Circe. The same
+      speech as b10-490 and b10-508, with the lines between them.
+
+  - id: b11-632
+    passage: "11.632–638"
+    volume: odyssey-1
+    pages: [453]
+    topics: [myth]
+    story: odysseus-in-the-underworld
+    says: >-
+      The tribes of the dead throng up with a wondrous cry. Odysseus is
+      seized by fear that Persephone may send the head of the Gorgon against
+      him out of the house of Hades, and goes to his ship at once.
+    quotes:
+      - text: "ere that the myriad tribes of the dead came thronging up with a wondrous cry"
+        page: 453
+      - text: "pale fear seized me, lest august Persephone might send forth upon me from out the house of Hades the head of the Gorgon, that awful monster."
+        page: 453
+      - text: "Straightway then I went to the ship"
+        page: 453
+    names: [Persephone, Hades, Gorgon]
+    note: >-
+      The same place as b11-633, with the line after it.
 
 silent:
   - topic: symbols

@@ -12,6 +12,10 @@ search:
   - how: "node tools/sources/find.ts greek/pan --source smith: 110 hits, all to read (the name is short and stands in many other words)"
   - how: "The article PAN was read whole (smith-3, scan pages 118-119), and Aegipan, Syrinx, Pitys, Iynx, Crotus and Lyterius; Heracles, Selene, Pheidippides, Artemis, Midas and Lycaeus as far as they speak of him"
   - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (faunus-1, echo-1).
 coverage: partial
 unread: >-
   The hits outside the articles named were seen in a line or two only: his
@@ -243,18 +247,25 @@ passages:
     passage: "Iynx"
     volume: smith-2
     pages: [706]
-    topics: [children, myth]
+    topics: [children, consorts, myth]
     story: iynx
     says: >-
-      His daughter Iynx tried to win Zeus by magic, for herself or for Io, and
-      Hera turned her into the bird that bears her name.
+      Iynx was a daughter of Pan and Peitho, or of Echo. She tried to charm
+      Zeus, or by magic to make him fall in love with Io. For this Hera
+      turned her into the bird called iynx.
     quotes:
+      - text: "a daughter of Peitho and Pan, or of Echo."
+        page: 706
       - text: "She endeavoured to charm Zeus, or make him, by magic means, fall in love with"
         page: 706
       - text: "Hera metamorphosed her into the bird called"
         page: 706
-    names: [Zeus, Hera, Pan, Peitho, Echo]
-    note: "Refs: Schol. ad Theocrit. ii. 17; Tzetz. ad Lycoph. 310. Another story makes her a daughter of Pierus."
+    names: [Iynx, Peitho, Pan, Echo, Zeus, Io, Hera]
+    note: >-
+      The stored text has "lo" for Io and "lYNX" and "lynx" for Iynx. Refs:
+      Schol. ad Theocrit. ii. 17; Tzetz. ad Lycoph. 310. In another story she
+      is a daughter of Pierus and becomes the bird because she and her
+      sisters entered a contest with the Muses.
 
   - id: pitys-1
     passage: "Pitys"
@@ -560,3 +571,42 @@ passages:
         page: 44
     names: [Hermes, Aegipan, Zeus]
     note: "Smith places it in the contest with the Titans; the reference is Apollod. i. 6. § 3, which was not compared. Also Hygin. Poet. Astr."
+
+  - id: faunus-1
+    passage: "Faunus"
+    volume: smith-2
+    pages: [152]
+    topics: [names, other]
+    says: >-
+      The idea of many fauns arose, monsters that are half goat and have
+      horns. So Faunus gradually came to be identified with the Arcadian
+      Pan, and the Fauni with the Greek satyrs.
+    quotes:
+      - text: "Faunus thus gradually came to be identified with the Arcadian Pan"
+        page: 152
+    names: [Faunus, Fauni, Pan, satyrs]
+    note: >-
+      Smith's account of how the two came together. The article itself is
+      harvested for the Roman page; only this part was read here. Ref: Ov.
+      Met. vi. 392.
+
+  - id: echo-1
+    passage: "Echo"
+    volume: smith-2
+    pages: [17]
+    topics: [myth]
+    story: echo
+    says: >-
+      Echo, an Oreade, kept Hera away with talk while Zeus played with the
+      nymphs. Hera punished her by changing her into an echo, which can
+      neither speak first nor be silent when somebody else has spoken. She
+      fell in love with Narcissus and pined away until only her voice was
+      left.
+    quotes:
+      - text: "is neither able to speak before anybody else has spoken, nor to be silent when somebody else has spoken"
+        page: 17
+      - text: "punished Echo by changing her into an echo"
+        page: 17
+    names: [Echo, Oreade, Zeus, Hera, Narcissus]
+    note: >-
+      The article does not name Pan. Refs: Ov. Met. iii. 356–401.

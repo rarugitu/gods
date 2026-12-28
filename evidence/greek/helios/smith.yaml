@@ -12,6 +12,10 @@ search:
   - how: "node tools/sources/find.ts greek/helios --source smith: 4 sure hits and 195 to read"
   - how: "The article HELIOS was read whole (smith-2, scan pages 389-390), and the articles Phaethon, Rhodos, Circe, Gigantes, Evenius, Heracles, Odysseus, Atreus, Poseidon and Titan as far as they speak of him"
   - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (rhodos-2, titan-2).
 coverage: partial
 unread: >-
   The hits outside the articles named were seen in a line or two only: his
@@ -481,6 +485,42 @@ passages:
         page: 124
     names: [Helios, Zeus]
     note: "Ref: Quint. Smyrn. v. 624."
+
+  - id: rhodos-2
+    passage: "Rhodos"
+    volume: smith-3
+    pages: [664]
+    topics: [names, consorts, variant]
+    says: >-
+      Rhodos, sometimes called Rhode, was in Diodorus a daughter of Poseidon
+      and Halia, and the island of Rhodes was believed to have its name from
+      her. According to others she was a daughter of Helios and Amphitrite.
+    quotes:
+      - text: "sometimes called Rhode. The island of Rhodes was believed to have derived its name from her"
+        page: 664
+      - text: "she was a daughter of Helios and Amphitrite"
+        page: 664
+    names: [Rhodos, Diodorus, Poseidon, Halia, Rhode, Helios, Amphitrite]
+    note: >-
+      The writers disagree on her parents; in rhodos-1 she is the nymph by
+      whom Helios has seven sons. Ref: Diod. v. 55.
+
+  - id: titan-2
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [parents]
+    says: >-
+      The sons and daughters of Uranus and Ge are the Titans: Oceanus,
+      Coeus, Crius, Hyperion, Iapetus, Cronus, Theia, Rheia, Themis,
+      Mnemosyne, Phoebe and Tethys.
+    quotes:
+      - text: "These Titans are Oceanus, Coeus, Crius, Hyperion, lapetus, Cronus, Theia"
+        page: 1168
+    names: [Titans, Uranus, Ge, Oceanus, Coeus, Crius, Hyperion, Iapetus, Cronus, Theia, Rheia, Themis, Mnemosyne, Phoebe, Tethys]
+    note: >-
+      Hyperion and Theia are the parents of Helios (helios-1). The stored
+      text has "lapetus" for Iapetus. Ref: Hes. Theog. 133.
 
 silent:
   - topic: festivals

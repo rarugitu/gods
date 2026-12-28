@@ -8,28 +8,33 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-28 | full | 23 | 33 | `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
-| 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-28 | full | 7 | 10 | `consorts`, `children`, `myth`, `worship`, `festivals`, `appearance` |
-| 17 | `saxo` | [saxo.yaml](saxo.yaml) | 2026-12-28 | full | 6 | 13 | `names`, `symbols`, `parents`, `consorts`, `children`, `birth`, `festivals`, `variant` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 12 | 28 | `parents`, `consorts`, `children`, `birth`, `festivals` |
+| 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-28 | full | 30 | 47 | `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
+| 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-28 | full | 8 | 12 | `consorts`, `children`, `myth`, `worship`, `festivals`, `appearance` |
+| 16 | `edda-lelewel` | [edda-lelewel.yaml](edda-lelewel.yaml) | 2026-12-28 | partial | 2 | 5 | – |
+| 17 | `saxo` | [saxo.yaml](saxo.yaml) | 2026-12-28 | full | 7 | 15 | `names`, `symbols`, `parents`, `consorts`, `children`, `birth`, `festivals`, `variant` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 14 | 30 | `parents`, `consorts`, `children`, `birth`, `festivals` |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 2 | 2 | `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 | 37 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-28 | full | 6 | 7 | `consorts`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
+- `edda-lelewel`: Everything but the passages below.
 - `edition-notes`: Bellows's general introduction (scan pages 15–37) and his index; the footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in the other volumes everything beyond the pages with a hit.
 
-No evidence file here yet, of the sources that cover this pantheon: `edda-lelewel`, `heimskringla`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `heimskringla`, `originals`.
 
-Every source above is silent on: `consorts`, `festivals`.
+No topic is one that every source above is silent on.
 
 ## By topic
 
 ### `names`
 
 - `poetic-edda#vo20` `voluspo 20`: Three maidens mighty in wisdom come from the dwelling under the tree. They are named Urth, Verthandi and Skuld. They scored on wood, made laws there…
+- `poetic-edda#volu-31` `voluspo 31`: The wise-woman saw the Valkyries assemble, ready to ride. Skuld bore the shield, and Skogul rode next, then Guth, Hild, Gondul and Geirskogul.
 - `prose-edda#g15a` `gylfe 15`: Under the ash's third root, which is in heaven, is the most sacred fountain of Urd, where the gods have their judgement place. In a beautiful hall by…
 - `prose-edda#g37` `gylfe 37`: Skuld, the youngest norn, always rides with Gud and Rosta to sway battles and choose the slain.
+- `edda-lelewel#l28-p14` `ed-1828 p. 14`: Three maidens of much knowledge came out of the well under the tree. One is called the past, Urd; the second the present, Verdanda; the third the…
+- `edda-lelewel#l28-p111` `ed-1828 p. 111`: The Norny live in a fair hall by the ash tree and the well. Three maidens, Urd, Werande and Skulld, decide the age of man. There are many more; some…
 - `edition-notes#be-p5` `poetic-edda p. 5`: The three giant-maids who come to the gods in the Voluspo are perhaps the three great Norns, who correspond to the three fates. But something may be…
 - `edition-notes#be-p9` `poetic-edda p. 9`: The three maidens of the Voluspo are the three Norns. Urth, Verthandi and Skuld mean Past, Present and Future. The world-ash is kept green by water…
 - `edition-notes#be-p82` `poetic-edda p. 82`: The maidens who pass in three throngs over Mogthrasir's hill are apparently Norns, like the giant-maids of Voluspo 8. These Norns are kindly to men.
@@ -73,6 +78,8 @@ Silent:
 - `prose-edda#g15d` `gylfe 15`: Ganglere remarks that the norns deal out fortunes very unevenly: some people live well and are rich, some get neither wealth nor praise, some live…
 - `prose-edda#g16a` `gylfe 16`: The norns who dwell in the fountain of Urd take water and clay from it every day and sprinkle the ash with them, so that its branches do not wither or…
 - `prose-edda#g37` `gylfe 37`: Skuld, the youngest norn, always rides with Gud and Rosta to sway battles and choose the slain.
+- `edda-lelewel#l28-p14` `ed-1828 p. 14`: Three maidens of much knowledge came out of the well under the tree. One is called the past, Urd; the second the present, Verdanda; the third the…
+- `edda-lelewel#l28-p111` `ed-1828 p. 111`: The Norny live in a fair hall by the ash tree and the well. Three maidens, Urd, Werande and Skulld, decide the age of man. There are many more; some…
 - `saxo#s6p223a` `6 p. 223`: The ancients used to consult the oracles of the Fates about the destinies of their children.
 - `saxo#s6p223c` `6 p. 223`: The first maiden was kind and gave the boy beauty and favour in the eyes of men. The second gave him great generosity. The third was spiteful. She…
 - `saxo#s7p294` `7 p. 294`: The dying Hildiger sings that nothing can undo what is bound by the prophetic order of the fates or fixed in the course of the destinies.
@@ -165,7 +172,7 @@ Silent:
 
 ### `myth`
 
-10 passages in 6 stories: under "By story" below.
+14 passages in 7 stories: under "By story" below.
 
 Silent:
 
@@ -209,6 +216,7 @@ Silent:
 ### `variant`
 
 - `poetic-edda#fa12` `fafnismol 12–13`: Sigurth asks which Norns are helpful in need and bring the babe from the mother. Fafnir answers that the Norns are of many births and not of one race… Note: Speakers: Sigurth and Fafnir. Disagrees with voluspo 20 (vo20), which knows three maidens from under the tree, and with vafthruthnismol 49 (va48)…
+- `edda-lelewel#l28-p111` `ed-1828 p. 111`: The Norny live in a fair hall by the ash tree and the well. Three maidens, Urd, Werande and Skulld, decide the age of man. There are many more; some… Note: Lelewel's Polish prose for The Fooling of Gylfe 15. He leaves out the Norns of the race of the elves, whom Anderson has.
 - `edition-notes#be-p82` `poetic-edda p. 82`: The maidens who pass in three throngs over Mogthrasir's hill are apparently Norns, like the giant-maids of Voluspo 8. These Norns are kindly to men. Note: Bellows's words, a footnote. Explains poetic-edda#va48 (vafthruthnismol 48–49). "Apparently": not certain. Three throngs disagree with the three…
 
 Silent:
@@ -223,10 +231,17 @@ Silent:
 - `poetic-edda#va48` `vafthruthnismol 48–49`: Asked what wise maidens shall fare over the sea, the giant answers that three throngs of maidens pass over Mogthrasir's hill. They all shall protect…
 - `poetic-edda#gu39` `guthrunarkvitha-ii-en-forna 39`: Atli says that the Norns have waked him from sleep with visions of terror: he dreamt that Guthrun pierced him with a poisoned blade.
 - `poetic-edda#al17` `atlakvitha-en-gronlenzka 17`: Guthrun tells her brother Gunnar how much better it had been to come armed, so that the sword-norns might weep for the death-pale warriors.
+- `poetic-edda#volu-31` `voluspo 31`: The wise-woman saw the Valkyries assemble, ready to ride. Skuld bore the shield, and Skogul rode next, then Guth, Hild, Gondul and Geirskogul.
+- `poetic-edda#regi-1` `reginsmol 1`: Othin, Hönir and Loki once came to the waterfall of Andvari. Andvari was a dwarf who had long lived in the fall in the shape of a pike and got his…
+- `poetic-edda#vaft-1` `vafthruthnismol 1`: Othin tells Frigg that he wants to visit Vafthruthnir and match himself in old wisdom with the wise giant.
+- `prose-edda#gy-2` `gylfe 2`: King Gylfe, wise and skilled in the black art, travels to Asgard in secret, in the likeness of an old man. The asas foresee it and deceive his eyes.…
+- `saxo#saxo-6-p217` `6 p. 217`: Hiarn, beaten twice by Fridleif, goes to him with his face disguised, to win his trust and kill him by treachery. The king receives him, and he hides…
 - `edition-notes#be-p5` `poetic-edda p. 5`: The three giant-maids who come to the gods in the Voluspo are perhaps the three great Norns, who correspond to the three fates. But something may be…
 - `edition-notes#be-p375` `poetic-edda p. 375`: There were minor Norns, or fates, besides the three great Norns. Dvalin, whose daughters some of them are, is the chief of the dwarfs.
 - `edition-notes#be-p489` `poetic-edda p. 489`: The line on the sword-norns is very obscure. The word may mean corpse-norns, and apparently the warrior-women of the Huns are meant.
 - `edition-notes#po-lxiv` `saxo p. lxiv`: The Fates, that is the Norns, are possibly older than the gods and presumably mightier. They are three ladies who give gifts to the new-born child.…
+- `edition-notes#poetic-edda-3` `poetic-edda p. 3`: The Volva, or wise-woman, whom Othin calls upon, answers him. She belongs to the race of the giants and speaks unwillingly, compelled by his magic.
+- `edition-notes#poetic-edda-179` `poetic-edda p. 179`: Jotunheim is the world of the giants.
 - `juengere-edda#sk51` `skaldskaparmal 51`: Old poets marked Christ by the fountain of Urd and by Rome: Eilif, Gudrun's son, says that he is told to sit now in the south at Urd's fountain.
 
 ## By story
@@ -238,6 +253,8 @@ Silent:
 ### `birth-of-helgi`
 
 - `poetic-edda#hh2` `helgakvitha-hundingsbana-i 2–4`: On the night of Helgi's birth Norns came to the dwelling and shaped his life: he was to be the most famed of fighters and the best of princes. They…
+- `poetic-edda#hhi-1` `helgakvitha-hundingsbana-i 1`: In olden days, when eagles screamed and holy streams fell from heaven's crags, Helgi, the son of Borghild, was born in Bralund.
+- `poetic-edda#hhi-8` `helgakvitha-hundingsbana-i 8–10`: Sigmund names his son Helgi and gives him lands and a sword. Helgi grows up mighty among his friends and is free with gold. At fifteen he kills…
 - `edition-notes#be-p292` `poetic-edda p. 291–292`: In this poem it is the Norns who preside over Helgi's early destiny, and not a Valkyrie. They give him fame in the East, West and North. Neri's…
 
 ### `creation-of-the-world`
@@ -248,6 +265,11 @@ Silent:
 
 - `saxo#s3p84` `3 p. 84`: Wood-maidens whom Hother met in the mist said that their guidance and government above all determined the fortunes of war. They took part in battles…
 - `saxo#s3p93` `3 p. 93`: Three maidens prepared the food that strengthened Balder, mixing it with the venom of three snakes. Hother played the lute to them. They gave him a…
+
+### `helgi-and-sigrun`
+
+- `poetic-edda#hhi-14` `helgakvitha-hundingsbana-ii 14`: Sigrun, the daughter of Hogni, says that Helgi is dear to her: she loved Sigmund's son with all her heart before she ever saw him.
+- `poetic-edda#hhi-17` `helgakvitha-hundingsbana-ii 17`: Granmar's sons gather an army, and with them are Hogni, Sigrun's father, and his sons Bragi and Dag. In a great battle all fall but Dag. Sigrun goes…
 
 ### `norns-and-olaf`
 

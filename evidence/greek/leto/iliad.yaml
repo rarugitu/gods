@@ -6,6 +6,10 @@ search:
   - how: "node tools/sources/find.ts greek/leto --source iliad --content text: 12 hits, all read in context"
   - how: "Scenes read whole: 1.1–42; 5.431–453; 14.313–328; 20.31–75; 21.468–513; 24.599–609"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b24-596, b5-302, b5-432, b20-23, b20-66, b21-489).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -147,6 +151,142 @@ passages:
         page: 617
     names: ["fair-cheeked Leto", "Apollo", "Artemis"]
     note: "Achilles tells it to Priam."
+
+  - id: b24-596
+    passage: "24.596–609"
+    volume: iliad-2
+    pages: [617]
+    topics: [children, myth]
+    story: niobe
+    says: >-
+      Achilles tells Priam that even Niobe remembered to eat, though twelve
+      of her children had died, six daughters and six sons. Apollo slew the
+      sons and Artemis the daughters, because Niobe had matched herself with
+      Leto, who had borne only two.
+    quotes:
+      - text: "So spake goodly Achilles"
+        page: 617
+      - text: "and he spake unto Priam"
+        page: 617
+      - text: "fair-haired Niobe bethought her of meat, albeit twelve children perished in her halls, six daughters and six lusty sons"
+        page: 617
+      - text: "The sons Apollo slew with shafts from his silver bow, being wroth against Niobe, and the daughters the archer Artemis"
+        page: 617
+      - text: "for that Niobe had matched her with fair-cheeked Leto, saying that the goddess had borne but twain, while herself was mother to many"
+        page: 617
+    names: [Achilles, Priam, Niobe, Apollo, Artemis, Leto]
+    note: >-
+      The same tale as b24-602, with the speaker and the beginning.
+
+  - id: b5-302
+    passage: "5.302–306"
+    volume: iliad-1
+    pages: [243]
+    topics: [myth]
+    story: rescue-of-aeneas
+    says: >-
+      The son of Tydeus takes up a stone that two men could not carry and
+      strikes Aeneas with it on the hip.
+    quotes:
+      - text: "But the son of Tydeus grasped in his hand a stone"
+        page: 243
+      - text: "Therewith he smote"
+        page: 243
+      - text: "Aeneas on the hip"
+        page: 243
+    names: [Tydeus, Aeneas]
+    note: >-
+      The son of Tydeus is Diomedes. Leto, who heals Aeneas, comes in
+      5.445–448. The stored text has stray marks between the second quote
+      and the third.
+
+  - id: b5-432
+    passage: "5.432–440"
+    volume: iliad-1
+    pages: [253]
+    topics: [myth]
+    story: rescue-of-aeneas
+    says: >-
+      Diomedes leaps upon Aeneas three times, though he knows that Apollo
+      holds his arms over him, and three times Apollo beats him back. At the
+      fourth time the god warns him with a terrible cry not to match himself
+      with the gods.
+    quotes:
+      - text: "Diomedes, good at the war-cry, leapt upon Aeneas"
+        page: 253
+      - text: "Bethink thee, son of Tydeus"
+        page: 253
+      - text: "thrice did Apollo beat back his shining shield"
+        page: 253
+    names: [Diomedes, Aeneas, Apollo, Tydeus]
+    note: >-
+      Leto is not named; she heals Aeneas afterwards, in 5.445–448.
+
+  - id: b20-23
+    passage: "20.23–40"
+    volume: iliad-2
+    pages: [383]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      Zeus tells the gods to go among the Trojans and the Achaeans and to
+      help whichever side each of them likes. To the Trojans go Ares,
+      Phoebus, Artemis, Leto, Xanthus and Aphrodite.
+    quotes:
+      - text: "go forth till ye be come among the Trojans and Achaeans, and bear aid to this side or that"
+        page: 383
+      - text: "the Trojans went Ares, of the flashing helm, and with him Phoebus, of the unshorn locks, and Artemis, the archer, and Leto and Xanthus"
+        page: 383
+    names: [Trojans, Achaeans, Cronos, Hera, Pallas Athene, Poseidon, Hermes, Hephaestus, Ares, Phoebus, Artemis, Leto, Xanthus, Aphrodite]
+    note: >-
+      The speaker is "the son of Cronos". The end is also b20-38.
+
+  - id: b20-66
+    passage: "20.66–73"
+    volume: iliad-2
+    pages: [385, 387]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      A great din arises when the gods clash in strife. Phoebus Apollo
+      stands against Poseidon, Athene against Enyalius, Artemis against
+      Hera, Hermes against Leto and the river Xanthus against Hephaestus.
+    quotes:
+      - text: "so great was the din that arose when the gods clashed in strife"
+        page: 385
+      - text: "against Leto stood forth the"
+        page: 385
+      - text: "strong helper, Hermes"
+        page: 387
+    names: [Poseidon, Phoebus Apollo, Enyalius, Athene, Hera, Artemis, Leto, Hermes, Hephaestus, Xanthus, Scamander]
+    note: >-
+      The end is also b20-72; the sentence on Leto runs over the page break.
+
+  - id: b21-489
+    passage: "21.489–513"
+    volume: iliad-2
+    pages: [455]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      Hera beats Artemis about the ears with her own bow, and Artemis runs
+      away weeping and leaves her weapons behind. The messenger of the gods
+      will not fight Leto. Leto gathers up the bow and the arrows and goes
+      back. Artemis sits weeping on her father's knees in Olympus and says
+      that Hera struck her.
+    quotes:
+      - text: "with these self-same weapons, smiling the while, she beat her about the ears"
+        page: 455
+      - text: "even so fled Artemis weeping, and left her bow and arrows where they lay"
+        page: 455
+      - text: "Leto gathered up the curved bow and the arrows that had fallen hither and thither amid the whirl of dust. She then, when she had taken her daughter's bow and arrows, went back"
+        page: 455
+      - text: "Thy wife it was that buffeted me, father, even white-armed Hera"
+        page: 455
+    names: [Artemis, Leto, Zeus, Cronos, Hera]
+    note: >-
+      The one who strikes is Hera, named in the last lines. The middle is
+      also b21-497 and b21-502.
 
 silent:
   - topic: domains

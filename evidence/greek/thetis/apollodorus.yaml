@@ -20,6 +20,10 @@ search:
       harvested earlier; the numbers in the Greek margin were read on
       the images of six pages (apollodorus-1, 68, 76, 98, 126;
       apollodorus-2, 54, 298)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-1-3-1, l-1-2-4).
 coverage: full
 unread: ""
 
@@ -305,6 +309,38 @@ passages:
       - text: "Ajax fell into the sea and perished; and his body, being washed up, was buried by Thetis in Myconos"
         page: 259
     names: [Ajax, Thetis, Myconos]
+
+  - id: l-1-3-1
+    work: library
+    passage: "1.3.1"
+    volume: apollodorus-1
+    pages: [79]
+    topics: [other]
+    says: >-
+      Zeus has the Seasons and the Fates as daughters by Themis, daughter of
+      Sky.
+    quotes:
+      - text: "By Themis, daughter of Sky"
+        page: 79
+    names: [Zeus, Hera, Themis, Sky, Seasons, Fates]
+    note: >-
+      Thetis is not named here. The page cites it for who Themis is.
+
+  - id: l-1-2-4
+    work: library
+    passage: "1.2.4"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [other]
+    says: >-
+      Cronus and Philyra have a son Chiron, a centaur of double form.
+    quotes:
+      - text: "Chiron, a centaur of double form"
+        page: 77
+    names: [Cronus, Philyra, Chiron]
+    note: >-
+      Thetis is not named here. Chiron advises Peleus how to win her in
+      3.13.5.
 
 silent:
   - topic: names

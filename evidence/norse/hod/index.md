@@ -8,26 +8,29 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-28 | full | 6 | 11 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
+| 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-28 | full | 8 | 14 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 | 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-28 | full | 5 | 7 | `domains`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals` |
+| 16 | `edda-lelewel` | [edda-lelewel.yaml](edda-lelewel.yaml) | 2026-12-28 | partial | 3 | 6 | – |
 | 17 | `saxo` | [saxo.yaml](saxo.yaml) | 2026-12-28 | full | 22 | 47 | `names`, `worship`, `festivals` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 9 | 17 | `domains`, `symbols`, `parents`, `children`, `birth`, `worship`, `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 11 | 19 | `domains`, `symbols`, `parents`, `children`, `birth`, `worship`, `festivals` |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 2 | 3 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals` |
 | 37 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-28 | full | 5 | 5 | `consorts`, `children`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
+- `edda-lelewel`: Everything but the passages below.
 - `edition-notes`: Bellows's general introduction (scan pages 15–37) and his index; the footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in the other volumes everything beyond the pages with a hit.
 
-No evidence file here yet, of the sources that cover this pantheon: `edda-lelewel`, `heimskringla`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `heimskringla`, `originals`.
 
-Every source above is silent on: `worship`, `festivals`.
+No topic is one that every source above is silent on.
 
 ## By topic
 
 ### `names`
 
 - `prose-edda#g28` `gylfe 28`: Hoder is one of the asas. He is blind but exceedingly strong. The gods would wish that he never had to be named, because the work of his hand will…
+- `edda-lelewel#l28-p115` `ed-1828 p. 115`: Hodur is one of the Asy. He is blind but extraordinarily strong. The gods wanted to let him be forgotten, but his deeds made him memorable.
 - `edition-notes#po-lxi` `saxo p. lxi`: Hother in Saxo's story is Hodr. He was the rival of Balder for the love of Nanna, King Gewar's daughter, and won her. The Wood Maidens had helped him…
 - `edition-notes#po-cxxii` `saxo p. cxxii`: In Saxo's sources the story of Balder's death had been turned into a story of men, but its essentials are there. Hother is Hodr, the blind.
 - `edition-notes#el-p91` `saxo p. 91`: The village in Jutland that was named after Hother is perhaps the town of Horsens. But that name probably comes from Hrossanes, horse-ness.
@@ -43,6 +46,7 @@ Silent:
 
 ### `domains`
 
+- `edda-lelewel#l28-p115` `ed-1828 p. 115`: Hodur is one of the Asy. He is blind but extraordinarily strong. The gods wanted to let him be forgotten, but his deeds made him memorable.
 - `saxo#s3p83b` `3 p. 83`: As a youth Hother was stronger than all his foster-brothers. He was skilled in swimming, archery and boxing. No one played the lyre or the harp…
 
 Silent:
@@ -131,7 +135,7 @@ Silent:
 
 ### `myth`
 
-35 passages in 2 stories: under "By story" below.
+39 passages in 2 stories: under "By story" below.
 
 ### `worship`
 
@@ -189,6 +193,8 @@ Silent:
 - `saxo#s3p91b` `3 p. 91–92`: Hother used to give his decrees from the top of a high hill to the people who came to consult him. When he had gone into hiding, they complained…
 - `edition-notes#be-p228` `poetic-edda p. 228`: Snorri counts Hoth among the twelve gods beside Othin.
 - `edition-notes#ne-p75` `juengere-edda p. 75`: The deed that the gods and men will long remember is the killing of Baldr. The text does not name it and does not even say what kind of deed it was…
+- `edition-notes#poetic-edda-196` `poetic-edda p. 196`: Niflhel is the murky dwelling of Hel, the goddess of the dead. Hel is a child of Loki and the giantess Angrbotha.
+- `edition-notes#prose-edda-286` `prose-edda p. 286`: Ragnarok is the last day, the dissolution of the gods and the world.
 
 ## By story
 
@@ -199,9 +205,12 @@ Silent:
 - `poetic-edda#ba9` `baldrs-draumar 8–9`: Othin asks who shall be Baldr's bane and steal the life from Othin's son. The wise-woman answers that Hoth bears the far-famed branch there and shall…
 - `poetic-edda#ba11` `baldrs-draumar 10–11`: Asked who shall take vengeance and bring Baldr's slayer to the flames, the wise-woman answers that Rind bears Vali in Vestrsalir. This son of Othin…
 - `poetic-edda#hy30` `hyndluljoth 30`: When Baldr had bowed over the hill of death, Vali was swift to avenge it and soon slew his brother's slayer.
+- `poetic-edda#bd-4` `baldrs-draumar 4`: Othin rides to the eastern door, where he knows the grave of the wise-woman, and speaks magic and mighty charms until she rises, spell-bound, and…
 - `prose-edda#g50a` `gylfe 50`: While the asas shoot at Balder, Hoder stands far to one side of the ring because he is blind. Loke asks why he does not shoot. He answers that he does…
 - `prose-edda#g50b` `gylfe 50`: Loke tells Hoder to honour Balder as the others do and shows him where Balder stands. Hoder takes the mistletoe and shoots under Loke's guidance; it…
 - `prose-edda#g50c` `gylfe 50`: All the asas are of one mind toward the one who did the deed, but no one can take vengeance, because they are gathered in a holy place of peace.
+- `edda-lelewel#l28-p127` `ed-1828 p. 127`: Lok pulls up the mistletoe, runs to the assembly of the gods, persuades blind Hodur to throw the twig as well and shows him the direction. Hodur hits…
+- `edda-lelewel#l28-p15` `ed-1828 p. 15`: Haudur strikes Balder with the plant. A son of Odin, one night old, did not wash his hands or comb his hair until he had destroyed the killer of…
 - `saxo#s3p84a` `3 p. 84`: Balder, Odin's son, saw Nanna bathing and was seized with love. He resolved to kill Hother, who he feared would stand in his way.
 - `saxo#s3p84b` `3 p. 84`: Lost in a mist while hunting, Hother came to a lodge with wood-maidens who decide the fortunes of war. They told him of Balder's love for Nanna and…
 - `saxo#s3p85` `3 p. 84–85`: Hother asked Gewar for his daughter. Gewar was willing but feared Balder's anger. He said that steel could not hurt Balder's body, but that he knew of…
@@ -230,5 +239,6 @@ Silent:
 ### `ragnarok`
 
 - `poetic-edda#vo62` `voluspo 62`: In the new world, where unsown fields bear ripe fruit and all ills grow better, Baldr comes back, and Baldr and Hoth dwell in Hropt's battle-hall.
+- `poetic-edda#volu-57` `voluspo 57–59`: The sun turns black, the earth sinks in the sea and fire leaps as high as heaven. Then the wise-woman sees the earth rise again, all green, from the…
 - `prose-edda#g58` `gylfe 58`: After the end of the world, when the earth has risen again from the sea, Balder and Hoder come from Hel. They sit with the others and talk of what…
 - `edition-notes#be-p25` `poetic-edda p. 25`: Baldr and his brother Hoth, who slew him without knowing it at Loki's instigation, return together. Their union is a sign of the new age of peace.…

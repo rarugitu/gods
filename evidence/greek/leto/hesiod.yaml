@@ -19,6 +19,10 @@ search:
       Hits outside the two poems (the introduction, and the fragments and the
       Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
       have no address and are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-126, th-775).
 coverage: full
 unread: ""
 
@@ -87,6 +91,53 @@ passages:
     names: ["Leto", "Apollo"]
     note: >-
       The seventh is Apollo's day; the lines give no feast of Leto.
+
+  - id: th-126
+    work: theogony
+    passage: "126–138"
+    volume: hesiod-hymns
+    pages: [143, 145]
+    topics: [other]
+    says: >-
+      Earth bears Heaven, equal to herself. By Heaven she bears the elder
+      gods, Coeus and gold-crowned Phoebe among them, and after them Cronos.
+    quotes:
+      - text: "bare starry Heaven, equal to herself"
+        page: 143
+      - text: "Heaven and bare deep-swirling Oceanus"
+        page: 145
+      - text: "Coeus"
+        page: 145
+      - text: "gold-crowned Phoebe"
+        page: 145
+    names: [Heaven, Oceanus, Coeus, Phoebe, Cronos]
+    note: >-
+      Leto is not named. Coeus and Phoebe are her parents in 404–406. "She"
+      is Earth (126, stored as "Eartb").
+
+  - id: th-775
+    work: theogony
+    passage: "775–789"
+    volume: hesiod-hymns
+    pages: [191, 193]
+    topics: [other]
+    says: >-
+      In the lower world lives Styx, the eldest daughter of Ocean, whom the
+      gods loathe. When one of the gods lies, Zeus has the great oath of the
+      gods brought in a golden jug: cold water that runs down from a high
+      rock. Under the earth a branch of Oceanus flows out of the holy
+      stream, and a tenth part of his water is hers.
+    quotes:
+      - text: "terrible Styx, eldest daughter of back- flowing"
+        page: 191
+      - text: "the great oath of the gods"
+        page: 191
+      - text: "Far under the wide-pathed earth a branch of Oceanus flows through the dark night out of the holy stream, and a tenth part of his water is allotted to her."
+        page: 193
+    names: [Styx, Ocean, Oceanus, Thaumas, Iris, Zeus, Olympus]
+    note: >-
+      Leto is not named. The lines explain the oath by Styx that she swears
+      in Homeric Hymn 3.83–88.
 
 silent:
   - topic: names

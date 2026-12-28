@@ -7,6 +7,10 @@ search:
   - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
   - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
   - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (pd-p187).
 coverage: full
 unread: ""
 
@@ -114,6 +118,27 @@ passages:
         page: 161
     names: [Gefjun]
     note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees. She is also named among the guests at Æger's own feast (p. 187, scan page 195, printed 'Ge^un'; juengere-edda scan page 185 agrees)."
+
+  - id: pd-p187
+    work: poetical-diction
+    passage: "p. 187"
+    volume: prose-edda
+    pages: [195]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Æger was a guest in Asgard, and on leaving he invited Odin and all the
+      asas to visit him after three months. Gefjun is among the goddesses
+      who make the journey, with Frigg, Freyja, Skade, Idun and Sif.
+    quotes:
+      - text: "^ger made a visit to Asgard"
+        page: 195
+      - text: "he invited Odin and all the asas to come and pay him a visit"
+        page: 195
+    names: [Æger, Asgard, Odin, Frigg, Freyja, Gefjun, Skade, Idun, Sif]
+    note: >-
+      Cross-check: juengere-edda skaldskaparmal 33 (scan pages 184, 185)
+      agrees. The stored text has "Ge^un" for Gefjun.
 
 silent:
   - topic: worship

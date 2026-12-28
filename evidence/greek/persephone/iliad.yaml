@@ -6,6 +6,10 @@ search:
   - how: "node tools/sources/find.ts greek/persephone --source iliad --content text: 2 hits, all read in context"
   - how: "Both scenes were read with their whole pages: 9.439–465, 9.549–572"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b9-432, b9-447).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -46,6 +50,45 @@ passages:
         page: 449
     names: ["dread Persephone", "Hades", "Erinys"]
     note: "Phoenix tells it. \"She\" is Althaea, the \"dear mother\" of Meleager, named at 9.555 on the same page."
+
+  - id: b9-432
+    passage: "9.432–433"
+    volume: iliad-1
+    pages: [439]
+    topics: [other]
+    says: >-
+      The old horseman Phoenix speaks up, in tears, for he fears for the
+      ships of the Achaeans.
+    quotes:
+      - text: "spake among them the old horseman Phoenix"
+        page: 439
+    names: [Phoenix, Achaeans]
+    note: >-
+      Persephone is not named. The lines say who tells the story of the
+      curse (9.447–457).
+
+  - id: b9-447
+    passage: "9.447–457"
+    volume: iliad-1
+    pages: [441]
+    topics: [myth]
+    story: curse-of-phoenix
+    says: >-
+      Phoenix tells that he left Hellas because of the strife with his
+      father Amyntor over a concubine. Amyntor called on the Erinyes that no
+      child of his should ever sit on his knees, and Zeus of the nether
+      world and dread Persephone fulfilled the curse.
+    quotes:
+      - text: "my father Amyntor"
+        page: 441
+      - text: "invoked the dire Erinyes that never should there sit upon his knees a dear child begotten of me"
+        page: 441
+      - text: "the gods fulfilled his curse, even Zeus of the nether world and dread Persephone."
+        page: 441
+    names: [Amyntor, Ormenus, Erinyes, Zeus, Persephone, Hellas]
+    note: >-
+      Phoenix speaks (9.432, scan page 439). The same story as b9-453, from
+      its beginning.
 
 silent:
   - topic: domains

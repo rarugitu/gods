@@ -7,6 +7,10 @@ search:
   - how: "The Latin side of every opening was searched for Aurora, Pallantis, Pallantias and Tithonus. The stories of Cephalus (7.690–722) and Memnon (13.576–622) were read whole"
   - how: "Lines where Aurora only dates a morning (such as 4.629, 7.100, 11.598, 15.665) were read and left out"
   - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b7-687, b7-719, b7-835).
 coverage: full
 unread: ""
 
@@ -205,6 +209,75 @@ passages:
     note: >-
       Pythagoras speaks at Croton. That Pallantias is Aurora is said
       only in a footnote of the editor.
+
+  - id: b7-687
+    passage: "7.687–710"
+    volume: metamorphoses-1
+    pages: [411]
+    topics: [myth]
+    story: cephalus-and-procris
+    says: >-
+      Cephalus, in tears, tells young Phocus of his wife Procris, whom her
+      father Erechtheus gave him. In the second month of the marriage the
+      golden goddess of the dawn saw him on Hymettus and carried him away
+      against his will. He kept talking of his wedding and loved only
+      Procris.
+    quotes:
+      - text: "Cephalus told what the youth asked"
+        page: 411
+      - text: "My wife was Procris"
+        page: 411
+      - text: "golden goddess of the dawn, having put the shades to flight, beheld me and carried me away, against my will"
+        page: 411
+      - text: "I kept talking of my wedding"
+        page: 411
+    names: [Phocus, Cephalus, Procris, Orithyia, Erechtheus, Hymettus]
+    note: >-
+      Cephalus speaks. The goddess is Aurora (7.721). The middle is also
+      b7-700.
+
+  - id: b7-719
+    passage: "7.719–726"
+    volume: metamorphoses-1
+    pages: [413]
+    topics: [myth]
+    story: cephalus-and-procris
+    says: >-
+      Cephalus decides to tempt the faith of his wife with gifts. Aurora
+      helps him and changes his form, and so he enters Athens and his own
+      house unrecognised.
+    quotes:
+      - text: "to tempt her chaste faith by gifts. Aurora helped me in this jealous undertaking and changed my form"
+        page: 413
+      - text: "And so, unrecognizable I entered Athens"
+        page: 413
+    names: [Aurora, Athens, Pallas]
+    note: >-
+      Cephalus speaks. The beginning is also b7-711.
+
+  - id: b7-835
+    passage: "7.835–862"
+    volume: metamorphoses-1
+    pages: [421, 423]
+    topics: [myth]
+    story: cephalus-and-procris
+    says: >-
+      Procris doubts the tale of his unfaithfulness and hides to see for
+      herself. At dawn Cephalus goes hunting and calls on Aura to soothe
+      him. He hears a rustling, thinks it is a beast and throws his javelin:
+      it is Procris. She begs him not to let this Aura take her place, he
+      tells her the truth, and she dies in his arms.
+    quotes:
+      - text: "I thought it was some beast and hurled my javelin at the place. It was Procris"
+        page: 421
+      - text: "breathed out her unhappy spirit on my lips"
+        page: 423
+      - text: "do not let this Aura take my place"
+        page: 423
+    names: [Aura, Procris]
+    note: >-
+      Cephalus speaks. The goddess Aurora has no part in it; the dawn is
+      only the time of day.
 
 silent:
   - topic: parents

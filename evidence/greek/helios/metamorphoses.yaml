@@ -7,6 +7,10 @@ search:
   - how: "The Latin side of every opening was searched for Sol, Titan and Hyperion. Where the god of the sun is called Phoebus in the translation, the place was found through the story and the list in the name map. The story of Phaethon (1.750–2.400) and that of Leucothoe and Clytie (4.167–270) were read whole"
   - how: "Forms that only date a day or a night (\"when Titan\", \"the Sun was high\") were read and left out"
   - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b1-756, b2-333, b2-101, b2-304).
 coverage: full
 unread: ""
 
@@ -622,6 +626,95 @@ passages:
     note: >-
       Pythagoras speaks. The land is not named; the phoenix is the bird
       of the Assyrians here.
+
+  - id: b1-756
+    passage: "1.756–771"
+    volume: metamorphoses-1
+    pages: [75, 77]
+    topics: [myth, consorts]
+    story: phaethon
+    says: >-
+      Phaethon, red with rage, carries the taunt of Epaphus straight to his
+      mother Clymene. She turns her eyes on the bright sun, which hears and
+      sees her, and swears that he is sprung from the Sun, who sways the
+      world.
+    quotes:
+      - text: "his mother, Clymene"
+        page: 75
+      - text: "I swear to you, my boy, that you are sprung from the Sun"
+        page: 77
+    names: [Clymene, Epaphus, Phaethon, Sun]
+    note: >-
+      The end is also b1-765. The taunt itself is in 1.750–756 (b1-750).
+
+  - id: b2-333
+    passage: "2.333–349"
+    volume: metamorphoses-1
+    pages: [103, 105]
+    topics: [children, myth]
+    story: phaethon
+    says: >-
+      Clymene wanders over the whole earth until she finds the buried bones
+      of her son. The Heliades, her daughters, weep with her at the tomb for
+      four months. Then the eldest, Phaethusa, feels her feet grow stark,
+      and Lampetia is held fast as by sudden roots.
+    quotes:
+      - text: "Clymene, after she had spoken"
+        page: 103
+      - text: "The Heliades, her daughters, join in her lamentation"
+        page: 103
+      - text: "they call night and day upon their brother"
+        page: 105
+      - text: "the eldest, Phaéthusa"
+        page: 105
+      - text: "when the fair Lampetia tried to come to her"
+        page: 105
+    names: [Clymene, Heliades, Phaethusa, Lampetia]
+    note: >-
+      The end is also b2-340. The name Heliades is the only word here that
+      ties the sisters to the Sun.
+
+  - id: b2-101
+    passage: "2.101"
+    volume: metamorphoses-1
+    pages: [87]
+    topics: [myth]
+    story: phaethon
+    says: >-
+      Phoebus tells Phaethon that he shall have whatever he chooses, for he
+      has sworn it by the Styx.
+    quotes:
+      - text: "we have sworn it by the Styx"
+        page: 87
+    names: [Phaethon, Styx]
+    note: >-
+      The father of Phaethon speaks.
+
+  - id: b2-304
+    passage: "2.304–324"
+    volume: metamorphoses-1
+    pages: [101, 103]
+    topics: [myth]
+    story: phaethon
+    says: >-
+      The Almighty Father calls on the gods to witness, and above all on the
+      one who had given the chariot, that everything will perish unless he
+      helps. He flings a bolt at the charioteer. The horses break away, the
+      chariot is shattered, and Phaethon falls headlong through the air with
+      burning hair.
+    quotes:
+      - text: "But the Almighty Father"
+        page: 101
+      - text: "a bolt, flung it from beside the ear at the charioteer and hurled him from the car"
+        page: 101
+      - text: "life as well, and thus quenched fire with blasting fire"
+        page: 103
+      - text: "But Phaéthon, fire ravaging his ruddy hair, is hurled headlong"
+        page: 103
+    names: [Phaethon, Almighty Father]
+    note: >-
+      The one who had given the chariot is the Sun, his father. The end is
+      also b2-311.
 
 silent:
   - topic: birth

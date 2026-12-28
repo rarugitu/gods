@@ -8,6 +8,10 @@ search:
   - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
   - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
   - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (sk-21).
 coverage: full
 unread: ""
 
@@ -72,6 +76,23 @@ passages:
         page: 143
     names: [Ull, Thor, Sif]
     note: "Confirms prose-edda gylfe 31 and adds the paraphrase."
+
+  - id: sk-21
+    work: skaldskaparmal
+    passage: "21"
+    volume: juengere-edda
+    pages: [168]
+    topics: [parents]
+    says: >-
+      Sif is called the wife of Thor, the mother of Ull and the goddess with
+      the beautiful hair.
+    quotes:
+      - text: "umfchreibt man Sif? — Man nennt fie Thors Srau, Uls Mutter, die haarfchöne Böttin"
+        page: 168
+    names: [Sif, Thor, Ull]
+    note: >-
+      German text of the Skaldskaparmal, prose. The stored text has "Uls"
+      for "Ulls". Not in Anderson's prose-edda.
 
 silent:
   - topic: festivals

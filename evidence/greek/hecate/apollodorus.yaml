@@ -20,6 +20,10 @@ search:
       harvested earlier; the numbers in the Greek margin were read on
       the images of six pages (apollodorus-1, 68, 76, 98, 126;
       apollodorus-2, 54, 298)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-1-6-1, l-1-6-2).
 coverage: full
 unread: ""
 
@@ -53,6 +57,51 @@ passages:
       - text: "with a thyrsus, and Clytius by Hecate with torches"
         page: 109
     names: [Eurytus, Dionysus, Clytius, Hecate]
+
+  - id: l-1-6-1
+    work: library
+    passage: "1.6.1"
+    volume: apollodorus-1
+    pages: [107, 109]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      Earth, vexed because of the Titans, brings forth the giants, whom she
+      had by Sky. They hurl rocks and burning oaks at the sky. The gods have
+      an oracle that the giants can be ended only with the help of a mortal,
+      and Zeus calls Hercules.
+    quotes:
+      - text: "But Earth, vexed on account of the Titans, brought forth the giants"
+        page: 107
+      - text: "And they darted rocks and burning oaks at the sky"
+        page: 107
+      - text: "none of the giants could perish at the hand of gods, but that with the help of a mortal they would be made an end of"
+        page: 107
+      - text: "summoned Hercules to his help"
+        page: 109
+    names: [Earth, Titans, Sky, Porphyrion, Alcyoneus, Zeus, Athena, Hercules]
+    note: >-
+      Hecate is not named here; her part in the battle is in 1.6.2 (a2).
+
+  - id: l-1-6-2
+    work: library
+    passage: "1.6.2–3"
+    volume: apollodorus-1
+    pages: [111]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      The other giants Zeus destroys with thunderbolts, and Hercules shoots
+      them all with arrows as they are dying. So the gods overcome the
+      giants.
+    quotes:
+      - text: "The other giants Zeus smote and destroyed with thunderbolts and all of them Hercules shot with arrows as they were dying"
+        page: 111
+      - text: "When the gods had overcome the giants"
+        page: 111
+    names: [Zeus, Hercules]
+    note: >-
+      It follows the death of Clytius at the hands of Hecate (a2).
 
 silent:
   - topic: names

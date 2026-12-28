@@ -20,6 +20,10 @@ search:
       harvested earlier; the numbers in the Greek margin were read on
       the images of six pages (apollodorus-1, 68, 76, 98, 126;
       apollodorus-2, 54, 298)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-3-15-1, l-3-12-3).
 coverage: full
 unread: ""
 
@@ -161,6 +165,51 @@ passages:
       - text: "he was himself slain by Achilles"
         page: 225
     names: [Memnon, Tithonus, Dawn, Ethiopians, Troy, Antilochus, Achilles]
+
+  - id: l-3-15-1
+    work: library
+    passage: "3.15.1"
+    volume: apollodorus-2
+    pages: [117]
+    topics: [myth]
+    story: cephalus-and-procris
+    says: >-
+      Procris is reconciled with Cephalus and goes hunting with him. While
+      she follows game in a thicket, he throws a dart, not knowing that she
+      is there, and kills her. He is tried in the Areopagus and condemned to
+      perpetual banishment.
+    quotes:
+      - text: "Cephalus, not knowing she was there, threw a dart, hit and killed Procris"
+        page: 117
+      - text: "was condemned to perpetual banishment"
+        page: 117
+    names: [Cephalus, Procris, Areopagus, Orithyia]
+    note: >-
+      Dawn is not named here. This Cephalus is the son of Deion (scan page
+      115), as in 1.9.4 (a5).
+
+  - id: l-3-12-3
+    work: library
+    passage: "3.12.3–4"
+    volume: apollodorus-2
+    pages: [55]
+    topics: [consorts, children, myth, variant]
+    story: tithonus
+    says: >-
+      Laomedon has five sons, Tithonus the first of them named. The Dawn
+      snatches Tithonus away for love and brings him to Ethiopia, where she
+      bears him Emathion and Memnon.
+    quotes:
+      - text: "begat Laomedon"
+        page: 55
+      - text: "he begat five sons, Tithonus"
+        page: 55
+      - text: "the Dawn snatched away Tithonus for love"
+        page: 55
+    names: [Laomedon, Strymo, Scamander, Tithonus, Dawn, Ethiopia, Emathion, Memnon]
+    note: >-
+      Disagrees with 3.14.3, where a Tithonus is the son of Dawn and
+      Cephalus (a7). The end is also a6.
 
 silent:
   - topic: names

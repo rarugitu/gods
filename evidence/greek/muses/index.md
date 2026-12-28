@@ -8,23 +8,25 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-28 | full | 12 | 25 | `consorts`, `children`, `festivals` |
-| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 3 | 5 | `symbols`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
-| 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-28 | full | 6 | 8 | `symbols`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
+| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-28 | full | 13 | 28 | `consorts`, `children`, `festivals` |
+| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 4 | 9 | `symbols`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
+| 3 | `iliada` | [iliada.yaml](iliada.yaml) | 2026-12-28 | partial | 1 | 2 | – |
+| 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-28 | full | 10 | 17 | `symbols`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-28 | full | 11 | 14 | `symbols`, `consorts`, `children`, `birth`, `myth`, `festivals`, `appearance` |
-| 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 9 | 15 | `symbols`, `birth`, `worship`, `festivals`, `appearance` |
+| 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 10 | 17 | `symbols`, `birth`, `worship`, `festivals`, `appearance` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | full | 14 | 25 | `birth`, `festivals` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 12 | 20 | – |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 13 | 22 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 28 | 52 | – |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 7 | 8 | `siblings`, `consorts`, `birth`, `worship`, `festivals`, `appearance` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-28 | full | 8 | 10 | `names`, `domains`, `symbols`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `iliada`: Everything but the passages below.
 - `edition-notes`: Frazer’s notes apart from the pages cited and the hits of the name search, and the rest of the introductions and indexes. The notes in the Polish editions. The footnotes under the text in hesiod-hymns, the Iliad, the Odyssey and the Metamorphoses were read where the leads name them, but they have no address in edition-notes and are not recorded; where an index says the same, the index is cited. The notes of Hyginus settle only readings and are left out.
 - `smith`: The hits outside the articles named were seen in a line or two only: surnames from places (Aganippides, Castalides, Libethrides, Pimpleis, Thespiades and others), the single Muses as mothers of heroes and bards, books named after the Muses, and statues of the Muses in the lives of artists. The article Camenae is left to the Roman side.
 
-No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `przemiany`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `odyseja`, `przemiany`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -67,6 +69,8 @@ Silent:
 - `hesiod#wd2` `works-and-days 654–662`: At the games of Amphidamas in Chalcis the poet won with a song and carried off a tripod with handles. He dedicated it to the Muses of Helicon in the…
 - `iliad#b1-601` `1.601–604`: The gods feast all day until sunset. Apollo plays the lyre and the Muses sing, answering one another with sweet voices.
 - `iliad#b2-484` `2.484–493`: The poet asks the Muses, who live on Olympus, to tell him who the captains of the Danaans were. They are goddesses, are present and know everything…
+- `iliad#b1-599` `1.599–604`: The blessed gods laugh as Hephaestus bustles through the palace. They feast the whole day until sunset, with the lyre that Apollo holds and the Muses…
+- `iliada#b2-489` `2.489–491`: The poet asks the Muses, goddesses with homes in heaven who know everything, to tell him the leaders of the Greeks. He himself knows nothing; only an…
 - `odyssey#b1-1` `1.1–10`: The poet asks the Muse, a goddess and daughter of Zeus, to tell him of the man of many devices who wandered far after he had sacked Troy.
 - `odyssey#b8-73` `8.73–75`: After the meal the Muse moves the minstrel to sing of the glorious deeds of warriors.
 - `odyssey#b8-479` `8.479–481`: Minstrels win honour and reverence among all men, because the Muse has taught them the paths of song and loves their tribe.
@@ -222,7 +226,7 @@ Silent:
 
 ### `myth`
 
-31 passages in 19 stories: under "By story" below.
+32 passages in 19 stories: under "By story" below.
 
 Silent:
 
@@ -306,7 +310,13 @@ Silent:
 ### `other`
 
 - `hesiod#th5` `theogony 63–71`: On Olympus are their bright dancing-places and beautiful homes, and beside them live the Graces and Himerus (Desire). They went to Olympus to their…
+- `hesiod#th-904` `theogony 904–909`: The Fates, to whom Zeus gave the greatest honour, are Clotho, Lachesis and Atropos. Eurynome, daughter of Ocean, bears Zeus three Graces, Aglaea…
+- `odyssey#b8-43` `8.43–45`: The king who speaks has the divine minstrel Demodocus called. The god has given him more skill in song than all others, to give delight as his spirit…
+- `odyssey#b24-15` `24.15–22`: They find in the mead of asphodel the spirit of Achilles, with Patroclus, Antilochus and Aias. The spirit of Agamemnon draws near, sorrowing, with…
+- `odyssey#b24-24` `24.24–27`: The son of Atreus is told that he had been thought dear to Zeus above all other heroes, because he was lord over many mighty men in the land of the…
+- `apollodorus#l-3-10-3` `library 3.10.3`: Amyclas and Diomede, daughter of Lapithus, have the sons Cynortes and Hyacinth. This Hyacinth, they say, was beloved of Apollo, who killed him against…
 - `metamorphoses#b5-269` `5.269–274`: One of the sisters says that they are virgins and would be happy if only they were safe.
+- `edition-notes#apollodorus-2-291` `apollodorus-2 p. 291`: In ancient art, as in literature, the Sirens are commonly shown as women above and birds below. Homer says nothing of this shape.
 - `smith#musae-8` `Musae`: In Homer they live on Olympus, sing at the feasts of the gods, and sang the lament at the funeral of a hero.
 - `smith#musae-13` `Musae`: As goddesses of song they belong with Apollo, the god of the lyre, whom later times call the leader of their choir. From him, and as nymphs of…
 - `smith#musae-14` `Musae`: Because they loved to live on Helicon they were also linked with Dionysus and the drama, and are called his companions, playmates or nurses.
@@ -345,6 +355,7 @@ Silent:
 ### `death-of-achilles`
 
 - `odyssey#b24-60` `24.60–62`: The Muses, nine in all, lead the dirge for the dead Achilles, answering one another with sweet voices. The clear-toned Muse moves every Argive to…
+- `odyssey#b24-35` `24.35–62`: The spirit of Agamemnon tells Achilles how he was slain at Troy and how the Greeks fought for his body. At the burial the daughters of the old man of…
 - `edition-notes#fr2-216` `apollodorus-2 p. 216`: In the Aethiopis of Arctinus the Muses came with Thetis and her sisters to mourn Achilles.
 
 ### `demodocus`

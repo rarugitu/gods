@@ -8,19 +8,21 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-28 | full | 3 | 3 | `names`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
-| 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-28 | full | 6 | 8 | `parents`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
+| 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-28 | full | 5 | 7 | `names`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
+| 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-28 | full | 7 | 10 | `parents`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
+| 16 | `edda-lelewel` | [edda-lelewel.yaml](edda-lelewel.yaml) | 2026-12-28 | partial | 1 | 1 | – |
 | 18 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-28 | full | 5 | 7 | `names`, `domains`, `parents`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 5 | 15 | `symbols`, `parents`, `siblings`, `birth`, `festivals`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 6 | 16 | `symbols`, `parents`, `siblings`, `birth`, `festivals`, `appearance` |
 | 37 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-28 | full | 2 | 4 | `parents`, `siblings`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
+- `edda-lelewel`: Everything but the passages below.
 - `edition-notes`: Bellows's general introduction (scan pages 15–37) and his index; the footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in the other volumes everything beyond the pages with a hit.
 
-No evidence file here yet, of the sources that cover this pantheon: `edda-lelewel`, `saxo`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `saxo`, `bulfinch`, `originals`.
 
-Every source above is silent on: `parents`, `siblings`, `festivals`.
+No topic is one that every source above is silent on.
 
 ## By topic
 
@@ -43,6 +45,7 @@ Silent:
 
 - `poetic-edda#lo21` `lokasenna 21`: Othin calls Loki mad to rouse Gefjun's wrath, for she sees the fate that is set for all, even as he himself does.
 - `prose-edda#g36` `gylfe 36`: Gefjun is the fourth of the goddesses. She is a maid, and those who die as maids become her attendants.
+- `edda-lelewel#l28-p58` `ed-1828 p. 58–59`: Odin tells Lok that he is mad and without sense to wake the anger of Gefiona: she knows the fates of the living as well as he does himself.
 - `edition-notes#an-p242` `prose-edda p. 242`: Gefjun is usually taken for a goddess of agriculture. Where her name comes from is very uncertain.
 - `edition-notes#ne-p18` `juengere-edda p. 18`: Gefjon was worshipped in heathen Denmark, probably as a goddess of the dead and of fertility. The name of a village on the east coast of Zealand…
 - `juengere-edda#gy35` `gylfaginning 35`: Gefjon is the fourth goddess, a maiden whom all serve who die as maidens.
@@ -117,7 +120,7 @@ Silent:
 
 ### `myth`
 
-14 passages in 2 stories: under "By story" below.
+18 passages in 2 stories: under "By story" below.
 
 ### `worship`
 
@@ -165,6 +168,7 @@ Silent:
 - `edition-notes#be-p158` `poetic-edda p. 158–159`: Gefjun is a goddess whom the poems name nowhere else. By Snorri the women who died as maidens served her, and nothing more is known of her. Nothing is…
 - `edition-notes#an-p231` `prose-edda p. 231`: Laage, the lake that was left where Gefjun ploughed, stands here for Lake Malar in Sweden. The grassy isle is Seeland. Leidre, where she lived with…
 - `edition-notes#la-p220` `heimskringla-1 p. 220`: Leidre, where Gefion lived with Skiold, is held to be the oldest royal seat in Denmark. The story may be the echo of a tradition that the ocean once…
+- `edition-notes#poetic-edda-151` `poetic-edda p. 151`: The Lokasenna consists chiefly of Loki's taunts to the assembled gods and goddesses and of their attempts to answer him.
 
 ## By story
 
@@ -187,3 +191,7 @@ Silent:
 - `poetic-edda#lo19` `lokasenna 19`: Gefjun asks the two gods why they raise hate among them with bitter tongues: Loki is known for his foul mockery and hates those who dwell in heaven.
 - `poetic-edda#lo20` `lokasenna 20`: Loki says that a fair boy led Gefjun to evil life: he gave her a bright necklace, and she laid her leg about him.
 - `poetic-edda#lo21` `lokasenna 21`: Othin calls Loki mad to rouse Gefjun's wrath, for she sees the fate that is set for all, even as he himself does.
+- `poetic-edda#loka-1` `lokasenna 1–3`: Ægir, also called Gymir, has brewed ale for the gods. Loki asks the servant Eldir what the gods talk of over their ale. Of their weapons and their…
+- `poetic-edda#loka-18` `lokasenna 18`: Ithun says that she does not speak to Loki with spiteful words in Ægir's hall, and that she calms Bragi, who is hot with beer, because she does not…
+- `prose-edda#pd-p187` `poetical-diction p. 187`: Æger was a guest in Asgard, and on leaving he invited Odin and all the asas to visit him after three months. Gefjun is among the goddesses who make…
+- `edda-lelewel#l28-p58` `ed-1828 p. 58–59`: Odin tells Lok that he is mad and without sense to wake the anger of Gefiona: she knows the fates of the living as well as he does himself.

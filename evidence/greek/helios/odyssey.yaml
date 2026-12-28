@@ -7,6 +7,10 @@ search:
   - how: "\"the sun\" with a small letter was searched; one place was kept (24.12)"
   - how: "Scenes read whole: 1.1–43; 8.266–305; 10.133–139; 11.100–117; 12.127–141; 12.260–419"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b8-262, b8-296, b11-90, b12-298, b12-338, b12-403).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -243,6 +247,147 @@ passages:
         page: 415
     names: ["the sun"]
     note: "Printed with a small letter."
+
+  - id: b8-262
+    passage: "8.262–272"
+    volume: odyssey-1
+    pages: [301]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      The herald brings Demodocus the lyre, and the minstrel sings of the
+      love of Ares and Aphrodite. Helius had marked them as they lay
+      together and told Hephaestus, who went to his smithy with evil
+      thoughts.
+    quotes:
+      - text: "bearing the clear-toned lyre for Demodocus"
+        page: 301
+      - text: "But the minstrel struck the chords in prelude to his sweet lay and sang of the love of Ares and Aphrodite of the fair crown"
+        page: 301
+      - text: "one came to him with tidings, even Helius, who had marked them as they lay"
+        page: 301
+      - text: "And when Hephaestus heard the grievous tale"
+        page: 301
+    names: [Demodocus, Odysseus, Ares, Aphrodite, Hephaestus, Helius]
+    note: >-
+      It names the singer of the story. The middle is also b8-270.
+
+  - id: b8-296
+    passage: "8.296–302"
+    volume: odyssey-1
+    pages: [303]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      The two lie down, and the cunning bonds of Hephaestus close about
+      them, so that they cannot stir. Hephaestus comes back before he has
+      reached Lemnos, because Helius had kept watch for him and brought him
+      word.
+    quotes:
+      - text: "about them clung"
+        page: 303
+      - text: "the cunning bonds of the wise Hephaestus"
+        page: 303
+      - text: "for Helius had kept watch for him and had brought him word"
+        page: 303
+    names: [Hephaestus, Lemnos, Helius]
+    note: >-
+      The two are Ares and Aphrodite (8.267). The end is also b8-302.
+
+  - id: b11-90
+    passage: "11.90–114"
+    volume: odyssey-1
+    pages: [415, 417]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      The spirit of the Theban Teiresias comes up with a golden staff and
+      speaks to Odysseus. On the island Thrinacia he will find the kine and
+      flocks of Helios, who oversees and overhears all things. If he harms
+      them, the seer foresees ruin for his ship and his comrades.
+    quotes:
+      - text: "Then there came up the spirit of the Theban Teiresias"
+        page: 415
+      - text: "Odysseus of many devices"
+        page: 415
+      - text: "then the blameless seer spoke to me"
+        page: 415
+      - text: "there the kine and goodly flocks of Helios, who"
+        page: 415
+      - text: "But if thou harmest them, then I foresee ruin for thy ship and thy comrades"
+        page: 417
+    names: [Teiresias, Laertes, Zeus, Odysseus, Thrinacia, Helios, Ithaca]
+    note: >-
+      Odysseus tells the tale, and the seer speaks. The end is also b11-104.
+
+  - id: b12-298
+    passage: "12.298–330"
+    volume: odyssey-1
+    pages: [475, 477, 479]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      Odysseus makes his men swear that nobody will slay a cow or a sheep.
+      For a full month the South Wind blows without a break. As long as they
+      have grain and wine they keep their hands off the cattle of Helios;
+      then the food in the ship is used up and hunger pinches them.
+    quotes:
+      - text: "no man may slay either cow or sheep in the blind folly of his mind"
+        page: 475
+      - text: "they straightway swore that they would not, even as I bade them"
+        page: 477
+      - text: "for a full month the South Wind blew unceas- ingly"
+        page: 477
+      - text: "been consumed from out the ship"
+        page: 479
+    names: [Eurylochus, Circe, Scylla, Zeus, Dawn, Helios, South Wind]
+    note: >-
+      Odysseus tells the tale. The middle is also b12-320.
+
+  - id: b12-338
+    passage: "12.338–353"
+    volume: odyssey-1
+    pages: [479]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      The gods shed sweet sleep on the eyes of Odysseus. Meanwhile
+      Eurylochus gives the men evil counsel: to drive off the best of the
+      kine of Helios and to sacrifice them. The others agree and do so at
+      once.
+    quotes:
+      - text: "they shed sweet sleep upon my eye- lids. And meanwhile Eurylochus began to give evil counsel to my comrades"
+        page: 479
+      - text: "let us drive off the best of the kine of Helios and offer sacrifice"
+        page: 479
+      - text: "the rest of my com- rades gave assent"
+        page: 479
+    names: [Eurylochus, Olympus, Helios, Ithaca, Helios Hyperion]
+    note: >-
+      Odysseus tells the tale. Nearly the same lines as b12-339.
+
+  - id: b12-403
+    passage: "12.403–419"
+    volume: odyssey-1
+    pages: [483, 485]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      After they have left the island, the son of Cronos sets a black cloud
+      over the ship. Zeus thunders and hurls his bolt upon it, and the
+      comrades of Odysseus fall into the sea. The god takes from them their
+      return.
+    quotes:
+      - text: "when we had left that island"
+        page: 483
+      - text: "Zeus thundered and hurled his bolt upon the ship"
+        page: 485
+      - text: "my comrades fell from out the ship"
+        page: 485
+    names: [Cronos, Zeus]
+    note: >-
+      Odysseus tells the tale. Helios is not named here; he had asked for
+      the punishment (12.377–383).
 
 silent:
   - topic: parents

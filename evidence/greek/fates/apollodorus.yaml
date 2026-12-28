@@ -20,6 +20,10 @@ search:
       harvested earlier; the numbers in the Greek margin were read on
       the images of six pages (apollodorus-1, 68, 76, 98, 126;
       apollodorus-2, 54, 298)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-1-6-1, l-1-8-3, l-1-9-14).
 coverage: full
 unread: ""
 
@@ -110,6 +114,65 @@ passages:
       - text: "obtained as a favour of the Fates that, when Admetus should be about to die, he might be released from death if someone should choose voluntarily to die for him"
         page: 159
     names: [Apollo, Fates, Admetus, Alcestis]
+
+  - id: l-1-6-1
+    work: library
+    passage: "1.6.1"
+    volume: apollodorus-1
+    pages: [107]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      Earth, vexed because of the Titans, brings forth the giants, whom she
+      had by Sky.
+    quotes:
+      - text: "But Earth, vexed on account of the Titans, brought forth the giants, whom she had by Sky"
+        page: 107
+    names: [Earth, Titans, Sky]
+    note: >-
+      The Fates are not named here; they fight in 1.6.2.
+
+  - id: l-1-8-3
+    work: library
+    passage: "1.8.3"
+    volume: apollodorus-1
+    pages: [133]
+    topics: [myth]
+    story: meleagers-brand
+    says: >-
+      Meleager gives the boar's skin to Atalanta. The sons of Thestius take
+      it from her, and he slays them in a rage. From grief for her brothers
+      Althaea kindles the brand, and Meleager dies at once. But some say
+      that he did not die in that way.
+    quotes:
+      - text: "took the skin from her"
+        page: 133
+      - text: "Meleager in a rage slew thesons of Thestius and gave the skin to Atalanta"
+        page: 133
+      - text: "from grief at the slaughter of her brothers Althaea kindled the brand, and Meleager immediately expired"
+        page: 133
+    names: [Atalanta, Thestius, Meleager, Althaea]
+    note: >-
+      The Fates are not named here; their word about the brand is in 1.8.2
+      (a4). "thesons" is the stored text for "the sons".
+
+  - id: l-1-9-14
+    work: library
+    passage: "1.9.14–15"
+    volume: apollodorus-1
+    pages: [157]
+    topics: [myth]
+    story: alcestis
+    says: >-
+      Admetus reigns over Pherae, and Apollo serves him as his thrall.
+    quotes:
+      - text: "When Admetus reigned over Pherae"
+        page: 157
+      - text: "Apollo served him as his thrall"
+        page: 157
+    names: [Admetus, Pherae, Apollo]
+    note: >-
+      The favour of the Fates for Admetus follows in 1.9.15 (a5).
 
 silent:
   - topic: consorts

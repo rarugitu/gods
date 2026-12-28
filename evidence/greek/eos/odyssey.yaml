@@ -7,6 +7,10 @@ search:
   - how: "All hits are printed \"Dawn\"; most are the formula \"as soon as early Dawn appeared, the rosy-fingered\" or \"waited for the bright Dawn\", read and kept once"
   - how: "\"Memnon\", \"Tithonus\", \"Orion\" and \"Cleitus\" were searched"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b23-231, b23-344, b5-116).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -117,6 +121,70 @@ passages:
         page: 411
     names: ["golden-throned Dawn"]
     note: "\"She\" is Athene (23.344, same page)."
+
+  - id: b23-231
+    passage: "23.231–246"
+    volume: odyssey-2
+    pages: [403]
+    topics: [myth]
+    story: return-of-odysseus
+    says: >-
+      Odysseus weeps, holding his wife in his arms, and she cannot let his
+      neck go. Dawn would have risen on their weeping, but Athene holds back
+      the long night, keeps golden-throned Dawn at the streams of Oceanus
+      and does not let her yoke her horses.
+    quotes:
+      - text: "he wept, holding in his arms his dear and true-hearted wife"
+        page: 403
+      - text: "from his neck she could in no wise let her white arms go"
+        page: 403
+      - text: "would the rosy-fingered Dawn have arisen upon their weeping, had not the goddess, flashing-eyed Athene, taken other counsel"
+        page: 403
+      - text: "likewise stayed the golden-throned Dawn at the streams of Oceanus"
+        page: 403
+    names: [Dawn, Athene, Oceanus, Poseidon]
+    note: >-
+      The two are Odysseus and Penelope. The end is also b23-241.
+
+  - id: b23-344
+    passage: "23.344–348"
+    volume: odyssey-2
+    pages: [411]
+    topics: [myth]
+    story: return-of-odysseus
+    says: >-
+      When Athene judges that Odysseus has had his fill of love and sleep,
+      she rouses golden-throned Dawn from Oceanus to bring light to men.
+    quotes:
+      - text: "Then again the goddess, flashing-eyed Athene"
+        page: 411
+      - text: "Odysseus had had its fill of dalliance with his wife and of sleep, straightway she roused from Oceanus golden-throned Dawn to bring light to men"
+        page: 411
+    names: [Athene, Odysseus, Oceanus, Dawn]
+    note: >-
+      Nearly the same lines as b23-347.
+
+  - id: b5-116
+    passage: "5.116–124"
+    volume: odyssey-1
+    pages: [203]
+    topics: [consorts, myth]
+    story: orion
+    says: >-
+      Calypso shudders and calls the gods cruel, because they begrudge
+      goddesses a mortal husband. When rosy-fingered Dawn took Orion, the
+      gods begrudged her that, until Artemis slew him in Ortygia with her
+      gentle shafts.
+    quotes:
+      - text: "Calypso, the beautiful goddess, shuddered"
+        page: 203
+      - text: "if any takes a mortal as her"
+        page: 203
+      - text: "when rosy-fingered Dawn took to herself Orion, ye gods that live at ease begrudged her"
+        page: 203
+    names: [Calypso, Dawn, Orion, Ortygia, Artemis, Demeter]
+    note: >-
+      Calypso speaks to Hermes. Nearly the same lines as b5-121.
 
 silent:
   - topic: parents

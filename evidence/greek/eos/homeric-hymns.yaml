@@ -18,6 +18,10 @@ search:
   - how: >-
       Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
       the Homerica, the notes and the index) are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hm-5-191).
 coverage: full
 unread: ""
 
@@ -109,6 +113,26 @@ passages:
     names: ["rosy-armed Eos", "Hyperion", "Euryphaéssa", "Selene", "Helios"]
     note: >-
       Disagrees with Hesiod, Theogony 371–374, where the mother is Theia.
+
+  - id: hm-5-191
+    passage: "5.191–219"
+    volume: hesiod-hymns
+    pages: [475, 477]
+    topics: [myth, consorts]
+    story: tithonus
+    says: >-
+      Aphrodite tells Anchises not to fear; he shall have a son, Aeneas. His
+      people have always been most like the gods in beauty. Zeus carried off
+      Ganymedes, and so golden-throned Eos carried off Tithonus, who was of
+      the same people and like the gods.
+    quotes:
+      - text: "Then Aphrodite the daughter of Zeus answered him: “ Anchises, most glorious of mortal men"
+        page: 475
+      - text: "So also golden-throned Eos rapt away Tithonus who was of your race and like the deathless gods."
+        page: 477
+    names: [Aphrodite, Zeus, Anchises, Aeneas, Trojans, Ganymedes, Tros, Eos, Tithonus]
+    note: >-
+      Aphrodite speaks. The end is also hm3.
 
 silent:
   - topic: symbols

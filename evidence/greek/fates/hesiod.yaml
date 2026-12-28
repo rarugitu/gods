@@ -22,6 +22,10 @@ search:
       Hits outside the two poems (the introduction, and the fragments and the
       Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
       have no address and are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-899, th-213, th-123).
 coverage: full
 unread: ""
 
@@ -70,6 +74,63 @@ passages:
     note: >-
       Disagrees with 217–222 of the same poem, where Night bears them without
       a father.
+
+  - id: th-899
+    work: theogony
+    passage: "899–906"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [parents, siblings, names]
+    says: >-
+      Zeus puts Metis into his own belly. Next he marries bright Themis. She
+      bears the Hours, Order, Justice and Peace, and the Fates Clotho,
+      Lachesis and Atropos, to whom he gives the greatest honour.
+    quotes:
+      - text: "But Zeus put her into his own belly first"
+        page: 201
+      - text: "Next he married bright Themis who bare the Horae (Hours)"
+        page: 201
+      - text: "and the Moerae (Fates) to whom wise Zeus gave the greatest honour, Clotho, and Lachesis, and Atropos"
+        page: 201
+    names: [Zeus, Themis, Horae, Eunomia, Diké, Eirene, Moerae, Clotho, Lachesis, Atropos]
+    note: >-
+      The goddess of 899 is not named in the lines; she is Metis (886, scan
+      page 199). The rest is also th2.
+
+  - id: th-213
+    work: theogony
+    passage: "213–218"
+    volume: hesiod-hymns
+    pages: [151]
+    topics: [parents, siblings]
+    says: >-
+      Murky Night, though she lies with nobody, bears Blame, Woe and the
+      Hesperides, who guard the golden apples beyond Ocean. She also bears
+      the Destinies and the ruthless avenging Fates, Clotho, Lachesis and
+      Atropos.
+    quotes:
+      - text: "And again the goddess murky Night, though she lay with none, bare Blame and painful Woe"
+        page: 151
+      - text: "Also she bare the Destinies and ruthless avenging Fates, Clotho and Lachesis and Atropos"
+        page: 151
+    names: [Night, Blame, Woe, Hesperides, Ocean, Destinies, Fates, Clotho, Lachesis, Atropos]
+    note: >-
+      The end is also th1. Disagrees with 901–906 (th2) on the parents.
+
+  - id: th-123
+    work: theogony
+    passage: "123"
+    volume: hesiod-hymns
+    pages: [143]
+    topics: [other]
+    says: >-
+      Erebus and black Night come forth from Chaos.
+    quotes:
+      - text: "From Chaos came forth Erebus and black Night"
+        page: 143
+    names: [Chaos, Erebus, Night]
+    note: >-
+      The Fates are not named here. Night is their mother in 211–222.
 
 silent:
   - topic: symbols

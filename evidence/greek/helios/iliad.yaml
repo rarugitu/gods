@@ -7,6 +7,10 @@ search:
   - how: "\"the sun\" with a small letter was searched on the English pages; only the places where he is treated as a person were kept (18.239)"
   - how: "Scenes read whole: 3.97–123; 3.264–291; 14.292–351; 19.179–206; 19.249–265; 19.392–418"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b3-267).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -132,6 +136,31 @@ passages:
         page: 377
     names: ["Hyperion"]
     note: "The page does not say who Hyperion is; at 8.480 the name stands with that of Helios."
+
+  - id: b3-267
+    passage: "3.267–287"
+    volume: iliad-1
+    pages: [163]
+    topics: [domains, other]
+    says: >-
+      Before the duel Agamemnon draws his knife, lifts up his hands and
+      prays to Zeus, to the Sun, who beholds and hears all things, and to
+      the rivers and the earth. They are to be witnesses and watch over the
+      oaths, whether Alexander slays Menelaus or Menelaus slays Alexander.
+    quotes:
+      - text: "Agamemnon, king of men"
+        page: 163
+      - text: "Agamemnon lifted up his hands and prayed aloud"
+        page: 163
+      - text: "thou Sun, that beholdest all things and hearest all things"
+        page: 163
+      - text: "be ye witnesses, and watch over the oaths of faith. If Alexander slay Menelaus"
+        page: 163
+      - text: "But if so be fair-haired Menelaus shall slay Alexander"
+        page: 163
+    names: [Agamemnon, Odysseus, Atreus, Zeus, Ida, Sun, Alexander, Menelaus, Helen]
+    note: >-
+      Agamemnon speaks. The middle is also b3-276.
 
 silent:
   - topic: symbols

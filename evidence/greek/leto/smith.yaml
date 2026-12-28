@@ -12,6 +12,10 @@ search:
   - how: "node tools/sources/find.ts greek/leto --source smith: 59 sure hits and 1 to read"
   - how: "The article LETO was read whole (smith-2, scan pages 786-787), and the articles Apollo, Niobe, Tityus, Galateia, Lyceius, Eileithyia, Buto, Chloris and Aeneas as far as they speak of her"
   - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (artemis-1).
 coverage: partial
 unread: >-
   The hits outside the articles named were seen in a line or two only: Artemis
@@ -366,3 +370,24 @@ passages:
         page: 787
     names: [Leto]
     note: "An opinion of modern scholars, which Smith calls the most probable; not an ancient statement. The words \"the obscure\" or \"concealed\" stand just before the quote."
+
+  - id: artemis-1
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [children, variant]
+    says: >-
+      According to a tradition that Pausanias found in Aeschylus, Artemis
+      was a daughter of Demeter and not of Leto. In an Egyptian story she
+      was the daughter of Dionysus and Isis, and Leto only her nurse.
+    quotes:
+      - text: "According to a tradition which Pausanias (viii. 37. § 3) found in Aeschylus, Artemis was a daughter of Demeter, and not of Leto"
+        page: 393
+      - text: "Leto was only her nurse"
+        page: 393
+    names: [Pausanias, Aeschylus, Artemis, Demeter, Leto, Dionysus]
+    note: >-
+      Disagrees with the common account, which the article gives first:
+      daughter of Zeus and Leto. Smith holds that such legends come from
+      mixing up Artemis with other divinities. Refs: Paus. viii. 37. § 3;
+      Herod. ii. 156.

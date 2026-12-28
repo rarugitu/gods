@@ -8,6 +8,10 @@ search:
   - how: "\"Alecto\", \"Tisiphone\" and \"Megaera\": no hit"
   - how: "Scenes read whole: 3.264–291; 9.439–465, 9.549–572; 15.184–217; 19.76–96; 19.249–265; 19.392–424; 21.400–417"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b9-447, b19-249, b9-432, b9-553, b15-165, b19-404).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -128,6 +132,144 @@ passages:
         page: 449
     names: ["the Avengers"]
     note: "His mother is Hera (5.892–893)."
+
+  - id: b9-447
+    passage: "9.447–457"
+    volume: iliad-1
+    pages: [441]
+    topics: [myth]
+    story: curse-of-phoenix
+    says: >-
+      Phoenix tells how his father Amyntor was angry with him because of a
+      concubine. Amyntor scorned his wife, and she begged her son to lie
+      with the other woman first. He did so. When his father learned of it,
+      he cursed him and called on the dire Erinyes that no child of his
+      should ever sit on his knees.
+    quotes:
+      - text: "by reason of his fair-. haired concubine"
+        page: 441
+      - text: "and scorned his wife, my mother. So she besought. me by my knees continually, to have dalliance with that other first myself"
+        page: 441
+      - text: "I hearkened to her and did the deed"
+        page: 441
+      - text: "my father was ware thereof forthwith and cursed: me mightily, and invoked the dire Erinyes"
+        page: 441
+    names: [Amyntor, Ormenus, Erinyes, Zeus, Persephone]
+    note: >-
+      Phoenix speaks (9.432, scan page 439). The end is also b9-453.
+
+  - id: b19-249
+    passage: "19.249–261"
+    volume: iliad-2
+    pages: [365]
+    topics: [domains, other]
+    says: >-
+      Agamemnon rises, cuts hairs from the boar and prays in the hearing of
+      the Argives. He calls as witnesses Zeus, Earth, Sun and the Erinyes,
+      who take vengeance under the earth on men who have sworn a false oath.
+    quotes:
+      - text: "Agamemnon rose up"
+        page: 365
+      - text: "hearkening as was meet unto the king"
+        page: 365
+      - text: "Be Zeus my witness first, highest and best of gods, and Earth and Sun, and the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath"
+        page: 365
+    names: [Agamemnon, Talthybius, Atreus, Zeus, Argives, Earth, Sun, Erinyes, Briseis]
+    note: >-
+      Agamemnon speaks. The middle is also b19-259.
+
+  - id: b9-432
+    passage: "9.432–433"
+    volume: iliad-1
+    pages: [439]
+    topics: [other]
+    says: >-
+      The old horseman Phoenix speaks up, in tears, for he fears for the
+      ships of the Achaeans.
+    quotes:
+      - text: "spake among them the old horseman Phoenix"
+        page: 439
+    names: [Phoenix, Achaeans]
+    note: >-
+      The Erinyes are not named. The lines say who tells the stories of the
+      curses (9.447–457 and 9.566–572).
+
+  - id: b9-553
+    passage: "9.553–572"
+    volume: iliad-1
+    pages: [449]
+    topics: [myth]
+    story: calydonian-boar
+    says: >-
+      Meleager, full of wrath against his mother Althaea, stays beside his
+      wife. For Althaea, grieving for the slaying of her brother, had beaten
+      the earth and called on Hades and Persephone to bring death upon her
+      son. The Erinys that walks in darkness heard her from Erebus.
+    quotes:
+      - text: "Meleager, wrath that maketh the heart to swell"
+        page: 449
+      - text: "Althaea, abode beside his wedded wife"
+        page: 449
+      - text: "being grieved for her brother’s slaying"
+        page: 449
+      - text: "that they should bring death upon her son"
+        page: 449
+      - text: "the Erinys that walketh in darkness heard her from Erebus"
+        page: 449
+    names: [Meleager, Althaea, Cleopatra, Hades, Persephone, Erinys, Erebus]
+    note: >-
+      Phoenix speaks (9.432). The end is also b9-571.
+
+  - id: b15-165
+    passage: "15.165–206"
+    volume: iliad-2
+    pages: [129, 131]
+    topics: [domains, other]
+    says: >-
+      Zeus calls himself better far in might than Poseidon and the elder
+      born. Poseidon answers that they are three brothers, begotten of
+      Cronos and born of Rhea, and that he will not walk after the will of
+      Zeus. Iris reminds him that the Erinyes always follow to aid the
+      elder-born, and he says that her word is right.
+    quotes:
+      - text: "for I avow me to be better far than he in might, and the elder born"
+        page: 129
+      - text: "For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades"
+        page: 131
+      - text: "Wherefore will I not in any wise walk after the will of Zeus"
+        page: 131
+      - text: "how the Erinyes ever follow to aid the elder-born"
+        page: 131
+      - text: "Then answered her again Poseidon, the Shaker of Earth: “‘ Goddess Iris, this word of thine is right"
+        page: 131
+    names: [Cronos, Rhea, Zeus, Hades, Poseidon, Iris, Erinyes]
+    note: >-
+      Zeus speaks first (15.158–167), then Poseidon, then Iris (15.200–204).
+      The words on the Erinyes are also b15-204.
+
+  - id: b19-404
+    passage: "19.404–419"
+    volume: iliad-2
+    pages: [377, 379]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      The horse Xanthus speaks from beneath the yoke and tells Achilles that
+      he is fated to be slain by a god and a mortal. When he has spoken, the
+      Erinyes check his voice. Achilles, deeply moved, answers him.
+    quotes:
+      - text: "horse Xanthus, of the swift-glancing feet"
+        page: 377
+      - text: "it is thine own self that art fated to be slain in fight by a god and a mortal"
+        page: 377
+      - text: "When he had thus spoken, the Erinyes"
+        page: 377
+      - text: "his voice. Then, his heart mightily stirred, spake to him swift-footed Achilles"
+        page: 379
+    names: [Xanthus, Hera, Achilles, Patroclus, Hector, Leto, Trojans, Erinyes]
+    note: >-
+      Hera had given the horse speech. The sentence on the Erinyes runs over
+      the page break; it is also b19-418.
 
 silent:
   - topic: names

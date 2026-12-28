@@ -8,6 +8,10 @@ search:
   - how: "\"earth\" with a small letter was searched in oaths and beside \"bare\", \"bore\" and \"divine\"; it was not read at every place"
   - how: "Scenes read whole: 2.546–551; 3.97–123; 3.264–291; 14.342–351; 15.34–46; 19.249–265"
   - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b15-34).
 # full: every hit was read in context; pages without a hit were only searched.
 coverage: full
 unread: ""
@@ -96,6 +100,24 @@ passages:
       - text: "Be Zeus my witness first, highest and best of gods, and Earth and Sun, and the Erinyes"
         page: 365
     names: ["Earth", "Sun", "Zeus", "Erinyes"]
+
+  - id: b15-34
+    passage: "15.34–38"
+    volume: iliad-2
+    pages: [119]
+    topics: [other]
+    says: >-
+      Hera shudders before Zeus and swears by Earth, by the broad Heaven
+      above and by the water of Styx, the greatest and most dread oath for
+      the gods.
+    quotes:
+      - text: "queenly Hera shuddered"
+        page: 119
+      - text: "Hereto now be Earth my witness and the broad Heaven above, and the down-flowing water of Styx, which is the greatest and most dread oath for the blessed gods"
+        page: 119
+    names: [Hera, Earth, Heaven, Styx]
+    note: >-
+      The same oath as b15-36, with the line that names the speaker.
 
 silent:
   - topic: names

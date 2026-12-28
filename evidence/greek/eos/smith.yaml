@@ -12,6 +12,10 @@ search:
   - how: "node tools/sources/find.ts greek/eos --source smith: 55 sure hits and 15 to read"
   - how: "The article EOS was read whole (smith-2, scan page 35), and the articles Memnon, Tithonus, Cephalus, Astraeus, Pegasus and Ganymedes as far as they speak of her"
   - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (titan-1).
 coverage: partial
 unread: >-
   The hits outside the articles named were seen in a line or two only: her
@@ -314,6 +318,24 @@ passages:
         page: 35
     names: [Zeus, Memnon]
     note: "Refs: Paus. i. 3. § 1, iii. 18. § 7, v. 22. § 2. The article Cephalus (smith-1, scan page 685) says that the first two showed Hemera, not Eos."
+
+  - id: titan-1
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [parents]
+    says: >-
+      The Titans are the sons and daughters of Uranus and Ge: Oceanus,
+      Coeus, Crius, Hyperion, Iapetus, Cronus, Theia, Rheia, Themis,
+      Mnemosyne, Phoebe and Tethys.
+    quotes:
+      - text: "These Titans are Oceanus, Coeus, Crius, Hyperion, lapetus, Cronus, Theia"
+        page: 1168
+    names: [Titans, Uranus, Ge, Oceanus, Coeus, Crius, Hyperion, Iapetus, Cronus, Theia, Rheia, Themis, Mnemosyne, Phoebe, Tethys]
+    note: >-
+      Eos is not named in the part read. Hyperion and Theia are her parents
+      and Crius the father of Astraeus (hesiod, Theogony 371–377). The
+      stored text has "lapetus" for Iapetus.
 
 silent:
   - topic: worship

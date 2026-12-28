@@ -9,22 +9,26 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-28 | full | 2 | 3 | `names`, `symbols`, `siblings`, `children`, `birth`, `worship`, `festivals` |
-| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 2 | 4 | `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
-| 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-28 | full | 7 | 11 | `symbols`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
-| 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-28 | full | 16 | 30 | `siblings`, `children`, `birth`, `festivals` |
-| 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 13 | 20 | `symbols`, `siblings`, `children`, `birth`, `festivals`, `appearance` |
+| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 4 | 8 | `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
+| 3 | `iliada` | [iliada.yaml](iliada.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-28 | full | 11 | 24 | `symbols`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
+| 5 | `odyseja` | [odyseja.yaml](odyseja.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-28 | full | 20 | 41 | `siblings`, `children`, `birth`, `festivals` |
+| 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 15 | 26 | `symbols`, `siblings`, `children`, `birth`, `festivals`, `appearance` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | full | 19 | 33 | `siblings`, `children`, `birth`, `festivals` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 11 | 15 | – |
-| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 38 | 66 | – |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 40 | 70 | – |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 5 | 10 | `symbols`, `siblings`, `children`, `birth`, `worship`, `festivals` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-28 | full | 10 | 14 | `names`, `domains`, `symbols`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `iliada`: Everything but the passages below.
+- `odyseja`: Everything but the passages below.
 - `edition-notes`: Frazer’s notes apart from the pages cited and the hits of the name search, and the rest of the introductions and indexes. The notes in the Polish editions. The footnotes under the text in hesiod-hymns, the Iliad, the Odyssey and the Metamorphoses were read where the leads name them, but they have no address in edition-notes and are not recorded; where an index says the same, the index is cited. The notes of Hyginus settle only readings and are left out.
 - `smith`: The hits outside the articles named were seen in a line or two only: among them the playmates and companions of Persephone, lists of temples of Demeter and her daughter, and further surnames (Auxesia, Axiocersa, Azesia, Hermione, Meliboea, Praxidice). The Roman articles (Ceres, Libera, Proserpina as a Roman goddess) are left to the Roman pages.
 
-No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `przemiany`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `przemiany`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -50,6 +54,7 @@ No topic is one that every source above is silent on.
 - `smith#core-1` `Core`: Core, "the maiden", is a name often given to Persephone.
 - `smith#epaine-1` `Epaine`: Epaine, "the fearful", is a surname of Persephone; Plutarch derives it from a word that would make it "the praised goddess".
 - `smith#melitodes-1` `Melitodes`: Melitodes, "sweet as honey", is a kind name used for Persephone in place of a feared one.
+- `smith#hades-4` `Hades`: Hades is a son of Cronus and Rhea and a brother of Zeus and Poseidon. He was married to Persephone, the daughter of Demeter. He is called the infernal…
 - `bulfinch#b1-19` `1 p. 19`: Proserpine (Persephone) was the daughter of Ceres. She became the wife of Pluto and queen of the realms of the dead.
 - `bulfinch#b7-84` `7 p. 84`: Bulfinch takes the story of Ceres and Proserpine for an allegory. Proserpine means the seed-corn: cast into the ground it lies hidden, as she is…
 
@@ -63,9 +68,11 @@ Silent:
 - `hesiod#th1` `theogony 767–774`: There stand the echoing halls of strong Hades, god of the lower world, and of awful Persephone. A fearful hound guards them: he fawns on those who go…
 - `odyssey#b10-490` `10.490–495`: Circe tells Odysseus that he must go to the house of Hades and dread Persephone to ask the spirit of the blind Theban seer Teiresias. To him alone…
 - `odyssey#b11-225` `11.225–227`: Persephone sends the spirits of women, wives and daughters of chieftains, to Odysseus at the pit of blood.
+- `odyssey#b10-490b` `10.490–512`: Circe tells Odysseus that he must go to the house of Hades and dread Persephone to ask the spirit of the blind seer Teiresias, to whom Persephone has…
 - `homeric-hymns#hm7` `2.360–369`: Aidoneus tells Persephone to go to her mother and to feel kindly towards him, for he is no unfitting husband. While she is with him she shall rule all…
 - `homeric-hymns#hm10` `2.393–403`: Demeter asks whether she has tasted food below. If not, she will live with her mother and father, honoured by all the gods. If she has, she must go…
 - `homeric-hymns#hm15` `2.483–495`: After Demeter had taught her rites, the two went to Olympus and dwell there beside Zeus, awful and reverend goddesses. Blessed is the man whom they…
+- `homeric-hymns#hm-2-357` `2.357–372`: Aidoneus, ruler over the dead, smiles grimly and obeys Zeus. He tells Persephone to go to her mother and promises that she shall rule all that lives…
 - `apollodorus#a6` `library 1.5.3`: Persephone is compelled to remain a third of every year with Pluto and the rest of the time with the gods.
 - `metamorphoses#b5-504` `5.504–508`: Arethusa, gliding beneath the earth, has seen Proserpina there: sad, her face still troubled with fear, and yet a queen, the great queen of the world…
 - `metamorphoses#b5-564` `5.564–571`: Jove divides the year into two equal parts. The goddess, common to two realms, spends half the months with her mother and half with her husband. Her…
@@ -116,6 +123,7 @@ Silent:
 - `edition-notes#mi-487` `metamorphoses-2 p. 487`: Proserpina is the daughter of Ceres and Jupiter. Pluto carried her away and made her his queen in the lower world. She is to spend her time equally on…
 - `smith#persephone-1` `Persephone`: Persephone, in Latin Proserpina, is the daughter of Zeus and Demeter. The form Persephone is first found in Hesiod; Homer has Persephoneia.
 - `smith#persephone-3` `Persephone`: As the infernal goddess of death she is also called a daughter of Zeus and Styx. In Arcadia she was worshipped as Despoena, a daughter of Poseidon…
+- `smith#hades-4` `Hades`: Hades is a son of Cronus and Rhea and a brother of Zeus and Poseidon. He was married to Persephone, the daughter of Demeter. He is called the infernal…
 - `bulfinch#b1-19` `1 p. 19`: Proserpine (Persephone) was the daughter of Ceres. She became the wife of Pluto and queen of the realms of the dead.
 - `hyginus#g12` `genealogies p. 12`: From Jupiter and Ceres, Proserpina.
 - `hyginus#f146a` `fabulae 146 p. 20`: Pluto asked Jupiter for Proserpina, his daughter by Ceres, as his wife. Jupiter said that Ceres would not bear her daughter to be in gloomy Tartarus…
@@ -126,7 +134,7 @@ Silent:
 
 ### `siblings`
 
-No passage.
+- `smith#hades-4` `Hades`: Hades is a son of Cronus and Rhea and a brother of Zeus and Poseidon. He was married to Persephone, the daughter of Demeter. He is called the infernal…
 
 Silent:
 
@@ -166,6 +174,7 @@ Silent:
 - `smith#persephone-5` `Persephone`: Later writers call her the infernal Juno, and the Erinnyes are said to be her daughters by Pluto.
 - `smith#persephone-14` `Persephone`: The Persephone of the mystics is also said to be the mother, by Zeus, of Dionysus, Iacchus, Zagreus or Sabazius.
 - `smith#zagreus-1` `Zagreus`: Zeus, in the form of a dragon, is said to have begotten the mystic Dionysus, Zagreus, by Persephone before Pluto carried her off.
+- `smith#hades-5` `Hades`: The Furies are called daughters of Hades.
 - `hyginus#f155` `fabulae 155 p. 13`: The list of the sons of Jupiter begins with Liber by Proserpina, whom the Titans tore apart. A second Liber is the son of Semele.
 - `hyginus#f167` `fabulae 167 p. 20`: Liber, son of Jupiter and Proserpina, was torn apart by the Titans; Jupiter gave his crushed heart to Semele in a drink, and she became pregnant from…
 
@@ -196,7 +205,7 @@ Silent:
 
 ### `myth`
 
-78 passages in 16 stories: under "By story" below.
+90 passages in 16 stories: under "By story" below.
 
 ### `worship`
 
@@ -275,7 +284,9 @@ Silent:
 
 ### `other`
 
+- `iliad#b9-432` `9.432–433`: The old horseman Phoenix speaks up, in tears, for he fears for the ships of the Achaeans.
 - `odyssey#b10-508` `10.508–512`: Beyond the stream of Oceanus lie a level shore and the groves of Persephone, with tall poplars and willows that shed their fruit. From there the way…
+- `apollodorus#l-1-2-2` `library 1.2.2`: Ocean and Tethys have as daughters the Oceanids, among them Asia and Styx.
 - `smith#persephone-2` `Persephone`: Her name is commonly derived from Greek words that mean "to bring" or "cause death". The Latin Proserpina is probably only a corruption of the Greek…
 - `smith#persephone-6` `Persephone`: Homer places groves sacred to her at the western end of the earth, on the border of the lower world, which is itself called the house of Persephone.
 - `smith#persephone-13` `Persephone`: In the mystical teaching of the Orphics and Platonists Cora is the goddess of nature who pervades everything, and both produces and destroys all…
@@ -304,6 +315,10 @@ Silent:
 - `homeric-hymns#hm12` `2.417–433`: She tells who was playing with her in the meadow: Leucippe, Phaeno, Electra, Ianthe and many others, Styx, Urania and Galaxaura among them, with…
 - `homeric-hymns#hm13` `2.434–440`: Mother and daughter cheered each other with many an embrace. Hecate came near and often embraced the daughter of holy Demeter, and from that time she…
 - `homeric-hymns#hm14` `2.441–447`: Zeus sent Rhea to bring Demeter back to the gods and agreed that her daughter should go down to darkness and gloom for the third part of the circling…
+- `homeric-hymns#hm-2-387` `2.387–404`: Persephone leaps from the chariot and falls on her mother's neck. While Demeter still holds her, her heart fears a snare, and she asks whether the…
+- `homeric-hymns#hm-2-62` `2.62`: They come to Helios, who watches both gods and men.
+- `homeric-hymns#hm-2-324` `2.324–333`: Demeter's heart is not moved. Zeus sends all the gods with gifts, one after the other, but nobody can persuade her. She vows not to set foot on…
+- `homeric-hymns#hm-2-357` `2.357–372`: Aidoneus, ruler over the dead, smiles grimly and obeys Zeus. He tells Persephone to go to her mother and promises that she shall rule all that lives…
 - `apollodorus#a2` `library 1.5.1`: Pluto falls in love with Persephone and, with the help of Zeus, carries her off secretly.
 - `apollodorus#a3` `library 1.5.1`: Demeter seeks her all over the earth with torches by night and day. When the people of Hermion tell her that Pluto has carried her off, she is wroth…
 - `apollodorus#a4` `library 1.5.3`: Zeus orders Pluto to send up the Maid. Pluto gives her a seed of a pomegranate to eat, so that she may not stay long with her mother; not foreseeing…
@@ -365,6 +380,8 @@ Silent:
 ### `curse-of-phoenix`
 
 - `iliad#b9-453` `9.453–457`: Amyntor curses his son Phoenix, calling on the dire Erinyes that no child of his should ever sit on his knees. The gods fulfil the curse: Zeus of the…
+- `iliad#b9-447` `9.447–457`: Phoenix tells that he left Hellas because of the strife with his father Amyntor over a concubine. Amyntor called on the Erinyes that no child of his…
+- `iliada#b9-466` `9.466–467`: Pluto and dread Proserpina confirmed the curse, and it had to have its effect.
 
 ### `hercyna`
 
@@ -387,6 +404,11 @@ Silent:
 - `odyssey#b11-225` `11.225–227`: Persephone sends the spirits of women, wives and daughters of chieftains, to Odysseus at the pit of blood.
 - `odyssey#b11-385` `11.385–389`: Holy Persephone scatters the spirits of the women this way and that; then the spirit of Agamemnon comes up.
 - `odyssey#b11-633` `11.632–637`: The dead crowd up with a wondrous cry, and Odysseus fears that august Persephone may send the head of the Gorgon, the awful monster, out of the house…
+- `odyssey#b11-225b` `11.225–229`: Persephone sends the women forth, wives and daughters of chieftains. They flock about the dark blood, and Odysseus considers how to question each.
+- `odyssey#b11-377` `11.377–386`: Odysseus tells Alcinous that he will go on with his tale. When Persephone had scattered the spirits of the women this way and that, the spirit of…
+- `odyssey#b10-490b` `10.490–512`: Circe tells Odysseus that he must go to the house of Hades and dread Persephone to ask the spirit of the blind seer Teiresias, to whom Persephone has…
+- `odyssey#b11-632` `11.632–638`: The tribes of the dead throng up with a wondrous cry. Odysseus is seized by fear that Persephone may send the head of the Gorgon against him out of…
+- `odyseja#b11` `11 p. 300`: Odysseus fears that Persephone may send the monstrous head of the Gorgon against him out of her abyss.
 
 ### `orpheus-and-eurydice`
 
@@ -401,6 +423,7 @@ Silent:
 
 - `apollodorus#a8` `library 2.5.12`: Near the gates of Hades Hercules finds Theseus and Pirithous; Pirithous wooed Persephone in wedlock and was therefore bound fast.
 - `apollodorus#e1` `epitome 1.23`: Theseus and Pirithous agree that they will marry daughters of Zeus. To win Persephone as a bride for Pirithous, Theseus goes down to Hades.
+- `apollodorus#e-1-24` `epitome 1.24`: When Theseus comes to Hades with Pirithous, Hades bids them sit on the Chair of Forgetfulness, as if for a feast. They grow to it and are held fast by…
 - `smith#theseus-1` `Theseus`: Theseus helped Peirithous in his attempt to carry Persephone off from the lower world. Peirithous perished, and Theseus was held there until Hercules…
 - `bulfinch#b20-211` `20 p. 211`: Pirithous wanted to marry the wife of the king of Erebus. Theseus went down to the underworld with him. Pluto seized them and set them on an enchanted…
 - `hyginus#f79` `fabulae 79 p. 81`: At Jupiter's bidding in a dream Theseus and Pirithous asked Pluto for Proserpina as a wife for Pirithous. They went down to the lower world; the…

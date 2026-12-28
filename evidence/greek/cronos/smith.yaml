@@ -12,6 +12,10 @@ search:
   - how: "node tools/sources/find.ts greek/cronos --source smith: 109 sure hits and 4 to read"
   - how: "The article CRONUS was read whole (smith-1, scan page 916), and the articles Titan (No. 1), Zeus, Rhea, Ophion, Poseidon, Eumenides and Saturnus as far as they speak of Cronos"
   - how: "All other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (epimenides-1, eumenides-2).
 coverage: partial
 unread: >-
   The hits outside the articles named were seen in a line or two only: lists
@@ -371,6 +375,37 @@ passages:
         page: 738
     names: [Saturnus, Cronos]
     note: "The second half is the article's own opinion. The article Cronus (smith-1, scan page 916) also says that the Romans identified their Saturnus with Cronus."
+
+  - id: epimenides-1
+    passage: "Epimenides"
+    volume: smith-2
+    pages: [51]
+    topics: [other]
+    says: >-
+      Epimenides was a poet and prophet of Crete.
+    quotes:
+      - text: "A poet and prophet of Crete"
+        page: 51
+    names: [Epimenides]
+    note: >-
+      The article begins "EPIME'NIDES". It does not speak of Cronos; the
+      page cites it for who the author of the other account was.
+
+  - id: eumenides-2
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [other, variant]
+    says: >-
+      Hesiod calls the Erinnyes daughters of Ge, who conceived them from the
+      drops of blood that fell on her from the body of Uranus.
+    quotes:
+      - text: "calls the Erinnyes the daughters of Ge"
+        page: 105
+    names: [Hesiod, Erinnyes, Ge, Uranus]
+    note: >-
+      Disagrees with eumenides-1, where Epimenides makes them daughters of
+      Cronos. Refs: Theog. 185; Apollod. i. 1. § 4.
 
 silent:
   - topic: festivals

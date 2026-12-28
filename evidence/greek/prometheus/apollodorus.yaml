@@ -20,6 +20,10 @@ search:
       harvested earlier; the numbers in the Greek margin were read on
       the images of six pages (apollodorus-1, 68, 76, 98, 126;
       apollodorus-2, 54, 298)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-1-2-4, l-1-2-2).
 coverage: full
 unread: ""
 
@@ -237,6 +241,40 @@ passages:
       'Her' is Thetis, named three lines earlier. The sentence before
       gives the other version: Themis prophesies that the son of Thetis
       will be mightier than his father.
+
+  - id: l-1-2-4
+    work: library
+    passage: "1.2.4"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [other]
+    says: >-
+      Cronus and Philyra have a son Chiron, a centaur of double form.
+    quotes:
+      - text: "Chiron, a centaur of double form"
+        page: 77
+    names: [Cronus, Philyra, Chiron]
+    note: >-
+      Prometheus is not named here; Chiron takes his place in 2.5.4 and
+      2.5.11.
+
+  - id: l-1-2-2
+    work: library
+    passage: "1.2.2–3"
+    volume: apollodorus-1
+    pages: [75, 77]
+    topics: [parents, siblings]
+    says: >-
+      Ocean and Tethys have the Oceanids, Asia and Styx among them. To
+      Iapetus and Asia are born Atlas, Prometheus, Epimetheus and Menoetius.
+    quotes:
+      - text: "to Ocean and Tethys were born Oceanids, to wit, Asia, Styx"
+        page: 75
+      - text: "to Iapetus and Asia was born Atlas, who has the sky on his shoulders, and Prometheus, and Epimetheus, and Menoetius"
+        page: 77
+    names: [Ocean, Tethys, Oceanids, Asia, Styx, Iapetus, Atlas, Prometheus, Epimetheus, Menoetius]
+    note: >-
+      The end is also a1.
 
 silent:
   - topic: names

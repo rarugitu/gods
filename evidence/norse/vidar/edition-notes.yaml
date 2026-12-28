@@ -17,6 +17,11 @@ search:
       among these hits.
   - how: >-
       Left out: Neckel on the size of the wolf's jaws (p. 33).
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (poetic-edda-152, poetic-edda-156, poetic-edda-22,
+      poetic-edda-82).
 coverage: partial
 unread: >-
   Bellows's general introduction (scan pages 15–37) and his index; the
@@ -136,6 +141,73 @@ passages:
       Neckel's words. Footnotes to the prose; they explain two of the names in
       juengere-edda#sk11 (skaldskaparmal 11), "avenger of the gods" and the
       dweller on the father's ground.
+
+  - id: poetic-edda-152
+    work: poetic-edda
+    passage: "p. 152"
+    volume: poetic-edda
+    pages: [192]
+    topics: [other]
+    says: >-
+      Ægir is the sea-god. Snorri gives Hler as another of his names; he is
+      not elsewhere called Gymir.
+    quotes:
+      - text: "Ægir: the sea-god"
+        page: 192
+    names: [Ægir, Snorri, Hler, Gymir]
+    note: >-
+      Bellows's note on the opening prose of the Lokasenna, in which Vithar
+      is among the guests.
+
+  - id: poetic-edda-156
+    work: poetic-edda
+    passage: "p. 156"
+    volume: poetic-edda
+    pages: [196]
+    topics: [other]
+    says: >-
+      The wolf's father is Loki.
+    quotes:
+      - text: "father: Loki"
+        page: 196
+    names: [Loki, Vithar]
+    note: >-
+      Bellows's note on Lokasenna 10, where the words are spoken to Vithar.
+
+  - id: poetic-edda-22
+    work: poetic-edda
+    passage: "p. 22"
+    volume: poetic-edda
+    pages: [62]
+    topics: [other]
+    says: >-
+      Surt is the ruler of the fire-world.
+    quotes:
+      - text: "Surt: the ruler of the fire-world."
+        page: 62
+    names: [Surt]
+    note: >-
+      Bellows's note on Voluspo 52.
+
+  - id: poetic-edda-82
+    work: poetic-edda
+    passage: "p. 82"
+    volume: poetic-edda
+    pages: [122]
+    topics: [parents, myth]
+    story: ragnarok
+    says: >-
+      Vithar is a son of Othin and slays the wolf Fenrir. Vali is the son
+      whom Othin begot to avenge Baldr. Mothi and Magni are the sons of Thor
+      and inherit his hammer Mjollnir after his death.
+    quotes:
+      - text: "his famous hammer, Mjollnir"
+        page: 122
+      - text: "Vithar: a son of Othin, who slays the wolf Fenrir"
+        page: 122
+    names: [Vithar, Othin, Fenrir, Vali, Baldr, Mothi, Magni, Thor, Mjollnir]
+    note: >-
+      Bellows's note on Vafthruthnismol 51.
 
 silent:
   - topic: domains

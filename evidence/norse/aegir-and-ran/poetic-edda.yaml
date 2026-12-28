@@ -17,6 +17,10 @@ search:
       Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
       the two lays of Helgi Hundingsbane. The rest of the book was only
       searched.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hh-17, loka-64, regi-4, hhi-28).
 coverage: full
 unread: ""
 
@@ -254,6 +258,83 @@ passages:
     note: >-
       From the prose of the collection, not from a stanza. Regin tells it to
       Sigurth. The pike is the dwarf Andvari.
+
+  - id: hh-17
+    work: helgakvitha-hjorvarthssonar
+    passage: "17"
+    volume: poetic-edda
+    pages: [322]
+    topics: [other]
+    says: >-
+      Hrimgerth names herself. Her father was Hati, the mightiest of giants,
+      who took many women from their homes until Helgi killed him.
+    quotes:
+      - text: "Hrimgerth am I, my father was Hati, Of giants the most in might ;"
+        page: 322
+    names: [Hrimgerth, Hati, Helgi]
+    note: >-
+      Hrimgerth speaks. Ron is named in the answer of Atli in 18 (hj18).
+
+  - id: loka-64
+    work: lokasenna
+    passage: "64"
+    volume: poetic-edda
+    pages: [212]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki says that he has told the gods and their sons what he had in
+      mind, but that he now goes out before Thor alone, because Thor is a
+      fighter.
+    quotes:
+      - text: "Loki spake: 64. “I have said to the gods and the sons of the gods The things that whetted my thoughts ;"
+        page: 212
+      - text: "But before thee alone do I now go forth"
+        page: 212
+    names: [Loki]
+    note: >-
+      Loki speaks to Thor. The next stanza is spoken to Ægir (lo65).
+
+  - id: regi-4
+    work: reginsmol
+    passage: "4–5"
+    volume: poetic-edda
+    pages: [402, 403]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      Loki sees all the gold of Andvari and takes from him the last ring as
+      well. The dwarf says that the gold shall bring death to two brothers.
+      The gods give Hreithmar the gold and fill and cover the otter-skin
+      with it.
+    quotes:
+      - text: "Loki saw all the gold that Andvari had."
+        page: 402
+      - text: "he had brought forth all the gold, he held back one ring, and Loki took this from him."
+        page: 403
+      - text: "The gods gave Hreithmar the gold, and filled up the otter-skin"
+        page: 403
+    names: [Andvari, Loki, Hreithmar, Othin, Andvaranaut]
+    note: >-
+      Andvari speaks in both stanzas; the rest is prose. Loki caught him
+      with the net of Ron (prose before 1).
+
+  - id: hhi-28
+    work: helgakvitha-hundingsbana-i
+    passage: "28"
+    volume: poetic-edda
+    pages: [341]
+    topics: [myth]
+    story: helgi-and-sigrun
+    says: >-
+      With the beat of oars and the clash of iron, shield on shield, Helgi's
+      fleet with its warriors goes swiftly from the land.
+    quotes:
+      - text: "Swiftly went the warrior-laden Fleet of the ruler forth from the land."
+        page: 341
+    names: []
+    note: >-
+      Helgi's ships then meet the daughters of Ægir (29–30, hh29).
 
 silent:
   - topic: parents

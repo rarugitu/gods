@@ -8,23 +8,25 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-28 | full | 4 | 6 | `names`, `domains`, `symbols`, `birth`, `myth`, `worship` |
-| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 9 | 15 | `domains`, `symbols`, `parents`, `siblings`, `birth`, `festivals` |
-| 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-28 | full | 3 | 5 | `names`, `domains`, `symbols`, `parents`, `siblings`, `birth`, `worship`, `festivals` |
-| 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-28 | full | 12 | 19 | `names`, `domains`, `siblings`, `birth`, `festivals` |
+| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-28 | full | 6 | 13 | `names`, `domains`, `symbols`, `birth`, `myth`, `worship` |
+| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 15 | 35 | `domains`, `symbols`, `parents`, `siblings`, `birth`, `festivals` |
+| 3 | `iliada` | [iliada.yaml](iliada.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-28 | full | 4 | 8 | `names`, `domains`, `symbols`, `parents`, `siblings`, `birth`, `worship`, `festivals` |
+| 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-28 | full | 13 | 24 | `names`, `domains`, `siblings`, `birth`, `festivals` |
 | 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 6 | 10 | `names`, `domains`, `symbols`, `birth`, `worship`, `festivals`, `appearance`, `variant` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | full | 13 | 31 | `siblings`, `festivals`, `appearance` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 6 | 9 | – |
-| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 22 | 29 | – |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 23 | 31 | – |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 2 | 3 | `domains`, `symbols`, `siblings`, `birth`, `appearance` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-28 | full | 9 | 14 | `names`, `domains`, `symbols`, `birth`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `iliada`: Everything but the passages below.
 - `edition-notes`: Frazer’s notes apart from the pages cited and the hits of the name search, and the rest of the introductions and indexes. The notes in the Polish editions. The footnotes under the text in hesiod-hymns, the Iliad, the Odyssey and the Metamorphoses were read where the leads name them, but they have no address in edition-notes and are not recorded; where an index says the same, the index is cited. The notes of Hyginus settle only readings and are left out.
 - `smith`: The hits outside the articles named were seen in a line or two only: Artemis and Apollo named as her children, Carneius brought up by her, statues of Leto in the lives of artists, and places with the Latin name Latona.
 
-No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `przemiany`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `odyseja`, `przemiany`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -136,6 +138,7 @@ Silent:
 - `iliad#b1-36` `1.35–36`: Fair-haired Leto is the mother of Apollo.
 - `iliad#b21-502` `21.502–504`: Leto picks up the bow and the arrows of her daughter Artemis, which lay scattered in the dust, and goes back with them.
 - `iliad#b24-602` `24.602–609`: Niobe compared herself with fair-cheeked Leto: the goddess had borne only two children, she herself many. So the two killed all of Niobe's: Apollo her…
+- `iliad#b24-596` `24.596–609`: Achilles tells Priam that even Niobe remembered to eat, though twelve of her children had died, six daughters and six sons. Apollo slew the sons and…
 - `odyssey#b6-105` `6.105–109`: Artemis plays with the wood-nymphs and stands above them all by a head; Leto is glad at heart.
 - `odyssey#b11-318` `11.317–320`: The son of Zeus, whom fair-haired Leto bore, kills Otus and Ephialtes before their beards grow.
 - `homeric-hymns#hm1` `3.1–13`: The gods tremble and spring up when Apollo comes into the house of Zeus. Leto alone stays by the side of Zeus; she unstrings his bow, closes his…
@@ -149,6 +152,7 @@ Silent:
 - `edition-notes#fr1-25` `apollodorus-1 p. 25`: The usual tradition is that Latona bore both Artemis and Apollo in Delos, which had once been called Asteria or Ortygia. The Hymn to Apollo keeps…
 - `edition-notes#mi-465` `metamorphoses-2 p. 465`: Latona is the daughter of the Titan Coeus and, by Jupiter, the mother of Apollo and Diana.
 - `smith#leto-1` `Leto`: Leto, in Latin Latona, is by Hesiod a daughter of the Titan Coeus and Phoebe and a sister of Asteria. She is the mother of Apollo and Artemis by Zeus…
+- `smith#artemis-1` `Artemis`: According to a tradition that Pausanias found in Aeschylus, Artemis was a daughter of Demeter and not of Leto. In an Egyptian story she was the…
 - `bulfinch#b1-17` `1 p. 17`: Apollo was the son of Jupiter and Latona and the brother of Diana.
 - `hyginus#g12` `genealogies p. 12`: From Jupiter and Latona, Apollo and Diana.
 - `hyginus#f140c` `fabulae 140 p. 18`: Neptune raised the island again; later it was called Delos. There Latona, holding an olive tree, bore Apollo and Diana, to whom Vulcan gave arrows.
@@ -171,7 +175,7 @@ Silent:
 
 ### `myth`
 
-50 passages in 11 stories: under "By story" below.
+59 passages in 11 stories: under "By story" below.
 
 Silent:
 
@@ -238,6 +242,7 @@ Silent:
 - `smith#leto-7` `Leto`: The tales do not agree on the place of the birth, but most name Delos. One says that Artemis was born at Corissus. Note: The places disagree with one another. Refs: Steph. Byz.; Callim. Hymn. in Apoll. 59, in Del. 206, 261; Aeschyl. Eum. 9; Herod. ii. 170. The article…
 - `smith#lyceius-1` `Lyceius`: Another tale says that she came to Delos as a she-wolf and that wolves led her to the river Xanthus. Note: Disagrees with leto-4 and -5 on how she came. The article tells it to explain a surname of Apollo.
 - `smith#niobe-2` `Niobe`: Parthenius tells it differently: Niobe is a daughter of Assaon and quarrels with Leto over whose children are the more beautiful. Note: Disagrees with niobe-1 on Niobe's father and on the cause. Ref: Parthen. Erot. 33.
+- `smith#artemis-1` `Artemis`: According to a tradition that Pausanias found in Aeschylus, Artemis was a daughter of Demeter and not of Leto. In an Egyptian story she was the… Note: Disagrees with the common account, which the article gives first: daughter of Zeus and Leto. Smith holds that such legends come from mixing up Artemis…
 - `hyginus#g11` `genealogies p. 11`: From Polus and Phoebe: Latona and Asterie. Note: Variant: the father is called Polus. A third, corrupt name follows ("faphirape").
 - `hyginus#f53` `fabulae 53 p. 59`: The island Ortygia had risen from the sea where Asterie, changed into a quail, was thrown. It floated. Latona was later carried to it by the wind… Note: Variant: here the island floats and Neptune has no part (against f140b). Asterie is her sister in the genealogies (g11); the fable does not say so.
 
@@ -247,6 +252,8 @@ Silent:
 
 ### `other`
 
+- `hesiod#th-126` `theogony 126–138`: Earth bears Heaven, equal to herself. By Heaven she bears the elder gods, Coeus and gold-crowned Phoebe among them, and after them Cronos.
+- `hesiod#th-775` `theogony 775–789`: In the lower world lives Styx, the eldest daughter of Ocean, whom the gods loathe. When one of the gods lies, Zeus has the great oath of the gods…
 - `smith#leto-3` `Leto`: In Homer she is a friend of the Trojans in the war with the Greeks.
 - `smith#leto-11` `Leto`: Smith follows the modern view that Leto is "the obscure" or "concealed" one, a divinity still resting and unseen, from whom the visible god comes…
 
@@ -266,6 +273,10 @@ Silent:
 - `iliad#b20-72` `20.72–73`: In the battle of the gods the strong helper Hermes stands forth against Leto.
 - `iliad#b21-497` `21.497–501`: The messenger god tells Leto that he will not fight her: it is hard to exchange blows with the wives of Zeus. She may boast among the gods that she…
 - `iliad#b21-502` `21.502–504`: Leto picks up the bow and the arrows of her daughter Artemis, which lay scattered in the dust, and goes back with them.
+- `iliad#b20-23` `20.23–40`: Zeus tells the gods to go among the Trojans and the Achaeans and to help whichever side each of them likes. To the Trojans go Ares, Phoebus, Artemis…
+- `iliad#b20-66` `20.66–73`: A great din arises when the gods clash in strife. Phoebus Apollo stands against Poseidon, Athene against Enyalius, Artemis against Hera, Hermes…
+- `iliad#b21-489` `21.489–513`: Hera beats Artemis about the ears with her own bow, and Artemis runs away weeping and leaves her weapons behind. The messenger of the gods will not…
+- `iliada#b21-509` `21.509–512`: Mercury tells Latona that he will not fight her, for he fears hands whose charms conquered Jupiter. She may say in heaven that she has beaten the…
 
 ### `birth-of-apollo-and-artemis`
 
@@ -277,6 +288,7 @@ Silent:
 - `homeric-hymns#hm7` `3.91–101`: Leto was racked nine days and nine nights with pangs beyond wont. Dione, Rhea, Ichnaea, Themis, Amphitrite and the other goddesses were with her, save…
 - `homeric-hymns#hm8` `3.115–119`: When Eilithyia set foot on Delos, Leto cast her arms about a palm tree and kneeled on the soft meadow, and the earth laughed for joy beneath. The…
 - `homeric-hymns#hm9` `3.123–126`: Leto did not give Apollo her breast; Themis poured him nectar and ambrosia. Leto was glad because she had borne a strong son and an archer.
+- `homeric-hymns#hm-3-102` `3.102–116`: The goddesses on Delos send Iris for Eilithyia and promise her a great necklace strung with golden threads, nine cubits long. Iris runs to Olympus…
 - `apollodorus#a3` `library 1.4.1`: For her intrigue with Zeus Latona is hunted by Hera over the whole earth, until she comes to Delos and brings forth first Artemis, with whose help as…
 - `metamorphoses#b6-186` `6.186–192`: Earth, sky and sea were closed to Latona, an outcast from the world, until Delos, itself a wanderer on the sea, pitied her and gave her a place that…
 - `metamorphoses#b6-332` `6.332–338`: Wandering Delos hardly took her in at her prayer, when it was a floating island. Leaning on a palm and the tree of Pallas she bore her twins against…
@@ -314,6 +326,7 @@ Silent:
 ### `niobe`
 
 - `iliad#b24-602` `24.602–609`: Niobe compared herself with fair-cheeked Leto: the goddess had borne only two children, she herself many. So the two killed all of Niobe's: Apollo her…
+- `iliad#b24-596` `24.596–609`: Achilles tells Priam that even Niobe remembered to eat, though twelve of her children had died, six daughters and six sons. Apollo slew the sons and…
 - `apollodorus#a5` `library 3.5.6`: Niobe says that she is more blessed with children than Latona. Stung by the taunt, Latona incites Artemis and Apollo against them: Artemis shoots down…
 - `metamorphoses#b6-170` `6.170–186`: Queen Niobe asks why Latona has altars while she, daughter of Tantalus and mother of seven sons and seven daughters, has none. She calls Latona the…
 - `metamorphoses#b6-200` `6.200–203`: Niobe says that Latona with only two children is all but childless and sends the women away from the sacrifice. They take off their wreaths, but go on…
@@ -326,11 +339,14 @@ Silent:
 ### `rescue-of-aeneas`
 
 - `iliad#b5-445` `5.445–448`: Apollo sets the wounded Aeneas down in sacred Pergamus, where his temple stands. There, in the great sanctuary, Leto and the archer Artemis heal him…
+- `iliad#b5-302` `5.302–306`: The son of Tydeus takes up a stone that two men could not carry and strikes Aeneas with it on the hip.
+- `iliad#b5-432` `5.432–440`: Diomedes leaps upon Aeneas three times, though he knows that Apollo holds his arms over him, and three times Apollo beats him back. At the fourth time…
 - `smith#aeneas-1` `Aeneas`: When Aeneas had been hurt by Diomedes, Apollo carried him to his temple, where Leto and Artemis healed him.
 
 ### `tityus`
 
 - `odyssey#b11-576` `11.576–581`: Tityos offered violence to Leto, the glorious wife of Zeus, as she went toward Pytho through Panopeus with its lovely lawns. In the house of Hades two…
+- `odyssey#b11-568` `11.568–577`: Odysseus sees in the house of Hades Minos, who gives judgment to the dead, then Orion, and then Tityos, son of Gaea, who lies on the ground over nine…
 - `apollodorus#a4` `library 1.4.1`: When Latona comes to Delphi, Tityus, a son of Zeus and Elare, sees her and, overpowered by lust, draws her to him. She calls her children to her aid…
 - `smith#tityus-1` `Tityus`: Urged on by Hera, the giant Tityus attacked Leto (or Artemis) as she went through Panopeus to Pytho. The arrows of Artemis or Apollo killed him, or by…
 - `hyginus#f55` `fabulae 55 p. 59`: Because Latona had lain with Jupiter, Juno ordered Tityus, a son of Earth of monstrous size, to do her violence. When he tried, Jupiter killed him…

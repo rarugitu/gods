@@ -12,6 +12,10 @@ search:
   - how: "node tools/sources/find.ts greek/furies --source smith: 62 sure hits and 71 to read"
   - how: "The article EUMENIDES was read whole (smith-2, scan pages 105-106), and Tisiphone, Maniae, Menippe and Tilphusa; Titan, Orestes, Alcmaeon, Oedipus, Meleager, Harpyiae, Adonis, Amata, Hades and Turnus as far as they speak of the Furies"
   - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hades-1, persephone-1, epimenides-1).
 coverage: partial
 unread: >-
   The hits outside the articles named were seen in a line or two only: Poena
@@ -486,3 +490,53 @@ passages:
         page: 931
     names: [Maniae, Eumenides]
     note: "Ref: Paus. viii. 34. § 1. They were worshipped also on the Asopus and at Ceryneia (article Eumenides, scan page 106)."
+
+  - id: hades-1
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [parents, variant]
+    says: >-
+      The Furies are called daughters of Hades.
+    quotes:
+      - text: "the Furies are called his daughters"
+        page: 333
+    names: [Furies, Hades]
+    note: >-
+      The article names no mother. Disagrees with hesiod#th1. Ref: Serv. ad
+      Aen. i. 86.
+
+  - id: persephone-1
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [parents, variant]
+    says: >-
+      Persephone is the wife of Hades and the majestic queen of the Shades.
+      Together with her husband she carries out the curses of men on the
+      souls of the dead. The Erinnyes are said to have been her daughters by
+      Pluto.
+    quotes:
+      - text: "majestic queen of the Shades"
+        page: 216
+      - text: "the Erinnyes are said to have been daughters of her by Pluto"
+        page: 216
+    names: [Persephone, Hades, Shades, Erinnyes, Pluto]
+    note: >-
+      Disagrees with hesiod#th1. The daughters are ascribed to later
+      writers. Refs: Orph. Hymn. 29. 6, 70. 3.
+
+  - id: epimenides-1
+    passage: "Epimenides"
+    volume: smith-2
+    pages: [51]
+    topics: [other]
+    says: >-
+      Epimenides was a poet and prophet of Crete.
+    quotes:
+      - text: "A poet and prophet of Crete"
+        page: 51
+    names: [Epimenides]
+    note: >-
+      It does not speak of the Furies. The page cites it for who the author
+      of another account of their birth was.

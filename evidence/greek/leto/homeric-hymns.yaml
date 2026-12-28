@@ -17,6 +17,10 @@ search:
   - how: >-
       Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
       the Homerica, the notes and the index) are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hm-3-102).
 coverage: full
 unread: ""
 
@@ -218,6 +222,33 @@ passages:
       - text: "singing how neat-ankled Leto bare children supreme among the immortals both in thought and in deed"
         page: 509
     names: ["neat-ankled Leto", "rich-haired Leto", "Zeus"]
+
+  - id: hm-3-102
+    passage: "3.102–116"
+    volume: hesiod-hymns
+    pages: [387, 389]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      The goddesses on Delos send Iris for Eilithyia and promise her a great
+      necklace strung with golden threads, nine cubits long. Iris runs to
+      Olympus, calls Eilithyia out to the door and moves her heart. When
+      Eilithyia sets foot on Delos, the pains of birth seize Leto.
+    quotes:
+      - text: "But the goddesses sent out Iris from the well-set isle"
+        page: 387
+      - text: "strung with golden threads, nine cubits long"
+        page: 387
+      - text: "When swift Iris, fleet of foot as the wind"
+        page: 387
+      - text: "called Eilithyia out from the hall to the door"
+        page: 389
+      - text: "the goddess of sore travail set foot on Delos"
+        page: 389
+    names: [Iris, Eilithyia, Hera, Olympus, Delos, Leto]
+    note: >-
+      The end is also hm8. The first quote is followed by the stored form
+      "Hilithyia" for Eilithyia.
 
 silent:
   - topic: names

@@ -20,6 +20,10 @@ search:
       Hits outside the two poems (the introduction, and the fragments and the
       Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
       have no address and are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-520, wd-57, wd-80, wd-90).
 coverage: full
 unread: ""
 
@@ -237,6 +241,104 @@ passages:
     names: ["Prometheus", "Epimetheus", "Olympian Zeus"]
     note: >-
       These lines do not say that the two are brothers; Theogony 507–511 does.
+
+  - id: th-520
+    work: theogony
+    passage: "520–525"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      Zeus assigned Atlas his lot. He bound ready-witted Prometheus with
+      cruel chains, drove a shaft through his middle and set on him a
+      long-winged eagle, which used to eat his immortal liver. By night the
+      liver grew again as much as the bird had eaten in the day.
+    quotes:
+      - text: "Prometheus he bound with inextricable bonds, cruel chains"
+        page: 173
+      - text: "set on him a long-winged eagle, which used to eat"
+        page: 173
+      - text: "his immortal liver"
+        page: 173
+    names: [Zeus, Prometheus, Atlas]
+    note: >-
+      Nearly the same lines as th2; the lines from 517 speak of Atlas.
+
+  - id: wd-57
+    work: works-and-days
+    passage: "57–71"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth]
+    story: pandora
+    says: >-
+      As the price for the fire Zeus will give men an evil thing in which
+      they are glad. He has Hephaestus mix earth and water and form a lovely
+      maiden. Athene is to teach her weaving, Aphrodite to give her grace,
+      and Hermes to give her a shameless mind. They obey, and the Lame God
+      moulds a modest maid out of clay.
+    quotes:
+      - text: "But I will give men as the price for fire an evil thing"
+        page: 63
+      - text: "And he bade famous Hephaestus make haste and mix earth with water"
+        page: 63
+      - text: "And they obeyed the lord Zeus the son of Cronos. Forthwith the famous Lame God moulded clay in the likeness of a modest maid"
+        page: 63
+    names: [Iapetus, Zeus, Hephaestus, Athene, Aphrodite, Hermes, Cronos, Graces, Persuasion]
+    note: >-
+      Zeus speaks at the beginning, to the son of Iapetus, Prometheus. The
+      first lines are also wd2.
+
+  - id: wd-80
+    work: works-and-days
+    passage: "80–89"
+    volume: hesiod-hymns
+    pages: [65]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      The woman is called Pandora, because all who dwell on Olympus gave
+      each a gift, a plague to men. Zeus sends the messenger of the gods to
+      take her to Epimetheus. Epimetheus does not think of the warning of
+      Prometheus never to take a gift from Zeus, accepts her and understands
+      only when he has the evil thing.
+    quotes:
+      - text: "Pandora.! because all they"
+        page: 65
+      - text: "to take it to Epimetheus as a gift. And Epimetheus did not think on what Prometheus had said to him"
+        page: 65
+      - text: "But he took the gift, and afterwards, when the evil thing was already his, he understood"
+        page: 65
+    names: [Pandora, Olympus, Zeus, Argus-Slayer, Epimetheus, Prometheus]
+    note: >-
+      The stored text is damaged here ("“<Pandora.!"). The lines from 83 are
+      also wd3.
+
+  - id: wd-90
+    work: works-and-days
+    passage: "90–95"
+    volume: hesiod-hymns
+    pages: [65]
+    topics: [myth]
+    story: pandora
+    says: >-
+      Before this, men lived on earth without ills, hard toil and heavy
+      sicknesses. But the woman took the great lid off the jar and scattered
+      all these among men.
+    quotes:
+      - text: "remote and free from ills and hard toil and heavy"
+        page: 65
+      - text: "But the woman took"
+        page: 65
+      - text: "off the great lid of the jar? with her hands and scattered all these and her thought caused sorrow"
+        page: 65
+      - text: "and mischief to men"
+        page: 65
+    names: [Fates]
+    note: >-
+      The woman is Pandora (80–82). The next lines tell that only Hope
+      stayed in the jar.
 
 silent:
   - topic: domains

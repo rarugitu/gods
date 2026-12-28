@@ -8,22 +8,26 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-28 | full | 2 | 4 | `symbols`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
-| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 11 | 15 | `names`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals` |
-| 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-28 | full | 5 | 7 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
-| 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 5 | 6 | `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance`, `variant`, `other` |
+| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-28 | full | 5 | 10 | `symbols`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
+| 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-28 | full | 13 | 19 | `names`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals` |
+| 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-28 | full | 7 | 11 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
+| 5 | `odyseja` | [odyseja.yaml](odyseja.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-28 | partial | 1 | 2 | – |
+| 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-28 | full | 8 | 12 | `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance`, `variant`, `other` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | full | 6 | 9 | `names`, `parents`, `worship`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 4 | 7 | – |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 6 | 9 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 27 | 41 | `children`, `birth`, `festivals` |
-| 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 3 | 5 | `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
+| 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 4 | 6 | `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-28 | full | 6 | 7 | `symbols`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `odyseja`: Everything but the passages below.
+- `homeric-hymns`: Everything but the passages below.
 - `edition-notes`: Frazer’s notes apart from the pages cited and the hits of the name search, and the rest of the introductions and indexes. The notes in the Polish editions. The footnotes under the text in hesiod-hymns, the Iliad, the Odyssey and the Metamorphoses were read where the leads name them, but they have no address in edition-notes and are not recorded; where an index says the same, the index is cited. The notes of Hyginus settle only readings and are left out.
 - `smith`: The hits outside the articles named were seen in a line or two only: the Keres as their sisters, the Fates among the protectors of marriage, Nyx as their mother, Zeus and Apollo as leaders of the Fates, and later books in which they are speaking characters (Lucian, and the poem on Proserpina described in smith-1, scan page 783). The Roman Parcae, Nona, Decuma and Morta were not harvested here.
 
-No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `homeric-hymns`, `przemiany`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `iliada`, `przemiany`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -33,9 +37,11 @@ No topic is one that every source above is silent on.
 
 - `hesiod#th1` `theogony 217–222`: Night bore the Destinies and the ruthless avenging Fates, Clotho, Lachesis and Atropos, who give men at their birth both evil and good. They pursue…
 - `hesiod#th2` `theogony 901–906`: Zeus married bright Themis, who bore the Horae (Hours), Eunomia (Order), Dike (Justice) and Eirene (Peace), and the Moerae (Fates), Clotho, Lachesis…
+- `hesiod#th-899` `theogony 899–906`: Zeus puts Metis into his own belly. Next he marries bright Themis. She bears the Hours, Order, Justice and Peace, and the Fates Clotho, Lachesis and…
 - `odyssey#b7-196` `7.196–198`: When Odysseus is home, he will suffer whatever Fate and the dread Spinners spun for him with their thread at his birth, when his mother bore him.
 - `apollodorus#a1` `library 1.3.1`: By Themis, daughter of Sky, Zeus has as daughters the Seasons, Peace, Order and Justice, and the Fates, Clotho, Lachesis and Atropus.
 - `edition-notes#mi-479` `metamorphoses-2 p. 479`: The Parcae are three sisters who decide the destiny of men, fate in the form of persons. Jupiter may know and reveal their decrees, but he cannot…
+- `edition-notes#apollodorus-1-47` `apollodorus-1 p. 47`: Typhon is also called Typhoeus. He is linked above all with the Corycian cave in Cilicia.
 - `smith#moira-1` `Moira`: Moira means "a share". As a person she is the deity who gives every human being a fate or share. Homer mostly speaks of only one Moira and names…
 - `smith#moira-7` `Moira`: Hesiod calls the Moirae, together with the Keres, daughters of Night and names three: Clotho, who spins; Lachesis, who gives each their lot; and…
 - `smith#moira-11` `Moira`: At Delphi there were only two of them, for birth and for death. Smith supposes that the Greeks first had one Moira, then two and at last three.
@@ -55,7 +61,10 @@ Silent:
 - `iliad#b20-127` `20.127–128`: Achilles will suffer whatever Fate spun for him with her thread at his birth, when his mother bore him.
 - `iliad#b24-49` `24.48–49`: The Fates have given men an enduring soul, so that a man who has lost a brother or a son weeps and then makes an end.
 - `iliad#b24-209` `24.209–212`: Mighty Fate spun with her thread for Hector at his birth, when his mother bore him, that he should be food for dogs far from his parents.
+- `iliad#b20-125` `20.125–128`: The gods have come down so that Achilles takes no hurt this day. Afterwards he will suffer whatever Fate spun for him with her thread at his birth.
 - `odyssey#b7-196` `7.196–198`: When Odysseus is home, he will suffer whatever Fate and the dread Spinners spun for him with their thread at his birth, when his mother bore him.
+- `odyssey#b7-186` `7.186–208`: Alcinous tells the leaders of the Phaeacians that the stranger shall come home without harm. Afterwards he will suffer whatever Fate and the dread…
+- `odyseja#b7` `7 p. 193`: Once the stranger is at home, he may settle with the decrees of destiny and with the thread that the hard spinners spun for him when he came from his…
 - `apollodorus#a4` `library 1.8.2`: When Meleager, son of Althaea, is seven days old, the Fates come and declare that he shall die when the brand burning on the hearth is burnt out.…
 - `apollodorus#a5` `library 1.9.15`: Apollo obtains as a favour of the Fates that Admetus, when he is about to die, may be released from death if someone chooses to die for him; his wife…
 - `metamorphoses#b2-654` `2.654`: Ocyrhoe foretells that three goddesses will loose the thread of Chiron's life, so that he can die.
@@ -100,6 +109,8 @@ Silent:
 
 - `hesiod#th1` `theogony 217–222`: Night bore the Destinies and the ruthless avenging Fates, Clotho, Lachesis and Atropos, who give men at their birth both evil and good. They pursue…
 - `hesiod#th2` `theogony 901–906`: Zeus married bright Themis, who bore the Horae (Hours), Eunomia (Order), Dike (Justice) and Eirene (Peace), and the Moerae (Fates), Clotho, Lachesis…
+- `hesiod#th-899` `theogony 899–906`: Zeus puts Metis into his own belly. Next he marries bright Themis. She bears the Hours, Order, Justice and Peace, and the Fates Clotho, Lachesis and…
+- `hesiod#th-213` `theogony 213–218`: Murky Night, though she lies with nobody, bears Blame, Woe and the Hesperides, who guard the golden apples beyond Ocean. She also bears the Destinies…
 - `apollodorus#a1` `library 1.3.1`: By Themis, daughter of Sky, Zeus has as daughters the Seasons, Peace, Order and Justice, and the Fates, Clotho, Lachesis and Atropus.
 - `smith#moira-7` `Moira`: Hesiod calls the Moirae, together with the Keres, daughters of Night and names three: Clotho, who spins; Lachesis, who gives each their lot; and…
 - `smith#themis-1` `Themis`: By another account in Hesiod they are daughters of Zeus and Themis, and sisters of the Horae.
@@ -116,6 +127,8 @@ Silent:
 ### `siblings`
 
 - `hesiod#th2` `theogony 901–906`: Zeus married bright Themis, who bore the Horae (Hours), Eunomia (Order), Dike (Justice) and Eirene (Peace), and the Moerae (Fates), Clotho, Lachesis…
+- `hesiod#th-899` `theogony 899–906`: Zeus puts Metis into his own belly. Next he marries bright Themis. She bears the Hours, Order, Justice and Peace, and the Fates Clotho, Lachesis and…
+- `hesiod#th-213` `theogony 213–218`: Murky Night, though she lies with nobody, bears Blame, Woe and the Hesperides, who guard the golden apples beyond Ocean. She also bears the Destinies…
 - `apollodorus#a1` `library 1.3.1`: By Themis, daughter of Sky, Zeus has as daughters the Seasons, Peace, Order and Justice, and the Fates, Clotho, Lachesis and Atropus.
 - `smith#moira-7` `Moira`: Hesiod calls the Moirae, together with the Keres, daughters of Night and names three: Clotho, who spins; Lachesis, who gives each their lot; and…
 - `smith#themis-1` `Themis`: By another account in Hesiod they are daughters of Zeus and Themis, and sisters of the Horae.
@@ -170,7 +183,7 @@ Silent:
 
 ### `myth`
 
-25 passages in 16 stories: under "By story" below.
+28 passages in 16 stories: under "By story" below.
 
 Silent:
 
@@ -246,12 +259,18 @@ Silent:
 
 ### `other`
 
+- `hesiod#th-123` `theogony 123`: Erebus and black Night come forth from Chaos.
 - `iliad#b16-433` `16.433–443`: Zeus grieves that his son Sarpedon is fated to be slain by Patroclus and thinks of carrying him out of the war alive. Hera answers that a mortal man…
 - `iliad#b18-117` `18.117–119`: Achilles says that not even mighty Heracles escaped death, though he was most dear to Zeus: fate overcame him, and the wrath of Hera.
+- `iliad#b20-112` `20.112–114`: White-armed Hera sees the son of Anchises go out to face the son of Peleus. She gathers the gods and speaks among them.
+- `odyssey#b7-10` `7.10–11`: Alcinous is king over all the Phaeacians, and the people listen to him as to a god.
+- `homeric-hymns#hm-3-97` `3.97–101`: Only Eilithyia, goddess of sore travail, has not heard of Leto's trouble. She sits on the top of Olympus beneath golden clouds, kept there by Hera out…
+- `edition-notes#apollodorus-1-92` `apollodorus-1 p. 92`: A note explains that the Maiden who sent Alcestis back is Persephone.
 - `smith#moira-3` `Moira`: Homer gives her no appearance, no attributes and no parents.
 - `smith#moira-4` `Moira`: Homer's Moira is not a fixed fate to which the gods must bow. Zeus weighs out the fate of gods and men, and if he wishes he can save even those whom…
 - `smith#moira-9` `Moira`: As daughters of Zeus they agree with his counsels. He is called their guide, and they were shown with him in temples and works of art, as at Megara…
 - `smith#moira-10` `Moira`: They give the Erinnyes, who punish evil deeds, their proper tasks, and guide fate together with them. So they are sometimes called the sisters of the…
+- `bulfinch#b1-20c` `1 p. 20`: The Erinnyes, or Furies, were three goddesses who punished by their secret stings the crimes of those who escaped or defied public justice.
 
 Silent:
 
@@ -266,6 +285,7 @@ Silent:
 ### `alcestis`
 
 - `apollodorus#a5` `library 1.9.15`: Apollo obtains as a favour of the Fates that Admetus, when he is about to die, may be released from death if someone chooses to die for him; his wife…
+- `apollodorus#l-1-9-14` `library 1.9.14–15`: Admetus reigns over Pherae, and Apollo serves him as his thrall.
 - `smith#admetus-1` `Admetus`: Apollo won from them that Admetus should be spared from death if his father, mother or wife would die for him.
 - `bulfinch#b23-247` `23 p. 247–248`: Admetus fell ill and was near death. Apollo prevailed on the Fates to spare him if someone else agreed to die for him. His wife Alcestis offered…
 
@@ -292,6 +312,7 @@ Silent:
 ### `gigantomachy`
 
 - `apollodorus#a2` `library 1.6.2`: In the battle with the giants the Fates, fighting with brazen clubs, kill Agrius and Thoas.
+- `apollodorus#l-1-6-1` `library 1.6.1`: Earth, vexed because of the Titans, brings forth the giants, whom she had by Sky.
 - `smith#thoon-1` `Thoon`: They killed Thoon, one of the Gigantes.
 
 ### `invention-of-letters`
@@ -301,6 +322,7 @@ Silent:
 ### `meleagers-brand`
 
 - `apollodorus#a4` `library 1.8.2`: When Meleager, son of Althaea, is seven days old, the Fates come and declare that he shall die when the brand burning on the hearth is burnt out.…
+- `apollodorus#l-1-8-3` `library 1.8.3`: Meleager gives the boar's skin to Atalanta. The sons of Thestius take it from her, and he slays them in a rage. From grief for her brothers Althaea…
 - `metamorphoses#b8-451` `8.451–457`: When the daughter of Thestius had borne her son, the three sisters laid a billet of wood on the fire, spun the threads of life with firm thumb and…
 - `smith#meleager-1` `Meleager`: When Meleager was seven days old they came and said that he would die as soon as the piece of wood on the hearth had burned up. His mother Althaea put…
 - `hyginus#f171` `fabulae 171 p. 27–28`: On the night Meleager was born the Parcae suddenly appeared in the palace and sang his fate: Clotho said that he would be noble, Lachesis brave…

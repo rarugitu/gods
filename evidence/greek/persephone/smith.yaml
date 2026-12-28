@@ -12,6 +12,10 @@ search:
   - how: "node tools/sources/find.ts greek/persephone --source smith: 144 sure hits and 50 to read"
   - how: "The article PERSEPHONE was read whole (smith-3, scan pages 216-217), and the articles Demeter, Hades, Core, Cyane, Hercyna, Zagreus, Adonis, Ascalaphus, Epaine, Melitodes, Sirenes, Horae and Moira as far as they speak of her"
   - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hades-4, hades-5).
 coverage: partial
 unread: >-
   The hits outside the articles named were seen in a line or two only: among
@@ -662,3 +666,37 @@ passages:
         page: 1112
     names: [Persephone, Core, Theseus, Peirithous, Aidoneus]
     note: "Ref: Plut. Thes. 31. The article Aidoneus (smith-1, scan page 106) tells the later account at length."
+
+  - id: hades-4
+    passage: "Hades"
+    volume: smith-2
+    pages: [332, 333]
+    topics: [parents, siblings, names]
+    says: >-
+      Hades is a son of Cronus and Rhea and a brother of Zeus and Poseidon.
+      He was married to Persephone, the daughter of Demeter. He is called
+      the infernal Zeus.
+    quotes:
+      - text: "Hades is a son of Cronus and Rhea"
+        page: 332
+      - text: "He was married to Persephone, the daughter of Demeter."
+        page: 332
+      - text: "Hence he is called the infernal Zeus"
+        page: 333
+    names: [Hades, Cronus, Rhea, Zeus, Poseidon, Persephone, Demeter]
+    note: >-
+      The topics are those of her husband, not of Persephone.
+
+  - id: hades-5
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [children]
+    says: >-
+      The Furies are called daughters of Hades.
+    quotes:
+      - text: "the Furies are called his daughters"
+        page: 333
+    names: [Furies, Hades]
+    note: >-
+      The article does not name their mother. Ref: Serv. ad Aen. i. 86.

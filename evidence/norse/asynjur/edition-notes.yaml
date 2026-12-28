@@ -20,6 +20,10 @@ search:
       entries of the vocabulary that repeat the text, and Laing's footnote on
       Fulla in a later saga (heimskringla-1, scan page 381), which has no
       address in edition-notes.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (poetic-edda-84, poetic-edda-151, poetic-edda-169).
 coverage: partial
 unread: >-
   Bellows's general introduction (scan pages 15–37) and his index; the
@@ -271,6 +275,56 @@ passages:
       text itself, where she serves Frigg (prose-edda#g36fulla, juengere-edda
       gylfaginning 35, poetic-edda#gr0): the footnote is wrong or a slip, and
       only the gold band is to be used.
+
+  - id: poetic-edda-84
+    work: poetic-edda
+    passage: "p. 84"
+    volume: poetic-edda
+    pages: [124]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      Othin, under the name of Grimnir, is tortured by King Geirröth by
+      mistake. Bound between two fires, he shows his wisdom to the king's
+      little son Agnar.
+    quotes:
+      - text: "Othin, concealed under the name of Grimnir"
+        page: 124
+    names: [Othin, Grimnir, Geirröth, Agnar]
+    note: >-
+      Bellows's introduction to the Grimnismol. It tells who speaks the
+      stanza about Saga.
+
+  - id: poetic-edda-151
+    work: poetic-edda
+    passage: "p. 151"
+    volume: poetic-edda
+    pages: [191]
+    topics: [other]
+    says: >-
+      The Lokasenna consists chiefly of Loki's taunts to the assembled gods
+      and goddesses and of their attempts to answer him.
+    quotes:
+      - text: "the Lokasenna consists chiefly of Loki’s taunts to the assembled gods and goddesses"
+        page: 191
+    names: [Lokasenna, Loki]
+    note: >-
+      Bellows's introduction to the poem.
+
+  - id: poetic-edda-169
+    work: poetic-edda
+    passage: "p. 169"
+    volume: poetic-edda
+    pages: [209]
+    topics: [names, other]
+    says: >-
+      Hlorrithi is a name of Thor.
+    quotes:
+      - text: "Hlorrithi: Thor."
+        page: 209
+    names: [Hlorrithi, Thor]
+    note: >-
+      Bellows's note on Lokasenna 54, where the words are spoken to Sif.
 
 silent:
   - topic: siblings
