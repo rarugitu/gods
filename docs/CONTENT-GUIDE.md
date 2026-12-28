@@ -108,7 +108,7 @@ A Roman page carries the Roman side only (PRD, section 4). It is shorter: 200 to
 
 ### 4.3 Group page
 
-For a group of gods, and for gods too thin for a page of their own. Fields as in 4.1, plus **Members**: each member's name, original form and one to three cited sentences. Summary 3–5 sentences; 1–4 myth blocks; 300 to 700 words. Phase 1 has no group pages.
+For a group of gods, and for gods too thin for a page of their own. Fields as in 4.1, plus **Members**: each member's name and one to three cited sentences. Summary 3–5 sentences; 1–4 myth blocks; 300 to 700 words. Phase 1 has no group pages. The original form of a member's name is not a field: it stands on the member's own page, where there is one.
 
 What the first group page, the Muses, has settled (2026-12-28):
 
