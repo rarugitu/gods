@@ -1,0 +1,953 @@
+# The Lares and the Penates. English draft for the pre-check, 2026-12-28.
+# Polish name for the translator: Lary i Penaty (Larów i Penatów).
+# The birth of the Lares is told as on the page of Mercury: what Ovid says of
+# the force and of the birth stands in its order, and no conclusion is drawn.
+id: lares-and-penates
+pantheon: roman
+type: group
+name:
+  en: Lares and Penates
+original:
+  text: Lares et Penates
+  lang: la
+otherNames:
+  - text: Lar
+    lang: la
+  - text: Lars
+    lang: en
+  - text: household gods
+    lang: en
+domains:
+  - domain: household
+    cites:
+      - source: fasti
+        passage: 5.137–139
+        volume: fasti-1
+        pages: [295]
+        quotes:
+          - text: "What was the reason for its standing with the Lar? Both guard the house"
+      - source: smith
+        passage: Lares
+        volume: smith-2
+        pages: [735]
+        quotes:
+          - text: "the divinities presiding over the hearth and the whole house"
+      - source: smith
+        passage: Penates
+        volume: smith-3
+        pages: [194]
+        quotes:
+          - text: "PENATES, the household gods of the Romans, both in regard to a private family and to the state"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:83c9609a49f28360
+  - domain: hearth
+    cites:
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 531
+        volume: aeneid-2
+        pages: [543]
+        quotes:
+          - text: "Lar, the tutelar deity of the hearth"
+      - source: smith
+        passage: Lares
+        volume: smith-2
+        pages: [735]
+        quotes:
+          - text: "the divinities presiding over the hearth and the whole house"
+      - source: smith
+        passage: Penates
+        volume: smith-3
+        pages: [195]
+        quotes:
+          - text: "the private Penates had their place at the hearth of every house"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:56f77b11bf53e09c
+  - domain: protection
+    cites:
+      - source: fasti
+        passage: 5.129–136
+        volume: fasti-1
+        pages: [295]
+        quotes:
+          - text: "an altar to the Guardian Lares"
+          - text: "they are present and bring us aid"
+      - source: smith
+        passage: Penates
+        volume: smith-3
+        pages: [194]
+        quotes:
+          - text: "who thus protected the whole household"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9fa7751039ba54ae
+symbols:
+  - id: hearth
+    name: { en: hearth }
+    cites:
+      - source: smith
+        passage: Lares
+        volume: smith-2
+        pages: [735]
+        quotes:
+          - text: "the divinities presiding over the hearth and the whole house"
+      - source: smith
+        passage: Penates
+        volume: smith-3
+        pages: [195]
+        quotes:
+          - text: "As the public Lares were worshipped in the central part of the city or country, and at the public hearth, so the private Penates had their place at the hearth of every house"
+          - text: "not only the hearth was sacred to them, but the table also"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e3d01f5d782dc46a
+    flags:
+      - note: "The dog is given to the Lares alone (Ovid, Fasti 5.137–142), so by the rule for group pages it stands in the sentences. The hearth is the one thing that the sources give to both kinds. Is it a symbol here, although it is a domain too? Recommended: yes; “Not known from the sources” would mislead."
+        by: drafter
+        date: 2026-12-28
+        status: resolved
+        answer: "Yes, the hearth stays the one symbol (standing rule of the owner, 2026-12-24)."
+relatives:
+  - id: member-lares
+    kind: member
+    name: { en: Lares }
+    ref: lares
+    cites:
+      - source: bulfinch
+        passage: 1 p. 22
+        volume: bulfinch
+        pages: [34]
+        quotes:
+          - text: "The Lares, or Lars, were also household gods"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f94e6f79cb39fd3d
+  - id: member-penates
+    kind: member
+    name: { en: Penates }
+    ref: penates
+    cites:
+      - source: smith
+        passage: Penates
+        volume: smith-3
+        pages: [194]
+        quotes:
+          - text: "PENATES, the household gods of the Romans"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:035f1fc4f07f291a
+image: lar-statuette-met
+
+summary:
+  - id: s1
+    text:
+      en: The Lares and the Penates are two kinds of Roman gods who guard the house.
+    cites:
+      - source: fasti
+        passage: 5.137–139
+        volume: fasti-1
+        pages: [295]
+        quotes:
+          - text: "What was the reason for its standing with the Lar? Both guard the house"
+      - source: smith
+        passage: Penates
+        volume: smith-3
+        pages: [194]
+        quotes:
+          - text: "PENATES, the household gods of the Romans"
+          - text: "who thus protected the whole household"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:07a9e7d09811d599
+  - id: s2
+    text:
+      en: The Lares also guard the crossroads and always keep watch over Rome.
+    cites:
+      - source: fasti
+        passage: 2.615–616
+        volume: fasti-1
+        pages: [131]
+        quotes:
+          - text: "who guard the cross-roads and ever keep watch in our city: they are the Lares"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:065b385cff90ed72
+  - id: s3
+    text:
+      en: In Ovid's *Fasti*, they are twins, born to the nymph Lara.
+    cites:
+      - source: fasti
+        passage: 2.599–616
+        volume: fasti-1
+        pages: [131]
+        quotes:
+          - text: "a Naiad nymph, Lara by name"
+          - text: "She went with child, and bore twins"
+          - text: "they are the Lares"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a3369a7e69fa21fe
+  - id: s4
+    text:
+      en: According to Smith's *Dictionary*, there were Penates of each family and Penates of the Roman state.
+    cites:
+      - source: smith
+        passage: Penates
+        volume: smith-3
+        pages: [194]
+        quotes:
+          - text: "PENATES, the household gods of the Romans, both in regard to a private family and to the state, as the great family of citizens : hence we shall have to distinguish between private and public Penates"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ba7af53ef649f9fb
+  - id: s5
+    text:
+      en: In Virgil's *Aeneid*, the hero [[glossary:aeneas|Aeneas]] saves the Penates of [[glossary:troy|Troy]] and takes them with him to Italy.
+    cites:
+      - source: aeneid
+        passage: 1.1–6
+        volume: aeneid-1
+        pages: [267]
+        quotes:
+          - text: "Arms I sing and the man who first from the coasts of Troy, exiled by fate, came to Italy"
+          - text: "till he should build a city and bring his gods to Latium"
+      - source: aeneid
+        passage: 1.378–380
+        volume: aeneid-1
+        pages: [293]
+        quotes:
+          - text: "I am Aeneas the good, who carry with me in my fleet my house- hold gods, snatched from the foe"
+          - text: "Italy I seek"
+      - source: aeneid
+        passage: 3.147–150
+        volume: aeneid-1
+        pages: [385]
+        quotes:
+          - text: "the Phrygian Penates, whom I had borne with me from Troy out of the midst of the burning city"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e1395caf9238ec13
+myths:
+  - id: two-kinds
+    title:
+      en: Two kinds of household gods
+    claims:
+      - id: lares-1
+        text:
+          en: In Ovid's *Fasti*, the Lar guards the house and is faithful to its master.
+        cites:
+          - source: fasti
+            passage: 5.137–139
+            volume: fasti-1
+            pages: [295]
+            quotes:
+              - text: "What was the reason for its standing with the Lar? Both guard the house: both are faithful to their"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1808e385bb43cd0b
+      - id: lares-2
+        text:
+          en: Like dogs, he loves crossroads and chases thieves.
+        cites:
+          - source: fasti
+            passage: 5.140–141
+            volume: fasti-1
+            pages: [295]
+            quotes:
+              - text: "cross-roads are dear to the god, cross-roads are dear to dogs: the Lar and Diana’s pack give chase to thieves"
+                shown:
+                  en:
+                    text: "[C]ross-roads are dear to the god, cross-roads are dear to dogs: the Lar and Diana’s pack give chase to thieves"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6f4f8979244acb2a
+      - id: lares-3
+        text:
+          en: The Guardian Lares, Ovid adds, preside over the walls of the city and bring its people help.
+        cites:
+          - source: fasti
+            passage: 5.129–136
+            volume: fasti-1
+            pages: [295]
+            quotes:
+              - text: "an altar to the Guardian Lares"
+              - text: "They also stand for us, and preside over the city walls, and they are present and bring us aid"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a9af5d87d5c4f966
+      - id: lares-4
+        text:
+          en: Smith's *Dictionary* says that the Lares of a house were led by the {{la|Lar familiaris}}, the Lar of the family, regarded as its founder.
+        cites:
+          - source: smith
+            passage: Lares
+            volume: smith-2
+            pages: [735]
+            quotes:
+              - text: "All the domestic Lares were headed by the Lar familiaris, who was regarded as the first originator of the family"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:aebb4daf04a97ce3
+        flags:
+          - note: "The Latin name stands without its meaning, which the guide (section 5) asks for at first use. Recommended: add it in a few words, for example “the {{la|Lar familiaris}}, the Lar of the family, who was regarded as its founder”."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The meaning is added: the Lar of the family (standing rule of the owner, 2026-12-24)."
+      - id: lares-5
+        text:
+          en: When the family moved, he went with it.
+        cites:
+          - source: smith
+            passage: Lares
+            volume: smith-2
+            pages: [735]
+            quotes:
+              - text: "The Lar fami- liaris was inseparable from the family ; and when the latter changed their abode, the Lar went with them"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:db6337b100b41f05
+      - id: penates-1
+        text:
+          en: The Penates, Smith writes, had their images in the central part of the house and protected the whole household.
+        cites:
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [194]
+            quotes:
+              - text: "whose images were kept in the central part of the house, or the penetralia, and who thus protected the whole household"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8742cb6718378f91
+      - id: penates-2
+        text:
+          en: Bulfinch derives their name from {{la|penus}}, the pantry, which was sacred to them.
+        cites:
+          - source: bulfinch
+            passage: 1 p. 22
+            volume: bulfinch
+            pages: [34]
+            quotes:
+              - text: "The Penates were the gods who were supposed to at- tend to the welfare and prosperity of the family. Their name is derived from Penus, the pantry, which was sacred to them."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3ed471351483f849
+      - id: penates-3
+        text:
+          en: According to Smith, [[vesta|Vesta]] was counted among them, but their number and names were uncertain.
+        cites:
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [194, 195]
+            quotes:
+              - text: "Vesta also is reckoned among the Penates"
+                page: 194
+              - text: "the number and names of the Penates were indefinite"
+                page: 195
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b7eefe1f44933069
+      - id: both-1
+        text:
+          en: The names Lares and Penates, he says, are often used for the same gods.
+        cites:
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [194]
+            quotes:
+              - text: "The Lares therefore were included among the Penates"
+              - text: "are often used synonymously"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d96733fce07201b5
+      - id: both-2
+        text:
+          en: But his entry on the Lares gives a house several, while his entry on the Penates says that a family usually had only one.
+        cites:
+          - source: smith
+            passage: Lares
+            volume: smith-2
+            pages: [735]
+            quotes:
+              - text: "All the domestic Lares were headed by the Lar familiaris"
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [194]
+            quotes:
+              - text: "each family had usually no more than one Lar, whereas the Penates are always spoken of in the plural"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:702b26b77d963b59
+        flags:
+          - note: "The page tells one thing in two ways: in lares-4 a house has several Lares under the Lar familiaris, here a family usually has only one Lar. Both stand in Smith, in the entries Lares and Penates; the guide (section 7, rule 5) wants such a disagreement said in the sentence. Recommended: say that Smith’s entry on the Penates gives a family usually only one Lar, unlike his entry on the Lares, and cite both entries."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence names both entries of Smith and cites both; the plural of the Penates is now a sentence of its own, both-3 (standing rule of the owner, 2026-12-24)."
+      - id: both-3
+        text:
+          en: The Penates are always spoken of in the plural.
+        cites:
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [194]
+            quotes:
+              - text: "whereas the Penates are always spoken of in the plural"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:916451a0be6c0882
+  - id: birth
+    title:
+      en: The birth of the Lares
+    claims:
+      - id: birth-1
+        text:
+          en: In Ovid's *Fasti*, the nymph Lara tells [[juno|Juno]] that her husband, [[jupiter|Jupiter]], is in love with the nymph Juturna.
+        cites:
+          - source: fasti
+            passage: 2.599–606
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "a Naiad nymph, Lara by name"
+              - text: "reported the words of Jupiter. She even visited Juno"
+              - text: "“ Your husband,” quoth she, “is in love with the Naiad Juturna.”"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ac408d866d22e360
+      - id: birth-2
+        text:
+          en: Jupiter angrily tears out her tongue and has [[mercury|Mercury]] lead her to the land of the dead.
+        cites:
+          - source: fasti
+            passage: 2.607–611
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "Jupiter fumed and wrenched from her the tongue"
+              - text: "He also called for Mercury"
+              - text: "Take her to deadland"
+              - text: "The orders of Jupiter were obeyed"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:afb0d1a286ad3013
+        flags:
+          - note: "No stored quote carries “to the land of the dead”, although the cited lines do. Recommended: add the quote “Take her to deadland” (Fasti 2.609), as on the page of Mercury."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The quote is added (standing rule of the owner, 2026-12-24)."
+      - id: birth-3
+        text:
+          en: On the way, it is said, she wins Mercury's heart, and he wants to use force.
+        cites:
+          - source: fasti
+            passage: 2.608–613
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "He also called for Mercury"
+              - text: "then it was, they say, that she won the heart of her divine conductor. He would have used force"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2d88a4af6c469dbc
+      - id: birth-4
+        text:
+          en: Lara, who can no longer speak, pleads with a look.
+        cites:
+          - source: fasti
+            passage: 2.613–614
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "for want of words she pleaded with a look, and all in vain she strove to speak with her dumb lips"
+          - source: fasti
+            passage: "2.599"
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "a Naiad nymph, Lara by name"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ef9dac9817bec03f
+      - id: birth-5
+        text:
+          en: She becomes pregnant and bears twins, the Lares.
+        cites:
+          - source: fasti
+            passage: 2.615–616
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "She went with child, and bore twins, who guard the cross-roads and ever keep watch in our city: they are the Lares"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0758bdeced7c914b
+  - id: gods-of-troy
+    title:
+      en: The Penates leave Troy
+    claims:
+      - id: troy-1
+        text:
+          en: In Virgil's *Aeneid*, as Troy falls, the dead Trojan Hector entrusts its household gods to Aeneas in a dream.
+        cites:
+          - source: aeneid
+            passage: 2.268–297
+            volume: aeneid-1
+            pages: [339, 341]
+            quotes:
+              - text: "there seemed to stand Hector"
+                page: 339
+              - text: "O surest hope of the Trojans"
+                page: 339
+              - text: "Troy falls from her lofty height"
+                page: 341
+              - text: "Troy commits to thee her holy things and household gods ; take them to share thy fortunes"
+                page: 341
+                shown:
+                  en:
+                    text: "Troy commits to thee her holy things and household gods; take them to share thy fortunes"
+          - source: aeneid
+            passage: 2.1–2
+            volume: aeneid-1
+            pages: [321]
+            quotes:
+              - text: "father Aeneas thus began"
+          - source: aeneid
+            passage: 1.483–484
+            volume: aeneid-1
+            pages: [301]
+            quotes:
+              - text: "Thrice had Achilles dragged Hector round the walls of Troy and was selling the lifeless body for gold"
+          - source: eneida
+            passage: 2.303–305
+            volume: eneida
+            pages: [79]
+            quotes:
+              - text: "Troia wśród zatraty, Tobie świętości , tobie oddaie Penaty , Tych weź za towarzyszów, tych obdarz fiolicą"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0ac212571f3d03e9
+      - id: troy-2
+        text:
+          en: Aeneas is to found a mighty city for them after he has wandered over the sea.
+        cites:
+          - source: aeneid
+            passage: 2.293–295
+            volume: aeneid-1
+            pages: [341]
+            quotes:
+              - text: "Troy commits to thee her holy things and household gods"
+              - text: "which, when thou hast wandered over the deep, thou shalt at last establish"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:16ae6866e03e6c5b
+      - id: troy-3
+        text:
+          en: When they flee, Aeneas asks his father Anchises to carry the gods, because he himself comes from battle and must first wash in running water.
+        cites:
+          - source: aeneid
+            passage: 2.717–720
+            volume: aeneid-1
+            pages: [369]
+            quotes:
+              - text: "Father, do thou take in thv hand the sacred things and our country's house- hold gods ; for me, fresh from such a conflict and recent carnage, it were sin to handle them, until I have washed me in a running stream"
+          - source: aeneid
+            passage: 2.747–748
+            volume: aeneid-1
+            pages: [371]
+            quotes:
+              - text: "Ascanius, my father Anchises, and the house- hold gods of Troy"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:754c17e7b02d1203
+  - id: voice-in-crete
+    title:
+      en: The Penates speak in Crete
+    claims:
+      - id: crete-1
+        text:
+          en: In the *Aeneid*, Aeneas begins to build his city in Crete, but a plague strikes.
+        cites:
+          - source: aeneid
+            passage: 3.129–139
+            volume: aeneid-1
+            pages: [383, 385]
+            quotes:
+              - text: "' On to Crete and our forefathers ! '"
+                page: 383
+              - text: "work on the walls of my chosen city"
+                page: 383
+              - text: "came a pestilence and season of death, to"
+                page: 383
+              - text: "the wasting of our bodies"
+                page: 385
+          - source: aeneid
+            passage: 2.1–2
+            volume: aeneid-1
+            pages: [321]
+            quotes:
+              - text: "father Aeneas thus began"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6f1aedf07196fc76
+      - id: crete-2
+        text:
+          en: One night, as he sleeps, the Penates of Troy seem to stand before him in the light of the full moon.
+        cites:
+          - source: aeneid
+            passage: 3.147–152
+            volume: aeneid-1
+            pages: [385]
+            quotes:
+              - text: "The sacred images of the gods, the Phrygian Penates, whom I had borne with me from Troy out of the midst of the burning city, seemed as I lay in slumber to stand before my eyes"
+              - text: "where the full moon streamed through the inset windows"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e688d9f9e845a508
+      - id: crete-3
+        text:
+          en: They say that [[apollo|Apollo]] sends them, and that he did not mean Aeneas to settle in Crete.
+        cites:
+          - source: aeneid
+            passage: 3.154–162
+            volume: aeneid-1
+            pages: [385]
+            quotes:
+              - text: "What Apollo shall tell thee on reaching Ortygia, he here utters, and lo ! he sends us unbidden to thy threshold"
+              - text: "Not these the shores the Delian Apollo counselled, not in Crete did he bid thee settle"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f28cc3b51c15f724
+      - id: crete-4
+        text:
+          en: Their lasting home, they say, is a land that the Greeks call Hesperia, and others Italy.
+        cites:
+          - source: aeneid
+            passage: 3.163–167
+            volume: aeneid-1
+            pages: [385]
+            quotes:
+              - text: "by Greeks named Hesperia"
+              - text: "now the rumour is that a younger race has called it from their leader's name Italy. This is our abiding home"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:24e4593abe3d5cd4
+      - id: crete-5
+        text:
+          en: The Penates promise to give empire to the city of his descendants.
+        cites:
+          - source: aeneid
+            passage: 3.156–159
+            volume: aeneid-1
+            pages: [385]
+            quotes:
+              - text: "we, too, shall exalt to heaven thy sons that are to be, and give empire to their city"
+          - source: aeneid
+            passage: "3.148"
+            volume: aeneid-1
+            pages: [385]
+            quotes:
+              - text: "the Phrygian Penates, whom I had borne with me from Troy"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b2d6396bbeab3f23
+      - id: crete-6
+        text:
+          en: Aeneas makes offerings at the hearth and leaves Crete.
+        cites:
+          - source: aeneid
+            passage: 3.172–191
+            volume: aeneid-1
+            pages: [387]
+            quotes:
+              - text: "Awed by such a vision and the voice of gods"
+              - text: "offer pure gifts upon the hearth"
+              - text: "This home, too, we quit and, leaving some behind, spread our sails"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:46d7f691ea8ed33a
+      - id: crete-7
+        text:
+          en: At last he greets the land destined for him, and the gods of Troy, and says that here is their home.
+        cites:
+          - source: aeneid
+            passage: 7.120–122
+            volume: aeneid-2
+            pages: [23]
+            quotes:
+              - text: "Hail, O land,” he cries, “destined as my due! and hail to you, ye faithful gods of Troy! Here is our home, here our country!"
+              - text: "For my father Anchises—now I recall it—bequeathed me this secret of fate"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7901e8fe41b9f960
+variants:
+  - id: mother-mania
+    of: birth-5
+    title:
+      en: Mania as the mother
+    noRelative: The Lares are one part of the group, and the relatives of one part stand in the sentences only.
+    claims:
+      - id: v-mania-1
+        text:
+          en: Smith's *Dictionary* names another mother of the Lares, Mania, an ancient Italian goddess of the underworld.
+        cites:
+          - source: smith
+            passage: Mania
+            volume: smith-2
+            pages: [930]
+            quotes:
+              - text: "MA'NIA, an ancient and formidable Italian, probably Etruscan, divinity of the lower world, is called the mother of the Manes or Lares"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b023535093bbda1d
+  - id: souls-of-the-dead
+    of: birth-5
+    title:
+      en: The Lares as spirits of the dead
+    noRelative: The version names no parents.
+    claims:
+      - id: v-souls-1
+        text:
+          en: According to Smith's *Dictionary*, the Lares of a house were the spirits of its good dead, raised to the rank of heroes.
+        cites:
+          - source: smith
+            passage: Lares
+            volume: smith-2
+            pages: [735]
+            quotes:
+              - text: "the former were the Manes of a house raised to the dignity of heroes"
+              - text: "it was not the spirits of all the dead that were honoured as Lares, but only the spirits of good men"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:50cd056ec7189db5
+      - id: v-souls-2
+        text:
+          en: Bulfinch calls them the souls of the ancestors, who watched over their descendants and protected them.
+        cites:
+          - source: bulfinch
+            passage: 1 p. 22
+            volume: bulfinch
+            pages: [34]
+            quotes:
+              - text: "The family Lars were held to be the souls of the ancestors, who watched over and protected their descendants"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f6dac6638803ec44
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Ovid writes that an altar to the Guardian Lares was founded on 1 May, with small images of them.
+        cites:
+          - source: fasti
+            passage: 5.129–130
+            volume: fasti-1
+            pages: [295]
+            quotes:
+              - text: "The Calends of May witnessed the foundation of an altar to the Guardian Lares, together with small images of the gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2f08b955d95070b0
+      - id: worship-2
+        text:
+          en: A dog, carved from the same stone, stood before their feet.
+        cites:
+          - source: fasti
+            passage: 5.137–138
+            volume: fasti-1
+            pages: [295]
+            quotes:
+              - text: "But a dog, carved out of the same stone, used to stand before their feet"
+              - text: "What was the reason for its standing with the Lar"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:209315905ebc254d
+      - id: worship-3
+        text:
+          en: According to Smith's *Dictionary*, the Lares received a portion of the food at the meals of the house.
+        cites:
+          - source: smith
+            passage: Lares
+            volume: smith-2
+            pages: [736]
+            quotes:
+              - text: "When the inhabitants of the house took their meals, some portion was offered to the Lares"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:134affc7898c16f6
+      - id: worship-4
+        text:
+          en: A bride's first duty in her husband's house was to sacrifice to them.
+        cites:
+          - source: smith
+            passage: Lares
+            volume: smith-2
+            pages: [736]
+            quotes:
+              - text: "When the young bride entered the house of her husband, her first duty was to offer a sacrifice to the Lares"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:341b1013e4cdf2bd
+      - id: worship-5
+        text:
+          en: For the Penates, a fire was always kept burning on the hearth, and salt and first fruits stood on the table.
+        cites:
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [195]
+            quotes:
+              - text: "so the private Penates had their place at the hearth of every house"
+              - text: "On the hearth a perpetual fire was kept up in their honour, and the table al- ways contained the salt-cellar and the firstlings of fruit for these divinities"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:35a14389af8a9a6a
+      - id: worship-6
+        text:
+          en: Whoever went abroad prayed to both for a happy return.
+        cites:
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [195]
+            quotes:
+              - text: "whoever went abroad prayed to the Penates and Lares for a happy return"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b56d933b4c6c32eb
+      - id: worship-7
+        text:
+          en: The Penates of the state had a chapel in Rome and were shown as two youths with lances.
+        cites:
+          - source: smith
+            passage: Penates
+            volume: smith-3
+            pages: [195]
+            quotes:
+              - text: "The public Penates of the city of Rome had a chapel somewhere about the centre of the city, in a place called sub Velia. They were represented as two youths with lances in their hands"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e0a8f7e23a9d46b2
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: The Caristia came on the day after the Feralia, the last day for the rites of the dead.
+        cites:
+          - source: fasti
+            passage: 2.567–570
+            volume: fasti-1
+            pages: [129]
+            quotes:
+              - text: "That day they name the Feralia"
+              - text: "it is the last day for propitiating the ghosts"
+          - source: fasti
+            passage: "2.617"
+            volume: fasti-1
+            pages: [131]
+            quotes:
+              - text: "The next day received its name of Caristia"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d97718e8e5f3c8e8
+      - id: festivals-2
+        text:
+          en: Relatives then gathered before the family gods; Ovid tells them to burn incense and set out food for the Lares.
+        cites:
+          - source: fasti
+            passage: 2.617–634
+            volume: fasti-1
+            pages: [131, 133]
+            quotes:
+              - text: "A crowd of near relations comes to meet the"
+                page: 131
+              - text: "Give incense to the family gods, ye virtuous ones"
+                page: 133
+              - text: "offer food, that the Lares, in their girt-up robes, may feed at the platter presented to them"
+                page: 133
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b832337decc46747
+      - id: festivals-3
+        text:
+          en: According to Smith's *Dictionary*, the Compitalia was a festival to appease the goddess Mania together with the Lares.
+        cites:
+          - source: smith
+            passage: Mania
+            volume: smith-2
+            pages: [930]
+            quotes:
+              - text: "divinity of the lower world, is called the mother of the Manes or Lares"
+              - text: "The festival of the Compitalia was celebrated as a propitiation to Mania in common with the Lares"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:75fba1d31a844bd7
+flags:
+  - note: "Two targets of the guide are missed. Worship and festivals have ten sentences together, where section 4.2 gives two to six; “The Penates leave Troy” has 56 words, where section 4.1 gives 60 to 160. Recommended: accept both, because the page is about two kinds of gods and its 675 words keep to the 300 to 700 of a group page."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "Both lengths are accepted (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:b027f9b50341bfdcfc34de6d867f16dd34c9a566d7508d757b03440de029236d

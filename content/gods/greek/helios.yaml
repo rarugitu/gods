@@ -1,0 +1,1591 @@
+# Polish name: Helios (genitive Heliosa). The page is in English only until it
+# is translated. For the translator: goblet, czara; crown of light, korona z
+# promieni; cock, kogut.
+id: helios
+pantheon: greek
+type: god
+name:
+  en: Helios
+original:
+  text: Ἥλιος
+  lang: grc
+otherNames:
+  - text: Helius
+    lang: en
+  - text: Hyperion
+    lang: en
+  - text: Hyperionides
+    lang: en
+  - text: Sol
+    lang: la
+  - text: Słońce
+    lang: pl
+domains:
+  - domain: sun
+    cites:
+      - source: homeric-hymns
+        passage: "31.1–9"
+        volume: hesiod-hymns
+        pages: [515]
+        quotes:
+          - text: "tireless Helios who is like the deathless gods"
+          - text: "As he rides in his chariot, he shines upon men and deathless gods"
+      - source: smith
+        passage: "Helios"
+        volume: smith-2
+        pages: [389]
+        quotes:
+          - text: "that is, the sun, or the god of the sun"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ac814101df86b57c
+  - domain: herds
+    cites:
+      - source: odyssey
+        passage: "12.127–130"
+        volume: odyssey-1
+        pages: [463]
+        quotes:
+          - text: "There in great numbers feed the kine of Helios and his goodly flocks, seven herds of kine and as many fair flocks of sheep"
+      - source: smith
+        passage: "Helios"
+        volume: smith-2
+        pages: [389]
+        quotes:
+          - text: "sacred flocks, especially of oxen, occur in most places where the worship of Helios was established"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:96590e1f07fbce6d
+symbols:
+  - id: chariot
+    name:
+      en: chariot
+    cites:
+      - source: homeric-hymns
+        passage: "31.7–16"
+        volume: hesiod-hymns
+        pages: [515]
+        quotes:
+          - text: "tireless Helios who is like the deathless gods"
+          - text: "As he rides in his chariot, he shines upon men and deathless gods"
+          - text: "golden-yoked chariot and horses"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aeb2753b3d22ec42
+  - id: horses
+    name:
+      en: horses
+    cites:
+      - source: homeric-hymns
+        passage: "2.62–63"
+        volume: hesiod-hymns
+        pages: [349]
+        quotes:
+          - text: "So they came to Helios, who is watchman of both gods and men, and stood in front of his horses"
+      - source: smith
+        passage: "Helios"
+        volume: smith-2
+        pages: [389]
+        quotes:
+          - text: "The horses and chariot with which Helios makes his daily career"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3ae9a4fb5580c829
+  - id: crown-of-light
+    name:
+      en: crown of light
+    cites:
+      - source: metamorphoses
+        passage: "2.31–41"
+        volume: metamorphoses-1
+        pages: [83]
+        quotes:
+          - text: "the Sun, with the eyes which behold all things"
+          - text: "his father put off his glittering crown of light"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d56a37c36b2cb4ca
+  - id: cattle
+    name:
+      en: cattle
+    cites:
+      - source: odyssey
+        passage: "12.127–130"
+        volume: odyssey-1
+        pages: [463]
+        quotes:
+          - text: "There in great numbers feed the kine of Helios"
+      - source: smith
+        passage: "Helios"
+        volume: smith-2
+        pages: [389]
+        quotes:
+          - text: "sacred flocks, especially of oxen, occur in most places where the worship of Helios was established"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9590390875c60793
+  - id: cock
+    name:
+      en: cock
+    cites:
+      - source: smith
+        passage: "Helios"
+        volume: smith-2
+        pages: [390]
+        quotes:
+          - text: "sacrifices offered to Helios consisted of"
+          - text: "Among the animals sacred to him, the cock is especially mentioned"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1ca681645ad3a566
+relatives:
+  - id: parent-hyperion
+    kind: parent
+    name:
+      en: Hyperion
+    ref: hyperion
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "371–374"
+        volume: hesiod-hymns
+        pages: [163]
+        quotes:
+          - text: "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)"
+      - source: homeric-hymns
+        passage: "2.26"
+        volume: hesiod-hymns
+        pages: [347]
+        quotes:
+          - text: "the lord Helios, Hyperion’s bright son"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:37467429031bb0e9
+  - id: parent-theia
+    kind: parent
+    name:
+      en: Theia
+    ref: theia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "371–374"
+        volume: hesiod-hymns
+        pages: [163]
+        quotes:
+          - text: "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8cfe32496d537838
+  - id: parent-euryphaessa
+    kind: parent
+    name:
+      en: Euryphaessa
+    ref: euryphaessa
+    variant: v-euryphaessa
+    cites:
+      - source: homeric-hymns
+        passage: "31.1–7"
+        volume: hesiod-hymns
+        pages: [515]
+        quotes:
+          - text: "glowing Helios whom"
+          - text: "For Hyperion wedded glorious Euryphaéssa, his own sister, who bare him lovely children, rosy-armed Eos and"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5698b8a2c5edb841
+  - id: sibling-selene
+    kind: sibling
+    name:
+      en: Selene
+    ref: selene
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "371–374"
+        volume: hesiod-hymns
+        pages: [163]
+        quotes:
+          - text: "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:13e0f14115d002e5
+  - id: sibling-eos
+    kind: sibling
+    name:
+      en: Eos
+    ref: eos
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "371–374"
+        volume: hesiod-hymns
+        pages: [163]
+        quotes:
+          - text: "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)"
+      - source: homeric-hymns
+        passage: "31.4–7"
+        volume: hesiod-hymns
+        pages: [515]
+        quotes:
+          - text: "who bare him lovely children, rosy-armed Eos and"
+          - text: "tireless Helios who is like the deathless gods"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d48a285a248a78fb
+  - id: consort-perseis
+    kind: consort
+    name:
+      en: Perseis
+    ref: perseis
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "956–958"
+        volume: hesiod-hymns
+        pages: [207]
+        quotes:
+          - text: "And Perseis, the daughter of Ocean, bare to unwearying Helios Circe and Aeétes the king"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9d3f5563dcc5f57a
+  - id: consort-neaera
+    kind: consort
+    name:
+      en: Neaera
+    ref: neaera
+    cites:
+      - source: odyssey
+        passage: "12.131–133"
+        volume: odyssey-1
+        pages: [463]
+        quotes:
+          - text: "fair-tressed nymphs, Phaethusa and Lampetie, whom beautiful Neaera bore to Helios Hyperion"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4fbbffe7a9e8738b
+  - id: consort-rhode
+    kind: consort
+    name:
+      en: Rhode
+    ref: rhode
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.4.5"
+        volume: apollodorus-1
+        pages: [99]
+        quotes:
+          - text: "Rhode, who was married to the Sun"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f04fbf5073d61ff1
+  - id: consort-clymene
+    kind: consort
+    name:
+      en: Clymene
+    ref: clymene-mother-of-phaethon
+    cites:
+      - source: metamorphoses
+        passage: "1.756–771"
+        volume: metamorphoses-1
+        pages: [75, 77]
+        quotes:
+          - text: "his mother, Clymene"
+            page: 75
+          - text: "I swear to you, my boy, that you are sprung from the Sun"
+            page: 77
+      - source: metamorphoses
+        passage: "2.36–43"
+        volume: metamorphoses-1
+        pages: [83]
+        quotes:
+          - text: "Phaéthon—a son no father need deny"
+          - text: "Thou art both worthy to be called my son, and Clymene has told thee thy true origin"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cd33cbf021ee6de3
+  - id: child-circe
+    kind: child
+    name:
+      en: Circe
+    ref: circe
+    otherParent: consort-perseis
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "956–958"
+        volume: hesiod-hymns
+        pages: [207]
+        quotes:
+          - text: "And Perseis, the daughter of Ocean, bare to unwearying Helios Circe and Aeétes the king"
+      - source: odyssey
+        passage: "10.135–139"
+        volume: odyssey-1
+        pages: [377]
+        quotes:
+          - text: "fair-tressed Circe"
+          - text: "both are sprung from Helius, who gives light to mortals, and from Perse, their mother"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:21892cf684c27f5a
+  - id: child-aeetes
+    kind: child
+    name:
+      en: Aeetes
+    ref: aeetes
+    otherParent: consort-perseis
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "956–958"
+        volume: hesiod-hymns
+        pages: [207]
+        quotes:
+          - text: "And Perseis, the daughter of Ocean, bare to unwearying Helios Circe and Aeétes the king"
+      - source: odyssey
+        passage: "10.135–139"
+        volume: odyssey-1
+        pages: [377]
+        quotes:
+          - text: "own sister to Aeetes of baneful mind; and both are sprung from Helius, who gives light to mortals, and from Perse, their mother"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6a365a99424b1a58
+  - id: child-pasiphae
+    kind: child
+    name:
+      en: Pasiphae
+    ref: pasiphae
+    otherParent: consort-perseis
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.1.2"
+        volume: apollodorus-1
+        pages: [369]
+        quotes:
+          - text: "married Pasiphae, daughter of the Sun"
+          - text: "and Perseis; but Asclepiades says"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2a0eeaa2e13bef6c
+  - id: child-phaethusa
+    kind: child
+    name:
+      en: Phaethusa
+    ref: phaethusa
+    otherParent: consort-neaera
+    cites:
+      - source: odyssey
+        passage: "12.131–133"
+        volume: odyssey-1
+        pages: [463]
+        quotes:
+          - text: "fair-tressed nymphs, Phaethusa and Lampetie, whom beautiful Neaera bore to Helios Hyperion"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7bc90b31d7714380
+  - id: child-lampetie
+    kind: child
+    name:
+      en: Lampetie
+    ref: lampetie
+    otherParent: consort-neaera
+    cites:
+      - source: odyssey
+        passage: "12.131–133"
+        volume: odyssey-1
+        pages: [463]
+        quotes:
+          - text: "fair-tressed nymphs, Phaethusa and Lampetie, whom beautiful Neaera bore to Helios Hyperion"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c1f37fa2d5874052
+  - id: child-sons-of-rhode
+    kind: child
+    name:
+      en: seven sons of Rhode
+    ref: sons-of-rhode
+    otherParent: consort-rhode
+    cites:
+      - source: smith
+        passage: "Rhodos"
+        volume: smith-3
+        pages: [664]
+        quotes:
+          - text: "sometimes called Rhode"
+          - text: "Helios was absent at the time"
+          - text: "by the nymph of the isle he then became the father of seven sons"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:50a15be25c3f25ed
+  - id: child-phaethon
+    kind: child
+    name:
+      en: Phaethon
+    ref: phaethon
+    otherParent: consort-clymene
+    cites:
+      - source: metamorphoses
+        passage: "1.750–752"
+        volume: metamorphoses-1
+        pages: [75]
+        quotes:
+          - text: "named Phaéthon, child of the Sun"
+      - source: metamorphoses
+        passage: "2.36–43"
+        volume: metamorphoses-1
+        pages: [83]
+        quotes:
+          - text: "Phaéthon—a son no father need deny"
+          - text: "Thou art both worthy to be called my son, and Clymene has told thee thy true origin"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:026137134cd084c3
+  - id: child-heliades
+    kind: child
+    name:
+      en: Heliades
+    ref: heliades
+    otherParent: consort-clymene
+    cites:
+      - source: metamorphoses
+        passage: "2.333–341"
+        volume: metamorphoses-1
+        pages: [103]
+        quotes:
+          - text: "Clymene, after she had spoken"
+          - text: "The Heliades, her daughters, join in her lamentation"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: "p. 458"
+        volume: metamorphoses-2
+        pages: [468]
+        quotes:
+          - text: "Heliades, daughters of the Sun-god and Clymene, mourn the death of"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:22f9339f04ae8242
+    flags:
+      - note: 'The quote "Clymene, after she had spoken" stands in line 2.333, outside the cited lines 2.340–341; the sentence v-heliades-1 cites it rightly. The verdict rests on the other quotes. Recommended: cite 2.333–341.'
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The citation is now 2.333–341 (standing rule of the owner, 2026-12-24)."
+  - id: child-phaethusa-clymene
+    kind: child
+    name:
+      en: Phaethusa
+    ref: phaethusa
+    otherParent: consort-clymene
+    variant: v-heliades
+    cites:
+      - source: metamorphoses
+        passage: "2.333–349"
+        volume: metamorphoses-1
+        pages: [103, 105]
+        quotes:
+          - text: "Clymene, after she had spoken"
+            page: 103
+          - text: "The Heliades, her daughters, join in her lamentation"
+            page: 103
+          - text: "the eldest, Phaéthusa"
+            page: 105
+          - text: "when the fair Lampetia tried to come to her"
+            page: 105
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: "p. 458"
+        volume: metamorphoses-2
+        pages: [468]
+        quotes:
+          - text: "Heliades, daughters of the Sun-god and Clymene, mourn the death of"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d71952f7434ff2b6
+    flags:
+      - note: 'The quote "Clymene, after she had spoken" stands in line 2.333, outside the cited lines 2.340–349; the sentence v-heliades-1 cites it rightly. The verdict rests on the other quotes. Recommended: cite 2.333–349.'
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The citation is now 2.333–349 (standing rule of the owner, 2026-12-24)."
+  - id: child-lampetie-clymene
+    kind: child
+    name:
+      en: Lampetie
+    ref: lampetie
+    otherParent: consort-clymene
+    variant: v-heliades
+    cites:
+      - source: metamorphoses
+        passage: "2.333–349"
+        volume: metamorphoses-1
+        pages: [103, 105]
+        quotes:
+          - text: "Clymene, after she had spoken"
+            page: 103
+          - text: "The Heliades, her daughters, join in her lamentation"
+            page: 103
+          - text: "the eldest, Phaéthusa"
+            page: 105
+          - text: "when the fair Lampetia tried to come to her"
+            page: 105
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: "p. 458"
+        volume: metamorphoses-2
+        pages: [468]
+        quotes:
+          - text: "Heliades, daughters of the Sun-god and Clymene, mourn the death of"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:43981601bcd5b302
+    flags:
+      - note: 'The quote "Clymene, after she had spoken" stands in line 2.333, outside the cited lines 2.340–349; the sentence v-heliades-1 cites it rightly. The verdict rests on the other quotes. Recommended: cite 2.333–349.'
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The citation is now 2.333–349 (standing rule of the owner, 2026-12-24)."
+  - id: counterpart-ra
+    kind: counterpart
+    name:
+      en: Ra
+    ref: egyptian/ra
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages: [300]
+        quotes:
+          - text: "Kronos, Helios"
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. 215"
+        volume: legends-of-the-gods
+        pages: [341]
+        quotes:
+          - text: "was discovered by Helios"
+          - text: "Le, Ra, o7 Rie"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:01018e9d292c184e
+summary:
+  - id: s1
+    text:
+      en: "Helios is the god of the sun, who shines upon gods and mortals."
+    cites:
+      - source: homeric-hymns
+        passage: "31.1–9"
+        volume: hesiod-hymns
+        pages: [515]
+        quotes:
+          - text: "tireless Helios who is like the deathless gods"
+          - text: "As he rides in his chariot, he shines upon men and deathless gods"
+      - source: smith
+        passage: "Helios"
+        volume: smith-2
+        pages: [389]
+        quotes:
+          - text: "that is, the sun, or the god of the sun"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:09c6b2b3614a4baf
+  - id: s2
+    text:
+      en: "He is a son of the [[titans|Titans]] Hyperion and Theia and a brother of Selene, the moon, and [[eos|Eos]], the dawn."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "371–374"
+        volume: hesiod-hymns
+        pages: [163]
+        quotes:
+          - text: "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)"
+      - source: smith
+        passage: "Titan"
+        volume: smith-3
+        pages: [1168]
+        quotes:
+          - text: "These Titans are Oceanus, Coeus, Crius, Hyperion, lapetus, Cronus, Theia"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5387141e1c2dd201
+  - id: s3
+    text:
+      en: "Every day he drives his chariot and horses across heaven and down to Ocean."
+    cites:
+      - source: homeric-hymns
+        passage: "31.7–16"
+        volume: hesiod-hymns
+        pages: [515]
+        quotes:
+          - text: "tireless Helios who is like the deathless gods"
+          - text: "he rests there upon the highest point of heaven, until he marvellously drives them down again through heaven to Ocean"
+      - source: smith
+        passage: "Helios"
+        volume: smith-2
+        pages: [389]
+        quotes:
+          - text: "The horses and chariot with which Helios makes his daily career"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a1014286d5277f3f
+  - id: s4
+    text:
+      en: "He sees and hears everything, and so he can tell [[demeter|Demeter]] who has carried off her daughter [[persephone|Persephone]]."
+    cites:
+      - source: iliad
+        passage: "3.277"
+        volume: iliad-1
+        pages: [163]
+        quotes:
+          - text: "thou Sun, that beholdest all things and hearest all things"
+      - source: homeric-hymns
+        passage: "2.62–81"
+        volume: hesiod-hymns
+        pages: [349, 351]
+        quotes:
+          - text: "So they came to Helios, who is watchman of both gods and men"
+            page: 349
+          - text: "Queen Demeter, daughter of rich-haired Rhea, I will tell you the truth"
+            page: 351
+          - text: "And Hades seized her"
+            page: 351
+      - source: smith
+        passage: "Helios"
+        volume: smith-2
+        pages: [389]
+        quotes:
+          - text: "as the god who sees"
+          - text: "hears every thing"
+          - text: "owing to his omniscience, he was able to be- tray to Hephaestus the faithlessness of Aphrodite, and to reveal to Demeter the carrying"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f2bc67f3c672d4d7
+  - id: s5
+    text:
+      en: "When the companions of the hero [[glossary:odysseus|Odysseus]] kill his cattle, he calls on [[zeus|Zeus]] and the other gods for vengeance."
+    cites:
+      - source: odyssey
+        passage: "12.374–381"
+        volume: odyssey-1
+        pages: [481]
+        quotes:
+          - text: "Swiftly then to Helios Hyperion came Lampetie"
+          - text: "Father Zeus and ye other blessed gods that are for ever, take vengeance now on the comrades of Odysseus, son of Laertes, who have insolently slain my kine"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2fbd30e2a9965504
+myths:
+  - id: drive
+    title:
+      en: The daily drive
+    claims:
+      - id: drive-1
+        text:
+          en: "In the *Homeric Hymns*, stallions carry Helios across heaven in a chariot with a golden yoke."
+        cites:
+          - source: homeric-hymns
+            passage: "31.7–16"
+            volume: hesiod-hymns
+            pages: [515]
+            quotes:
+              - text: "tireless Helios who is like the deathless gods"
+              - text: "As he rides in his chariot"
+              - text: "and stallions carry him"
+              - text: "golden-yoked chariot and horses"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ff8716b95ce6efa4
+      - id: drive-2
+        text:
+          en: "He gazes piercingly from a golden helmet, and bright rays beam from him."
+        cites:
+          - source: homeric-hymns
+            passage: "31.7–13"
+            volume: hesiod-hymns
+            pages: [515]
+            quotes:
+              - text: "tireless Helios who is like the deathless gods"
+              - text: "and piercingly he gazes with his"
+              - text: "eyes from his golden helmet"
+              - text: "Bright rays beam dazzlingly from him, and his bright locks streaming from the temples of his head gracefully enclose. his far-seen face"
+                shown:
+                  en:
+                    text: "Bright rays beam dazzlingly from him, and his bright locks streaming from the temples of his head gracefully enclose his far-seen face"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:928cf6724252ec7b
+      - id: drive-3
+        text:
+          en: "At the highest point of heaven he rests, and then he drives his horses down to Ocean."
+        cites:
+          - source: homeric-hymns
+            passage: "31.15–16"
+            volume: hesiod-hymns
+            pages: [515]
+            quotes:
+              - text: "when he has stayed his golden-yoked chariot and horses, he rests there upon the highest point of heaven, until he marvellously drives them down again through heaven to Ocean"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e2e23401d7543966
+      - id: drive-4
+        text:
+          en: "In Ovid’s *Metamorphoses*, his four winged horses are called Pyrois, Eous, Aethon and Phlegon."
+        cites:
+          - source: metamorphoses
+            passage: "2.153–160"
+            volume: metamorphoses-1
+            pages: [91]
+            quotes:
+              - text: "the sun’s swift horses, Pyrois, Eoüs, Aethon, and the fourth, Phlegon"
+              - text: "borne aloft upon their wings"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:02c1809a79ed097c
+      - id: drive-5
+        text:
+          en: "The chariot, with its golden axle and silver spokes, is the work of [[hephaestus|Hephaestus]]."
+        cites:
+          - source: metamorphoses
+            passage: "2.105–108"
+            volume: metamorphoses-1
+            pages: [87]
+            quotes:
+              - text: "that high chariot, the work of Vulcan. Its axle was of gold, the pole of gold; its wheels had golden tyres and a ring of silver spokes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2cfa0cd8e6c5828a
+      - id: drive-6
+        text:
+          en: "Neither Homer nor Hesiod says how he gets back to the east at night, according to Smith’s *Dictionary*."
+        cites:
+          - source: smith
+            passage: "Helios"
+            volume: smith-2
+            pages: [389]
+            quotes:
+              - text: "The manner in which Helios"
+              - text: "during the night passes from the western into the eastern ocean is not mentioned either by Homer or Hesiod"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c901a20ea5631253
+      - id: drive-7
+        text:
+          en: "Later poets, it says, let him sail there in a golden boat made by Hephaestus, or asleep in a golden bed."
+        cites:
+          - source: smith
+            passage: "Helios"
+            volume: smith-2
+            pages: [389]
+            quotes:
+              - text: "The manner in which Helios"
+              - text: "later poets make him sail in a golden boat round one-half of the earth, and thus arrive in the east"
+              - text: "This golden boat is the work of Hephaestus"
+              - text: "his nightly voyage while slumbering in a golden bed"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c3720b4911f59133
+  - id: witness
+    title:
+      en: The god who sees everything
+    claims:
+      - id: witness-1
+        text:
+          en: "In the *Iliad*, king Agamemnon calls on Helios, who sees and hears all things, to watch over the oaths before a duel."
+        cites:
+          - source: iliad
+            passage: "3.267–287"
+            volume: iliad-1
+            pages: [163]
+            quotes:
+              - text: "Agamemnon, king of men"
+              - text: "Agamemnon lifted up his hands and prayed aloud"
+              - text: "thou Sun, that beholdest all things and hearest all things"
+              - text: "be ye witnesses, and watch over the oaths of faith. If Alexander slay Menelaus"
+              - text: "But if so be fair-haired Menelaus shall slay Alexander"
+        check:
+          verdict: partly
+          note: '"king" is not in the cited lines: 3.276–287 name only Agamemnon. "Agamemnon, king of men" stands a little earlier on the same scan page (3.267). The rest is carried; he calls on the Sun together with Zeus, the rivers and the earth.'
+          date: 2026-12-28
+          fingerprint: sha256:79c736ad40b40e89
+      - id: witness-2
+        text:
+          en: "In the *Homeric Hymns*, neither god nor mortal will tell Demeter the truth about her lost daughter Persephone."
+        cites:
+          - source: homeric-hymns
+            passage: "2.42–58"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: "seeking her child. But no one would tell her the truth, neither god nor mortal man"
+              - text: "Queenly Demeter, bringer of seasons"
+              - text: "has rapt away Persephone"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dc7e1cc2e0a2835b
+      - id: witness-3
+        text:
+          en: "Together with [[hecate|Hecate]] she comes to Helios and stands in front of his horses."
+        cites:
+          - source: homeric-hymns
+            passage: "2.59–63"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: "So, then, said Hecate. And the daughter of rich- haired Rhea answered her not, but sped swiftly with her"
+              - text: "So they came to Helios, who is watchman of both gods and men, and stood in front of his horses"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b43542e2fd78a957
+      - id: witness-4
+        text:
+          en: "He pities her and tells her that Zeus has given Persephone to [[hades|Hades]] as his wife."
+        cites:
+          - source: homeric-hymns
+            passage: "2.74–81"
+            volume: hesiod-hymns
+            pages: [351]
+            quotes:
+              - text: "And the Son of Hyperion answered her: “Queen Demeter"
+              - text: "I greatly reverence and pity you in your grief for your trim-ankled daughter"
+              - text: "cloud-gathering Zeus who gave her to Hades, her father’s brother, to be called his buxom wife"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f4120a28913f2fa6
+      - id: witness-5
+        text:
+          en: "In the *Odyssey*, the minstrel Demodocus sings how Helios sees [[ares|Ares]] and [[aphrodite|Aphrodite]] lying together and brings the news to Hephaestus."
+        cites:
+          - source: odyssey
+            passage: "8.262–272"
+            volume: odyssey-1
+            pages: [301]
+            quotes:
+              - text: "bearing the clear-toned lyre for Demodocus"
+              - text: "But the minstrel struck the chords in prelude to his sweet lay and sang of the love of Ares and Aphrodite of the fair crown"
+              - text: "one came to him with tidings, even Helius, who had marked them as they lay"
+              - text: "And when Hephaestus heard the grievous tale"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fd8895c4b2617a17
+        flags:
+          - note: 'In the Odyssey this story is a song of the minstrel Demodocus (8.266–267), and the pages of Ares, Aphrodite and Hephaestus say so; here it is told without the singer (guide, section 5). Recommended: name him, for example "In the *Odyssey*, the minstrel Demodocus sings how Helios sees Ares and Aphrodite lying together and brings the news to Hephaestus", and cite 8.262–272, where his name stands.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The minstrel Demodocus is named, and the citation is now 8.262–272 (standing rule of the owner, 2026-12-24)."
+      - id: witness-6
+        text:
+          en: "When the two are caught in the bonds that Hephaestus has set, Helios, keeping watch for him, brings him word."
+        cites:
+          - source: odyssey
+            passage: "8.296–302"
+            volume: odyssey-1
+            pages: [303]
+            quotes:
+              - text: "about them clung"
+              - text: "the cunning bonds of the wise Hephaestus"
+              - text: "for Helius had kept watch for him and had brought him word"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ff504ff49d7af03c
+      - id: witness-7
+        text:
+          en: "Because he knows everything, Smith’s *Dictionary* suggests, he was confused with [[apollo|Apollo]], though the two were at first quite distinct."
+        cites:
+          - source: smith
+            passage: "Helios"
+            volume: smith-2
+            pages: [389]
+            quotes:
+              - text: "idea of Helios knowing every thing"
+              - text: "seems to have been the cause of Helios being confounded and identified with Apollo, though they were originally quite distinct"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e13a9556d810126e
+  - id: cattle-story
+    title:
+      en: The cattle on Thrinacia
+    claims:
+      - id: cattle-1
+        text:
+          en: "In the *Odyssey*, seven herds of cattle and seven flocks of sheep belong to Helios on the island of Thrinacia."
+        cites:
+          - source: odyssey
+            passage: "12.127–130"
+            volume: odyssey-1
+            pages: [463]
+            quotes:
+              - text: "And thou wilt come to the isle Thrinacia. There in great numbers feed the kine of Helios and his goodly flocks, seven herds of kine and as many fair flocks of sheep"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0943180942d4a46a
+      - id: cattle-2
+        text:
+          en: "His daughters, the nymphs Phaethusa and Lampetie, look after them."
+        cites:
+          - source: odyssey
+            passage: "12.131–136"
+            volume: odyssey-1
+            pages: [463]
+            quotes:
+              - text: "fair-tressed nymphs, Phaethusa and Lampetie, whom beautiful Neaera bore to Helios Hyperion"
+              - text: "keep the flocks of their father and his sleek kine"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8fa43d16da9c7f56
+      - id: cattle-3
+        text:
+          en: "The seer Teiresias warns Odysseus that he will lose his ship and his comrades if he harms the animals."
+        cites:
+          - source: odyssey
+            passage: "11.99–114"
+            volume: odyssey-1
+            pages: [415, 417]
+            quotes:
+              - text: "then the blameless seer spoke to me"
+                page: 415
+              - text: "there the kine and goodly flocks of Helios, who"
+                page: 415
+              - text: "But if thou harmest them, then I foresee ruin for thy ship and thy comrades"
+                page: 417
+          - source: odyssey
+            passage: "11.90–92"
+            volume: odyssey-1
+            pages: [415]
+            quotes:
+              - text: "Then there came up the spirit of the Theban Teiresias"
+              - text: "Odysseus of many devices"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ca0022206efb5568
+      - id: cattle-4
+        text:
+          en: "His men swear to spare them, but the South Wind blows for a full month, and the food runs out."
+        cites:
+          - source: odyssey
+            passage: "12.298–330"
+            volume: odyssey-1
+            pages: [475, 477, 479]
+            quotes:
+              - text: "no man may slay either cow or sheep in the blind folly of his mind"
+                page: 475
+              - text: "they straightway swore that they would not, even as I bade them"
+                page: 477
+              - text: "for a full month the South Wind blew unceas- ingly"
+                page: 477
+              - text: "been consumed from out the ship"
+                page: 479
+        check:
+          verdict: partly
+          note: "That the wind holds the ship there is only implied: 12.325–326 say that for a full month the South Wind blew without ceasing and no other wind rose but the East and the South. The oath and the food that runs out are carried."
+          date: 2026-12-28
+          fingerprint: sha256:8ff622adb12b918f
+      - id: cattle-5
+        text:
+          en: "While Odysseus sleeps, one of them, Eurylochus, persuades the others to sacrifice the best of the cattle."
+        cites:
+          - source: odyssey
+            passage: "12.338–353"
+            volume: odyssey-1
+            pages: [479]
+            quotes:
+              - text: "they shed sweet sleep upon my eye- lids. And meanwhile Eurylochus began to give evil counsel to my comrades"
+              - text: "let us drive off the best of the kine of Helios and offer sacrifice"
+              - text: "the rest of my com- rades gave assent"
+          - source: smith
+            passage: "Odysseus"
+            volume: smith-3
+            pages: [25]
+            quotes:
+              - text: "they killed the finest of the oxen while Odysseus was asleep"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6a5d993eb4386142
+      - id: cattle-6
+        text:
+          en: "When Lampetie brings him the news, Helios demands atonement, or he will go down to Hades and shine among the dead."
+        cites:
+          - source: odyssey
+            passage: "12.374–383"
+            volume: odyssey-1
+            pages: [481]
+            quotes:
+              - text: "Swiftly then to Helios Hyperion came Lampetie of the long robes, bearing tidings that we had slain his kine"
+              - text: "If they do not pay me fit atonement for the kine I will go down to Hades and shine among the dead."
+                shown:
+                  en: {}
+          - source: odyseja
+            passage: "12 p. 317"
+            volume: odyseja
+            pages: [330]
+            quotes:
+              - text: |-
+                  Jeśli kara za rozbój łotrów tych oszczędzi
+                  Zejdę w mroki Hadesu świecić nieboszczykom.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a335d4d36868f054
+      - id: cattle-7
+        text:
+          en: "Zeus asks him to go on shining and promises to shatter the ship with a thunderbolt."
+        cites:
+          - source: odyssey
+            passage: "12.384–388"
+            volume: odyssey-1
+            pages: [481, 483]
+            quotes:
+              - text: "Then Zeus, the cloud-gatherer, answered him and said: ‘ Helios, do thou verily shine on among the"
+                page: 481
+              - text: "I will soon smite their swift ship with my bright thunder-bolt, and shatter it to pieces"
+                page: 483
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6485e5e7edc02a63
+      - id: cattle-8
+        text:
+          en: "When it is at sea again, he strikes it, and only Odysseus survives."
+        cites:
+          - source: odyssey
+            passage: "12.403–419"
+            volume: odyssey-1
+            pages: [483, 485]
+            quotes:
+              - text: "when we had left that island"
+                page: 483
+              - text: "Zeus thundered and hurled his bolt upon the ship"
+                page: 485
+              - text: "my comrades fell from out the ship"
+                page: 485
+          - source: smith
+            passage: "Odysseus"
+            volume: smith-3
+            pages: [25]
+            quotes:
+              - text: "their ship was destroyed by Zeus with a flash of lightning. All were drowned with the ex- ception of Odysseus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9c69f594f377a60d
+  - id: goblet
+    title:
+      en: The goblet and the dragon chariot
+    claims:
+      - id: goblet-1
+        text:
+          en: "In Apollodorus, [[glossary:heracles|Heracles]] is ordered to fetch the cattle of Geryon, who has the body of three men grown together."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.10"
+            volume: apollodorus-1
+            pages: [277, 281]
+            quotes:
+              - text: "As a tenth labour he was ordered to fetch the kine of Geryon from Erythia"
+                page: 277
+              - text: "He had the body of three men grown together and joined in one at the waist"
+                page: 277
+              - text: "And Hercules, embarking the kine"
+                page: 281
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4db4c2b41f02a076
+      - id: goblet-2
+        text:
+          en: "Heated by the sun on his journey, he bends his bow at Helios."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.10"
+            volume: apollodorus-1
+            pages: [279]
+            quotes:
+              - text: "being heated by the Sun on his journey, he bent his bow at the god"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:60326f7bc26baf7b
+      - id: goblet-3
+        text:
+          en: "The god admires his boldness and gives him a golden goblet, in which Heracles crosses the ocean to Geryon’s island."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.10"
+            volume: apollodorus-1
+            pages: [277, 279]
+            quotes:
+              - text: "This island was inhabited by Geryon"
+                page: 277
+              - text: "who in admiration of his hardi- hood, gave him a golden goblet in which he crossed the ocean. And having reached Erythia"
+                page: 279
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:efa6a1b2cf8d879a
+      - id: goblet-4
+        text:
+          en: "He sails back in it with the cattle and returns it to the god."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.10"
+            volume: apollodorus-1
+            pages: [281]
+            quotes:
+              - text: "And Hercules, embarking the kine"
+              - text: "in the goblet and sailing across to Tartessus, gave back the goblet to the Sun"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7d509b93f3509e5d
+      - id: goblet-5
+        text:
+          en: "By Perseis, a daughter of Ocean, Helios is the father of king Aeetes and of Circe, who is skilled in all enchantments."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "956–958"
+            volume: hesiod-hymns
+            pages: [207]
+            quotes:
+              - text: "And Perseis, the daughter of Ocean, bare to unwearying Helios Circe and Aeétes the king"
+          - source: apollodorus
+            work: epitome
+            passage: "7.14"
+            volume: apollodorus-2
+            pages: [299]
+            quotes:
+              - text: "Circe, a daughter of the Sun and of Perse, and a sister of Aeetes; skilled in all enchant- ments was she"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2d4e918a83c79f9d
+      - id: goblet-6
+        text:
+          en: "Medea, the daughter of Aeetes, gets a chariot drawn by winged dragons from Helios and flees on it to Athens."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "958–962"
+            volume: hesiod-hymns
+            pages: [207]
+            quotes:
+              - text: "Aeétes, the son of Helios who shows light to men, took to wife fair-cheeked Idyia"
+              - text: "bare him neat-ankled Medea"
+          - source: apollodorus
+            work: library
+            passage: "1.9.28"
+            volume: apollodorus-1
+            pages: [189]
+            quotes:
+              - text: "the children whom Medea had"
+              - text: "having got from the Sun a car drawn by winged dragons she fled on it to Athens"
+        check:
+          verdict: partly
+          note: '"from him" reads as from Aeetes, the last man named. The passage says that Medea got the chariot from the Sun. The rest is carried.'
+          date: 2026-12-28
+          fingerprint: sha256:b18bb9f95a9ad9df
+  - id: phaethon-story
+    title:
+      en: Phaethon drives the chariot
+    claims:
+      - id: phaethon-1
+        text:
+          en: "In Ovid’s *Metamorphoses*, Phaethon, the son of Helios and Clymene, asks his father for proof of his birth."
+        cites:
+          - source: metamorphoses
+            passage: "1.756–771"
+            volume: metamorphoses-1
+            pages: [75, 77]
+            quotes:
+              - text: "his mother, Clymene"
+                page: 75
+              - text: "I swear to you, my boy, that you are sprung from the Sun"
+                page: 77
+          - source: metamorphoses
+            passage: "2.31–39"
+            volume: metamorphoses-1
+            pages: [83]
+            quotes:
+              - text: "the Sun, with the eyes which behold all things, looked on the youth"
+              - text: "if Clymene is not hiding her shame beneath an unreal pretence, grant me a proof, my father, by which all may know me for thy true son"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bddf0657a4e94000
+      - id: phaethon-2
+        text:
+          en: "Helios swears by the Styx, the water by which the gods swear, to grant any wish, and Phaethon asks for the chariot for a day."
+        cites:
+          - source: metamorphoses
+            passage: "2.42–48"
+            volume: metamorphoses-1
+            pages: [83]
+            quotes:
+              - text: "ask what boon thou wilt, that thou mayst receive it from my hand. And may that Stygian pool whereby gods swear"
+              - text: "the boy asked for his father’s chariot, and the right to drive his winged horses for a day"
+          - source: metamorphoses
+            passage: "2.101"
+            volume: metamorphoses-1
+            pages: [87]
+            quotes:
+              - text: "we have sworn it by the Styx"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1a820cd264acf541
+        flags:
+          - note: 'The Styx is named without a word on what it is, and it has no glossary entry (guide, sections 3 and 5). Recommended: say it from the cited lines (2.45–46), for example "by the Styx, the water by which the gods swear".'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says that the Styx is the water by which the gods swear (standing rule of the owner, 2026-12-24)."
+      - id: phaethon-3
+        text:
+          en: "He regrets his oath and warns his son that not even Zeus could drive this chariot."
+        cites:
+          - source: metamorphoses
+            passage: "2.49–62"
+            volume: metamorphoses-1
+            pages: [83, 85]
+            quotes:
+              - text: "The father repented him of his oath"
+                page: 83
+              - text: "even the lord of great Olympus, who hurls dread thunderbolts with his awful hand, could not drive this chariot ; and what have we greater than Jove?"
+                page: 85
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b455a1e95f171dd8
+      - id: phaethon-4
+        text:
+          en: "The safest path, he tells him, lies in the middle between sky and earth."
+        cites:
+          - source: metamorphoses
+            passage: "2.134–137"
+            volume: metamorphoses-1
+            pages: [89]
+            quotes:
+              - text: "that the sky and earth may have equal heat"
+              - text: "if thou goest too high thou wilt burn up the skies, if too low the earth. In the middle is the safest path."
+                shown:
+                  en:
+                    text: "[I]f thou goest too high thou wilt burn up the skies, if too low the earth. In the middle is the safest path."
+          - source: przemiany
+            passage: "2.137–139"
+            volume: przemiany-1
+            pages: [140]
+            quotes:
+              - text: "ani nazbyt nisko, Bobyś spalił lub Bogów, lub ziemian siedlisko. Najbespieczniej iść środkiem."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8db01b6cd8a1eb17
+      - id: phaethon-5
+        text:
+          en: "But Phaethon cannot control the horses, which leave their course, and the earth catches fire."
+        cites:
+          - source: metamorphoses
+            passage: "2.167–211"
+            volume: metamorphoses-1
+            pages: [93, 95]
+            quotes:
+              - text: "the team run wild and leave the well-beaten track"
+                page: 93
+              - text: "nor, if he did know, would he be able to control the steeds"
+                page: 93
+              - text: "But when the unhappy Phaéthon looked down"
+                page: 93
+              - text: "The earth bursts into flame, the highest parts first"
+                page: 95
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9e02ec9cf59a7838
+      - id: phaethon-6
+        text:
+          en: "Zeus kills him with a thunderbolt, and he falls from the chariot into the river Eridanus."
+        cites:
+          - source: metamorphoses
+            passage: "2.304–324"
+            volume: metamorphoses-1
+            pages: [101, 103]
+            quotes:
+              - text: "But the Almighty Father"
+                page: 101
+              - text: "a bolt, flung it from beside the ear at the charioteer and hurled him from the car"
+                page: 101
+              - text: "life as well, and thus quenched fire with blasting fire"
+                page: 103
+              - text: "But Phaéthon, fire ravaging his ruddy hair, is hurled headlong"
+                page: 103
+          - source: smith
+            passage: "Phaethon"
+            volume: smith-3
+            pages: [244]
+            quotes:
+              - text: "killed him with a flash of lightning, so that he fell down into the river Eridanus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:040d21a465689d88
+        flags:
+          - note: 'The page never says that Phaethon dies; "hurls him from the chariot" is softer than the passages (guide, section 6). Ovid says that the bolt hurled him from the car and from life as well (2.311–313), Smith that Zeus killed him. Recommended: "Zeus kills him with a thunderbolt, and he falls from the chariot into the river Eridanus."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says that Zeus kills him, with the words of 2.311–313 as a further quote (standing rule of the owner, 2026-12-24)."
+      - id: phaethon-7
+        text:
+          en: "His sisters, the Heliades, mourn him until they turn into trees, and their tears harden into amber."
+        cites:
+          - source: metamorphoses
+            passage: "2.340–366"
+            volume: metamorphoses-1
+            pages: [103, 105]
+            quotes:
+              - text: "The Heliades, her daughters, join in her lamentation"
+                page: 103
+              - text: "they call night and day upon their brother"
+                page: 105
+              - text: "these tears, hardened into amber by the sun, drop down from the new-made trees"
+                page: 105
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:00fe8a304e730d35
+      - id: phaethon-8
+        text:
+          en: "In his grief Helios refuses to drive again, until all the gods beg him and Zeus adds threats."
+        cites:
+          - source: metamorphoses
+            passage: "2.381–400"
+            volume: metamorphoses-1
+            pages: [107, 109]
+            quotes:
+              - text: "gives over his soul to grief, to grief adds rage, and refuses to do service to the world"
+                page: 107
+              - text: "Let any else who chooses drive the chariot of light"
+                page: 107
+              - text: "all the gods stand around him, and beg him humbly not to plunge the world in dark- ness. Jove himself seeks to excuse the bolt he hurled, and to his prayers adds threats"
+                page: 107
+              - text: "Then Phoebus yokes his team again"
+                page: 109
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7e2447b475e488f6
+  - id: rhodes
+    title:
+      en: The island of Rhodes
+    claims:
+      - id: rhodes-1
+        text:
+          en: "According to Smith’s *Dictionary*, Helios is absent when the gods share out the earth, and nobody draws a lot for him."
+        cites:
+          - source: smith
+            passage: "Rhodos"
+            volume: smith-3
+            pages: [664]
+            quotes:
+              - text: "When the gods distributed among themselves the various countries of the earth"
+              - text: "Helios was absent at the time ; and as no one drew a lot for him, he was not to have any share"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7e9b6191b12ab0bc
+      - id: rhodes-2
+        text:
+          en: "At that moment the island of Rhodes rises from the sea, and with the consent of Zeus he takes it."
+        cites:
+          - source: smith
+            passage: "Rhodos"
+            volume: smith-3
+            pages: [664]
+            quotes:
+              - text: "Helios was absent at the time"
+              - text: "at that moment the island of Rhodes rose out of the sea, and with the consent of Zeus he took possession of it"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a7a4125fe3033b10
+      - id: rhodes-3
+        text:
+          en: "By Rhode, the nymph of the island, he becomes the father of seven sons."
+        cites:
+          - source: smith
+            passage: "Rhodos"
+            volume: smith-3
+            pages: [664]
+            quotes:
+              - text: "sometimes called Rhode. The island of Rhodes was believed to have derived its name from her"
+              - text: "Helios was absent at the time"
+              - text: "by the nymph of the isle he then became the father of seven sons"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d646ac1594ac1b85
+      - id: rhodes-4
+        text:
+          en: "Every year, Frazer writes in his notes to Apollodorus, the Rhodians threw a chariot and four horses into the sea for him."
+        cites:
+          - source: edition-notes
+            work: apollodorus-1
+            passage: "p. 34"
+            volume: apollodorus-1
+            pages: [98]
+            quotes:
+              - text: "Every year the Rhodians threw into the sea a chariot and four horses for the use of the Sun"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fef338bd7e4643d1
+      - id: rhodes-5
+        text:
+          en: "The Colossus of Rhodes, according to Smith’s *Dictionary*, was a statue of Helios 70 cubits high, which an earthquake overthrew."
+        cites:
+          - source: smith
+            passage: "Helios"
+            volume: smith-2
+            pages: [390]
+            quotes:
+              - text: "the famous colossus of Rhodes was a representation of Helios : it was 70 cubits in height, and, being overthrown by an earthquake"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a8ce811cac507b3d
+      - id: rhodes-6
+        text:
+          en: "Among the animals sacrificed to him, it says, were white rams, bulls and especially white horses."
+        cites:
+          - source: smith
+            passage: "Helios"
+            volume: smith-2
+            pages: [390]
+            quotes:
+              - text: "sacrifices offered to Helios consisted of white rams, boars, bulls, goats, lambs, especially white horses, and honey"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c8a69c8fac7cd64b
+variants:
+  - id: v-euryphaessa
+    of: parent-theia
+    title:
+      en: Euryphaessa as the mother
+    claims:
+      - id: v-euryphaessa-1
+        text:
+          en: "In the *Homeric Hymns*, the mother of Helios, Selene and Eos is Euryphaessa, the sister and wife of Hyperion."
+        cites:
+          - source: homeric-hymns
+            passage: "31.1–7"
+            volume: hesiod-hymns
+            pages: [515]
+            quotes:
+              - text: "For Hyperion wedded glorious Euryphaéssa, his own sister, who bare him lovely children, rosy-armed Eos and"
+              - text: "Selene and tireless Helios who is like the deathless gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fe73f011d32bc79c
+  - id: v-heliades
+    of: child-phaethusa
+    title:
+      en: Clymene’s daughters
+    claims:
+      - id: v-heliades-1
+        text:
+          en: "In Ovid’s *Metamorphoses*, Phaethusa and Lampetie are daughters of Clymene and mourn Phaethon as their brother."
+        cites:
+          - source: metamorphoses
+            passage: "2.333–349"
+            volume: metamorphoses-1
+            pages: [103, 105]
+            quotes:
+              - text: "Clymene, after she had spoken"
+                page: 103
+              - text: "The Heliades, her daughters, join in her lamentation"
+                page: 103
+              - text: "they call night and day upon their brother"
+                page: 105
+              - text: "the eldest, Phaéthusa"
+                page: 105
+              - text: "when the fair Lampetia tried to come to her"
+                page: 105
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: "p. 458"
+            volume: metamorphoses-2
+            pages: [468]
+            quotes:
+              - text: "Heliades, daughters of the Sun-god and Clymene, mourn the death of"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a0cfe7a2717ad3bc
+flags:
+  - note: >-
+      Phaethon's story is told in full only by Ovid among the listed works; the guide (section 8, rule 3, and point 6 of
+      section 17) would put it on a Roman page, with one line here. There is no page of the Roman Sol. Smith's Dictionary
+      tells the story under the Greek names Helios and Zeus and names Greek authors for it. Recommended: keep it here in
+      full, under the Greek names, with Ovid named.
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes, the story stays here, with Ovid named (standing rule of the owner, 2026-12-24)."

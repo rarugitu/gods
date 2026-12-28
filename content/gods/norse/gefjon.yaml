@@ -1,0 +1,931 @@
+# Gefjon. English draft, 2026-12-28. Polish name, for the translation: Gefjon (Gefjon).
+id: gefjon
+pantheon: norse
+type: god
+name:
+  en: Gefjon
+original:
+  text: Gefjun
+  lang: non
+otherNames:
+  - text: Gefion
+    lang: en
+domains:
+  - domain: farming
+    cites:
+      - source: edition-notes
+        work: prose-edda
+        passage: "p. 242"
+        volume: prose-edda
+        pages: [250]
+        quotes:
+          - text: "Gefjun is usually interpreted as a goddess of agri- culture"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:479fb80dfd5a7145
+  - domain: dead
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages: [105]
+        quotes:
+          - text: "The fourth is Gefjun, who is a may, and those who die maids become her hand-maidens."
+      - source: juengere-edda
+        work: gylfaginning
+        passage: "35"
+        volume: juengere-edda
+        pages: [87]
+        quotes:
+          - text: "Die vierte ift Befjon, eine Jungfrau, der alle dienen, die als Jungfrauen fterben."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:65191284ef13e681
+relatives:
+  - id: consort-giant
+    kind: consort
+    name:
+      en: a giant
+    ref: gefjon-giant
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "1"
+        volume: prose-edda
+        pages: [57]
+        quotes:
+          - text: "her name was Gefjun."
+          - text: "She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c85b88b49bfd7567
+  - id: consort-skjold
+    kind: consort
+    name:
+      en: Skjold
+    ref: skjold
+    variant: v-skjold
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "5"
+        volume: heimskringla-1
+        pages: [243, 244]
+        quotes:
+          - text: "Then he sent Gefion across the sound to the north, to discover new countries ; and she came to King Gylfe, who gave her a ploughgate of land."
+            page: 243
+          - text: "Skiold, a son of Odin, married her, and they dwelt at Leidre."
+            page: 244
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:794e97f3273ba656
+  - id: child-sons
+    kind: child
+    name:
+      en: four sons of Gefjon
+    ref: gefjon-sons
+    otherParent: consort-giant
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "1"
+        volume: prose-edda
+        pages: [57]
+        quotes:
+          - text: "her name was Gefjun."
+          - text: "She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c904dc723ee76fad
+summary:
+  - id: s1
+    text:
+      en: "Gefjon is a Norse goddess, and women who die as maidens become her handmaids."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages: [105]
+        quotes:
+          - text: "Whicli are the goddesses ?"
+          - text: "The fourth is Gefjun, who is a may, and those who die maids become her hand-maidens."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9801b14cc79a1d46
+  - id: s2
+    text:
+      en: "The *Prose Edda* tells how she ploughs a piece of land out of Sweden with four oxen."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "1"
+        volume: prose-edda
+        pages: [57]
+        quotes:
+          - text: "King Gylfe ruled the lands that are now called Svithjod (Sweden)."
+          - text: "her name was Gefjun."
+          - text: "She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow."
+          - text: "Then went the plow so hard and deep that it tore up the land"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:681613f2f311a939
+  - id: s3
+    text:
+      en: "The land becomes the Danish island of Seeland."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "1"
+        volume: prose-edda
+        pages: [57]
+        quotes:
+          - text: "There Gef- jun set the land, gave it a name and called it See- land."
+      - source: edition-notes
+        work: prose-edda
+        passage: "p. 242"
+        volume: prose-edda
+        pages: [250]
+        quotes:
+          - text: "Denmark's increase (Seeland)"
+      - source: edition-notes
+        work: prose-edda
+        passage: "p. 231"
+        volume: prose-edda
+        pages: [239]
+        quotes:
+          - text: "The grassy isle is Seeland."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f81aafde20aa76ef
+  - id: s4
+    text:
+      en: "The oxen are her own sons by a giant."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "1"
+        volume: prose-edda
+        pages: [57]
+        quotes:
+          - text: "her name was Gefjun."
+          - text: "She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:50b4a6ffe862dde5
+  - id: s5
+    text:
+      en: "In the *Poetic Edda*, [[loki|Loki]] insults her, and [[odin|Odin]] says that it is mad of him to rouse her anger."
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "20–21"
+        volume: poetic-edda
+        pages: [198, 199]
+        quotes:
+          - text: "Loki spake: 20. “Be silent, Gefjun! for now shall I say Who led thee to evil life ;"
+            page: 198
+          - text: "Othin spake: 21. “Mad art thou, Loki, and little of wit, The wrath of Gefjun to rouse;"
+            page: 199
+    check:
+      verdict: partly
+      note: 'The deed is there, the sentence can be read wrongly. Stanza 21 says that Loki is mad because he rouses the wrath of Gefjon; "calls him mad to rouse her anger" also reads as if Odin meant to rouse it.'
+      date: 2026-12-28
+      fingerprint: sha256:4ed2839980d73385
+    flags:
+      - note: 'The sentence can be read as if Odin wanted to rouse her anger. Recommended: "In the *Poetic Edda*, Loki insults her, and Odin says that it is mad of him to rouse her anger." (links as now).'
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "Done: the sentence now has the recommended wording (standing rule of the owner, 2026-12-24)."
+myths:
+  - id: gift
+    title:
+      en: King Gylfi's gift
+    claims:
+      - id: gift-1
+        text:
+          en: "In the *Prose Edda*, Gylfi, a king in Sweden, wants to reward a travelling woman who has entertained him."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "King Gylfe ruled the lands that are now called Svithjod (Sweden). Of him it is said that he gave to a wayfaring woman, as a reward for the entertainment she had afforded him by her story-telling"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8247212c4513b94a
+        flags:
+          - note: 'Guide, section 2, rule 7: "by her story-telling" stands only in Anderson. The German Edda (Gylfis Betörung 1) has "als Lohn für ihre Unterhaltung", for her entertainment, without stories. Recommended: leave the stories out: "... wants to reward a travelling woman who has entertained him."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done: the stories are left out (standing rule of the owner, 2026-12-24)."
+      - id: gift-2
+        text:
+          en: "He gives her as much ploughland in his kingdom as four oxen can plough in a day and a night."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "he gave to a wayfaring woman"
+              - text: "a plow-lan(J. in his realm, as large as four oxen could plow it in a day and a night."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:72edb99a3f65050d
+      - id: gift-3
+        text:
+          en: "The woman is Gefjon, who is of the race of the [[glossary:aesir-and-vanir|Aesir]]."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "But this woman was of the asa-race ; her name was Gefjun."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e91dcc06365e5692
+      - id: gift-4
+        text:
+          en: "She fetches four oxen from Jotunheim in the north, the home of the giants."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "her name was Gefjun."
+              - text: "She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow."
+          - source: juengere-edda
+            work: gylfaginning
+            passage: "1"
+            volume: juengere-edda
+            pages: [56]
+            quotes:
+              - text: "Sie holte ſich vier Ochſen aus dem hohen Norden, aus Riefenheim"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b07310cdc8bb3cb2
+      - id: gift-5
+        text:
+          en: "They are her own sons by a giant, and she sets them before the plough."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "her name was Gefjun."
+              - text: "She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:05e7e3e5f468f43b
+  - id: island
+    title:
+      en: The island of Seeland
+    claims:
+      - id: island-1
+        text:
+          en: "The plough cuts so deep that it tears up the land."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "Then went the plow so hard and deep that it tore up the land"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:561f03a8818ed017
+        flags:
+          - note: 'Guide, section 2, rule 7: the translations disagree. Anderson has "so hard and deep", the German Edda (Gylfis Betörung 1) "so breit und tief", so broad and deep. Recommended: keep what both have: "The plough cuts so deep that it tears up the land."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done: the sentence keeps what both translations have (standing rule of the owner, 2026-12-24)."
+      - id: island-2
+        text:
+          en: "The oxen draw the land westward into the sea and come to a stop in a sound."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "the oxen drew it westward into the sea, until it stood still in a sound."
+          - source: juengere-edda
+            work: gylfaginning
+            passage: "1"
+            volume: juengere-edda
+            pages: [56]
+            quotes:
+              - text: "die Ochſen es aufs Meer hinauszogen und weiter in weſt⸗ liher Richtung, bis fie in einem Sunde ftehen blieben."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cb83e47db07f728f
+      - id: island-3
+        text:
+          en: "There Gefjon makes the land fast and names it Seeland."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "There Gef- jun set the land, gave it a name and called it See- land."
+          - source: juengere-edda
+            work: gylfaginning
+            passage: "1"
+            volume: juengere-edda
+            pages: [56]
+            quotes:
+              - text: "Befjon das Land feft, gab ihm einen Namen und nannte es Seeland."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ddd9c171a81cd38f
+      - id: island-4
+        text:
+          en: "In the place that the land has left there is now a lake, Lake Malar in Sweden."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "And where the land had been taken away became afterward a sea, which in Sweden is now called Logrinn (the Lake, the Malar Lake in Sweden)."
+          - source: edition-notes
+            work: prose-edda
+            passage: "p. 231"
+            volume: prose-edda
+            pages: [239]
+            quotes:
+              - text: "It here stands for Lake Malar, in Sweden."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5cf1935c12d824ea
+      - id: island-5
+        text:
+          en: "The bays of the lake match the headlands of Seeland."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57, 58]
+            quotes:
+              - text: "And in the Malar Lake the bays cor-"
+                page: 57
+              - text: "respond to the capes in Seeland."
+                page: 58
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:18cd5d76afdaff20
+      - id: island-6
+        text:
+          en: "The *Prose Edda* quotes the poet Bragi the Old, who says that Gefjon is glad as she draws the land away from Gylfi."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [58]
+            quotes:
+              - text: "Thus says Brage, the old skald :"
+              - text: "Gefjun glad Drew from Gylfe The excellent land, Denmark's increase"
+                shown:
+                  en:
+                    text: |-
+                      Gefjun glad
+                      Drew from Gylfe
+                      The excellent land,
+                      Denmark's increase
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:aeb28d2bf52cdef4
+        flags:
+          - note: 'Two points of style. A myth is told in the present tense (guide, section 5), and "The book" has no name before it in this block. Recommended: "The *Prose Edda* quotes the poet Bragi the Old, who says that Gefjon is glad as she draws the land away from Gylfi."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done: the sentence now has the recommended wording (standing rule of the owner, 2026-12-24)."
+      - id: island-7
+        text:
+          en: "In his verses the oxen have four heads and eight eyes, and steam rises as they run."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [58]
+            quotes:
+              - text: "So that it reeked From the running beasts. Four heads and eight eyes Bore the oxen"
+          - source: edition-notes
+            work: prose-edda
+            passage: "p. 242"
+            volume: prose-edda
+            pages: [250]
+            quotes:
+              - text: "so that it reeked (steamed) from the running oxen."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:33b22b6f82fcc42d
+  - id: maidens
+    title:
+      en: The fourth of the goddesses
+    claims:
+      - id: maidens-1
+        text:
+          en: "The *Prose Edda* counts Gefjon as the fourth of the goddesses."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages: [105]
+            quotes:
+              - text: "Whicli are the goddesses ?"
+              - text: "The fourth is Gefjun"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4233f0f1ea1c9e39
+      - id: maidens-2
+        text:
+          en: "It calls her a maiden here, although it gives her four sons in the story of the plough."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "1"
+            volume: prose-edda
+            pages: [57]
+            quotes:
+              - text: "her name was Gefjun."
+              - text: "She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow."
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages: [105]
+            quotes:
+              - text: "The fourth is Gefjun, who is a may, and those who die maids become her hand-maidens."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e8c69ce14544d6ff
+      - id: maidens-3
+        text:
+          en: "Those who die as maidens become her handmaids."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages: [105]
+            quotes:
+              - text: "The fourth is Gefjun, who is a may, and those who die maids become her hand-maidens."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8afd36c833c4d5bf
+      - id: maidens-4
+        text:
+          en: "She is among the goddesses at the feast that the gods hold when [[aegir-and-ran|Aegir]] visits [[glossary:asgard|Asgard]]."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "1"
+            volume: prose-edda
+            pages: [161]
+            quotes:
+              - text: "He made a journey to Asgard."
+              - text: "Then went the asas to their feast"
+              - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun"
+          - source: prose-edda
+            work: poetical-diction
+            passage: "p. 187"
+            volume: prose-edda
+            pages: [195]
+            quotes:
+              - text: "^ger made a visit to Asgard"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e442709bb7669d24
+  - id: insult
+    title:
+      en: Loki's insult
+    claims:
+      - id: insult-1
+        text:
+          en: "In a poem of the *Poetic Edda*, there is a feast in the hall of Aegir, where Loki insults the gods and goddesses."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1–3"
+            volume: poetic-edda
+            pages: [191, 193]
+            quotes:
+              - text: "Ægir, who was also called Gymir, had prepared ale for the gods"
+                page: 191
+              - text: "In shall I go into Ægir’s hall, For the feast I fain would see;"
+                page: 193
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 151"
+            volume: poetic-edda
+            pages: [191]
+            quotes:
+              - text: "Loki’s taunts to the assembled gods and goddesses"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:28e39860d366c5cb
+        flags:
+          - note: 'The second quote ("In shall I go into Ægir''s hall") is stanza 3, but the citation says Lokasenna 1. Recommended: passage "1–3", pages as now.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: 'Done: the passage is now "1–3" (standing rule of the owner, 2026-12-24).'
+      - id: insult-2
+        text:
+          en: "While he quarrels with [[bragi|Bragi]], Gefjon asks the two gods why they stir up hatred with bitter words."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "18–19"
+            volume: poetic-edda
+            pages: [198]
+            quotes:
+              - text: "To Loki I speak not with spiteful words"
+              - text: "And Bragi I calm, who is hot with beer, For I wish not that fierce they should fight."
+              - text: "Gefjun spake: 19. “Why, ye gods twain, with bitter tongues Raise hate among us here?"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:12afef20082384da
+      - id: insult-3
+        text:
+          en: "Loki tells her to be silent and says that she lay with a handsome boy who gave her a bright necklace."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "20"
+            volume: poetic-edda
+            pages: [198]
+            quotes:
+              - text: "Loki spake: 20. “Be silent, Gefjun! for now shall I say Who led thee to evil life ; The boy so fair gave a necklace bright, And about him thy leg was laid."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f9febd5554f8a470
+      - id: insult-4
+        text:
+          en: "Bellows, the translator of the poem, notes that nothing is known of this event."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 158"
+            volume: poetic-edda
+            pages: [198]
+            quotes:
+              - text: "Nothing is known of the incident here mentioned."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b12bd08d991cdf3d
+      - id: insult-5
+        text:
+          en: "Odin says that it is mad of Loki to rouse the anger of Gefjon."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "21"
+            volume: poetic-edda
+            pages: [199]
+            quotes:
+              - text: "Othin spake:"
+              - text: "Mad art thou, Loki, and little of wit, The wrath of Gefjun to rouse; For the fate that is set for all she sees, Even as I, methinks."
+                shown:
+                  en:
+                    text: |-
+                      Mad art thou, Loki, and little of wit,
+                      The wrath of Gefjun to rouse;
+                      For the fate that is set for all she sees,
+                      Even as I, methinks.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: "p. 58–59"
+            volume: edda-lelewel-1828
+            pages: [32]
+            quotes:
+              - text: "Szalony'ś Loku i bez rozsądku, gdy gniéw Gefiony obudzasz: losy żyjących jéj są wiadome, równie jak mnie."
+                fromImage: true
+        check:
+          verdict: partly
+          note: 'Two faults. The relative clause "who sees the fate of all" stands as a fact of the page, but it is Odin''s speech, and he adds "methinks". And "calls Loki mad to rouse the anger of Gefjon" also reads as if Odin meant to rouse it; stanza 21 says that it is mad of Loki to rouse it.'
+          date: 2026-12-28
+          fingerprint: sha256:1c71be6ddd9e7372
+        flags:
+          - note: 'A speech told as fact, and an unclear "to rouse". Recommended, as two sentences: "Odin says that it is mad of Loki to rouse the anger of Gefjon." and "He thinks that she sees the fate of all, as he does himself.", the second with a new id and the same citations.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done: two sentences, the second is insult-9 with the same citations (standing rule of the owner, 2026-12-24)."
+      - id: insult-9
+        text:
+          en: "He thinks that she sees the fate of all, as he does himself."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "21"
+            volume: poetic-edda
+            pages: [199]
+            quotes:
+              - text: "Othin spake:"
+              - text: "Mad art thou, Loki, and little of wit, The wrath of Gefjun to rouse; For the fate that is set for all she sees, Even as I, methinks."
+          - source: edda-lelewel
+            work: ed-1828
+            passage: "p. 58–59"
+            volume: edda-lelewel-1828
+            pages: [32]
+            quotes:
+              - text: "Szalony'ś Loku i bez rozsądku, gdy gniéw Gefiony obudzasz: losy żyjących jéj są wiadome, równie jak mnie."
+                fromImage: true
+      - id: insult-6
+        text:
+          en: "Bellows finds that these words fit [[frigg|Frigg]] and nothing that is known of Gefjon."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 158–159"
+            volume: poetic-edda
+            pages: [198, 199]
+            quotes:
+              - text: "Certainly Othin’s"
+                page: 198
+              - text: "answer (stanza 21, lines 3-4) fits Frigg perfectly, for she shared his knowledge of the future, whereas it has no relation to anything known of Gefjun."
+                page: 199
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d838f0314684c927
+      - id: insult-7
+        text:
+          en: "He mentions a suggestion that Gefjon is really Frigg under another name."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 158"
+            volume: poetic-edda
+            pages: [198]
+            quotes:
+              - text: "it has been suggested that Gefjun is really Frigg under another name"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:739f2f8e0c06c43e
+      - id: insult-8
+        text:
+          en: "The page of [[loki|Loki]] tells more of this quarrel."
+        exempt: Navigation. The story is cited there.
+        check:
+          verdict: partly
+          note: 'Compared with the page of Loki: it does not tell "the whole quarrel". It has Odin, Frigg, Baldr and Thor, but neither the quarrel with Bragi nor the words with Gefjon.'
+          date: 2026-12-28
+          fingerprint: sha256:7c4f93f93a852ed5
+        flags:
+          - note: 'The page of Loki does not tell the whole quarrel. Recommended: "The page of Loki tells more of this quarrel." (link as now), like the sentence on the page of Aegir and Ran.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done: the sentence now has the recommended wording (standing rule of the owner, 2026-12-24)."
+  - id: denmark
+    title:
+      en: Gefjon in Denmark
+    claims:
+      - id: denmark-1
+        text:
+          en: "Anderson, the translator of the *Prose Edda*, writes that Gefjon is usually explained as a goddess of farming."
+        cites:
+          - source: edition-notes
+            work: prose-edda
+            passage: "p. 242"
+            volume: prose-edda
+            pages: [250]
+            quotes:
+              - text: "Gefjun is usually interpreted as a goddess of agri- culture"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0fe7d8f0e1e6378f
+      - id: denmark-2
+        text:
+          en: "Neckel, who translated the book into German, writes that she was worshipped in pagan Denmark."
+        cites:
+          - source: edition-notes
+            work: juengere-edda
+            passage: "p. 18"
+            volume: juengere-edda
+            pages: [25]
+            quotes:
+              - text: "Daß Gefjon, wahrfcheinlich als Toten: und Frucht⸗ barkeitsgöttin, im heidnifchen Dänemarf verehrt worden ift"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c0fea6c0c8859b6c
+      - id: denmark-3
+        text:
+          en: "He thinks that she was probably a goddess of the dead and of fertility."
+        cites:
+          - source: edition-notes
+            work: juengere-edda
+            passage: "p. 18"
+            volume: juengere-edda
+            pages: [25]
+            quotes:
+              - text: "Daß Gefjon, wahrfcheinlich als Toten: und Frucht⸗ barkeitsgöttin, im heidnifchen Dänemarf verehrt worden ift"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:84f250c1c59a776b
+      - id: denmark-4
+        text:
+          en: 'His proof is Gefnö, a village on the east coast of Seeland, whose name he explains as "Gefjon''s hill".'
+        cites:
+          - source: edition-notes
+            work: juengere-edda
+            passage: "p. 18"
+            volume: juengere-edda
+            pages: [25]
+            quotes:
+              - text: "zeigt der Ylame des Dorfes Gefnd („Gefjonhuͤgel“) an der Oſtkuͤſte Seelands."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:430e4f2635e534d2
+      - id: denmark-5
+        text:
+          en: "He adds that the verses of Bragi the Old describe a carving on a shield, a gift to the poet from a Danish prince."
+        cites:
+          - source: edition-notes
+            work: juengere-edda
+            passage: "p. 18"
+            volume: juengere-edda
+            pages: [25]
+            quotes:
+              - text: "befchreibt eine Bildſchnitzung auf einem Schild, den der Skalde, Bragi, von einem dänifchen Sürften als Ge⸗ ſchenk erhalten hatte"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:343a6353c8483ca2
+      - id: denmark-6
+        text:
+          en: "From this he concludes that the story was known in Denmark around AD 800."
+        cites:
+          - source: edition-notes
+            work: juengere-edda
+            passage: "p. 18"
+            volume: juengere-edda
+            pages: [25]
+            quotes:
+              - text: "woraus hervorgeht, daß der Mythus um 800 in DänemarP bekannt war."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dbcab68775c66c30
+variants:
+  - id: v-sent
+    of: gift
+    title:
+      en: Sent out by Odin
+    claims:
+      - id: v-sent-1
+        text:
+          en: "In the *Heimskringla*, a chronicle of kings, Odin sends Gefjon north across the sound to discover new countries, and Gylfi gives her land."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "5"
+            volume: heimskringla-1
+            pages: [243]
+            quotes:
+              - text: "But Odin having foreknowledge"
+              - text: "Then he sent Gefion across the sound to the north, to discover new countries ; and she came to King Gylfe, who gave her a ploughgate of land."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2af1da552d1ce3dc
+      - id: v-sent-2
+        text:
+          en: "She then goes to Jotunheim, bears four sons to a giant and turns them into oxen."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "5"
+            volume: heimskringla-1
+            pages: [243]
+            quotes:
+              - text: "Then he sent Gefion across the sound to the north, to discover new countries ; and she came to King Gylfe, who gave her a ploughgate of land."
+              - text: "Then she went to Jotunheim, and bore four sons to a giant, and transformed them into a yoke of oxen"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f597603065547b8f
+  - id: v-skjold
+    of: maidens-2
+    title:
+      en: The wife of Skjold
+    claims:
+      - id: v-skjold-1
+        text:
+          en: "In the *Heimskringla*, Gefjon settles on Seeland and marries Skjold, a son of Odin."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "5"
+            volume: heimskringla-1
+            pages: [243, 244]
+            quotes:
+              - text: "Then he sent Gefion across the sound to the north, to discover new countries ; and she came to King Gylfe, who gave her a ploughgate of land."
+                page: 243
+              - text: "Sealand, where she afterwards settled and dwelt. Skiold, a son of Odin, married her, and they dwelt at Leidre."
+                page: 244
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:45470754b15721b3
+      - id: v-skjold-2
+        text:
+          en: "They live at Leidre, which, as Laing, the translator, notes, is considered the oldest royal seat in Denmark."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "5"
+            volume: heimskringla-1
+            pages: [244]
+            quotes:
+              - text: "Skiold, a son of Odin, married her, and they dwelt at Leidre."
+          - source: edition-notes
+            work: heimskringla-1
+            passage: "p. 220"
+            volume: heimskringla-1
+            pages: [244]
+            quotes:
+              - text: "Leidre, or Hleidre, or Leire, at the end of Isafiord, in the county of Lithraborg, is considered the oldest royal seat in Denmark."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f6ee41636a146457
+notKnown:
+  - symbols
+flags:
+  - note: 'Symbols. No listed source gives Gefjon a sign or a steady attribute: the plough and the oxen belong to one story, the necklace to one insult (guide, section 7). "symbols" stands in notKnown. Is that right? Recommended: yes.'
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes, no symbols: each thing belongs to one story (standing rule of the owner, 2026-12-24)."
+  - note: 'Domains. Farming rests on Anderson''s note ("usually interpreted as a goddess of agriculture"), beside the story of the plough. Fertility is only Neckel''s "probably", and Odin''s line that she sees the fate of all gives no domain, as on Frigg''s page. Are farming and the dead right? Recommended: yes.'
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes, farming and the dead (standing rule of the owner, 2026-12-24)."
+  - note: 'Loki''s words in stanza 20 ("about him thy leg was laid") are given as "she lay with a handsome boy". Is that neither sharper nor softer than the line? Recommended: yes.'
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes, the wording stays (standing rule of the owner, 2026-12-24)."

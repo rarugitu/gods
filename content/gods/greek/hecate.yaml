@@ -1,0 +1,1306 @@
+# Polish name: Hekate (genitive Hekate, not declined). The approved Polish page of
+# Demeter declines it once: „Hekatę” (search-5).
+id: hecate
+pantheon: greek
+type: god
+name:
+  en: Hecate
+original:
+  text: Ἑκάτη
+  lang: grc
+otherNames:
+  - text: Perseis
+    lang: en
+    cites:
+      - source: smith
+        passage: "Hecate"
+        volume: smith-2
+        pages: [378]
+        quotes:
+          - text: "was a daughter of Persaeus or Perses and Asteria, whence she is called Perseis"
+  - text: Brimo
+    lang: en
+    cites:
+      - source: smith
+        passage: "Brimo"
+        volume: smith-1
+        pages: [522]
+        quotes:
+          - text: "occurs as a surname of several divinities, such as Hecate or Persephone"
+domains:
+  - domain: magic
+    cites:
+      - source: metamorphoses
+        passage: "7.194–195"
+        volume: metamorphoses-1
+        pages: [377]
+        quotes:
+          - text: "thou three-formed Hecate, who knowest our undertakings and comest to the aid of the spells and arts of magicians"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: "p. 457"
+        volume: metamorphoses-2
+        pages: [467]
+        quotes:
+          - text: "Hecate, daughter of Perses and Asterie"
+          - text: "goddess of enchantments"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a71390ef247d57b2
+  - domain: sea
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "440–443"
+        volume: hesiod-hymns
+        pages: [167]
+        quotes:
+          - text: "to those whose business is in the grey discomfortable sea, and who pray to Hecate and the loud-crashing Earth-Shaker, easily the glorious goddess gives great catch"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2363c5d99beade16
+  - domain: herds
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "441–447"
+        volume: hesiod-hymns
+        pages: [167]
+        quotes:
+          - text: "who pray to Hecate"
+          - text: "She is good in the byre with Hermes to increase the stock."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:82681e8094c9ddcc
+  - domain: wealth
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "416–420"
+        volume: hesiod-hymns
+        pages: [165]
+        quotes:
+          - text: "he calls upon Hecate"
+          - text: "she bestows wealth upon him"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b668506bdb480df9
+  - domain: dead
+    cites:
+      - source: smith
+        passage: "Hecate"
+        volume: smith-2
+        pages: [378]
+        quotes:
+          - text: "ruling over the souls of the departed"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1dde487461be91b4
+symbols:
+  - id: torch
+    name: { en: torch }
+    cites:
+      - source: homeric-hymns
+        passage: "2.51–52"
+        volume: hesiod-hymns
+        pages: [349]
+        quotes:
+          - text: "Hecate, with a torch in her hands, met her"
+      - source: smith
+        passage: "Brimo"
+        volume: smith-1
+        pages: [522]
+        quotes:
+          - text: "as Hecate was conceived bearing a torch"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:18ae46fe0fb37ad2
+  - id: dog
+    name: { en: dog }
+    cites:
+      - source: edition-notes
+        work: apollodorus-2
+        passage: "p. 241"
+        volume: apollodorus-2
+        pages: [253]
+        quotes:
+          - text: "Hecate was supposed to be attended by dogs"
+      - source: smith
+        passage: "Hecate"
+        volume: smith-2
+        pages: [378]
+        quotes:
+          - text: "is accompanied by Stygian dogs"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e57d8f219a45fe9b
+relatives:
+  - id: parent-perses
+    kind: parent
+    name: { en: Perses }
+    ref: perses
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "409–412"
+        volume: hesiod-hymns
+        pages: [165]
+        quotes:
+          - text: "Asteria of happy name, whom Perses once led to his great house to be called his dear wife. And she conceived and bare Hecate"
+      - source: apollodorus
+        work: library
+        passage: "1.2.4"
+        volume: apollodorus-1
+        pages: [77]
+        quotes:
+          - text: "to Perses and Asteria was born Hecate"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0d1528dab48618a6
+  - id: parent-asteria
+    kind: parent
+    name: { en: Asteria }
+    ref: asteria
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "409–412"
+        volume: hesiod-hymns
+        pages: [165]
+        quotes:
+          - text: "Asteria of happy name, whom Perses once led to his great house to be called his dear wife. And she conceived and bare Hecate"
+      - source: apollodorus
+        work: library
+        passage: "1.2.4"
+        volume: apollodorus-1
+        pages: [77]
+        quotes:
+          - text: "to Perses and Asteria was born Hecate"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6fff501b11504e13
+  - id: parent-zeus
+    kind: parent
+    name: { en: Zeus }
+    ref: zeus
+    variant: v-demeter
+    oneSided: The page of Zeus was approved before this page was written.
+    cites:
+      - source: smith
+        passage: "Hecate"
+        volume: smith-2
+        pages: [378]
+        quotes:
+          - text: "Others describe her as a daughter of Zeus and Demeter"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4f4595183ebcd7e2
+  - id: parent-demeter
+    kind: parent
+    name: { en: Demeter }
+    ref: demeter
+    variant: v-demeter
+    oneSided: The page of Demeter was approved before this page was written.
+    cites:
+      - source: smith
+        passage: "Hecate"
+        volume: smith-2
+        pages: [378]
+        quotes:
+          - text: "Others describe her as a daughter of Zeus and Demeter"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1a466ebf527a1863
+  - id: consort-aeetes
+    kind: consort
+    name: { en: Aeetes }
+    ref: aeetes
+    variant: v-children
+    cites:
+      - source: smith
+        passage: "Medeia"
+        volume: smith-2
+        pages: [1017]
+        quotes:
+          - text: "a daughter of Aeetes by the Oceanid Idyia, or, according to others, by Hecate, the daughter of Perses"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0ce5a7cd187465b9
+  - id: consort-phorcys
+    kind: consort
+    name: { en: Phorcys }
+    ref: phorcys
+    variant: v-children
+    cites:
+      - source: smith
+        passage: "Hecate"
+        volume: smith-2
+        pages: [378]
+        quotes:
+          - text: "By Phorcos she became the mother of Scylla"
+      - source: smith
+        passage: "Phorcus"
+        volume: smith-3
+        pages: [357]
+        quotes:
+          - text: "by Hecate or Cratais, he was the father of Scylla"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:13d335761d79e9b7
+  - id: child-medea
+    kind: child
+    name: { en: Medea }
+    ref: medea
+    otherParent: consort-aeetes
+    variant: v-children
+    cites:
+      - source: smith
+        passage: "Medeia"
+        volume: smith-2
+        pages: [1017]
+        quotes:
+          - text: "a daughter of Aeetes by the Oceanid Idyia, or, according to others, by Hecate, the daughter of Perses"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aa8378ee8f82b782
+  - id: child-scylla
+    kind: child
+    name: { en: Scylla }
+    ref: scylla
+    otherParent: consort-phorcys
+    variant: v-children
+    cites:
+      - source: smith
+        passage: "Hecate"
+        volume: smith-2
+        pages: [378]
+        quotes:
+          - text: "By Phorcos she became the mother of Scylla"
+      - source: smith
+        passage: "Phorcus"
+        volume: smith-3
+        pages: [357]
+        quotes:
+          - text: "by Hecate or Cratais, he was the father of Scylla"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:95cf62a427bb6fa6
+
+summary:
+  - id: s1
+    text:
+      en: "Hecate is a goddess with power on earth, in heaven and in the sea."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "411–427"
+        volume: hesiod-hymns
+        pages: [165, 167]
+        quotes:
+          - text: "bare Hecate whom Zeus the son of Cronos honoured above all"
+            page: 165
+          - text: "privilege both in earth, and in heaven, and in sea"
+            page: 167
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:def7792862e5bb73
+  - id: s2
+    text:
+      en: "Her parents are Perses and Asteria, a sister of [[leto|Leto]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "404–412"
+        volume: hesiod-hymns
+        pages: [165]
+        quotes:
+          - text: "Phoebe came to the desired embrace of Coeus"
+          - text: "brought forth dark-gowned Leto"
+          - text: "Also she bare Asteria of happy name, whom Perses once led to his great house to be called his dear wife. And she conceived and bare Hecate"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e7beb1dc1e3ff245
+  - id: s3
+    text:
+      en: "[[zeus|Zeus]] honours her above all and leaves her everything that was hers under the older gods."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "411–425"
+        volume: hesiod-hymns
+        pages: [165, 167]
+        quotes:
+          - text: "bare Hecate whom Zeus the son of Cronos honoured above all"
+            page: 165
+          - text: "nor took anything away of all that was her portion among the former Titan gods"
+            page: 167
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:54bd3ee65889a6b0
+  - id: s4
+    text:
+      en: "She hears the cry of [[persephone|Persephone]], whom [[hades|Hades]] carries off, and later becomes her companion."
+    cites:
+      - source: homeric-hymns
+        passage: "2.22–81"
+        volume: hesiod-hymns
+        pages: [347, 349, 351]
+        quotes:
+          - text: "only tender-hearted Hecate"
+            page: 347
+          - text: "heard the girl from her cave"
+            page: 347
+          - text: "rapt away Persephone"
+            page: 349
+          - text: "And Hades seized her"
+            page: 351
+      - source: homeric-hymns
+        passage: "2.438–440"
+        volume: hesiod-hymns
+        pages: [377]
+        quotes:
+          - text: "from that time the lady Hecate was minister and companion to Persephone"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:502cc70ee929516d
+  - id: s5
+    text:
+      en: "In Ovid's *Metamorphoses*, Medea, the daughter of King Aeetes, prays to her as the goddess who helps magicians with their spells."
+    cites:
+      - source: metamorphoses
+        passage: "7.9–11"
+        volume: metamorphoses-1
+        pages: [363]
+        quotes:
+          - text: "the daughter of King Aeétes conceived an overpowering passion"
+          - text: "In vain, Medea, do you fight"
+      - source: metamorphoses
+        passage: "7.174–195"
+        volume: metamorphoses-1
+        pages: [375, 377]
+        quotes:
+          - text: "Medea went forth from her house"
+            page: 375
+          - text: "thou three-formed Hecate, who knowest our undertakings and comest to the aid of the spells and arts of magicians"
+            page: 377
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1a61272bc84c0ab7
+    flags:
+      - note: "Medea is named here for the first time without a word on who she is (guide, section 3); the page explains her only in medea-1. Recommended: 'In Ovid's *Metamorphoses*, Medea, the daughter of King Aeetes, prays to her as the goddess who helps magicians with their spells.', with Metamorphoses 7.9–11 (scan page 363) cited for these words."
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The words were added, with 7.9–11 cited (standing rule of the owner, 2026-12-24)."
+
+myths:
+  - id: honour
+    title:
+      en: "Honoured by Zeus"
+    claims:
+      - id: honour-1
+        text:
+          en: "In Hesiod's *Theogony*, Zeus gives Hecate splendid gifts and a share of the earth and the sea."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "411–413"
+            volume: hesiod-hymns
+            pages: [165]
+            quotes:
+              - text: "bare Hecate whom Zeus the son of Cronos honoured above all. He gave her splendid gifts, to have a share of the earth and the unfruitful sea"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:84f84f112c99227d
+      - id: honour-2
+        text:
+          en: "She is honoured in heaven too, and the immortal gods honour her greatly."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "411–415"
+            volume: hesiod-hymns
+            pages: [165]
+            quotes:
+              - text: "bare Hecate"
+              - text: "She received honour also in starry heaven, and is honoured exceedingly by the deathless gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:196f1066399c5f3a
+      - id: honour-3
+        text:
+          en: "Zeus takes nothing away from what was her portion among the earlier gods, the [[titans|Titans]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "423–425"
+            volume: hesiod-hymns
+            pages: [167]
+            quotes:
+              - text: "The son of Cronos did her"
+              - text: "nor took anything away of all that was her portion among the former Titan gods"
+          - source: hesiod
+            work: theogony
+            passage: "411–412"
+            volume: hesiod-hymns
+            pages: [165]
+            quotes:
+              - text: "Hecate whom Zeus the son of Cronos honoured"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:22d0be748a48f66f
+      - id: honour-4
+        text:
+          en: "She is her mother's only child, but she is honoured no less for that, because Zeus honours her."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "426–428"
+            volume: hesiod-hymns
+            pages: [167]
+            quotes:
+              - text: "because she is an only child, the goddess receives not less honour; but much more still, for Zeus honours her"
+          - source: hesiod
+            work: theogony
+            passage: "448"
+            volume: hesiod-hymns
+            pages: [167]
+            quotes:
+              - text: "albeit her mother’s only child"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9a33b38e57fa582a
+      - id: honour-5
+        text:
+          en: "He also makes her a nurse of the young."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "450–452"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "And the son of Cronos made her a nurse of"
+              - text: "she is a nurse of the young"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:61551bf317e037ff
+  - id: gifts
+    title:
+      en: "What she gives to people"
+    claims:
+      - id: gifts-1
+        text:
+          en: "To this day, Hesiod says, whoever offers rich sacrifices and prays according to custom calls upon Hecate."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "416–418"
+            volume: hesiod-hymns
+            pages: [165]
+            quotes:
+              - text: "For to this day, whenever any one of men on earth offers rich sacrifices and prays for favour according to"
+              - text: "he calls upon Hecate"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e8ce39a4de1a6d63
+      - id: gifts-2
+        text:
+          en: "She gives wealth to those whose prayers she receives with favour."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "418–420"
+            volume: hesiod-hymns
+            pages: [165]
+            quotes:
+              - text: "he calls upon Hecate"
+              - text: "whose prayers the goddess receives favourably, and she bestows wealth upon him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9e5fb2dd830c78a0
+      - id: gifts-3
+        text:
+          en: "She sits beside kings when they judge."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "434"
+            volume: hesiod-hymns
+            pages: [167]
+            quotes:
+              - text: "she sits by worshipful kings in judgement"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:72c7d1651c0a8f76
+      - id: gifts-4
+        text:
+          en: "When men arm for battle, she gives victory and glory to those she chooses."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "431–433"
+            volume: hesiod-hymns
+            pages: [167]
+            quotes:
+              - text: "when men arm themselves for the battle"
+              - text: "the goddess is at hand to give victory and grant glory readily to whom she will"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a93cb0aa6bd93eae
+      - id: gifts-5
+        text:
+          en: "She also helps men who compete in the games, and she stands by horsemen."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "435–439"
+            volume: hesiod-hymns
+            pages: [167]
+            quotes:
+              - text: "Good is she also when men contend at the games, for there too the goddess is with them and profits them"
+              - text: "And she is good to stand by horsemen, whom she will"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ed1962640917f34b
+      - id: gifts-6
+        text:
+          en: "To those who work on the sea and pray to her and [[poseidon|Poseidon]], she easily gives a great catch, or takes it away."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "440–443"
+            volume: hesiod-hymns
+            pages: [167]
+            quotes:
+              - text: "to those whose business is in the grey discomfortable sea, and who pray to Hecate and the loud-crashing Earth-Shaker, easily the glorious goddess gives great catch, and easily she takes it away as soon as seen, if so she will"
+          - source: hesiod
+            work: works-and-days
+            passage: "667–669"
+            volume: hesiod-hymns
+            pages: [109]
+            quotes:
+              - text: "Poseidon the Earth-Shaker"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:24c9ad0528757585
+      - id: gifts-7
+        text:
+          en: "With [[hermes|Hermes]] she helps herds to grow, and if she wishes, she makes many animals into few."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "444–447"
+            volume: hesiod-hymns
+            pages: [167]
+            quotes:
+              - text: "She is good in the byre with Hermes to increase the stock"
+              - text: "if she will, she increases from a few, or makes many to be less"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:012da8ff7544c88a
+  - id: cry
+    title:
+      en: "The cry of Persephone"
+    claims:
+      - id: cry-1
+        text:
+          en: "When Hades carries off Persephone, Hecate hears the girl's cry from her cave."
+        cites:
+          - source: homeric-hymns
+            passage: "2.20–25"
+            volume: hesiod-hymns
+            pages: [347]
+            quotes:
+              - text: "Then she cried out shrilly with her voice"
+              - text: "only tender-hearted Hecate"
+              - text: "heard the girl from her cave"
+          - source: homeric-hymns
+            passage: "2.54–81"
+            volume: hesiod-hymns
+            pages: [349, 351]
+            quotes:
+              - text: "rapt away Persephone"
+                page: 349
+              - text: "And Hades seized her and took her loudly crying in his chariot down to his realm of mist and gloom"
+                page: 351
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:69e04be39fa9c70c
+      - id: cry-2
+        text:
+          en: "The *Homeric Hymn to Demeter*, which tells this story, calls Hecate's father Persaeus, where Hesiod has Perses."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "409–412"
+            volume: hesiod-hymns
+            pages: [165]
+            quotes:
+              - text: "Asteria of happy name, whom Perses once led to his great house to be called his dear wife. And she conceived and bare Hecate"
+          - source: homeric-hymns
+            passage: "2.24–25"
+            volume: hesiod-hymns
+            pages: [347]
+            quotes:
+              - text: "only tender-hearted Hecate"
+              - text: "daughter of Persaeus, heard the girl from her cave"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:869db203334dce96
+      - id: cry-3
+        text:
+          en: "[[demeter|Demeter]] searches for her daughter for nine days, and on the tenth Hecate meets her, carrying a torch."
+        cites:
+          - source: homeric-hymns
+            passage: "2.43–54"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: "seeking her child"
+              - text: "Then for nine days queenly Deo wandered over the earth"
+              - text: "But when the tenth enlightening dawn had come, Hecate, with a torch in her hands, met her"
+              - text: "Queenly Demeter"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7866db12f0cd4195
+      - id: cry-4
+        text:
+          en: "She says that she heard Persephone's voice but did not see who took her."
+        cites:
+          - source: homeric-hymns
+            passage: "2.54–59"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: "rapt away Persephone"
+              - text: "For I heard her voice, yet saw not with my eyes who it was."
+                shown:
+                  en: {}
+              - text: "So, then, said Hecate"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:14c2a35701aac9b7
+      - id: cry-5
+        text:
+          en: "Together the two goddesses hurry to [[helios|Helios]], who watches over gods and men."
+        cites:
+          - source: homeric-hymns
+            passage: "2.59–62"
+            volume: hesiod-hymns
+            pages: [349]
+            quotes:
+              - text: "So, then, said Hecate"
+              - text: "sped swiftly with her"
+              - text: "So they came to Helios, who is watchman of both gods and men"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5dc0a73c7ec00690
+      - id: cry-6
+        text:
+          en: "Helios tells Demeter that Zeus gave the girl to Hades, who seized her."
+        cites:
+          - source: homeric-hymns
+            passage: "2.64–81"
+            volume: hesiod-hymns
+            pages: [349, 351]
+            quotes:
+              - text: "Helios, do you at least regard me"
+                page: 349
+              - text: "And the Son of Hyperion answered her"
+                page: 351
+              - text: "Queen Demeter"
+                page: 351
+              - text: "only cloud-gathering Zeus who gave her to Hades"
+                page: 351
+              - text: "And Hades seized her"
+                page: 351
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bf85ad21a2dee132
+      - id: cry-7
+        text:
+          en: "When mother and daughter are together again, Hecate comes to them and often embraces Persephone."
+        cites:
+          - source: homeric-hymns
+            passage: "2.434–440"
+            volume: hesiod-hymns
+            pages: [377]
+            quotes:
+              - text: "So did they then, with hearts at one, greatly cheer each the others soul and spirit"
+              - text: "Then bright-coiffed Hecate came near to them, and often did she embrace"
+              - text: "the daughter of holy Demeter"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d8ea4e8883b3eeb0
+      - id: cry-8
+        text:
+          en: "From that time she is Persephone's minister and companion."
+        cites:
+          - source: homeric-hymns
+            passage: "2.438–440"
+            volume: hesiod-hymns
+            pages: [377]
+            quotes:
+              - text: "from that time the lady Hecate was minister and companion to Persephone"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8c21b4488ab3b1d3
+  - id: giants
+    title:
+      en: "Torches against the Giants"
+    claims:
+      - id: giants-1
+        text:
+          en: "In Apollodorus, the Giants, sons of [[gaia|Gaia]], the Earth, throw rocks and burning oaks at the sky."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.1"
+            volume: apollodorus-1
+            pages: [107]
+            quotes:
+              - text: "But Earth, vexed on account of the Titans, brought forth the giants"
+              - text: "And they darted rocks and burning oaks at the sky"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4d697c0250bc2aed
+      - id: giants-2
+        text:
+          en: "The gods can destroy them only with the help of a mortal, so Zeus calls in [[glossary:heracles|Heracles]]."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.1"
+            volume: apollodorus-1
+            pages: [107, 109]
+            quotes:
+              - text: "none of the giants could perish at the hand of gods, but that with the help of a mortal they would be made an end of"
+                page: 107
+              - text: "summoned Hercules to his help"
+                page: 109
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3a7ad84679579b66
+      - id: giants-3
+        text:
+          en: "In the battle, Hecate kills the giant Clytius with torches."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.2"
+            volume: apollodorus-1
+            pages: [109]
+            quotes:
+              - text: "As for the other giants"
+              - text: "and Clytius by Hecate with torches"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a8945a226235f396
+      - id: giants-4
+        text:
+          en: "The gods win: Zeus strikes the remaining Giants down with thunderbolts, and Heracles shoots them as they die."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.2–3"
+            volume: apollodorus-1
+            pages: [111]
+            quotes:
+              - text: "The other giants Zeus smote and destroyed with thunderbolts and all of them Hercules shot with arrows as they were dying"
+              - text: "When the gods had overcome the giants"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:db420461ee8c47f9
+  - id: medea
+    title:
+      en: "The goddess of Medea"
+    claims:
+      - id: medea-1
+        text:
+          en: "In Ovid's *Metamorphoses*, Medea, the daughter of King Aeetes, goes to an old altar of Hecate in a forest."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "956–962"
+            volume: hesiod-hymns
+            pages: [207]
+            quotes:
+              - text: "Circe and Aeétes the king"
+              - text: "bare him neat-ankled Medea"
+          - source: metamorphoses
+            passage: "7.7–11"
+            volume: metamorphoses-1
+            pages: [363]
+            quotes:
+              - text: "the daughter of King Aeétes conceived an overpowering passion"
+              - text: "In vain, Medea, do you fight"
+          - source: metamorphoses
+            passage: "7.69–75"
+            volume: metamorphoses-1
+            pages: [367]
+            quotes:
+              - text: "do you call it marriage, Medea"
+              - text: "She took her way to an ancient altar of Hecate, the daughter of Perse, hidden in the deep shades of a forest"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5621708edf51838b
+      - id: medea-2
+        text:
+          en: "There the hero Jason, who must perform great tasks to win the golden fleece, asks for her help and promises to marry her."
+        cites:
+          - source: metamorphoses
+            passage: "7.7–8"
+            volume: metamorphoses-1
+            pages: [363]
+            quotes:
+              - text: "demanding the fleece that Phrixus had given to him, while the dreadful condition with its great tasks was being proposed to the Minyans"
+          - source: metamorphoses
+            passage: "7.77–91"
+            volume: metamorphoses-1
+            pages: [367, 369]
+            quotes:
+              - text: "when she saw the son of Aeson"
+                page: 367
+              - text: "asked for her aid and promised marriage in return"
+                page: 369
+          - source: metamorphoses
+            passage: "7.152–156"
+            volume: metamorphoses-1
+            pages: [373]
+            quotes:
+              - text: "After Jason had sprinkled upon him"
+              - text: "the heroic son of Aeson gained the golden fleece"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a9d604caa165332f
+      - id: medea-3
+        text:
+          en: "He swears by the rites of the threefold goddess, Hecate, to keep his promise."
+        cites:
+          - source: metamorphoses
+            passage: "7.92–97"
+            volume: metamorphoses-1
+            pages: [369]
+            quotes:
+              - text: "when preserved, fulfil your promise"
+              - text: "He swore he would be true by the sacred rites of the threefold goddess"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: "p. 457"
+            volume: metamorphoses-2
+            pages: [467]
+            quotes:
+              - text: "Hecate, daughter of Perses and Asterie"
+              - text: "pictured as having three forms or three heads"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:43f29be730da2d16
+      - id: medea-4
+        text:
+          en: "Medea gives him magic herbs, and with them he wins the golden fleece."
+        cites:
+          - source: metamorphoses
+            passage: "7.98–99"
+            volume: metamorphoses-1
+            pages: [369]
+            quotes:
+              - text: "straight he received the magic herbs and learnt their use"
+          - source: metamorphoses
+            passage: "7.149–156"
+            volume: metamorphoses-1
+            pages: [373]
+            quotes:
+              - text: "the task of putting to sleep the everwatchful dragon with magic herbs"
+              - text: "the heroic son of Aeson gained the golden fleece"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:70ad309098ac010b
+      - id: medea-5
+        text:
+          en: "Later she hopes that Hecate will help her to make Jason's old father, Aeson, young again."
+        cites:
+          - source: metamorphoses
+            passage: "7.162–178"
+            volume: metamorphoses-1
+            pages: [373, 375]
+            quotes:
+              - text: "But Aeson is absent from the rejoicing throng"
+                page: 373
+              - text: "heavy with the weight of years, Then says the son of Aeson"
+                page: 375
+              - text: "Neither would Hecate permit this"
+                page: 375
+              - text: "my Jason, will I try to give. By my art and not your years I will try to renew your father's long span of life, if only"
+                page: 375
+              - text: "three-formed goddess will help me"
+                page: 375
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0647aec73882ada2
+      - id: medea-6
+        text:
+          en: "At midnight she calls on Night, the stars, the Earth and three-formed Hecate."
+        cites:
+          - source: metamorphoses
+            passage: "7.182–196"
+            volume: metamorphoses-1
+            pages: [375, 377]
+            quotes:
+              - text: "Medea went forth from her house"
+                page: 375
+              - text: "all alone she wandered out into the deep stillness of midnight"
+                page: 375
+              - text: "O Night, faithful preserver of mysteries, and ye bright stars"
+                page: 377
+              - text: "thou three-formed Hecate, who knowest our undertakings and comest to the aid of the spells and arts of magicians"
+                page: 377
+                shown:
+                  en: {}
+              - text: "and thou, O Earth"
+                page: 377
+          - source: przemiany
+            passage: "7.199–200"
+            volume: przemiany-2
+            pages: [92]
+            quotes:
+              - text: "Ty Tlekate potrójną twarzą okazała, Co świadoma mych życzeń, zawsześ je wspierała!"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:53d0b6ca6d03538a
+      - id: medea-7
+        text:
+          en: "She builds two altars of turf, one to Hecate and one to Youth, and sacrifices a black sheep."
+        cites:
+          - source: metamorphoses
+            passage: "7.238–245"
+            volume: metamorphoses-1
+            pages: [379]
+            quotes:
+              - text: "As she came Medea stopped this side of the threshold"
+              - text: "built two turf altars, one on the right to Hecate and one on the left to Youth"
+              - text: "plunging her knife into the throat of a black sheep"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:96389e7090f753c5
+      - id: medea-8
+        text:
+          en: "When Aeson has drunk her brew, he has the strength of youth again."
+        cites:
+          - source: metamorphoses
+            passage: "7.287–293"
+            volume: metamorphoses-1
+            pages: [383]
+            quotes:
+              - text: "When Aeson had drunk this"
+              - text: "his limbs had the strength of youth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:63de1b6ee9664a6a
+  - id: night
+    title:
+      en: "Goddess of ghosts and crossroads"
+    claims:
+      - id: night-1
+        text:
+          en: "According to Smith's *Dictionary*, Hecate does not appear as a goddess of the lower world before the Greek tragic poets."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "She thus becomes a deity of the lower world ; but this notion does not occur till the time of the Greek tragedians"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2069d23bf28a2938
+      - id: night-2
+        text:
+          en: "She is then described, it says, as a mighty ruler over the souls of the dead, accompanied by dogs."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "She is described in this capacity as a mighty and formidable divinity, ruling over the souls of the departed"
+              - text: "is accompanied by Stygian dogs"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cbda27201ffe1b07
+      - id: night-3
+        text:
+          en: "It adds that she was believed to send demons and phantoms up from the lower world at night."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "she was regarded as a spectral being, who at night sent from the lower world all kinds of demons and terrible phantoms"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1749c234b8365a06
+      - id: night-4
+        text:
+          en: "The howling of dogs, it says, announced her when she wandered about with the souls of the dead."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "wanders about with the souls of the dead, and her approach is announced by the whining and howling of dogs"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c92fd18b43398204
+      - id: night-5
+        text:
+          en: "She was described, it says, with three bodies or three heads: those of a horse, a dog and a lion."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "either with three bodies or three heads, the one of a horse, the second of a dog, and the third of a lion"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c9adf6075f1ec4a7
+      - id: night-6
+        text:
+          en: "The sculptor Alcamenes, the *Dictionary* says, made the first three-formed Hecate, on the Acropolis at Athens."
+        cites:
+          - source: smith
+            passage: "Alcamenes"
+            volume: smith-1
+            pages: [114, 115]
+            quotes:
+              - text: "a distinguished statuary and sculptor, a native of Athens"
+                page: 114
+              - text: "a three-formed Hecate (the first of the kind), and a Procne in the Acropolis at Athens"
+                page: 115
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e8184ccbf80e9ba5
+      - id: night-7
+        text:
+          en: "It also tells that small images of her stood at Athens in front of houses, inside them and at crossroads."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "especially at Athens, where they stood before or in houses, and on spots where two roads crossed each other"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:674125260869b3e9
+      - id: night-8
+        text:
+          en: "At each month's end, it says, food for her and other averters of evil was set out at crossroads, and poor people ate it."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "dishes with food were set out for her and other averters of evil at the points where two roads crossed each other ; and this food was consumed by poor people"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3f8fb5f71cb74054
+
+variants:
+  - id: v-demeter
+    of: parent-perses
+    title:
+      en: "A daughter of Zeus and Demeter"
+    claims:
+      - id: v-demeter-1
+        text:
+          en: "Others, Smith's *Dictionary* says, make Hecate a daughter of Zeus and Demeter, whom her father sent out to look for Persephone."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "Others describe her as a daughter of Zeus and Demeter, and state that she was sent out by her father in search of Persephone"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b1f3f01d4e2af1eb
+  - id: v-children
+    of: medea-1
+    title:
+      en: "Hecate as a mother"
+    claims:
+      - id: v-children-1
+        text:
+          en: "In Hesiod, Medea's mother is Idyia, a daughter of Ocean, but others, Smith's *Dictionary* says, make Medea a daughter of Hecate."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "956–962"
+            volume: hesiod-hymns
+            pages: [207]
+            quotes:
+              - text: "Aeétes, the son of Helios who shows light to men, took to wife fair-cheeked Idyia, daughter of Ocean"
+              - text: "bare him neat-ankled Medea"
+          - source: smith
+            passage: "Medeia"
+            volume: smith-2
+            pages: [1017]
+            quotes:
+              - text: "a daughter of Aeetes by the Oceanid Idyia, or, according to others, by Hecate, the daughter of Perses"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:eb993562578a3f2b
+        flags:
+          - note: "The main version, Idyia as the mother of Medea, stands here on Smith alone, though the highest-ranked source on the list tells it: Theogony 956–962 (hesiod-hymns, scan page 207) has Aeetes marry Idyia, daughter of Ocean, who bears him Medea (guide, section 2, rules 4 and 5, and section 7, rule 1). Recommended: name Hesiod for Idyia and cite these lines first, and keep Smith for the others who make Hecate the mother."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Hesiod is named and cited first for Idyia, and Smith stays for Hecate (standing rule of the owner, 2026-12-24)."
+      - id: v-children-3
+        text:
+          en: "In Homer, Scylla, a monster that barks like a dog, is a daughter of Crataeis."
+        cites:
+          - source: odyssey
+            passage: "12.124–125"
+            volume: odyssey-1
+            pages: [463]
+            quotes:
+              - text: "call upon Crataiis, the mother of Scylla"
+          - source: smith
+            passage: "Scylla"
+            volume: smith-3
+            pages: [774]
+            quotes:
+              - text: "according to Homer, Scylla, a daughter of Crataeis, a fearful monster, barking like a dog"
+      - id: v-children-2
+        text:
+          en: "Smith's *Dictionary* also calls her a daughter of Hecate by Phorcys, the old man of the sea."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "By Phorcos she became the mother of Scylla"
+          - source: smith
+            passage: "Phorcus"
+            volume: smith-3
+            pages: [357]
+            quotes:
+              - text: "the old man of the sea"
+              - text: "by Hecate or Cratais, he was the father of Scylla"
+        check:
+          verdict: partly
+          note: 'Not carried: "god". Smith calls Phorcys "an old man ruling over the sea, or ''the old man of the sea''", and neither cited entry says that he is a god. The rest is carried: Phorcys as the father, Hecate as the mother, Scylla as a fearful monster, barking like a dog.'
+          date: 2026-12-28
+          fingerprint: sha256:d0881972593cf649
+        flags:
+          - note: 'The sentence gives Hecate as the mother of Scylla and is silent on the other mother, whom the cited entries themselves name: "by Hecate or Cratais" (Phorcus), and "according to Homer, Scylla, a daughter of Crataeis" (Scylla). Homer ranks above Smith, so his version is the main one (guide, section 7, rule 1). Recommended: two sentences, ''In Homer, Scylla, a monster that barks like a dog, is a daughter of Crataeis. Smith''s *Dictionary* also calls her a daughter of Hecate by Phorcys, the old man of the sea.'', with Odyssey 12.124–125 (scan page 463: "call upon Crataiis, the mother of Scylla", Circe speaking) cited for the first.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Two sentences now: Homer for Crataeis in v-children-3, Smith for Hecate and Phorcys here (standing rule of the owner, 2026-12-24)."
+  - id: v-iphigenia
+    of: s2
+    title:
+      en: "Iphigenia becomes Hecate"
+    noRelative: "The version adds no parent, consort or child to the page: it makes Iphigenia herself into Hecate."
+    claims:
+      - id: v-iphigenia-1
+        text:
+          en: "Some traditions in Smith's *Dictionary* tell that Iphigenia, a daughter of Agamemnon, did not die but was changed by [[artemis|Artemis]] into Hecate."
+        cites:
+          - source: edition-notes
+            work: hesiod-hymns
+            passage: "p. 614"
+            volume: hesiod-hymns
+            pages: [670]
+            quotes:
+              - text: "Iphigeneia, becomes Hecate"
+          - source: smith
+            passage: "Iphigeneia"
+            volume: smith-2
+            pages: [632, 633]
+            quotes:
+              - text: "a daughter of Agamemnon and Clytaemnestra"
+                page: 632
+              - text: "had not died at all, but had been changed by Artemis into Hecate"
+                page: 633
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:115edad6d9da93c3
+
+flags:
+  - note: "The block “medea” tells what stands in Ovid alone: no Greek work on the list has Hecate in this story, and Apollodorus lets Aeson die. Rule 3 of the guide's section 8 would send it to a Roman page, but Hecate has none, and Ovid calls her Hecate and sets the scenes in Colchis and Thessaly. May it stand here? Recommended: yes, with Ovid named in the first sentence."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes, the story stays here, with Ovid named (standing rule of the owner, 2026-12-24)."

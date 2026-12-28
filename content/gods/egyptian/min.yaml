@@ -1,0 +1,1221 @@
+# Polish name for the translator: Min (Mina)
+# Other Polish names: Koptos (not declined), Chemmis (not declined), Punt (Puntu), Qetesh, Kadesz (not declined), Usret (not declined)
+id: min
+pantheon: egyptian
+type: god
+name:
+  en: Min
+original:
+  text: Menu
+  lang: egy-Latn
+otherNames:
+  - text: Amsu
+    lang: en
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "17 p. 95"
+        volume: book-of-the-dead-1
+        pages: [203]
+        quotes:
+          - text: "Tam the god Amsu in his coming forth"
+      - source: edition-notes
+        work: book-of-the-dead-3
+        passage: "p. 669"
+        volume: book-of-the-dead-3
+        pages: [157]
+        quotes:
+          - text: "Amsu, or Min"
+  - text: Amsi
+    lang: en
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: "149 p. 302"
+        volume: book-of-the-dead-renouf
+        pages: [454]
+        quotes:
+          - text: "I am Amsi the builder"
+  - text: Khem
+    lang: en
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 17"
+        volume: gods-of-the-egyptians-2
+        pages: [41]
+        quotes:
+          - text: "Amsu, or Min, or Khem"
+  - text: Menu
+    lang: en
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 169"
+        volume: legends-of-the-gods
+        pages: [295]
+        quotes:
+          - text: "Menu, the Lord of Coptos"
+domains:
+  - domain: fertility
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: "p. 104"
+        volume: book-of-the-dead-1
+        pages: [212]
+        quotes:
+          - text: "A name of Amsu, the god of generating power and fertility"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 20"
+        volume: gods-of-the-egyptians-2
+        pages: [44]
+        quotes:
+          - text: "Amsu, or Min, the god of the reproductive powers of nature"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:952c765175cb70b7
+  - domain: harvest
+    cites:
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "and thus is called a god of the harvest"
+          - text: 'whence "Min, fair of face,"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d5da0ac68f74a0b1
+symbols:
+  - id: feathers
+    name:
+      en: "Two tall feathers"
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "17 p. 95"
+        volume: book-of-the-dead-1
+        pages: [203]
+        quotes:
+          - text: "Tam the god Amsu in his coming forth; may his"
+          - text: "two plumes (31) be set upon my head for me"
+      - source: mueller
+        passage: "p. 138"
+        volume: mythology-of-all-races-12
+        pages: [168]
+        quotes:
+          - text: "his head is ornamented with high feathers"
+          - text: "Behind him is pictured his chapel"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8987d6424175f47d
+  - id: whip
+    name:
+      en: "Whip"
+    cites:
+      - source: mueller
+        passage: "p. 138"
+        volume: mythology-of-all-races-12
+        pages: [168]
+        quotes:
+          - text: "lift his whip in his right hand"
+          - text: "ING POLES BEFORE MlN"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:38028b4491aff1d1
+  - id: grove
+    name:
+      en: "Grove of tall trees"
+    cites:
+      - source: mueller
+        passage: "p. 138"
+        volume: mythology-of-all-races-12
+        pages: [168]
+        quotes:
+          - text: "grove is indicated by a group of tall trees (generally three in number) within an enclosure"
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "MIN BEFORE"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5edd3dea9cb835f5
+  - id: bull
+    name:
+      en: "Bull"
+    cites:
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "His sacred animal was a (white?) bull"
+      - source: mueller
+        passage: "p. 163"
+        volume: mythology-of-all-races-12
+        pages: [193]
+        quotes:
+          - text: "Regarding the (white?) bull of Min"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ec27e668331f1297
+relatives:
+  - id: osiris
+    kind: parent
+    name:
+      en: Osiris
+    ref: osiris
+    oneSided: The page of Osiris was approved before this page was written.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "17 p. 95"
+        volume: book-of-the-dead-1
+        pages: [203]
+        quotes:
+          - text: "Amsu is Horus, the avenger (32) of his father"
+      - source: book-of-the-dead
+        work: chapters
+        passage: "145 p. 461"
+        volume: book-of-the-dead-2
+        pages: [257]
+        quotes:
+          - text: "I am Amsu-Heru"
+          - text: "the heir of his father"
+          - text: "overthrown all the enemies of my father Osiris"
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "regards him as son of the sun (or of Osiris and Isis"
+          - text: 'whence "Min, fair of face,"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9d66fbffbabfbea1
+  - id: isis
+    kind: parent
+    name:
+      en: Isis
+    ref: isis
+    oneSided: The page of Isis was approved before this page was written.
+    cites:
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "regards him as son of the sun (or of Osiris and Isis"
+          - text: 'whence "Min, fair of face,"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ad6b57bff283526b
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+    ref: ra
+    variant: v-ra
+    oneSided: The page of Ra was approved before this page was written.
+    cites:
+      - source: mueller
+        passage: "p. 100"
+        volume: mythology-of-all-races-12
+        pages: [126]
+        quotes:
+          - text: "the daughter of (the sun-god) Re'"
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "regards him as son of the sun"
+          - text: 'whence "Min, fair of face,"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4a10bbee47c470ea
+  - id: shu
+    kind: parent
+    name:
+      en: Shu
+    ref: shu
+    variant: v-shu
+    oneSided: The page of Shu was approved before this page recorded the relation.
+    cites:
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "regards him as son of the sun (or of Osiris and Isis, or of Shu)"
+          - text: 'whence "Min, fair of face,"'
+  - id: usret
+    kind: parent
+    name:
+      en: Usret
+    ref: usret
+    variant: v-usret
+    cites:
+      - source: mueller
+        passage: "p. 151"
+        volume: mythology-of-all-races-12
+        pages: [181]
+        quotes:
+          - text: 'Usret ("Mighty One")'
+          - text: 'she is called, curiously enough, "mother of Min."'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:acb9faf514fedeeb
+  - id: pan
+    kind: counterpart
+    name:
+      en: Pan
+    ref: greek/pan
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
+    cites:
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "The Greek identification with the Hellenic shepherd-god, Pan"
+          - text: 'whence "Min, fair of face,"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:85c5ad798c989ad7
+image: min-amulet-met
+
+summary:
+  - id: summary-1
+    text:
+      en: "Min, the scholar Müller writes, is one of the oldest gods of Egypt and was worshipped at many places in Upper Egypt."
+    cites:
+      - source: mueller
+        passage: "p. 137"
+        volume: mythology-of-all-races-12
+        pages: [167]
+        quotes:
+          - text: "Min(u),56 one of the oldest Egyptian gods, was worshipped at many places in Upper Egypt"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ad30d0d89675b7f5
+  - id: summary-2
+    text:
+      en: "Another scholar, Budge, calls him the god of the reproductive powers of nature."
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 20"
+        volume: gods-of-the-egyptians-2
+        pages: [44]
+        quotes:
+          - text: "Amsu, or Min, the god of the reproductive powers of nature"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:57392548aaa64dc9
+  - id: summary-3
+    text:
+      en: "The *Book of the Dead* explains him as [[horus|Horus]], the avenger of his father [[osiris|Osiris]]."
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "17 p. 95"
+        volume: book-of-the-dead-1
+        pages: [203]
+        quotes:
+          - text: "Amsu is Horus, the avenger (32) of his father"
+      - source: book-of-the-dead
+        work: chapters
+        passage: "145 p. 461"
+        volume: book-of-the-dead-2
+        pages: [257]
+        quotes:
+          - text: "I am Amsu-Heru"
+          - text: "the avenger of his father"
+          - text: "overthrown all the enemies of my father Osiris"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5dc9cf007a8f45da
+  - id: summary-4
+    text:
+      en: "His chief places, Müller writes, were Chemmis and Koptos; at his festivals people of the desert climbed poles in a contest."
+    cites:
+      - source: mueller
+        passage: "p. 137–138"
+        volume: mythology-of-all-races-12
+        pages: [167, 168]
+        quotes:
+          - text: "but the special sites"
+            page: 167
+          - text: "of his cult were at Chemmis"
+            page: 168
+          - text: "and at Koptos"
+            page: 168
+          - text: "assembled at his festivals for a strange ceremony — a contest in"
+            page: 168
+          - text: "BARBARIANS OF THE DESERT CLIMB-"
+            page: 168
+    check:
+      verdict: partly
+      note: "The lines say that the special sites of his cult were at Chemmis and at Koptos. That the two were cities is not in them. Drop 'the cities of'. The rest is carried."
+      date: 2026-12-28
+      fingerprint: sha256:6c41621c5373b068
+myths:
+  - id: feathers-of-min
+    title:
+      en: "The god with two feathers"
+    claims:
+      - id: feathers-1
+        text:
+          en: "In the *Book of the Dead* the dead person says that he is the god Min in his coming forth."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "17 p. 95"
+            volume: book-of-the-dead-1
+            pages: [203]
+            quotes:
+              - text: "Tam the god Amsu in his coming forth; may his “two plumes (31) be set upon my head for me"
+                shown:
+                  en:
+                    text: "I am the god [Min] in his coming forth; may his two plumes be set upon my head for me"
+          - source: book-of-the-dead
+            work: chapters
+            passage: "17 p. 96"
+            volume: book-of-the-dead-1
+            pages: [204]
+            quotes:
+              - text: "Osiris Ani, (37) the scribe of all the holy offerings"
+          - source: edition-notes
+            work: book-of-the-dead-3
+            passage: "p. 669"
+            volume: book-of-the-dead-3
+            pages: [157]
+            quotes:
+              - text: "Amsu, or Min"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:28395990e36e07f5
+      - id: feathers-2
+        text:
+          en: "He asks that the god’s two plumes be set upon his own head."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "17 p. 95"
+            volume: book-of-the-dead-1
+            pages: [203]
+            quotes:
+              - text: "may his “two plumes (31) be set upon my head for me"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d6968085e1c0ff40
+      - id: feathers-3
+        text:
+          en: "The text then explains that Min is [[horus|Horus]], the avenger of his father, and that his coming forth is his birth."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "17 p. 95"
+            volume: book-of-the-dead-1
+            pages: [203]
+            quotes:
+              - text: "Amsu is Horus, the avenger (32) of his father, and his coming forth is his birth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6c6cb3ab0d64e72a
+      - id: feathers-4
+        text:
+          en: "The plumes, it says, are [[isis|Isis]] and [[nephthys|Nephthys]], who set themselves on his head as his protectors."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "17 p. 95"
+            volume: book-of-the-dead-1
+            pages: [203]
+            quotes:
+              - text: "The plumes (33) upon his head are Isis and Nephthys when they go forth to set themselves (34) there, even as his protectors"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:793c8fbe5182874b
+      - id: feathers-5
+        text:
+          en: "Others, it adds, take them for two great serpents on the head of the god [[atum|Atum]], or for Min’s own eyes."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "17 p. 95–96"
+            volume: book-of-the-dead-1
+            pages: [203, 204]
+            quotes:
+              - text: "The plumes (33) upon his head"
+                page: 203
+              - text: "They are the two exceeding great"
+                page: 204
+              - text: "which are upon the head of their father (86) Tem"
+                page: 204
+              - text: "His two eyes are the two plumes which are upon his head"
+                page: 204
+          - source: mueller
+            passage: "p. 219"
+            volume: mythology-of-all-races-12
+            pages: [253]
+            quotes:
+              - text: '"I am Min at his appearance'
+              - text: "the two uraeus serpents"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:582151fc4872d25e
+      - id: feathers-6
+        text:
+          en: "The dead man Auf-ankh joins the two names and calls himself Min-Horus, the heir of his father [[osiris|Osiris]]."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "145 p. 460–461"
+            volume: book-of-the-dead-2
+            pages: [256, 257]
+            quotes:
+              - text: "The Osiris Auf-ankh, triumphant, saith"
+                page: 256
+              - text: "I am Amsu-Heru"
+                page: 257
+              - text: "the heir of his father"
+                page: 257
+              - text: "overthrown all the enemies of my father Osiris"
+                page: 257
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f43ae9b29af09615
+      - id: feathers-7
+        text:
+          en: "Plutarch, a Greek writer, says that the Egyptians usually call Horus also Min, a name he explains as “being seen”."
+        cites:
+          - source: isis-and-osiris
+            passage: "56"
+            volume: thrice-greatest-hermes-1
+            pages: [359]
+            quotes:
+              - text: 'Thus they usually call Horus also Min 5 — that is, " being seen "'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8e78758458699f1e
+      - id: feathers-8
+        text:
+          en: "Later, Müller writes, Min was identified with Osiris too, and so was called a god of the harvest."
+        cites:
+          - source: mueller
+            passage: "p. 139"
+            volume: mythology-of-all-races-12
+            pages: [169]
+            quotes:
+              - text: "He is subsequently identified with Osiris"
+              - text: "and thus is called a god of the harvest"
+              - text: 'whence "Min, fair of face,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a78eaabe972590f4
+  - id: dead
+    title:
+      en: "Min, the dead and the sick"
+    claims:
+      - id: dead-1
+        text:
+          en: "In a chapter on the funeral bed, the dead Nefer-uben-f is told that Min of Koptos has set him in order."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "170 p. 578"
+            volume: book-of-the-dead-3
+            pages: [66]
+            quotes:
+              - text: "OF ARRANGING THE FUNERAL BED"
+              - text: "Hail, Osiris Nefer-uben-f, triumphant, (8) the “god Amsu of Qebti hath set thee in order"
+          - source: book-of-the-dead-renouf
+            passage: "170 p. 346"
+            volume: book-of-the-dead-renouf
+            pages: [512]
+            quotes:
+              - text: "raised by Amsu of Koptos"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b941a0c97c3d93e5
+      - id: dead-2
+        text:
+          en: "The gods of the shrine, the text goes on, praise the dead man."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "170 p. 578"
+            volume: book-of-the-dead-3
+            pages: [66]
+            quotes:
+              - text: "“god Amsu of Qebti hath set thee in order, and the “gods of the shrine praise thee"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:938578bfd9d865c8
+      - id: dead-3
+        text:
+          en: "At the judgment of the dead, a dead person tells one god, from the temple of Min, that he has not sinned against purity."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "125 p. 360"
+            volume: book-of-the-dead-2
+            pages: [156]
+            quotes:
+              - text: "of the two and forty gods who"
+              - text: "on the day when the lives of men are taken"
+          - source: book-of-the-dead
+            work: chapters
+            passage: "125 p. 368"
+            volume: book-of-the-dead-2
+            pages: [164]
+            quotes:
+              - text: "THE NEGATIVE CONFESSION"
+              - text: "who comest forth from the Temple of Amsu, I"
+              - text: "have not committed any sin against purity"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:39c5da2964333c6d
+      - id: dead-4
+        text:
+          en: "An Egyptian spell against poison calls on Min, the lord of Koptos, to give air to the sufferer."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 169"
+            volume: legends-of-the-gods
+            pages: [295]
+            quotes:
+              - text: "O thou poison which floweth through every member of him that is under the knife"
+              - text: "O Menu, Lord of Coptos, give thou air unto him that is under the knife"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0e79d4841028b275
+      - id: dead-5
+        text:
+          en: "In return, it promises, air shall be given to the god."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 169"
+            volume: legends-of-the-gods
+            pages: [295]
+            quotes:
+              - text: "O Menu, Lord of Coptos, give thou air unto him that is under the knife; and air shall be given to thee"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1cd67ddafa1b8230
+  - id: images
+    title:
+      en: "Statues and pictures of Min"
+    claims:
+      - id: images-1
+        text:
+          en: "The oldest statues of Min, Müller writes, are prehistoric and show him standing, with a whip in his hanging right hand."
+        cites:
+          - source: mueller
+            passage: "p. 138"
+            volume: mythology-of-all-races-12
+            pages: [168]
+            quotes:
+              - text: "oldest prehistoric statues58"
+              - text: "show him standing erect"
+              - text: "in his hanging right holding a flagellum"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:50fa55870b338632
+      - id: images-2
+        text:
+          en: "Their backs are decorated with animals of the sea and of the desert."
+        cites:
+          - source: mueller
+            passage: "p. 138"
+            volume: mythology-of-all-races-12
+            pages: [168]
+            quotes:
+              - text: "oldest prehistoric statues58"
+              - text: "the back of his body is decorated with animals of the sea and of the desert"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a2af05e44251ff4d
+      - id: images-3
+        text:
+          en: "In later pictures he lifts the whip in his right hand and wears high feathers on his head."
+        cites:
+          - source: mueller
+            passage: "p. 138"
+            volume: mythology-of-all-races-12
+            pages: [168]
+            quotes:
+              - text: "Later pictures make this"
+              - text: "lift his whip in his right hand; his head is ornamented with high feathers"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2f5019c9865b58b0
+      - id: images-4
+        text:
+          en: "His colour was at first black."
+        cites:
+          - source: mueller
+            passage: "p. 138"
+            volume: mythology-of-all-races-12
+            pages: [168]
+            quotes:
+              - text: "god, whose colour was originally black"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8bbad9fd11e9db5c
+      - id: images-5
+        text:
+          en: "Behind him stands his chapel, or a grove of tall trees, generally three."
+        cites:
+          - source: mueller
+            passage: "p. 138"
+            volume: mythology-of-all-races-12
+            pages: [168]
+            quotes:
+              - text: "Behind him is pictured his chapel in various peculiar forms, or a grove is indicated by a group of tall trees (generally three in number)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c9232b9dd2dc9708
+      - id: images-6
+        text:
+          en: "Budge calls him the god of generation, and notes that his pictures generally show this in the form of his body."
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. 243"
+            volume: legends-of-the-gods
+            pages: [369]
+            quotes:
+              - text: "Menu, the god of generation, who is generally represented in an ithyphallic form"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b76ec3c11a0cb621
+      - id: images-7
+        text:
+          en: "The earliest statues of [[amun|Amun]], Müller writes, exactly imitated those of Min, and he takes Amun for a local form of him."
+        cites:
+          - source: mueller
+            passage: "p. 129"
+            volume: mythology-of-all-races-12
+            pages: [159]
+            quotes:
+              - text: "Amon (earliest pronunciation"
+              - text: "his earliest statues exactly imitated those of Min"
+              - text: "he was a local dissimi lation of the latter ancient god"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ac8d21994c8af3b1
+      - id: images-8
+        text:
+          en: "A hymn to Amun-Ra greets “Min-Amon”; this part, Müller explains, was first in praise of Min and describes the ancient statue of Min of Koptos."
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: "p. 428"
+            volume: mythology-of-all-races-12
+            pages: [536]
+            quotes:
+              - text: "This part of the hymn was originally in praise of Min"
+          - source: mueller
+            passage: "p. 236–237"
+            volume: mythology-of-all-races-12
+            pages: [270, 271]
+            quotes:
+              - text: "a specimen from a long hymn to Amen-Re"
+                page: 270
+              - text: "Awake in health, Min-Amon"
+                page: 270
+              - text: "Fair of face, Lord of the crown, With high feathers!"
+                page: 270
+                shown:
+                  en:
+                    text: |-
+                      Fair of face,
+                      Lord of the crown,
+                      With high feathers!
+              - text: "the hymn merely describes the incredibly old statue of the god Min of Koptos"
+                page: 271
+        check:
+          verdict: partly
+          note: "Müller says that the hymn describes the incredibly old statue of the god Min of Koptos. He does not say that the statue stood at Koptos. Wanted: his ancient statue, or the ancient statue of Min of Koptos. The rest is carried."
+          date: 2026-12-28
+          fingerprint: sha256:f596767e4b08eb2b
+      - id: images-9
+        text:
+          en: "On a carved stone in the British Museum, Budge writes, he appears beside the goddess Qetesh, who stands on a lion."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 280"
+            volume: gods-of-the-egyptians-2
+            pages: [388]
+            quotes:
+              - text: "The later representations of Qetesh"
+              - text: "On a stele in the British Museum"
+              - text: "standing on a lion between Amsu"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cf352230d0d0cb95
+  - id: journey
+    title:
+      en: "With Osiris through the world"
+    claims:
+      - id: journey-1
+        text:
+          en: "The Greeks, Müller writes, identified Min with their shepherd god [[greek/pan|Pan]]."
+        cites:
+          - source: mueller
+            passage: "p. 139"
+            volume: mythology-of-all-races-12
+            pages: [169]
+            quotes:
+              - text: "The Greek identification with the Hellenic shepherd-god, Pan"
+              - text: 'whence "Min, fair of face,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f2ead158eb7dae1d
+      - id: journey-2
+        text:
+          en: "Diodorus, a Greek writer, tells that [[osiris|Osiris]] sets out from Egypt to teach men to plant vines and to sow wheat and barley."
+        cites:
+          - source: diodorus
+            passage: "1 p. 23–24"
+            volume: diodorus-1
+            pages: [26, 27]
+            quotes:
+              - text: "Osiris being a prince of a public spirit"
+                page: 26
+              - text: "to teach men how to plant vinesi and to sow wheat and barley"
+                page: 27
+              - text: "Then marching out of Egypt, he began his expedition"
+                page: 27
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:946135bcf1b53835
+      - id: journey-3
+        text:
+          en: "Min, for whom Diodorus uses the Greek name, goes with him as a companion."
+        cites:
+          - source: diodorus
+            passage: "1 p. 24"
+            volume: diodorus-1
+            pages: [27]
+            quotes:
+              - text: "He had likewise for his compa- nion, Pan"
+              - text: "whom the Egyptians have in great veneration"
+          - source: mueller
+            passage: "p. 139"
+            volume: mythology-of-all-races-12
+            pages: [169]
+            quotes:
+              - text: "The Greek identification with the Hellenic shepherd-god, Pan"
+              - text: 'whence "Min, fair of face,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fee2f210a0b5f7ff
+      - id: journey-4
+        text:
+          en: "The Egyptians, he adds, named the city of Chemmis after this god."
+        cites:
+          - source: diodorus
+            passage: "1 p. 24"
+            volume: diodorus-1
+            pages: [27]
+            quotes:
+              - text: "built a city in Thebides after his name, called by the inhabitants Chemmin, which by interpretation is Pan's city"
+          - source: mueller
+            passage: "p. 138"
+            volume: mythology-of-all-races-12
+            pages: [168]
+            quotes:
+              - text: 'Chemmis (i. e. Khem-min, or "Sanctuary of Min,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1524dc1108e3b855
+variants:
+  - id: v-shat
+    of: osiris
+    title:
+      en: "Child of the White Shat"
+    noRelative: "The text names an animal that no other listed book explains, not a god of the family."
+    claims:
+      - id: v-shat-1
+        text:
+          en: "The spell against poison calls Min the child of the “White Shat” in [[glossary:heliopolis|Heliopolis]]."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 169"
+            volume: legends-of-the-gods
+            pages: [295]
+            quotes:
+              - text: "Thou art Menu, the Lord of Coptos, tho child of the ‘White Shat‘* which is in Anu (Heliopolis)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5a6b55d0f93c2168
+        flags:
+          - note: "In the sentence 'which' stands next to Heliopolis, so that it reads as if Budge took the city for an animal. Recommendation: make two sentences, the first ending with Heliopolis, the second saying that Budge takes the Shat for perhaps an animal like the lynx."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended: v-shat-1 ends with Heliopolis, and the new v-shat-2 says what Budge takes the Shat for (standing rule of the owner, 2026-12-24)."
+      - id: v-shat-2
+        text:
+          en: "Budge takes this Shat for perhaps an animal like the lynx."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 169"
+            volume: legends-of-the-gods
+            pages: [295]
+            quotes:
+              - text: "child of the ‘White Shat‘* which is in Anu (Heliopolis)"
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. 168"
+            volume: legends-of-the-gods
+            pages: [294]
+            quotes:
+              - text: "Perhaps an animal of the Lynx class"
+  - id: v-ra
+    of: osiris
+    title:
+      en: "Son of the sun"
+    claims:
+      - id: v-ra-1
+        text:
+          en: "Tradition, Müller writes, also regards Min as a son of the sun, the god [[ra|Ra]]."
+        cites:
+          - source: mueller
+            passage: "p. 100"
+            volume: mythology-of-all-races-12
+            pages: [126]
+            quotes:
+              - text: "the daughter of (the sun-god) Re'"
+          - source: mueller
+            passage: "p. 139"
+            volume: mythology-of-all-races-12
+            pages: [169]
+            quotes:
+              - text: "regards him as son of the sun"
+              - text: 'whence "Min, fair of face,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e5877c78e236bc9b
+  - id: v-shu
+    of: osiris
+    title:
+      en: "Son of Shu"
+    claims:
+      - id: v-shu-1
+        text:
+          en: "Another version in Müller makes Min a son of the god [[shu|Shu]]."
+        cites:
+          - source: mueller
+            passage: "p. 139"
+            volume: mythology-of-all-races-12
+            pages: [169]
+            quotes:
+              - text: "regards him as son of the sun (or of Osiris and Isis, or of Shu)"
+              - text: 'whence "Min, fair of face,"'
+  - id: v-usret
+    of: isis
+    title:
+      en: "Usret as his mother"
+    claims:
+      - id: v-usret-1
+        text:
+          en: "The goddess Usret, Müller notes, is once called “mother of Min”."
+        cites:
+          - source: mueller
+            passage: "p. 151"
+            volume: mythology-of-all-races-12
+            pages: [181]
+            quotes:
+              - text: 'Usret ("Mighty One")'
+              - text: 'she is called, curiously enough, "mother of Min."'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2c15c1927993c41d
+  - id: v-amun
+    of: feathers-1
+    title:
+      en: "A form of Amun"
+    noRelative: "The version is about the name of the god, not about his family."
+    claims:
+      - id: v-amun-1
+        text:
+          en: "The translator Renouf denies that there is such a god as Min, except as a short, perhaps older, way of writing Amun."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-renouf
+            passage: "p. 240"
+            volume: book-of-the-dead-renouf
+            pages: [368]
+            quotes:
+              - text: "is of course the ithyphallic Amon"
+              - text: "There is no such god as Min or Mitiu, except as an abbreviated (or perhaps primitive)"
+        check:
+          verdict: partly
+          note: "Renouf writes that there is no such god as Min, except as an abbreviated (or perhaps primitive) way of writing Amon. The words 'at all' go beyond his 'except', and the second possibility, that the short form is perhaps the older one, is left out."
+          date: 2026-12-28
+          fingerprint: sha256:c6fc820791b4cc34
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: "The chief places of his worship, Müller writes, were Chemmis, today Akhmim, and Koptos, where the most important road to the Red Sea begins."
+        cites:
+          - source: mueller
+            passage: "p. 137–138"
+            volume: mythology-of-all-races-12
+            pages: [167, 168]
+            quotes:
+              - text: "but the special sites"
+                page: 167
+              - text: 'of his cult were at Chemmis (i. e. Khem-min, or "Sanctuary of Min," the modern Akhmim) and at Koptos, where the most important road to the Red Sea branches off to the desert'
+                page: 168
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9a8aaa4ae3d0578b
+      - id: worship-2
+        text:
+          en: "He was therefore called patron of the people of the eastern desert, and even of lands farther south, such as Punt, the coast of incense."
+        cites:
+          - source: mueller
+            passage: "p. 138"
+            volume: mythology-of-all-races-12
+            pages: [168]
+            quotes:
+              - text: "Hence he was called the patron of the wild in habitants of the eastern desert"
+              - text: "and even of regions farther to the south, such as the incense coast of Punt"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1d6f54e0e8ffecec
+      - id: worship-3
+        text:
+          en: "His sign, Müller adds, looks somewhat like a thunderbolt or a double harpoon and was widespread in Upper Egypt in prehistoric times."
+        cites:
+          - source: mueller
+            passage: "p. 137"
+            volume: mythology-of-all-races-12
+            pages: [167]
+            quotes:
+              - text: "at many places in Upper Egypt, where his hieroglyphic sym bols, looking somewhat like a thunderbolt or a double harpoon, were wide-spread in prehistoric times"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c429a007e5274581
+      - id: worship-4
+        text:
+          en: "The Egyptians, Diodorus writes, set up images and statues of Min in every temple."
+        cites:
+          - source: diodorus
+            passage: "1 p. 24"
+            volume: diodorus-1
+            pages: [27]
+            quotes:
+              - text: "Pan*, whom the Egyptians have in great veneration ; for they not only set up images and statues in every temple"
+          - source: mueller
+            passage: "p. 139"
+            volume: mythology-of-all-races-12
+            pages: [169]
+            quotes:
+              - text: "The Greek identification with the Hellenic shepherd-god, Pan"
+              - text: 'whence "Min, fair of face,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:57c8b772d6812071
+      - id: worship-5
+        text:
+          en: "King Usertsen danced before Min, Budge writes; other kings, too, danced before a god in order to please him."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: "p. xxxv"
+            volume: book-of-the-dead-1
+            pages: [47]
+            quotes:
+              - text: "Other examples are known of kings dancing before their god with a view of pleasing him, e.g., Usertsen danced before the god Amsn or Min"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d7c42ef97eec9aa4
+      - id: worship-6
+        text:
+          en: "His sacred animal, Müller writes, was a bull, perhaps a white one, of which little is known."
+        cites:
+          - source: mueller
+            passage: "p. 139"
+            volume: mythology-of-all-races-12
+            pages: [169]
+            quotes:
+              - text: "His sacred animal was a (white?) bull"
+          - source: mueller
+            passage: "p. 163"
+            volume: mythology-of-all-races-12
+            pages: [193]
+            quotes:
+              - text: "Regarding the (white?) bull of Min"
+              - text: "we know little"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2dd0fb42b28e8f86
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: "People of the desert came to the festivals of Min, Müller writes, for a strange ceremony: a contest in climbing poles."
+        cites:
+          - source: mueller
+            passage: "p. 138"
+            volume: mythology-of-all-races-12
+            pages: [168]
+            quotes:
+              - text: "These barbarians assembled at his festivals for a strange ceremony — a contest in"
+              - text: "BARBARIANS OF THE DESERT CLIMB-"
+              - text: "ING POLES BEFORE MlN"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0c5a29a607a009b1
+      - id: festivals-2
+        text:
+          en: "A picture in his book shows them on the poles in front of the god."
+        cites:
+          - source: mueller
+            passage: "p. 138"
+            volume: mythology-of-all-races-12
+            pages: [168]
+            quotes:
+              - text: "FIG. 135. BARBARIANS OF THE DESERT CLIMB-"
+              - text: "ING POLES BEFORE MlN"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:31d6b0514d01edbf
+      - id: festivals-3
+        text:
+          en: "Later, he thinks, the rite was understood partly as a pilgrimage to the god’s chapel on a high rock."
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: "p. 406"
+            volume: mythology-of-all-races-12
+            pages: [514]
+            quotes:
+              - text: "seems to indi cate that later the mysterious rite was interpreted partly as a pil grimage to the god's chapel on a high rock"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7922eaf455e62b5d
+      - id: festivals-4
+        text:
+          en: "Partly, too, it was seen as a symbolic striving for wealth and honour from him."
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: "p. 406"
+            volume: mythology-of-all-races-12
+            pages: [514]
+            quotes:
+              - text: "partly as a symbolic striving after wealth and honour from the divinity"
+        check:
+          verdict: partly
+          note: "Müller calls it a symbolic striving after wealth and honour. The word 'symbolic' is missing, and without it the climbers strive for wealth itself."
+          date: 2026-12-28
+          fingerprint: sha256:175ca5905b513fff
+      - id: festivals-5
+        text:
+          en: "The earliest pictures of the ceremony, he adds, contain no such ideas."
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: "p. 406"
+            volume: mythology-of-all-races-12
+            pages: [514]
+            quotes:
+              - text: "The earliest representations of the ceremony"
+              - text: "contain no such speculations"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:400dbbb530a1deb2
+      - id: festivals-6
+        text:
+          en: "In a list of the gods of the months that Budge prints, the fifth month belongs to Min."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 292–293"
+            volume: gods-of-the-egyptians-2
+            pages: [402, 403]
+            quotes:
+              - text: "The Gods and Goddesses of the Months of the Year"
+                page: 402
+              - text: "God Amsu, or Min3"
+                page: 403
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a10b882bb8c9b72c
+flags:
+  - note: "Müller names one more parent in the same line: tradition regards Min as son of the sun, or of Osiris and Isis, or of Shu (p. 139). The page gives the first two and is silent about Shu, though variants about parents come before all others (guide, section 7, rule 4). Recommendation: add a fifth variant, Shu as his father, with one sentence that names Müller, and a relative of the kind parent; record the child on the page of Shu too, or say why not in oneSided."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "Done as recommended: the variant v-shu and the relative shu are added, and oneSided says why the page of Shu lacks the child (standing rule of the owner, 2026-12-24)."
+  - note: "Two targets are exceeded: the block on the statues and pictures has nine sentences (target: three to eight), and there are four myth blocks where the guide plans three for a smaller god. Recommendation: accept both; the block stays under 160 words and the page under 900."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "Accepted as recommended: the nine sentences and the four blocks stay (standing rule of the owner, 2026-12-24)."

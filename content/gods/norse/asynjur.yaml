@@ -1,0 +1,1590 @@
+# The Asynjur. English draft for the pre-check, 2026-12-28.
+# Polish name for the translator: Asynie (Asyń).
+# Members without a page, in Polish: Saga (Sagi), Fulla (Fulli), Snotra (Snotry), Nanna (Nanny); not declined:
+# Eir, Sjofn, Lofn, War, Wor, Syn, Hlin, Gna, Sol, Bil, Jord, Rind, Gerd, Sigyn, Sif.
+# Domains and symbols: the sources give them to single goddesses only, never to the group (guide, section 4.3).
+id: asynjur
+pantheon: norse
+type: group
+name:
+  en: Asynjur
+original:
+  text: Ásynjur
+  lang: non
+otherNames:
+  - text: Asynjes
+    lang: en
+relatives:
+  - id: member-frigg
+    kind: member
+    name:
+      en: Frigg
+    ref: frigg
+    oneSided: The page of Frigg was approved before this page was written.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: Frigg is the first
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2bb0c0edebd2bd46
+  - id: member-saga
+    kind: member
+    name:
+      en: Saga
+    ref: saga
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: The second is Saga
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dda18f13e50335f1
+  - id: member-eir
+    kind: member
+    name:
+      en: Eir
+    ref: eir
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: The third is Eir
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b3e0f6126c6871fc
+  - id: member-gefjon
+    kind: member
+    name:
+      en: Gefjon
+    ref: gefjon
+    oneSided: The page of Gefjon was written before this page.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: The fourth is Gefjun
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:01395c58a50b8a18
+  - id: member-fulla
+    kind: member
+    name:
+      en: Fulla
+    ref: fulla
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: The fifth is Fulla
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:71ba1770f9586b1a
+  - id: member-freyja
+    kind: member
+    name:
+      en: Freyja
+    ref: freyja
+    oneSided: The page of Freyja was approved before this page was written.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: The sixth is Freyja
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:587c9ea83cae4d2c
+  - id: member-sjofn
+    kind: member
+    name:
+      en: Sjofn
+    ref: sjofn
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Whicli are the goddesses ?
+            page: 105
+          - text: seventh is Sjofa
+            page: 106
+      - source: juengere-edda
+        work: gylfaginning
+        passage: "35"
+        volume: juengere-edda
+        pages:
+          - 87
+        quotes:
+          - text: Die fiebente, Sjöfn, ift befonders dar⸗ auf bedacht
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5765e775808db7ee
+  - id: member-lofn
+    kind: member
+    name:
+      en: Lofn
+    ref: lofn
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Whicli are the goddesses ?
+            page: 105
+          - text: The eighth is Lofn
+            page: 106
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:876418f4e59efeff
+  - id: member-var
+    kind: member
+    name:
+      en: Var
+    ref: var
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Whicli are the goddesses ?
+            page: 105
+          - text: The ainth is Var.
+            page: 106
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e94b6f367a12a05b
+  - id: member-vor
+    kind: member
+    name:
+      en: Vor
+    ref: vor
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Whicli are the goddesses ?
+            page: 105
+          - text: The tenth is Vor
+            page: 106
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7e18f98e99439d47
+  - id: member-syn
+    kind: member
+    name:
+      en: Syn
+    ref: syn
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Whicli are the goddesses ?
+            page: 105
+          - text: The eleventh is Syn
+            page: 106
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0be837c82989795b
+  - id: member-hlin
+    kind: member
+    name:
+      en: Hlin
+    ref: hlin
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Whicli are the goddesses ?
+            page: 105
+          - text: The twelfth is Hlin
+            page: 106
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fc01520927caed22
+  - id: member-snotra
+    kind: member
+    name:
+      en: Snotra
+    ref: snotra
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Whicli are the goddesses ?
+            page: 105
+          - text: The thirteenth is Snotra
+            page: 106
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:287c874a1f506c43
+  - id: member-gna
+    kind: member
+    name:
+      en: Gna
+    ref: gna
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Whicli are the goddesses ?
+            page: 105
+          - text: The fourteenth is Gna
+            page: 106
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ea799e115cec8ce8
+  - id: member-sol
+    kind: member
+    name:
+      en: Sol
+    ref: sol
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 107
+        quotes:
+          - text: Sol and Bil are num- bered among the goddesses
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:83da65df7a97265b
+  - id: member-bil
+    kind: member
+    name:
+      en: Bil
+    ref: bil
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 107
+        quotes:
+          - text: Sol and Bil are num- bered among the goddesses
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f58be7daaf406785
+  - id: member-jord
+    kind: member
+    name:
+      en: Jord
+    ref: jord
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "37"
+        volume: prose-edda
+        pages:
+          - 108
+        quotes:
+          - text: Jord, the mother of Thor, and Rind, Vale's mother, are numbered among the goddesses.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fb6a58a290448ff8
+  - id: member-rind
+    kind: member
+    name:
+      en: Rind
+    ref: rind
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "37"
+        volume: prose-edda
+        pages:
+          - 108
+        quotes:
+          - text: Jord, the mother of Thor, and Rind, Vale's mother, are numbered among the goddesses.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9c773a7ba54b4c76
+  - id: member-idun
+    kind: member
+    name:
+      en: Idun
+    ref: idun
+    oneSided: The page of Idun was approved before this page was written.
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "1"
+        volume: prose-edda
+        pages:
+          - 161
+        quotes:
+          - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d3308d7358635c91
+  - id: member-gerd
+    kind: member
+    name:
+      en: Gerd
+    ref: gerd
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "1"
+        volume: prose-edda
+        pages:
+          - 161
+        quotes:
+          - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f87dc267fb71f0bf
+  - id: member-sigyn
+    kind: member
+    name:
+      en: Sigyn
+    ref: sigyn
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "1"
+        volume: prose-edda
+        pages:
+          - 161
+        quotes:
+          - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:886e85020075461f
+  - id: member-nanna
+    kind: member
+    name:
+      en: Nanna
+    ref: nanna
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "1"
+        volume: prose-edda
+        pages:
+          - 161
+        quotes:
+          - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:357226d8dcedfe6d
+  - id: member-skadi
+    kind: member
+    name:
+      en: Skadi
+    ref: skadi
+    oneSided: The page of Skadi was approved before this page was written.
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 187
+        volume: prose-edda
+        pages:
+          - 195
+        quotes:
+          - text: also the asynjes, Frigg, Freyja, Ge^un, Skade, Idun, Sif.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:29e1a740c22f0bd5
+  - id: member-sif
+    kind: member
+    name:
+      en: Sif
+    ref: sif
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 187
+        volume: prose-edda
+        pages:
+          - 195
+        quotes:
+          - text: also the asynjes, Frigg, Freyja, Ge^un, Skade, Idun, Sif.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:07ba4068bb22fdad
+summary:
+  - id: s1
+    text:
+      en: The Asynjur are the goddesses of [[glossary:asgard|Asgard]], the home of the Norse gods.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "14"
+        volume: prose-edda
+        pages:
+          - 77
+        quotes:
+          - text: What did Alfather do when Asgard had been built?
+          - text: Then they built another hall as a home for the goddesses
+      - source: prose-edda
+        work: brage
+        passage: "1"
+        volume: prose-edda
+        pages:
+          - 161
+        quotes:
+          - text: He made a journey to Asgard.
+          - text: The asynjes (goddesses) also were with them
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a61349a03295a352
+  - id: s2
+    text:
+      en: The *Prose Edda* says that they are no less holy and no less powerful than the 12 gods of the [[glossary:aesir-and-vanir|Aesir]].
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "20"
+        volume: prose-edda
+        pages:
+          - 88
+        quotes:
+          - text: Twelve are the divine asas.
+          - text: No less holy are the asynjes (goddesses), nor is their power less.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7cba656dcefe05bd
+  - id: s3
+    text:
+      en: It counts 14 of them, from [[frigg|Frigg]], the first, to Gna, who runs Frigg's errands.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Whicli are the goddesses ?
+            page: 105
+          - text: Frigg is the first
+            page: 105
+          - text: The fourteenth is Gna, whom Frigg sends on her errands into various worlds. She rides upon a
+            page: 106
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ef031c73bdc6b73e
+  - id: s4
+    text:
+      en: One of them, Eir, is the best physician.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: The third is Eir, who is the best leech.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:74fc1ba429a0e182
+  - id: s5
+    text:
+      en: Another goddess, Sif, gets new hair of gold after [[loki|Loki]] has cut off her own.
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 189
+        volume: prose-edda
+        pages:
+          - 197
+        quotes:
+          - text: Loke Laufey's son had once craftily cut all the hair off Sif
+          - text: to get the swarthy elves to make for Sif a hair of gold
+          - text: Then went Loke to the dwarfs that are called Ivald's sons, and they made the hair
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 187
+        volume: prose-edda
+        pages:
+          - 195
+        quotes:
+          - text: also the asynjes, Frigg, Freyja, Ge^un, Skade, Idun, Sif.
+    check:
+      verdict: partly
+      note: '"Gets" is not carried. Page 189 says that Loki must have the elves make a hair of gold for Sif and that the dwarfs make it; that it is handed over stands on page 191, which this sentence does not cite.'
+      date: 2026-12-28
+      fingerprint: sha256:38a9f715b558f657
+myths:
+  - id: with-the-gods
+    title:
+      en: Beside the gods
+    claims:
+      - id: beside-1
+        text:
+          en: The *Prose Edda* tells that the gods build a hall for the goddesses, a very beautiful house called Vingolf.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "14"
+            volume: prose-edda
+            pages:
+              - 77
+            quotes:
+              - text: What did Alfather do when Asgard had been built?
+              - text: Then they built another hall as a home for the goddesses, which also is a very beautiful mansion, and is called Vingolf
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b113c3c220360db6
+      - id: beside-2
+        text:
+          en: The book counts 12 gods and says that the goddesses are no less holy and no less powerful.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "20"
+            volume: prose-edda
+            pages:
+              - 88
+            quotes:
+              - text: Twelve are the divine asas.
+              - text: No less holy are the asynjes (goddesses), nor is their power less.
+                shown:
+                  en: {}
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 112
+            volume: edda-lelewel-1828
+            pages:
+              - 59
+            quotes:
+              - text: Dwónastu Asóm cześć boską wyrządzać należy, a niemniejszego znaczenia są boginie.
+                fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1c11579c7b46581e
+      - id: beside-3
+        text:
+          en: When [[aegir-and-ran|Aegir]] visits Asgard, eight goddesses are at the feast with the gods.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "1"
+            volume: prose-edda
+            pages:
+              - 161
+            quotes:
+              - text: He made a journey to Asgard.
+              - text: Then went the asas to their feast
+              - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna."
+              - text: ger thought all that he saw looked very grand.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f65d1bc2bbd9875c
+      - id: beside-4
+        text:
+          en: In the *Poetic Edda*, gods and goddesses hold a council on how to win back the stolen hammer of [[thor|Thor]].
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: "13"
+            volume: poetic-edda
+            pages:
+              - 218
+            quotes:
+              - text: Then were the gods together met, And the goddesses came and council held, And the far-famed ones a plan would find, How they might Hlorrithi’s hammer win.
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: "17"
+            volume: poetic-edda
+            pages:
+              - 218
+              - 219
+            quotes:
+              - text: “Be silent, Thor, and speak not thus;
+                page: 218
+              - text: Else will the giants in Asgarth dwell If thy hammer is brought not home to thee.”
+                page: 219
+        check:
+          verdict: partly
+          note: '"Stolen" is not carried. Stanzas 13 and 17 say that the gods seek how to win the hammer back and that the giants will dwell in Asgard if it is not brought home. The theft is told in stanza 2 ("our hammer is stolen").'
+          date: 2026-12-28
+          fingerprint: sha256:80b78123a8b66fbc
+      - id: beside-5
+        text:
+          en: In another poem they meet to find out why [[baldr|Baldr]] has evil dreams.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 235
+              - 236
+            quotes:
+              - text: Once were the gods together met, And the goddesses came and council held,
+                page: 235
+              - text: And the far-famed ones the truth would find, Why baleful dreams to Baldr had come.
+                page: 236
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2db5ce11deb9085b
+      - id: beside-6
+        text:
+          en: "[[freyja|Freyja]] says that a man named Ottar built her a shrine of stones and always trusted in the goddesses."
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: 7–10
+            volume: poetic-edda
+            pages:
+              - 260
+              - 261
+            quotes:
+              - text: "Frey j a spake:"
+                page: 260
+              - text: For me a shrine
+                page: 261
+              - text: of stones he made
+                page: 261
+              - text: In the goddesses ever
+                page: 261
+              - text: did Ottar trust.
+                page: 261
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9533199a5d55da2b
+  - id: one-by-one
+    title:
+      en: The goddesses by name
+    claims:
+      - id: frigg-1
+        text:
+          en: The *Prose Edda* lists 14 goddesses, and [[frigg|Frigg]] is the first.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 105
+              - 106
+            quotes:
+              - text: Whicli are the goddesses ?
+                page: 105
+              - text: Frigg is the first
+                page: 105
+              - text: The fourteenth is Gna
+                page: 106
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:903c192069c12a0b
+      - id: saga-1
+        text:
+          en: The second is Saga, who lives in Sokkvabekk.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "7"
+            volume: poetic-edda
+            pages:
+              - 128
+              - 129
+            quotes:
+              - text: Sökkvabekk is the fourth, where cool waves flow,
+                page: 128
+              - text: There daily do Othin and Saga drink
+                page: 129
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 105
+            quotes:
+              - text: The second is Saga, who dwells in Sokva- bek, and this is a large dwelling.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e324538920ca2716
+      - id: saga-2
+        text:
+          en: In the *Poetic Edda*, [[odin|Odin]] says that he and Saga drink there every day from cups of gold.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "7"
+            volume: poetic-edda
+            pages:
+              - 128
+              - 129
+            quotes:
+              - text: Sökkvabekk is the fourth, where cool waves flow,
+                page: 128
+              - text: There daily do Othin and Saga drink In gladness from cups of gold.
+                page: 129
+                shown:
+                  en:
+                    text: |-
+                      There daily do Othin and Saga drink
+                      In gladness from cups of gold.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 27
+            volume: edda-lelewel-1828
+            pages:
+              - 16
+            quotes:
+              - text: Tu Odin i Saga piją codzień raźno ze złotych naczyń
+                fromImage: true
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 84
+            volume: poetic-edda
+            pages:
+              - 124
+            quotes:
+              - text: Othin, concealed under the name of Grimnir
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8b52341fff137887
+      - id: eir-1
+        text:
+          en: The third goddess, Eir, is the best physician.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 105
+            quotes:
+              - text: Whicli are the goddesses ?
+              - text: The third is Eir, who is the best leech.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cefa4a328dbdcced
+      - id: eir-2
+        text:
+          en: In the *Poetic Edda*, Eir is one of nine maidens who help all those who bring offerings.
+        cites:
+          - source: poetic-edda
+            work: svipdagsmol
+            passage: 54–56
+            volume: poetic-edda
+            pages:
+              - 288
+              - 289
+            quotes:
+              - text: Hlif is one named, Hlifthrasa another, Thjothvara call they the third;
+                page: 288
+              - text: Bjort and Bleik, Blith and Frith, Eir and Aurbotha.”
+                page: 289
+              - text: Soon aid they all who offerings give On the holy altars high ;
+                page: 289
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 248
+            volume: poetic-edda
+            pages:
+              - 288
+            quotes:
+              - text: In stanza 54 Eir appears as one of Mengloth’s handmaidens, and Eir, according to Snorri
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fa6682e4ea2c3838
+      - id: gefjon-1
+        text:
+          en: The fourth is [[gefjon|Gefjon]], a maiden.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 105
+            quotes:
+              - text: Whicli are the goddesses ?
+              - text: The fourth is Gefjun, who is a may
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4982a7e8965bb2c5
+      - id: fulla-1
+        text:
+          en: Fulla, the fifth, is a maiden too, and wears her hair loose with a golden band around her head.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 105
+            quotes:
+              - text: Whicli are the goddesses ?
+              - text: The fifth is Fulla, who is also a may, she wears her hair flowing and has a golden ribbon about her head ; she carries Frigg' s chest, takes care of her shoes and knows her secrets.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:517b58ece7efd893
+      - id: fulla-2
+        text:
+          en: She carries Frigg's chest, looks after her shoes and knows her secrets.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 105
+            quotes:
+              - text: The fifth is Fulla, who is also a may, she wears her hair flowing and has a golden ribbon about her head ; she carries Frigg' s chest, takes care of her shoes and knows her secrets.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e9ab26b5eeee4c52
+      - id: freyja-1
+        text:
+          en: The sixth is [[freyja|Freyja]], who is ranked with Frigg.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 105
+            quotes:
+              - text: Whicli are the goddesses ?
+              - text: The sixth is Freyja, who is ranked with Frigg.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:550e764034a9192a
+      - id: sjofn-1
+        text:
+          en: Sjofn, the seventh, likes to turn the hearts of men and women to love.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: seventh is Sjofa, who is fond of turning men's and women's hearts to love
+          - source: juengere-edda
+            work: gylfaginning
+            passage: "35"
+            volume: juengere-edda
+            pages:
+              - 87
+            quotes:
+              - text: Die fiebente, Sjöfn, ift befonders dar⸗ auf bedacht
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4a76805c1d418a93
+      - id: lofn-1
+        text:
+          en: Lofn, the eighth, is kind to those who call on her.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: The eighth is Lofn, who is kind and good to those who call upon her
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4ed6b4af2030fe96
+      - id: lofn-2
+        text:
+          en: She has leave from Odin or Frigg to bring men and women together, whatever stands in the way.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "20"
+            volume: prose-edda
+            pages:
+              - 88
+            quotes:
+              - text: Odin is called Alfather
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: The eighth is Lofn
+              - text: she has permission from Alfather or Frigg to bring together men and women, no matter what difficulties may stand in the way;
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:339aa16c7894850a
+      - id: var-1
+        text:
+          en: Var, the ninth, hears the oaths that men and women swear to each other.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: The ainth is Var. She hears the oaths and troths that men and women plight to each other.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5624b07bb8a6636b
+      - id: var-2
+        text:
+          en: She takes vengeance on those who break them.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: The ainth is Var. She hears the oaths and troths that men and women plight to each other.
+              - text: she takes vengeance on those who break their promises.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8157cf60a7cecd4e
+      - id: vor-1
+        text:
+          en: Vor, the tenth, is so wise that nothing can be hidden from her.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: The tenth is Vor, who is so wise and searching that nothing can be concealed from her.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f6b526c440a6c767
+      - id: vor-2
+        text:
+          en: In the *Poetic Edda*, the giant Thrym wants the hand of Vor to bless him and his bride, who is Thor in disguise.
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: "18"
+            volume: poetic-edda
+            pages:
+              - 219
+            quotes:
+              - text: Then bound they on Thor the bridal veil,
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: "30"
+            volume: poetic-edda
+            pages:
+              - 221
+            quotes:
+              - text: 30. Then loud spake Thrym,
+              - text: "the giants’ leader:"
+              - text: to hallow the bride;
+              - text: That us both the hand
+              - text: of Vor may bless.”
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c69cd0d51fe92d76
+      - id: vor-3
+        text:
+          en: Bellows, the translator of the poem, explains this Vor as the goddess of vows.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 182
+            volume: poetic-edda
+            pages:
+              - 222
+            quotes:
+              - text: the goddess of vows, particularly between men and women;
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e3df8a117dd4378f
+      - id: syn-1
+        text:
+          en: Syn, the eleventh, guards the door of the hall and shuts it against those who are not to enter.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: The eleventh is Syn, who guards the door of the hall, and closes it against those who are not to enter.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c2f51514ca012caa
+      - id: hlin-1
+        text:
+          en: Hlin, the twelfth, guards the people whom Frigg wants to protect from danger.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: The twelfth is Hlin, who guards those men whom Frigg wants to protect from any danger.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0a744773140dce0d
+      - id: hlin-2
+        text:
+          en: Where the *Poetic Edda* names Hlin, Bellows thinks that Frigg herself is meant.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "53"
+            volume: poetic-edda
+            pages:
+              - 62
+            quotes:
+              - text: Now comes to Hlin yet another hurt, When Othin fares to fight with the wolf,
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 22
+            volume: poetic-edda
+            pages:
+              - 62
+            quotes:
+              - text: "53. Hlin: apparently another name for Frigg, Othin’s wife."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8403f035a33f65ec
+      - id: snotra-1
+        text:
+          en: Snotra, the thirteenth, is wise and courtly.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: The thirteenth is Snotra, who is wise and courtly.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:18a3ac6eeb7379f7
+      - id: gna-1
+        text:
+          en: Gna, the fourteenth, runs Frigg's errands in various worlds.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+            quotes:
+              - text: The fourteenth is Gna, whom Frigg sends on her errands into various worlds.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:00a31842a61ead30
+      - id: gna-2
+        text:
+          en: Her horse, Hofvarpnir, runs through the air and over the sea.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 106
+              - 107
+            quotes:
+              - text: The fourteenth is Gna, whom Frigg sends on her errands into various worlds. She rides upon a
+                page: 106
+              - text: horse called Hofvarpner, tliat runs through the air and over the sea.
+                page: 107
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f920df45d0ac70a2
+      - id: sol-1
+        text:
+          en: The *Prose Edda* also counts Sol, the Sun, who drives the horses of the sun's chariot.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "11"
+            volume: prose-edda
+            pages:
+              - 74
+            quotes:
+              - text: his daughter, whom he gave in marriage to a man by name Glener, he called Sun.
+              - text: made Sun drive the horses that draw the car of the sun
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 107
+            quotes:
+              - text: Sol and Bil are num- bered among the goddesses, but their nature has already been described.f
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e20f92dd7a675b88
+      - id: bil-1
+        text:
+          en: It counts Bil too, a child who always goes with Moon, Sol's brother.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "11"
+            volume: prose-edda
+            pages:
+              - 74
+            quotes:
+              - text: he called his son Moon, and his daughter
+              - text: took both the brother and the sister, set them up in heaven
+              - text: He took from the earth two children, who hight Bil and Hjuke
+              - text: These children always accompany Moon, as can be seen from the earth.
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages:
+              - 107
+            quotes:
+              - text: Sol and Bil are num- bered among the goddesses, but their nature has already been described.f
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:47d18e2f1a3af08a
+      - id: jord-1
+        text:
+          en: Jord, the mother of Thor, and Rind, the mother of Odin's son Vali, are goddesses too.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "30"
+            volume: prose-edda
+            pages:
+              - 97
+            quotes:
+              - text: Ale, or Vale, is the son of Odin and Rind.
+          - source: prose-edda
+            work: gylfe
+            passage: "37"
+            volume: prose-edda
+            pages:
+              - 108
+            quotes:
+              - text: Jord, the mother of Thor, and Rind, Vale's mother, are numbered among the goddesses.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fffc1eb5c96eede1
+      - id: idun-1
+        text:
+          en: At the feast for Aegir, the book names [[idun|Idun]], Gerd, Sigyn and Nanna among the goddesses.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "1"
+            volume: prose-edda
+            pages:
+              - 161
+            quotes:
+              - text: He made a journey to Asgard.
+              - text: Then went the asas to their feast
+              - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna."
+        check:
+          verdict: partly
+          note: '"The feast for Aegir" is not carried. The lines say that Aegir makes a journey to Asgard, is received in a friendly way, and that a feast begins; they do not say that it is held for him.'
+          date: 2026-12-28
+          fingerprint: sha256:e7b391e84f39e705
+      - id: gerd-1
+        text:
+          en: Gerd, the fairest of all women, promises to marry [[freyr|Freyr]].
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "38"
+            volume: prose-edda
+            pages:
+              - 109
+              - 110
+            quotes:
+              - text: Their daughter was Gerd, the fairest of all women.
+                page: 109
+              - text: courted Gerd for him, and got the promise of her that she nine nights there- after should come to Bar-Isle and there have her wedding with Frey.
+                page: 110
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ee629f30b883fc5b
+        flags:
+          - note: 'The passage carries the sentence, but in the higher-ranked Poetic Edda (Skirnismol 25–40) Gerd refuses and gives in only under threats and a curse, as the pages of Freyr and the Vanir tell. A bare "promises to marry" softens that (guide, sections 6 and 7). Recommended: "Gerd, the fairest of all women, becomes the wife of [[freyr|Freyr]].", with Hyndluljoth 32 (scan page 268, as on the page of Freyr) before The Fooling of Gylfe 38.'
+            by: checker
+            date: 2026-12-28
+            status: open
+      - id: sigyn-1
+        text:
+          en: Sigyn stands by her bound husband, Loki, and holds a dish under the venom that drips on him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "54"
+            volume: prose-edda
+            pages:
+              - 147
+            quotes:
+              - text: But Sigyn, his wife, stands by him, and holds a dish under the venom- drops.
+              - text: meanwhile the venom drops onto Loke's face.
+              - text: There he will lie bound until Eagnarok.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5a7a1bc183529364
+        flags:
+          - note: 'The passage carries the sentence, but the Poetic Edda ranks higher and tells it otherwise: in the prose after Lokasenna 65 (scan page 212) Sigyn "sat there and held a shell under the poison", and the approved page of Loki says so. Here she stands and holds a dish, so one fact is told in two ways (guide, section 7, rule 1). Recommended: "Sigyn sits beside her bound husband, Loki, and holds a shell under the poison that drips on him.", cited to Lokasenna 65, scan page 212, as on the page of Loki.'
+            by: checker
+            date: 2026-12-28
+            status: open
+      - id: nanna-1
+        text:
+          en: Nanna dies of grief at the funeral of her husband, Baldr.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages:
+              - 142
+            quotes:
+              - text: Balder's corpse was borne out on the ship ; and when his wife, Nanna, daughter of Nep, saw this, her heart was broken with grief and she died. She was borne to the funeral-pile and cast on the fire.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:39e46d9adbfac0bd
+      - id: skadi-1
+        text:
+          en: When Aegir invites the gods back, [[skadi|Skadi]] and Sif go with them.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 187
+            volume: prose-edda
+            pages:
+              - 195
+            quotes:
+              - text: he invited Odin and all the asas to come and pay him a visit
+              - text: On this journey went Odin, Njord, Frey, Tyr, Brage, Vidar, Loke ; and
+              - text: also the asynjes, Frigg, Freyja, Ge^un, Skade, Idun, Sif.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1feb5df9653824ea
+  - id: sif
+    title:
+      en: Sif and her golden hair
+    claims:
+      - id: sif-1
+        text:
+          en: Sif is the wife of Thor and the mother of [[ull|Ull]].
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages:
+              - 191
+              - 192
+            quotes:
+              - text: Thor came not, as he was on a journey in the East. Sif,
+                page: 191
+              - text: Thor’s wife, was there
+                page: 192
+          - source: prose-edda
+            work: gylfe
+            passage: "31"
+            volume: prose-edda
+            pages:
+              - 97
+            quotes:
+              - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c734c4966bd1ff74
+      - id: sif-2
+        text:
+          en: The *Prose Edda* tells that Loki once cuts off all her hair.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 189
+            volume: prose-edda
+            pages:
+              - 197
+            quotes:
+              - text: Loke Laufey's son had once craftily cut all the hair off Sif
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:070eb46479537bfd
+      - id: sif-3
+        text:
+          en: Thor seizes him, and Loki has to swear to get her hair of gold that will grow like other hair.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 189
+            volume: prose-edda
+            pages:
+              - 197
+            quotes:
+              - text: when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4a874d374b063034
+      - id: sif-4
+        text:
+          en: Dwarfs make the hair, and Loki says that it will grow as soon as it is placed on Sif's head.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 189
+            volume: prose-edda
+            pages:
+              - 197
+            quotes:
+              - text: Then went Loke to the dwarfs that are called Ivald's sons, and they made the hair
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 191
+            volume: prose-edda
+            pages:
+              - 199
+            quotes:
+              - text: Loke gave to Odin the spear Gungner, to Thor the hair, which Sif was to have
+              - text: that the hair would grow as soon as it was placed on Sif's head
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b3b6eedb82cb5c51
+      - id: sif-5
+        text:
+          en: With this story the book explains why gold is called “Sif's hair”.
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 189
+            volume: prose-edda
+            pages:
+              - 197
+            quotes:
+              - text: Why is gold called Sif s hair ? Loke Laufey's son had once craftily cut all the hair off Sif
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0c19946d84e13cfc
+      - id: sif-6
+        text:
+          en: In the *Poetic Edda*, [[loki|Loki]] insults the gods at a feast, and Sif pours him mead in a crystal cup.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "53"
+            volume: poetic-edda
+            pages:
+              - 208
+            quotes:
+              - text: "Then Si-f came forward and poured mead for Loki in a crystal cup, and said:"
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 151
+            volume: poetic-edda
+            pages:
+              - 191
+            quotes:
+              - text: the Lokasenna consists chiefly of Loki’s taunts to the assembled gods and goddesses
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2a3092b9b1b3da01
+      - id: sif-7
+        text:
+          en: She says that he knows her alone of the gods to be without blame.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "53"
+            volume: poetic-edda
+            pages:
+              - 208
+            quotes:
+              - text: "Then Si-f came forward and poured mead for Loki in a crystal cup, and said:"
+              - text: For me at least, alone of the gods, Blameless thou knowest to be.”
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:16f11bc6b3d03e56
+      - id: sif-8
+        text:
+          en: Loki answers that he knows a lover of hers.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: 53–54
+            volume: poetic-edda
+            pages:
+              - 208
+              - 209
+            quotes:
+              - text: "Then Si-f came forward and poured mead for Loki in a crystal cup, and said:"
+                page: 208
+              - text: But one do I know full well, methinks, Who had thee from Hlorrithi’s arms
+                page: 209
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 169
+            volume: poetic-edda
+            pages:
+              - 209
+            quotes:
+              - text: "Hlorrithi: Thor."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dc5ad216dd9aadcb
+notKnown:
+  - domains
+  - symbols
+  - variants
+flags:
+  - note: 'First mentions (guide, section 3): the page does not say who Frigg (s3, frigg-1), Loki (s5) and Aegir (beside-3) are. Recommended: "Frigg, the wife of Odin," in frigg-1, with The Fooling of Gylfe 20 ("Frigg is his wife", scan page 88) added; "the god Loki" in s5, where the cited page 187 names him among the asas; "the sea-god Aegir" in beside-3, with the note on p. 152 of the Poetic Edda ("the sea-god", scan page 192) added. A few words above 700 are no fault.'
+    by: checker
+    date: 2026-12-28
+    status: open

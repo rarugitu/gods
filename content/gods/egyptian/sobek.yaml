@@ -1,0 +1,1235 @@
+# Polish name for the translator: Sobek (Sobka)
+# Other Polish names: Heket (not declined); Fajum (Fajumu); Ombos (not declined); Szedet (not declined); Krokodilopolis (not declined); Bakhau, Bachau (not declined); Nekhen, Nechen (not declined); Lake Moeris, jezioro Mojris; King Menas, Menas (Menasa); Strabo, Strabon (Strabona); Unas (Unasa).
+id: sobek
+pantheon: egyptian
+type: god
+name:
+  en: Sobek
+original:
+  text: Sebek
+  lang: egy-Latn
+otherNames:
+  - text: Sebek
+    lang: en
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "113 p. 338"
+        volume: book-of-the-dead-2
+        pages: [134]
+        quotes:
+          - text: "Sebek, the lord of the papyrus"
+  - text: Sebak
+    lang: en
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: "113 p. 186"
+        volume: book-of-the-dead-renouf
+        pages: [284]
+        quotes:
+          - text: "Sebak, the Lord of the Marshes, be brought to us"
+  - text: Sobk
+    lang: en
+    cites:
+      - source: mueller
+        passage: "p. 20"
+        volume: mythology-of-all-races-12
+        pages: [46]
+        quotes:
+          - text: "the crocodile Sobk"
+  - text: Souchos
+    lang: en
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 354"
+        volume: gods-of-the-egyptians-2
+        pages: [464]
+        quotes:
+          - text: "which was called Souchos"
+  - text: Suchos
+    lang: en
+    cites:
+      - source: mueller
+        passage: "p. 166"
+        volume: mythology-of-all-races-12
+        pages: [196]
+        quotes:
+          - text: "The tame crocodile of Sobk-Suchos"
+  - text: Subk
+    lang: pl
+    cites:
+      - source: swiecicki
+        passage: "p. 205"
+        volume: swiecicki
+        pages: [210]
+        quotes:
+          - text: "bóg Subk"
+domains:
+  - domain: sun
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 408"
+        volume: mythology-of-all-races-12
+        pages: [516]
+        quotes:
+          - text: "the Sobk of the city of Shedet became the official god of all Egypt and was neces sarily solarized"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 356"
+        volume: gods-of-the-egyptians-2
+        pages: [468]
+        quotes:
+          - text: "he was the power of the sun which created the world"
+      - source: mueller
+        passage: "p. 148"
+        volume: mythology-of-all-races-12
+        pages: [178]
+        quotes:
+          - text: "form of the solar deity Sobk-Re'"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:108464da132662ba
+  - domain: marshes
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "113 p. 338"
+        volume: book-of-the-dead-2
+        pages: [134]
+        quotes:
+          - text: "Sebek, the lord of the papyrus"
+          - text: "swamp"
+      - source: book-of-the-dead-renouf
+        passage: "113 p. 186"
+        volume: book-of-the-dead-renouf
+        pages: [284]
+        quotes:
+          - text: "Sebak, the Lord of the Marshes"
+      - source: mueller
+        passage: "p. 148"
+        volume: mythology-of-all-races-12
+        pages: [178]
+        quotes:
+          - text: "seems originally to have ruled over the lake and the country of the Fayum in the west-"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:91f0b2fc41399648
+  - domain: wild-animals
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: "88 p. 157"
+        volume: book-of-the-dead-renouf
+        pages: [239]
+        quotes:
+          - text: "assumeth the form of the Crocodile god"
+          - text: "For I am the Crocodile god in all his terrors"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 354"
+        volume: gods-of-the-egyptians-2
+        pages: [464]
+        quotes:
+          - text: "the crocodile, which the"
+          - text: "Egyptians deified under the name of Sebek,"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f25c7d174abd009c
+  - domain: dead
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 356"
+        volume: gods-of-the-egyptians-2
+        pages: [468]
+        quotes:
+          - text: "Sebek was believed to be a god who was good to the dead is clear"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a96028bafc93d98f
+  - domain: creation
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 356"
+        volume: gods-of-the-egyptians-2
+        pages: [468]
+        quotes:
+          - text: "As Sebek- Ra-Temu he was the power of the sun which created the world"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6045f2f2bf79fd8d
+symbols:
+  - id: crocodile
+    name:
+      en: Crocodile
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 355"
+        volume: gods-of-the-egyptians-2
+        pages: [467]
+        quotes:
+          - text: "god Sebek in the form of a crocodile-headed man"
+          - text: "depicted simply in the form of the animal which was sacred to"
+          - text: "him, i.e., as a crocodile"
+      - source: mueller
+        passage: "p. 20"
+        volume: mythology-of-all-races-12
+        pages: [46]
+        quotes:
+          - text: "the crocodile Sobk"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e17ac398618afad2
+  - id: sun-disk
+    name:
+      en: Sun disk with a serpent
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 355"
+        volume: gods-of-the-egyptians-2
+        pages: [467]
+        quotes:
+          - text: "god Sebek in the form of a crocodile-headed man who wore either a solar disk encircled with a uraeus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c85f89238be68a2c
+  - id: horns-and-disk
+    name:
+      en: Horns with the sun disk
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 355"
+        volume: gods-of-the-egyptians-2
+        pages: [467]
+        quotes:
+          - text: "god Sebek in the form of a crocodile-headed man"
+          - text: "or a pair of horns surmounted by a disk and a pair of plumes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3219f8a2c58e11cd
+  - id: green-feather
+    name:
+      en: Green feather
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 408"
+        volume: mythology-of-all-races-12
+        pages: [516]
+        quotes:
+          - text: "Sobk wears a green feather"
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 455"
+        volume: gods-of-the-egyptians-1
+        pages: [530]
+        quotes:
+          - text: "this Unas is Sebek with the green"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8095bc491fd05ca8
+relatives:
+  - id: neith
+    kind: parent
+    name:
+      en: Neith
+    ref: neith
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: "p. lxviii"
+        volume: book-of-the-dead-1
+        pages: [80]
+        quotes:
+          - text: "passage in the text of Unas"
+          - text: "riseth like Sebek the son of Neith"
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 32"
+        volume: gods-of-the-egyptians-1
+        pages: [59]
+        quotes:
+          - text: "In the text of Unas (1. 627) the crocodile-god Sebek is called the son of Neith"
+      - source: mueller
+        passage: "p. 142"
+        volume: mythology-of-all-races-12
+        pages: [172]
+        quotes:
+          - text: "Accordingly the local deity of the latter region, Sobk, was called her son"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:de76d9e713a724d6
+  - id: neith-consort
+    kind: consort
+    name:
+      en: Neith
+    ref: neith
+    variant: v-neith
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 409"
+        volume: mythology-of-all-races-12
+        pages: [517]
+        quotes:
+          - text: "had to be compared with Sobk's wife or mother, Neith"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3313f031240efe26
+  - id: hathor
+    kind: consort
+    name:
+      en: Hathor
+    ref: hathor
+    variant: v-ombos
+    oneSided: "The page of Hathor was approved before this page was written."
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 366"
+        volume: mythology-of-all-races-12
+        pages: [474]
+        quotes:
+          - text: "Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky"
+      - source: mueller
+        passage: "p. 148"
+        volume: mythology-of-all-races-12
+        pages: [178]
+        quotes:
+          - text: "Ombos (where he was associated with Hat-hor)"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ebdef60a338ca009
+  - id: heqet
+    kind: consort
+    name:
+      en: Heqet
+    ref: heqet
+    variant: v-heqet
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 109"
+        volume: gods-of-the-egyptians-2
+        pages: [175]
+        quotes:
+          - text: "form of Nut was Heqet"
+          - text: "strictly speaking, the female counterpart of Sebek-Ra of"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2dca5905f08d6a87
+  - id: khonsu
+    kind: child
+    name:
+      en: Khonsu
+    ref: khonsu
+    variant: v-ombos
+    otherParent: hathor
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 366"
+        volume: mythology-of-all-races-12
+        pages: [474]
+        quotes:
+          - text: "Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:12970940623aa872
+  - id: horus-the-elder
+    kind: child
+    name:
+      en: Horus the Elder
+    ref: horus-the-elder
+    variant: v-ombos
+    otherParent: unknown
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 356"
+        volume: gods-of-the-egyptians-2
+        pages: [468]
+        quotes:
+          - text: "The centre of the cult of Sebek was Ombos"
+          - text: "where he was held to be the father"
+          - text: "of Heru-ur"
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 102"
+        volume: gods-of-the-egyptians-1
+        pages: [129]
+        quotes:
+          - text: "Horus the elder (Heru-ur)"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:21e538675bf836d7
+image: sobek-statuette-chicago
+
+summary:
+  - id: summary-1
+    text:
+      en: "Sobek, the scholar Budge writes, is shown as a man with a crocodile’s head, and often simply as a crocodile."
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 355"
+        volume: gods-of-the-egyptians-2
+        pages: [467]
+        quotes:
+          - text: "god Sebek in the form of a crocodile-headed man"
+          - text: "Frequently the god is depicted simply in the form of the animal which was sacred to him, i.e., as a crocodile"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1a738ed410db4fbc
+  - id: summary-2
+    text:
+      en: "In the *Book of the Dead* he is the lord of the papyrus swamp, who fishes the hands of [[horus|Horus]] out of the water."
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "113 p. 338"
+        volume: book-of-the-dead-2
+        pages: [134]
+        quotes:
+          - text: "Sebek, the lord of the papyrus"
+          - text: "shall be brought to us.’ [And Sebek] fished"
+          - text: "for them and he found them"
+      - source: book-of-the-dead
+        work: chapters
+        passage: "113 p. 339"
+        volume: book-of-the-dead-2
+        pages: [135]
+        quotes:
+          - text: "passed with my fingers on the edge of the waters, and"
+          - text: "ood Sebek, and [he] hath found the hands and arms"
+          - text: "of (5) Horus for him"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f636cbba70b3b9d0
+  - id: summary-3
+    text:
+      en: "A text of King Unas, which Budge translates, calls him the son of the goddess [[neith|Neith]]."
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: "p. lxviii"
+        volume: book-of-the-dead-1
+        pages: [80]
+        quotes:
+          - text: "passage in the text of Unas"
+          - text: "riseth like Sebek the son of Neith"
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 32"
+        volume: gods-of-the-egyptians-1
+        pages: [59]
+        quotes:
+          - text: "In the text of Unas (1. 627) the crocodile-god Sebek is called the son of Neith"
+      - source: mueller
+        passage: "p. 142"
+        volume: mythology-of-all-races-12
+        pages: [172]
+        quotes:
+          - text: "was a very ancient goddess"
+          - text: "Sobk, was called her son"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4aaeae52511afcd2
+  - id: summary-4
+    text:
+      en: "Budge names Ombos, in Upper Egypt, as the centre of his cult."
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 356"
+        volume: gods-of-the-egyptians-2
+        pages: [468]
+        quotes:
+          - text: "The centre of the cult of Sebek was Ombos"
+      - source: mueller
+        passage: "p. 148"
+        volume: mythology-of-all-races-12
+        pages: [178]
+        quotes:
+          - text: "enjoyed worship at an early period in Upper Egypt at Ombos"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b31bf8d7b0fc0220
+  - id: summary-5
+    text:
+      en: "Later, the scholar Müller writes, he became a form of the sun god, above all at Ombos."
+    cites:
+      - source: mueller
+        passage: "p. 148"
+        volume: mythology-of-all-races-12
+        pages: [178]
+        quotes:
+          - text: "Later he became, especially at Ombos, a"
+          - text: "form of the solar deity Sobk-Re'"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e93b1b2d8b8d9260
+myths:
+  - id: hands
+    title:
+      en: "The lost hands of Horus"
+    claims:
+      - id: hands-1
+        text:
+          en: "In the *Book of the Dead* a dead man tells how [[isis|Isis]] cries out for Sobek, the lord of the papyrus swamp."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "113 p. 338"
+            volume: book-of-the-dead-2
+            pages: [134]
+            quotes:
+              - text: "Nu, triumphant, saith"
+              - text: "This son of Isis hath perished"
+              - text: "what the mother of Horus did for him"
+              - text: "cried out, saying, (3) ‘Sebek, the lord of the papyrus"
+              - text: "shall be brought to us"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9ffd04887ff49c06
+      - id: hands-2
+        text:
+          en: "The limbs of her son Horus, the translator Renouf explains, had been thrown into the water."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "113 p. 338"
+            volume: book-of-the-dead-2
+            pages: [134]
+            quotes:
+              - text: "This son of Isis hath perished"
+              - text: "what the mother of Horus did for him"
+          - source: edition-notes
+            work: book-of-the-dead-renouf
+            passage: "p. 188"
+            volume: book-of-the-dead-renouf
+            pages: [286]
+            quotes:
+              - text: "Horus had been thrown into the water, and when Sebak threw his net, at the prayer of Isis"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:178bb63788d6e211
+      - id: hands-3
+        text:
+          en: "Sobek fishes for the hands and arms of Horus and finds them."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "113 p. 338"
+            volume: book-of-the-dead-2
+            pages: [134]
+            quotes:
+              - text: "shall be brought to us.’ [And Sebek] fished"
+              - text: "for them and he found them"
+          - source: book-of-the-dead
+            work: chapters
+            passage: "113 p. 339"
+            volume: book-of-the-dead-2
+            pages: [135]
+            quotes:
+              - text: "ood Sebek, and [he] hath found the hands and arms"
+              - text: "of (5) Horus for him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7b266ffd4c9cd4b5
+      - id: hands-4
+        text:
+          en: "He says that he found with his fingers, at the water’s edge, the place where they had passed, and enclosed them in a strong net."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "113 p. 338"
+            volume: book-of-the-dead-2
+            pages: [134]
+            quotes:
+              - text: "Then Sebek, the lord of his papyrus swamp"
+          - source: book-of-the-dead
+            work: chapters
+            passage: "113 p. 339"
+            volume: book-of-the-dead-2
+            pages: [135]
+            quotes:
+              - text: "I went and I found the place where they had"
+              - text: "passed with my fingers on the edge of the waters, and"
+              - text: "T enclosed them in [my] net: (4) and strong was that"
+          - source: book-of-the-dead-renouf
+            passage: "113 p. 186"
+            volume: book-of-the-dead-renouf
+            pages: [284]
+            quotes:
+              - text: "Sebak, the Lord of the Marshes, said"
+              - text: "I sought and I found the traces of them under my fingers on the strand. I netted them in a powerful net, as the net proved to be."
+                shown:
+                  en: {}
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:31e9360d957de609
+      - id: hands-5
+        text:
+          en: "In Renouf’s translation the god [[ra|Ra]] says that the arms had become fishes."
+        cites:
+          - source: book-of-the-dead-renouf
+            passage: "113 p. 186"
+            volume: book-of-the-dead-renouf
+            pages: [284]
+            quotes:
+              - text: "And Ra said"
+              - text: "he hath found the two arms of Horus for him, which had become fishes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5aac71b0b8d83bf0
+      - id: hands-6
+        text:
+          en: "The mother of Horus makes the hands grow in the places to which they belong."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "113 p. 338"
+            volume: book-of-the-dead-2
+            pages: [134]
+            quotes:
+              - text: "the mother of Horus"
+              - text: "made them to grow in the places to which they be-"
+          - source: book-of-the-dead
+            work: chapters
+            passage: "113 p. 339"
+            volume: book-of-the-dead-2
+            pages: [135]
+            quotes:
+              - text: "hath found the hands and arms"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d9d5c79b2caf80ca
+      - id: hands-7
+        text:
+          en: "Ra then gives Horus the city of Nekhen as a home for his two arms and hands."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "113 p. 339"
+            volume: book-of-the-dead-2
+            pages: [135]
+            quotes:
+              - text: "And Ra said, ‘I give the city of"
+              - text: "Nekhen to Horus for the habitation of his two arms"
+              - text: "and hands"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:15808ad168024285
+  - id: sunrise
+    title:
+      en: "Lord of the mountain of sunrise"
+    claims:
+      - id: sunrise-1
+        text:
+          en: "In the *Book of the Dead* heaven rests on the mountain of Bakhau, which stands in the eastern part of heaven."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "108 p. 315"
+            volume: book-of-the-dead-2
+            pages: [111]
+            quotes:
+              - text: "Now the Mountain of Bakhau,! whereupon this"
+              - text: "heaven supports itself, (3) is situated in the eastern"
+              - text: "part of heaven"
+        check:
+          verdict: partly
+          note: "The text says that the mountain, on which heaven supports itself, “is situated in the eastern part of heaven”. The sentence ties “in its eastern part” to the resting, so it reads as if only the east of heaven rested there, or as if the east of the mountain were meant. Where the mountain itself stands is not clear."
+          date: 2026-12-28
+          fingerprint: sha256:85660011e85f23fa
+      - id: sunrise-2
+        text:
+          en: "Budge explains Bakhau as the mountain of the sunrise."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "108 p. 315"
+            volume: book-of-the-dead-2
+            pages: [111]
+            quotes:
+              - text: "Now the Mountain of Bakhau"
+          - source: edition-notes
+            work: book-of-the-dead-2
+            passage: "p. 315"
+            volume: book-of-the-dead-2
+            pages: [111]
+            quotes:
+              - text: "the mountain of the sunrise"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a827c25fa7b430f4
+      - id: sunrise-3
+        text:
+          en: "Sobek, the lord of Bakhau, lives to the east of the mountain, and his temple is there."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "108 p. 315"
+            volume: book-of-the-dead-2
+            pages: [111]
+            quotes:
+              - text: "Sebek, the lord of Bakhau, (4) [dwelleth] to the east"
+              - text: "of the Mountain, and his temple is on the earth there"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fac974981b02a13f
+      - id: sunrise-4
+        text:
+          en: "The dead man who speaks the spell knows [[atum|Atum]], Sobek and [[hathor|Hathor]], the lady of the evening, as the divine souls of the West."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "108 p. 316"
+            volume: book-of-the-dead-2
+            pages: [112]
+            quotes:
+              - text: "back, and I know the divine Souls of the West, that"
+              - text: "is to say, Tem, and Sebek, the lord of Bakhau, (16)"
+              - text: "and Hathor, the lady of the evening"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ad053f6ecdba5419
+      - id: sunrise-5
+        text:
+          en: "Joined with Ra and Atum, Budge writes, Sobek was the power of the sun that created the world."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 356"
+            volume: gods-of-the-egyptians-2
+            pages: [468]
+            quotes:
+              - text: "As Sebek- Ra-Temu he was the power of the sun which created the world"
+              - text: 'the beautiful green disk which shineth ever, the " creator of whatsoever is and of whatsoever shall be'
+                shown:
+                  en:
+                    text: "the beautiful green disk which shineth ever, the creator of whatsoever is and of whatsoever shall be"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a4a83303ff1dfefa
+  - id: helper
+    title:
+      en: "A helper of the dead"
+    claims:
+      - id: helper-1
+        text:
+          en: "The *Book of the Dead* says that Sobek and his company, who live in the water, do away with sins and crimes."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "17 p. 100"
+            volume: book-of-the-dead-1
+            pages: [208]
+            quotes:
+              - text: "Now those who do utterly away with (93) sins and"
+              - text: "are the god Sebek [and his company] who dwell"
+              - text: "in the water"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:249239c192728389
+      - id: helper-2
+        text:
+          en: "In one spell a dead man asks to escape from a net and to rise up like Sobek."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "153 p. 510"
+            volume: book-of-the-dead-2
+            pages: [306]
+            quotes:
+              - text: "The Osiris Nu, the overseer of the house"
+              - text: "of the overseer of the seal, triumphant, saith"
+          - source: book-of-the-dead
+            work: chapters
+            passage: "153 p. 511"
+            volume: book-of-the-dead-2
+            pages: [307]
+            quotes:
+              - text: "OF ESCAPING FROM THE NET"
+              - text: "Let me come forth (i.e., escape) from the"
+              - text: "let me rise up like the god Sebek"
+        check:
+          verdict: partly
+          note: "The cited page 511 names no speaker, and no other sentence of the page cites this spell: who speaks, Nu “triumphant”, stands on p. 510 (scan page 306). The lines also have him ask to escape (“Let me come forth (i.e., escape)”); the sentence tells the escape as something that is happening."
+          date: 2026-12-28
+          fingerprint: sha256:01bcf687345c9823
+      - id: helper-3
+        text:
+          en: "In another the dead person takes the form of the crocodile god and speaks as this god “in all his terrors”."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "88 p. 279"
+            volume: book-of-the-dead-2
+            pages: [75]
+            quotes:
+              - text: "Nu, triumphant, saith"
+              - text: "Lam the divine crocodile which dwelleth in his"
+              - text: "I am the divine crocodile, and I seize [my"
+          - source: book-of-the-dead-renouf
+            passage: "88 p. 157"
+            volume: book-of-the-dead-renouf
+            pages: [239]
+            quotes:
+              - text: "assumeth the form of the Crocodile god"
+              - text: "For I am the Crocodile god in all his terrors"
+          - source: edition-notes
+            work: book-of-the-dead-renouf
+            passage: "p. 157"
+            volume: book-of-the-dead-renouf
+            pages: [239]
+            quotes:
+              - text: "Sebak is not always named in the papyri. The ideogram of the crocodile was in some copies read emsuh and in others sebak"
+        check:
+          verdict: partly
+          note: "The cited lines say only “one assumeth the form of the Crocodile god”; that the speaker is a dead person is not in them. Budge’s translation of the same chapter (88 p. 279, scan page 75), which ranks higher, names the speaker: “Nu, triumphant”."
+          date: 2026-12-28
+          fingerprint: sha256:8cd06b83fbaeba9c
+      - id: helper-4
+        text:
+          en: "In the [[glossary:pyramid-texts|Pyramid Texts]], Budge writes, Sobek gives a dead man back his eyes and makes his mouth firm."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 356"
+            volume: gods-of-the-egyptians-2
+            pages: [468]
+            quotes:
+              - text: "In the Pyramid Texts, Sebek is made to restore the eyes to the deceased"
+              - text: "and to make firm his mouth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3ebc8ed678ee34b0
+      - id: helper-5
+        text:
+          en: "He opens the doors of heaven to him and leads him along its paths."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 356"
+            volume: gods-of-the-egyptians-2
+            pages: [468]
+            quotes:
+              - text: "In the Pyramid Texts, Sebek is made to restore the eyes to the deceased"
+              - text: "He opened the doors of heaven to the deceased, and led him along the bypaths and ways of heaven"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c5aac360072a636c
+      - id: helper-6
+        text:
+          en: "In the same way, Budge adds, he had helped the child Horus to take his seat on the throne of his father [[osiris|Osiris]]."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 356"
+            volume: gods-of-the-egyptians-2
+            pages: [468]
+            quotes:
+              - text: "assisted the dead to rise to the new life, even as he had helped the child Horus to take his seat upon the throne of his father Osiris"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3773728078bca29a
+  - id: crocodile-king
+    title:
+      en: "The king and the crocodile"
+    claims:
+      - id: king-1
+        text:
+          en: "The Egyptians, Budge writes, worshipped the crocodile out of fear and made it a god under the name of Sobek."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 354"
+            volume: gods-of-the-egyptians-2
+            pages: [464]
+            quotes:
+              - text: "Among the animals which were worshipped devoutly as a result of abject fear must be mentioned the crocodile, which the"
+              - text: "Egyptians deified under the name of Sebek,"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:295553d61432fc75
+      - id: king-2
+        text:
+          en: "Diodorus, a Greek writer, tells how one of the ancient kings, Menas, is chased by his own dogs into Lake Moeris."
+        cites:
+          - source: diodorus
+            passage: "1 p. 89"
+            volume: diodorus-1
+            pages: [91]
+            quotes:
+              - text: "one of the antient kings, called Mcnas"
+              - text: "being set upon and pursued by his own dogs, was forced into the lake of Meris"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:93b31db7c0da957f
+      - id: king-3
+        text:
+          en: "A crocodile takes him up and carries him to the other side."
+        cites:
+          - source: diodorus
+            passage: "1 p. 89"
+            volume: diodorus-1
+            pages: [91]
+            quotes:
+              - text: "a crocodile, (a wonder to be told), took him up and carried him over to the other side"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dc36e59e76e42392
+      - id: king-4
+        text:
+          en: "In gratitude the king builds a city there and calls it Crocodile."
+        cites:
+          - source: diodorus
+            passage: "1 p. 89"
+            volume: diodorus-1
+            pages: [91]
+            quotes:
+              - text: "one of the antient kings, called Mcnas"
+              - text: "in gratitude to the beast, he built a city, and called it Crocodile"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d3e97fe7a84939e9
+      - id: king-5
+        text:
+          en: "He commands that crocodiles be adored as gods, and gives them the lake to feed and breed in."
+        cites:
+          - source: diodorus
+            passage: "1 p. 89"
+            volume: diodorus-1
+            pages: [91]
+            quotes:
+              - text: "one of the antient kings, called Mcnas"
+              - text: "commanded crocodiles to be adored as gods, and de- dicated the lake to them for a place to feed and breed in"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bfa480e99605a727
+      - id: king-6
+        text:
+          en: "In a legend that Budge reports, a crocodile carries the dead body of Osiris on its back safely to land."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 358"
+            volume: gods-of-the-egyptians-2
+            pages: [472]
+            quotes:
+              - text: "The crocodile played a prominent part in Egyptian mythology"
+              - text: "legend tells how the creature carried the dead body of Osiris upon its back safely to land"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a3fc076db07a8eea
+variants:
+  - id: v-neith
+    of: neith
+    title:
+      en: "Husband of Neith"
+    claims:
+      - id: v-neith-1
+        text:
+          en: "In a note Müller calls Neith the “wife or mother” of Sobek."
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: "p. 409"
+            volume: mythology-of-all-races-12
+            pages: [517]
+            quotes:
+              - text: "had to be compared with Sobk's wife or mother, Neith"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8d5012194ac064ef
+  - id: v-ombos
+    of: summary-3
+    title:
+      en: "A family at Ombos"
+    claims:
+      - id: v-ombos-1
+        text:
+          en: "At Ombos, Müller writes in a note, [[khonsu|Khonsu]] appears as the son of Sobek, now a sun god, and of Hathor."
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: "p. 366"
+            volume: mythology-of-all-races-12
+            pages: [474]
+            quotes:
+              - text: "Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3f439d07abea536c
+      - id: v-ombos-2
+        text:
+          en: "There, Budge writes, Sobek was also held to be the father of Horus the Elder."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 356"
+            volume: gods-of-the-egyptians-2
+            pages: [468]
+            quotes:
+              - text: "The centre of the cult of Sebek was Ombos"
+              - text: "where he was held to be the father"
+              - text: "of Heru-ur"
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 102"
+            volume: gods-of-the-egyptians-1
+            pages: [129]
+            quotes:
+              - text: "Horus the elder (Heru-ur)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f9a56693f1542dcf
+  - id: v-heqet
+    of: summary-3
+    title:
+      en: "Heqet as his partner"
+    claims:
+      - id: v-heqet-1
+        text:
+          en: "Budge calls the goddess Heqet the female counterpart of Sobek at Ombos, but elsewhere he writes that she was originally that of [[khnum|Khnum]]."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 109"
+            volume: gods-of-the-egyptians-2
+            pages: [175]
+            quotes:
+              - text: "form of Nut was Heqet"
+              - text: "a goddess"
+              - text: "strictly speaking, the female counterpart of Sebek-Ra of"
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 378"
+            volume: gods-of-the-egyptians-2
+            pages: [496]
+            quotes:
+              - text: "the Frog-goddess Heqet"
+              - text: "was originally the female counterpart of Khnemu"
+        check:
+          verdict: partly
+          note: "Budge writes on p. 378 that Heqet “was originally the female counterpart of Khnemu”. The sentence drops “originally”, and “gives her to Khnum” does not say what she is to him. That he says the other thing only “once” is not in the lines either."
+          date: 2026-12-28
+          fingerprint: sha256:0d7892aecf0fb481
+  - id: v-foe
+    of: helper-6
+    title:
+      en: "A danger to the child Horus"
+    claims:
+      - id: v-foe-1
+        text:
+          en: "Budge also reports a legend in which Isis makes the ark of her son Horus of papyrus plants, to protect him from Sobek."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 358"
+            volume: gods-of-the-egyptians-2
+            pages: [472]
+            quotes:
+              - text: "another relates that Isis was obliged to make the little ark in which she placed her son Horus of papyrus plants, because only by this means could she protect her son from the attack of the crocodile god Sebek"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:54950721a76e643f
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: "Sobek seems at first to have ruled over the lake and the land of the Fayum, in the western part of Middle Egypt, Müller writes."
+        cites:
+          - source: mueller
+            passage: "p. 148"
+            volume: mythology-of-all-races-12
+            pages: [178]
+            quotes:
+              - text: "seems originally to have ruled over the lake and the country of the Fayum in the west-"
+              - text: "ern part of Middle Egypt"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:002a7e5eab56760f
+      - id: worship-2
+        text:
+          en: "Its capital was Shedet, or Crocodilopolis, near Lake Moeris; Budge writes that it was called the city of Sobek."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 357"
+            volume: gods-of-the-egyptians-2
+            pages: [471]
+            quotes:
+              - text: "Krokodilonpolis-Arsinoe"
+              - text: "situated near Lake Moeris, and was called the"
+              - text: '" city of Sebek " par excellence'
+          - source: mueller
+            passage: "p. 148"
+            volume: mythology-of-all-races-12
+            pages: [178]
+            quotes:
+              - text: "was Shedet(i)-Krokodilopolis"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f12f028d638c51d8
+        flags:
+          - note: "Quotation marks stand round “city of Sobek”, but Budge prints “city of Sebek”, so the words are an altered quote (guide, section 8: a changed name stands in square brackets). And “which” can be read of the lake. Recommended: “Its capital was Shedet, or Crocodilopolis, near Lake Moeris; Budge writes that it was called the city of Sobek.”, without quotation marks."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended: the clause was reworded and the quotation marks were taken out (standing rule of the owner, 2026-12-24)."
+      - id: worship-3
+        text:
+          en: "The traveller Strabo, whom Budge quotes, saw the priests there open the sacred crocodile’s mouth and put a cake into it."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 355"
+            volume: gods-of-the-egyptians-2
+            pages: [467]
+            quotes:
+              - text: "Strabo gives an"
+              - text: "interesting account of his visit to the famous city of Crocodilopolis"
+              - text: "The priests"
+              - text: "some of them opened its mouth, another put the"
+              - text: "cake into it"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bbc9570b489e22ba
+      - id: worship-4
+        text:
+          en: "Herodotus, a Greek writer, reports that the people round Lake Moeris and those round Thebes each kept one tame crocodile."
+        cites:
+          - source: herodotus
+            passage: "2.69"
+            volume: herodotus-1
+            pages: [161]
+            quotes:
+              - text: "about Thebes and about the lake of Moiris hold them to be most sacred, and each of these two peoples keeps one crocodile"
+              - text: "which has been trained to tameness"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0f16d3da63c0919a
+      - id: worship-5
+        text:
+          en: "They hung ornaments of gold in its ears, and when it died they embalmed it and buried it in a sacred tomb."
+        cites:
+          - source: herodotus
+            passage: "2.69"
+            volume: herodotus-1
+            pages: [161]
+            quotes:
+              - text: "trained to tameness, and they put hanging ornaments of molten stone and of gold into the ears of these"
+              - text: "after they are dead they bury them in sacred"
+              - text: "embalming them"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:190f4e5eb5d1245b
+      - id: worship-6
+        text:
+          en: "Round the city of Elephantine, he adds, people even ate crocodiles."
+        cites:
+          - source: herodotus
+            passage: "2.69"
+            volume: herodotus-1
+            pages: [161]
+            quotes:
+              - text: "those who dwell about the city"
+              - text: "Elephantine even eat them, not holding them to be sacred"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c0be6df767e2522e
+      - id: worship-7
+        text:
+          en: "In the labyrinth above Lake Moeris, its keepers told him, lay the tombs of the kings who built it and of the sacred crocodiles."
+        cites:
+          - source: herodotus
+            passage: "2.148"
+            volume: herodotus-1
+            pages: [199, 200]
+            quotes:
+              - text: "labyrinth, situated a little above the lake of Moiris"
+                page: 199
+              - text: "saying that here were the sepulchres of the kings who had first built this labyrinth and of the sacred crocodiles"
+                page: 200
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:48a7e93d610b9156
+      - id: worship-8
+        text:
+          en: "At Ombos, Budge writes, Sobek was called “Father of the gods”."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 356"
+            volume: gods-of-the-egyptians-2
+            pages: [468]
+            quotes:
+              - text: "The centre of the cult of Sebek was Ombos"
+              - text: 'and was called, "Father " of the gods, the mighty one among the gods and goddesses'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:16737f12761b2a73
+notKnown:
+  - festivals

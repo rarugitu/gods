@@ -1,0 +1,1232 @@
+# Polish name for the translator: Atum (Atuma).
+id: atum
+pantheon: egyptian
+type: god
+name:
+  en: Atum
+  pl: Atum
+original:
+  text: Tem
+  lang: egy-Latn
+otherNames:
+  - text: Tem
+    lang: en
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 17 p. 93
+        volume: book-of-the-dead-1
+        pages:
+          - 201
+        quotes:
+          - text: the god Tem in rising
+  - text: Temu
+    lang: en
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 53
+        volume: legends-of-the-gods
+        pages:
+          - 179
+        quotes:
+          - text: Temu “in the evening
+  - text: Tmu
+    lang: en
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 15 p. 27
+        volume: book-of-the-dead-renouf
+        pages:
+          - 63
+        quotes:
+          - text: Adoration to Tmu as he setteth in the Land of Life
+  - text: Atumu
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 81
+        volume: mythology-of-all-races-12
+        pages:
+          - 107
+        quotes:
+          - text: I am called Atumu
+  - text: Ȧtem
+    lang: egy-Latn
+domains:
+  - domain: sun
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 12
+        volume: book-of-the-dead-1
+        pages:
+          - 120
+        quotes:
+          - text: Homage to thee, O thou who art Ra when thou
+          - text: and Temu when thou settest
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 349
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 386
+        quotes:
+          - text: the personification of the setting sun
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f7ce4727eaac67d9
+  - domain: creation
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 79 p. 259
+        volume: book-of-the-dead-2
+        pages:
+          - 55
+        quotes:
+          - text: am the god Tem, the maker of heaven, the creator
+          - text: of things which are
+      - source: book-of-the-dead
+        work: chapters
+        passage: 170 p. 578
+        volume: book-of-the-dead-3
+        pages:
+          - 66
+        quotes:
+          - text: the god Tem, the father of the gods
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:376ae791c7d8fd00
+  - domain: air
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 56 p. 199
+        volume: book-of-the-dead-1
+        pages:
+          - 307
+        quotes:
+          - text: Hail, thou god Tem, grant thou unto me the sweet
+          - text: breath which dwelleth in thy nostrils
+      - source: book-of-the-dead
+        work: chapters
+        passage: 99 p. 300
+        volume: book-of-the-dead-2
+        pages:
+          - 96
+        quotes:
+          - text: cometh from Tem to the nostrils of Khenti-
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d4c6d9cf15edf144
+  - domain: dead
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 350
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 387
+        quotes:
+          - text: his powers to help the dead were very great
+      - source: breasted
+        passage: p. 111
+        volume: breasted
+        pages:
+          - 135
+        quotes:
+          - text: Atum has done that which he said he would do for this king Pepi II
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:af98dc5716f796a2
+symbols:
+  - id: crowns
+    name:
+      en: Crowns of the South and North
+      pl: korony Południa i Północy
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 349
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 386
+        quotes:
+          - text: In the papyri and on the monuments he usually
+          - text: the crowns of the South and North, upon his head
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8c940d34663ab698
+  - id: ichneumon
+    name:
+      en: Ichneumon
+      pl: ichneumon
+    cites:
+      - source: mueller
+        passage: p. 165
+        volume: mythology-of-all-races-12
+        pages:
+          - 195
+        quotes:
+          - text: the ichneumon, which once embodied the god Atum of Heliopolis
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f878cd46076fde74
+relatives:
+  - id: ptah
+    kind: parent
+    name:
+      en: Ptah
+      pl: Ptah
+    ref: ptah
+    variant: v-memphis
+    oneSided: The page of Ptah was approved before this page was written.
+    cites:
+      - source: breasted
+        passage: p. 45
+        volume: breasted
+        pages:
+          - 69
+        quotes:
+          - text: fashioned all gods, even Atum and his ennead
+      - source: mueller
+        passage: p. 220
+        volume: mythology-of-all-races-12
+        pages:
+          - 254
+        quotes:
+          - text: Ptah-Nuu as the father and Ptah-Nekhbet as the mother (!) of Atum
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b6ff70c3145f3fe9
+  - id: iusaaset
+    kind: consort
+    name:
+      en: Iusaaset
+      pl: Iusaaset
+    ref: iusaaset
+    variant: v-wife
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 354
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 393
+        quotes:
+          - text: as the wife of Tem she is said to be the mother of Shu and Tefnut
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 88
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 138
+        quotes:
+          - text: Iusaaset was his wife
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:214d9ddb88e8a61e
+  - id: rennutet
+    kind: child
+    name:
+      en: Rennutet
+      pl: Rennutet
+    ref: rennutet
+    otherParent: unknown
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 170 p. 579
+        volume: book-of-the-dead-3
+        pages:
+          - 67
+        quotes:
+          - text: The goddess Rennutet, the heir
+          - text: and first-born of Tem
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:79b1bef6cd045a41
+  - id: shu
+    kind: child
+    name:
+      en: Shu
+      pl: Szu
+    ref: shu
+    variant: v-atum
+    otherParent: none
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 88
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 138
+        quotes:
+          - text: he there produced from his own body
+          - text: his two children Shu and
+      - source: breasted
+        passage: p. 77
+        volume: breasted
+        pages:
+          - 101
+        quotes:
+          - text: That which thou didst spew out was Shu
+          - text: O Atum, put thou thy arms behind king
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6901eadca293650a
+  - id: tefnut
+    kind: child
+    name:
+      en: Tefnut
+      pl: Tefnut
+    ref: tefnut
+    variant: v-atum
+    otherParent: none
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 88
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 138
+        quotes:
+          - text: he there produced from his own body
+          - text: his two children Shu and
+      - source: breasted
+        passage: p. 77
+        volume: breasted
+        pages:
+          - 101
+        quotes:
+          - text: that which thou didst spit out was Tefnut (his first two children)
+          - text: O Atum, put thou thy arms behind king
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:140d3c151ddcb8cf
+image: atum-stela-met
+
+summary:
+  - id: summary-1
+    text:
+      en: Atum is an Egyptian sun god; a hymn in the *Book of the Dead* names the sun [[ra|Ra]] at rising and Atum at setting.
+      pl: Atum jest egipskim bogiem słońca; hymn w *Księdze Umarłych* nazywa słońce o wschodzie [[ra|Ra]], a o zachodzie Atumem.
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 12
+        volume: book-of-the-dead-1
+        pages:
+          - 120
+        quotes:
+          - text: Homage to thee, O thou who art Ra when thou
+          - text: and Temu when thou settest
+      - source: breasted
+        passage: p. 76
+        volume: breasted
+        pages:
+          - 100
+        quotes:
+          - text: Atum, the ancient Sun-god
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a2c5e8bc806a8265
+  - id: summary-2
+    text:
+      en: In another text of the book he is the maker of heaven, who gave birth to the gods and made himself.
+      pl: W innym tekście tej księgi jest twórcą nieba, który zrodził bogów i stworzył sam siebie.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 79 p. 259
+        volume: book-of-the-dead-2
+        pages:
+          - 55
+        quotes:
+          - text: am the god Tem, the maker of heaven, the creator
+          - text: birth to the gods; [I am] the great god who made
+          - text: himself
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e7c3f71c721622d8
+  - id: summary-3
+    text:
+      en: At the city of [[glossary:heliopolis|Heliopolis]], the scholar Breasted writes, he stood at the head of [[glossary:ennead|nine gods]].
+      pl: W mieście [[glossary:heliopolis|Heliopolis]], pisze uczony Breasted, stał na czele [[glossary:ennead|dziewięciu bogów]].
+    cites:
+      - source: breasted
+        passage: p. 42
+        volume: breasted
+        pages:
+          - 66
+        quotes:
+          - text: theologians of Heliopolis
+          - text: of nine gods (commonly called an ennead), headed by the ancient Atum
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f46d7d61fdc9cb3b
+  - id: summary-4
+    text:
+      en: In the [[glossary:pyramid-texts|Pyramid Texts]] he brings forth the god [[shu|Shu]] and the goddess Tefnut, and helps dead kings to climb into the sky.
+      pl: W [[glossary:pyramid-texts|Tekstach Piramid]] wydaje na świat boga [[shu|Szu]] i boginię Tefnut oraz pomaga zmarłym królom wspiąć się na niebo.
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 3
+        volume: legends-of-the-gods
+        pages:
+          - 129
+        quotes:
+          - text: myself the goddess Tefnut
+      - source: breasted
+        passage: p. 77
+        volume: breasted
+        pages:
+          - 101
+        quotes:
+          - text: That which thou didst spew out was Shu; that which thou didst spit out was Tefnut (his first two children)
+      - source: breasted
+        passage: p. 112–113
+        volume: breasted
+        pages:
+          - 136
+          - 137
+        quotes:
+          - text: It is done for this king Pepi by Atum as it was done for himself (Atum)
+            page: 136
+          - text: They make a ladder for king Pepi that he may ascend upon it to the sky
+            page: 137
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:70b906dca25e5e25
+myths:
+  - id: beginning
+    title:
+      en: Alone in the first waters
+      pl: Sam w pierwotnych wodach
+    claims:
+      - id: beginning-1
+        text:
+          en: In the *Book of the Dead* the dead scribe Ani speaks as Atum and says that he is the only One.
+          pl: W *Księdze Umarłych* zmarły skryba Ani przemawia jako Atum i mówi, że jest Jedynym.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 93
+            volume: book-of-the-dead-1
+            pages:
+              - 201
+            quotes:
+              - text: Saith Osiris, the scribe Ani
+              - text: the god Tem in rising; I am the only One
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:20570642168f6b5f
+      - id: beginning-2
+        text:
+          en: He came into being, he says, in Nun, the watery mass out of which the gods arose.
+          pl: Powstał, jak mówi, w Nunie, czyli w wodnej masie, z której wyłonili się bogowie.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 93
+            volume: book-of-the-dead-1
+            pages:
+              - 201
+            quotes:
+              - text: the god Tem in rising; I am the only One
+              - text: came into existence in (6) Nu. Iam Ra who rose
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 4
+            volume: book-of-the-dead-1
+            pages:
+              - 112
+            quotes:
+              - text: the watery mass out of which
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a298cc5307b81a10
+      - id: beginning-3
+        text:
+          en: He is also Ra, he adds, who rose in the beginning.
+          pl: Dodaje, że jest także Ra, który wzeszedł na początku.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 93
+            volume: book-of-the-dead-1
+            pages:
+              - 201
+            quotes:
+              - text: Nu. Iam Ra who rose
+              - text: in the beginning
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e2438cf9ba20f16d
+      - id: beginning-4
+        text:
+          en: At that time, an explanation in the text says, the pillars of [[shu|Shu]] had not yet been created.
+          pl: W tamtym czasie, mówi objaśnienie w tekście, filary [[shu|Szu]] nie były jeszcze stworzone.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 93
+            volume: book-of-the-dead-1
+            pages:
+              - 201
+            quotes:
+              - text: It is Ra when at the beginning he rose in
+              - text: The pillars
+              - text: were not as yet created, when he was
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5e12eb468634d62d
+      - id: beginning-5
+        text:
+          en: In another chapter a dead man named Nu speaks as Atum, who made himself and makes the sown seed come into being.
+          pl: W innym rozdziale zmarły imieniem Nu przemawia jako Atum, który stworzył sam siebie i powołuje do istnienia zasiane ziarno.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 79 p. 259
+            volume: book-of-the-dead-2
+            pages:
+              - 55
+            quotes:
+              - text: Nu, triumphant, saith
+              - text: T am the god Tem, the maker of heaven, the creator “of things which are
+                shown:
+                  en:
+                    text: I am the god Tem, the maker of heaven, the creator of things which are
+                  pl:
+                    text: Jestem bogiem Atumem, twórcą nieba, stwórcą tego, co istnieje
+                    ours: true
+              - text: who maketh to come into being the seed which is
+              - text: the great god who made
+              - text: himself
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:51b05f40bcd49a77
+      - id: beginning-6
+        text:
+          en: "*The Book of Knowing the Evolutions of Ra* tells of the birth of Shu and Tefnut; there the god Neb-er-tcher sends them forth from himself."
+          pl: "*Księga poznania przemian Ra* opowiada o narodzinach Szu i Tefnut; bóg Neb-er-dżer wydaje ich w niej na świat z samego siebie."
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 3
+            volume: legends-of-the-gods
+            pages:
+              - 129
+            quotes:
+              - text: words which the god Neb-er-tcher spake
+          - source: legends-of-the-gods
+            passage: p. 5
+            volume: legends-of-the-gods
+            pages:
+              - 131
+            quotes:
+              - text: I sent forth from myself
+              - text: issue in the form of the gods Shu and Tefnut
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:20883c4754dec2d9
+        flags:
+          - note: "The block is about Atum, and the sentence turns to another god, Neb-er-tcher, without saying why he stands here; the reader learns it only under the variants. Recommended: “The birth of Shu and Tefnut is told in *The Book of Knowing the Evolutions of Ra*, where the god Neb-er-tcher sends them forth from himself.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence opens with the birth of Shu and Tefnut, as recommended (standing rule of the owner, 2026-12-24)."
+  - id: evening
+    title:
+      en: The sun in the evening
+      pl: Wieczorne słońce
+    claims:
+      - id: evening-1
+        text:
+          en: In *The Legend of Ra and Isis* Ra says that he is Khepri in the morning, Ra at noon and Atum in the evening.
+          pl: W *Legendzie o Ra i Izydzie* Ra mówi, że rano jest Cheprim, w południe Ra, a wieczorem Atumem.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 53
+            volume: legends-of-the-gods
+            pages:
+              - 179
+            quotes:
+              - text: I am Khepera in the morning, and Ra “at the time of his culmination (i.e., noon), and Temu “in the evening
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3a667d12413094ca
+      - id: evening-2
+        text:
+          en: A hymn in the *Book of the Dead*, as Renouf translates it, greets Atum as the father of the gods while he sets.
+          pl: Hymn w *Księdze Umarłych*, w przekładzie Renoufa, pozdrawia zachodzącego Atuma jako ojca bogów.
+        cites:
+          - source: book-of-the-dead-renouf
+            passage: 15 p. 27
+            volume: book-of-the-dead-renouf
+            pages:
+              - 63
+            quotes:
+              - text: Adoration to Tmu as he setteth in the Land of Life
+              - text: Hail to thee setting in the Land of Life, O Father of the gods
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:adb693343051a2e0
+      - id: evening-3
+        text:
+          en: Every day his mother, whom the hymn does not name, receives him with her two hands.
+          pl: Co dzień jego matka, której hymn nie wymienia z imienia, przyjmuje go obiema rękami.
+        cites:
+          - source: book-of-the-dead-renouf
+            passage: 15 p. 27
+            volume: book-of-the-dead-renouf
+            pages:
+              - 63
+            quotes:
+              - text: Adoration to Tmu as he setteth in the Land of Life
+              - text: thou art united to thy mother in Manu. Her two hands receive thee daily
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:23c40dab43589ac8
+      - id: evening-4
+        text:
+          en: The doors of the horizon open when he sets in the west, and his rays give light to the underworld.
+          pl: Wrota horyzontu otwierają się, gdy bóg chowa się na zachodzie, a jego promienie oświetlają świat podziemny.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 658
+            volume: book-of-the-dead-3
+            pages:
+              - 146
+            quotes:
+              - text: enterest the Tuat (7.e., underworld)
+          - source: book-of-the-dead-renouf
+            passage: 15 p. 27
+            volume: book-of-the-dead-renouf
+            pages:
+              - 63
+            quotes:
+              - text: Adoration to Tmu as he setteth in the Land of Life
+              - text: the doors are opened of the Horizon, at thy setting in the Mountain of the West
+              - text: shedding his rays on the Tuat
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5fff289f055d5520
+      - id: evening-6
+        text:
+          en: In the underworld, the scholar Budge writes, two companies of gods under his direction have to slay [[glossary:apep|Apep]], the arch-fiend.
+          pl: W świecie podziemnym, pisze uczony Budge, dwa zgromadzenia bogów, którymi kieruje Atum, mają zabić [[glossary:apep|Apopa]], arcydemona.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 182–184
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 209
+              - 211
+            quotes:
+              - text: The gods who are
+                page: 209
+              - text: are under the direction of Tern, form two companies, whose special duty it was to carry- out the commands of this god in respect of the slaughter of the arch-fiend Apepi
+                page: 211
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4abab719e02c9a34
+  - id: ladder
+    title:
+      en: A ladder for the king
+      pl: Drabina dla króla
+    claims:
+      - id: ladder-1
+        text:
+          en: In the Pyramid Texts, as Breasted translates them, a dead king can climb to the sky on a ladder.
+          pl: W Tekstach Piramid, w przekładzie Breasteda, zmarły król może wspiąć się na niebo po drabinie.
+        cites:
+          - source: breasted
+            passage: p. 113
+            volume: breasted
+            pages:
+              - 137
+            quotes:
+              - text: They make a ladder for king Pepi that he may ascend upon it to the sky
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cde88b2528120eed
+      - id: ladder-2
+        text:
+          en: Atum keeps his word to King Pepi II, says one text, and binds the ladder of rope and joins the ladder of wood.
+          pl: "Atum, mówi jeden z tekstów, dotrzymuje słowa danego królowi Pepi II: wiąże drabinę sznurową i składa drabinę drewnianą."
+        cites:
+          - source: breasted
+            passage: p. 111
+            volume: breasted
+            pages:
+              - 135
+            quotes:
+              - text: Atum has done that which he said he would do for this king Pepi II
+              - text: for him the rope-ladder, joining together the (wooden) ladder for this king Pepi II
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7252d2309b5a00d5
+      - id: ladder-3
+        text:
+          en: Another says that Atum does for a king named Pepi what was once done for himself.
+          pl: Inny tekst mówi, że Atum robi dla króla imieniem Pepi to, co kiedyś zrobiono dla niego samego.
+        cites:
+          - source: breasted
+            passage: p. 112
+            volume: breasted
+            pages:
+              - 136
+            quotes:
+              - text: It is done for this king Pepi by Atum as it was done for himself (Atum)
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:833c9ad4420046bd
+      - id: ladder-4
+        text:
+          en: He brings the gods of the sky and the gods of the earth, and they make the ladder.
+          pl: Atum sprowadza bogów nieba i bogów ziemi, a ci robią drabinę.
+        cites:
+          - source: breasted
+            passage: p. 112–113
+            volume: breasted
+            pages:
+              - 136
+              - 137
+            quotes:
+              - text: by Atum as it was done for himself (Atum)
+                page: 136
+              - text: brings to this Pepi the gods belonging to the sky, he brings to him the gods belonging to the earth
+                page: 136
+              - text: They make a ladder for king Pepi
+                page: 137
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d77ce6a11d89a3cc
+      - id: ladder-5
+        text:
+          en: If all else fails, Breasted writes, the king mounts on the hips of [[isis|Isis]] and [[nephthys|Nephthys]], and Atum reaches down and takes his arm.
+          pl: Jeśli wszystko inne zawiedzie, pisze Breasted, król wspina się na biodra [[isis|Izydy]] i [[nephthys|Neftydy]], a Atum sięga w dół i chwyta go za ramię.
+        cites:
+          - source: breasted
+            passage: p. 113
+            volume: breasted
+            pages:
+              - 137
+            quotes:
+              - text: Should all other means fail, Isis and Nephthys will offer their hips upon which the king mounts, while his father Atum reaches down and seizes the arm
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:eeece73406ea2542
+      - id: ladder-6
+        text:
+          en: A priest also begs Atum to put his arms behind King Mernere and his pyramid and to protect them.
+          pl: Kapłan błaga też Atuma, by położył ramiona za królem Mernere i za jego piramidą i by ich chronił.
+        cites:
+          - source: breasted
+            passage: p. 77
+            volume: breasted
+            pages:
+              - 101
+            quotes:
+              - text: says the priest
+              - text: O Atum, put thou thy arms behind king
+              - text: Protect thou this king Mernere, this his pyramid
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:29244fbc476324fa
+  - id: questions
+    title:
+      en: The questions of the dead
+      pl: Pytania zmarłych
+    claims:
+      - id: questions-1
+        text:
+          en: In the *Book of the Dead* the dead man Nu asks Atum for the sweet breath that is in his nostrils.
+          pl: W *Księdze Umarłych* zmarły imieniem Nu prosi Atuma o słodkie tchnienie, które jest w nozdrzach boga.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 56 p. 199
+            volume: book-of-the-dead-1
+            pages:
+              - 307
+            quotes:
+              - text: of the house (2) of the overseer of the seal, Nu
+              - text: Hail, thou god Tem, grant thou unto me the sweet
+              - text: breath which dwelleth in thy nostrils
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0c0eb4b2a82241e8
+      - id: questions-2
+        text:
+          en: The scribe Ani asks him what this land is, without water and without air, to which he has come.
+          pl: Skryba Ani pyta boga, czym jest ta kraina bez wody i bez powietrza, do której przybył.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 175 p. 597
+            volume: book-of-the-dead-3
+            pages:
+              - 85
+            quotes:
+              - text: Saith Osiris, the scribe Ani
+              - text: Hail, Tmu!
+              - text: What manner [of land] is this into which I have
+              - text: It hath not water, it hath not air
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7108ab97e11261c2
+      - id: questions-4
+        text:
+          en: He asks how long he has to live, and is told that he shall live for millions of millions of years.
+          pl: Pyta, jak długo ma żyć, i słyszy, że będzie żył miliony milionów lat.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 175 p. 598
+            volume: book-of-the-dead-3
+            pages:
+              - 86
+            quotes:
+              - text: of the lord Tem. How long then have I to live? It
+              - text: is decreed that thou shalt live for millions of millions
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:091e72f0a4e8d30e
+      - id: questions-5
+        text:
+          en: "In Naville’s translation the answer goes on: the speaker will deface all he has done, and the earth will become water again."
+          pl: "W przekładzie Naville’a odpowiedź ma dalszy ciąg: mówiący zniszczy wszystko, co uczynił, a ziemia znów stanie się wodą."
+        cites:
+          - source: book-of-the-dead-renouf
+            passage: 175 p. 357
+            volume: book-of-the-dead-renouf
+            pages:
+              - 527
+            quotes:
+              - text: My lord Tmu, what is the duration of my life
+              - text: "going to deface all I have done : this earth will become water, an inundation as it was in the beginning"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b8f219c017978a8b
+      - id: questions-6
+        text:
+          en: The speaker will remain with [[osiris|Osiris]] and take the form of a serpent that no man will know and no god will see.
+          pl: Mówiący pozostanie z [[osiris|Ozyrysem]] i przybierze postać węża, którego żaden człowiek nie pozna i żaden bóg nie zobaczy.
+        cites:
+          - source: book-of-the-dead-renouf
+            passage: 175 p. 357
+            volume: book-of-the-dead-renouf
+            pages:
+              - 527
+            quotes:
+              - text: I will remain with Osiris, and I will make my form like another serpent, whom no man will know, and no god will see
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6701d3df14c7539a
+      - id: questions-7
+        text:
+          en: This seems to be only a threat of the sun god under his name of Atum, the scholar Müller writes.
+          pl: Wydaje się, pisze uczony Müller, że to tylko groźba boga słońca pod imieniem Atum.
+        cites:
+          - source: mueller
+            passage: p. 72–73
+            volume: mythology-of-all-races-12
+            pages:
+              - 98
+              - 99
+            quotes:
+              - text: Furthermore I shall ruin all that I have made
+                page: 98
+              - text: be only a threat of the sun-god, under his name of Atum
+                page: 99
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a9eb13c2ca0cfa96
+variants:
+  - id: v-atum
+    of: beginning-6
+    title:
+      en: Father of Shu and Tefnut
+      pl: Ojciec Szu i Tefnut
+    claims:
+      - id: v-atum-1
+        text:
+          en: In the Pyramid Texts, as Breasted translates them, it is Atum who spews out Shu and spits out Tefnut.
+          pl: W Tekstach Piramid, w przekładzie Breasteda, to Atum wyrzuca z ust Szu i wypluwa Tefnut.
+        cites:
+          - source: breasted
+            passage: p. 77
+            volume: breasted
+            pages:
+              - 101
+            quotes:
+              - text: That which thou didst spew out was Shu; that which thou didst spit out was Tefnut (his first two children)
+              - text: O Atum, put thou thy arms behind king
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f0da7dd6bba18bb9
+      - id: v-atum-2
+        text:
+          en: By embracing them, Budge writes, he passes the magical power of his life to them.
+          pl: Obejmuje ich, pisze Budge, i w ten sposób przekazuje im magiczną moc swojego życia.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lviii
+            volume: legends-of-the-gods
+            pages:
+              - 94
+            quotes:
+              - text: Thus Temu transferred the magical power of his life to Shu and Tefnut by embracing them
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ac592b1e8c685ec0
+        flags:
+          - note: "The sentence tells of a myth in the past tense (guide, section 5: present for what happens in a myth). Recommended: “By embracing them, Budge writes, he passes the magical power of his life to them.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Written in the present tense, as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-wife
+    of: beginning-6
+    title:
+      en: A wife for Atum
+      pl: Żona Atuma
+    claims:
+      - id: v-wife-1
+        text:
+          en: In later times, Budge writes, one view gave Atum a wife, the goddess Iusaaset, who was called the mother of Shu and Tefnut.
+          pl: W późniejszych czasach, pisze Budge, według jednego z poglądów Atum miał żonę, boginię Iusaaset, którą nazywano matką Szu i Tefnut.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 354
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 393
+            quotes:
+              - text: as the wife of Tem she is said to be the mother of Shu and Tefnut
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 88
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 138
+            quotes:
+              - text: In later times, as we have already seen
+              - text: another view was that the goddess Iusaaset was his wife
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:30761e887e1fb390
+  - id: v-memphis
+    of: beginning-5
+    title:
+      en: Made by Ptah
+      pl: Stworzony przez Ptaha
+    claims:
+      - id: v-memphis-1
+        text:
+          en: The priests of Memphis, Breasted writes, taught that all gods, even Atum, were made by their own god [[ptah|Ptah]].
+          pl: Kapłani z Memfis, pisze Breasted, nauczali, że ich własny bóg [[ptah|Ptah]] stworzył wszystkich bogów, nawet Atuma.
+        cites:
+          - source: breasted
+            passage: p. 43
+            volume: breasted
+            pages:
+              - 67
+            quotes:
+              - text: It was the priests of Ptah, the master craftsman of the gods, whose temple was at Memphis
+          - source: breasted
+            passage: p. 45
+            volume: breasted
+            pages:
+              - 69
+            quotes:
+              - text: fashioned all gods, even Atum and his ennead
+              - text: Then Ptah was satisfied, after he had made all things and every divine word
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:23015303ecb61b4b
+        flags:
+          - note: "Ptah is named here for the first time, and nothing says who he is (guide, section 3). Recommended: “The priests of Memphis, Breasted writes, taught that all gods, even Atum, were made by their own god [[ptah|Ptah]].” Page 43 carries it: “the priests of Ptah [...] whose temple was at Memphis”."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Ptah is called their own god, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: v-memphis-2
+        text:
+          en: In their text, Müller writes, one form of Ptah is the father of Atum and another is his mother.
+          pl: W ich tekście, pisze Müller, jedna postać Ptaha jest ojcem Atuma, a inna jego matką.
+        cites:
+          - source: mueller
+            passage: p. 220
+            volume: mythology-of-all-races-12
+            pages:
+              - 254
+            quotes:
+              - text: Ptah, the local deity of Memphis
+              - text: Ptah-Nuu as the father and Ptah-Nekhbet as the mother (!) of Atum
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:be4c213edbd9885e
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Atum was at first the local god of [[glossary:heliopolis|Heliopolis]], Budge writes, and was later held to be one of the forms of Ra.
+          pl: Atum był początkowo miejscowym bogiem [[glossary:heliopolis|Heliopolis]], pisze Budge, a później uważano go za jedną z postaci Ra.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 349
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 386
+            quotes:
+              - text: was originally the local god of the city of Annu, or Heliopolis, and in the dynastic period at all events he was held to be one of the forms of the great Sun-god Ra
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cd362268facf0168
+      - id: worship-2
+        text:
+          en: He was always shown in human form, according to Budge, and usually wore the crowns of the South and the North.
+          pl: Według Budge’a zawsze przedstawiano go w ludzkiej postaci, a zwykle nosił korony Południa i Północy.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 349
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 386
+            quotes:
+              - text: was always represented in human form and with a human head
+              - text: In the papyri and on the monuments he usually
+              - text: the crowns of the South and North, upon his head
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1a6b704e98a8581d
+      - id: worship-3
+        text:
+          en: Müller, however, knows a few pictures of him as an ichneumon, a small mammal, which he calls his oldest form.
+          pl: Müller zna jednak kilka wizerunków Atuma jako ichneumona, małego ssaka, którego nazywa najdawniejszą postacią boga.
+        cites:
+          - source: mueller
+            passage: p. 27–28
+            volume: mythology-of-all-races-12
+            pages:
+              - 53
+              - 54
+            quotes:
+              - text: is depicted as human, very rarely in the oldest
+                page: 53
+              - text: form of Atum as an ichneumon
+                page: 54
+          - source: mueller
+            passage: p. 165
+            volume: mythology-of-all-races-12
+            pages:
+              - 195
+            quotes:
+              - text: Among rarer mammals of smaller size the most interesting is the ichneumon
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:818356181d36464a
+      - id: worship-4
+        text:
+          en: King Piankhi, who invaded Egypt about 750 BC, Budge writes, tells in an inscription of his service in the temple of Atum at Heliopolis.
+          pl: Król Pianchi, który, jak pisze Budge, najechał Egipt około 750 r. p.n.e., opowiada w inskrypcji o obrzędach, które odprawił w świątyni Atuma w Heliopolis.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 331–332
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 364
+              - 365
+            quotes:
+              - text: When Piankhi invaded Egypt, about B.C. 750, he visited Heliopolis
+                page: 364
+              - text: Stele of Piankhi
+                page: 364
+              - text: king went into the Temple of Tem, and he performed all the
+                page: 365
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:aea785e986f74d0d
+        flags:
+          - note: "The date is Budge’s, and the sentence does not name him (guide, section 5, rules 2 and 3). Recommended: “King Piankhi, who invaded Egypt about 750 BC, Budge writes, tells in an inscription that he held a service in the temple of Atum at Heliopolis.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Budge is named for the date, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-5
+        text:
+          en: Atum was also the great god of the city of Pithom, Budge writes, where one of his forms was probably a huge serpent.
+          pl: Atum, pisze Budge, był też wielkim bogiem miasta Pitom, gdzie jedną z jego postaci był prawdopodobnie ogromny wąż.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 353
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 392
+            quotes:
+              - text: beyond all doubt that the great god of Pithom was Tem
+              - text: it is tolerably certain that one of the forms under which Tem was worshipped was a huge serpent
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8b7538b7f2b40ab5
+      - id: worship-6
+        text:
+          en: In a papyrus quoted by Breasted a worshipper calls on Atum to come to him, and says that his prayers are heard.
+          pl: W papirusie, który przytacza Breasted, czciciel wzywa Atuma, by do niego przyszedł, i mówi, że jego modlitwy są wysłuchiwane.
+        cites:
+          - source: breasted
+            passage: p. 354
+            volume: breasted
+            pages:
+              - 378
+            quotes:
+              - text: Come to me, Atum, thou art the august god. My heart goes out to Heliopolis.
+                shown:
+                  en: {}
+                  pl:
+                    text: Przyjdź do mnie, Atumie, jesteś dostojnym bogiem. Moje serce wyrywa się do Heliopolis.
+                    ours: true
+              - text: My petitions are heard, even my daily prayers
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a2c04165bd6309c7
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: One chapter of the *Book of the Dead* was for the last day of the sixth month, when the Eye of Ra was full.
+          pl: Jeden z rozdziałów *Księgi Umarłych* był przeznaczony na ostatni dzień szóstego miesiąca, gdy Oko Ra było pełne.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 362
+            volume: book-of-the-dead-2
+            pages:
+              - 158
+            quotes:
+              - text: the day when the Eye (Utchat) of Ra is full in Annu
+          - source: book-of-the-dead
+            work: chapters
+            passage: 140 p. 425–426
+            volume: book-of-the-dead-2
+            pages:
+              - 221
+              - 222
+            quotes:
+              - text: WHICH IS TO BE RECITED ON THE LAST DAY OF THE SECOND MONTH OF THE SEASON
+                page: 221
+              - text: WHEN THE UTCHAT IS FULL IN THE SECOND MONTH OF THE SEASON PERT
+                page: 222
+              - text: His divine Kye resteth upon its seat
+                page: 222
+          - source: edition-notes
+            work: book-of-the-dead-2
+            passage: p. 426
+            volume: book-of-the-dead-2
+            pages:
+              - 222
+            quotes:
+              - text: the sixth month of the Egyptian year
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:318b146f40d66949
+      - id: festivals-2
+        text:
+          en: At that time four altars were to be lit for Ra-Atum, with bread, cakes, incense and roast meat on each of them.
+          pl: Należało wtedy zapalić dla Ra-Atuma cztery ołtarze, a na każdym z nich miały być chleb, ciasta, kadzidło i pieczone mięso.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 140 p. 428
+            volume: book-of-the-dead-2
+            pages:
+              - 224
+            quotes:
+              - text: is full, four altars shall be
+              - text: lighted for Ra-Tem, and four for the Utchat
+              - text: one roasted joint of meat
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9523ceb0677dbaf5
+flags:
+  - note: "The highest-ranked source gives Atum a child whom the page does not name: “The goddess Rennutet, the heir and first-born of Tem” (book-of-the-dead, chapters 170 p. 579, volume book-of-the-dead-3, scan page 67). Recommended: add Rennutet as a child of the main version, with “otherParent: unknown”, and to people.yaml; in a sentence, the dead man’s spell is named as the source."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "Rennutet is added as a child of the main version with “otherParent: unknown” and to people.yaml (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:508aa6fa2679c64d7c17e336da63d36a187e75725f5e6dc53cf2170d8f2b1270
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:fa903169435a699caef97e11c1c09cb676641126a467f10210045c20d8406e6e
+    of: sha256:94d95c5a9e2098931b5836e8c787954dcfd4c87c234cdccc253b3e32b4762bd2
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:508aa6fa2679c64d7c17e336da63d36a187e75725f5e6dc53cf2170d8f2b1270

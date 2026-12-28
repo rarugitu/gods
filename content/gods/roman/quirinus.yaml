@@ -1,0 +1,862 @@
+# Quirinus. English draft, 2026-12-28; not checked yet.
+# Polish name for the translator: Kwirynus (Kwirynusa).
+# Hersilia: Hersylia (Hersylii); Proculus: Prokulus (Prokulusa); Cures: Kures (Kures).
+id: quirinus
+pantheon: roman
+type: god
+name:
+  en: Quirinus
+  pl: "Kwirynus"
+original:
+  text: Quirinus
+  lang: la
+otherNames:
+  - text: Romulus
+    lang: la
+    cites:
+      - source: fasti
+        passage: 2.475–476
+        volume: fasti-1
+        pages: [123]
+        quotes:
+          - text: "dedicated to Quirinus. He who owns this name was Romulus before"
+domains:
+  - domain: war
+    cites:
+      - source: fasti
+        passage: 2.475–478
+        volume: fasti-1
+        pages: [123]
+        quotes:
+          - text: "the third is dedicated to Quirinus"
+          - text: "by his weapon the warlike god won his place among the stars"
+      - source: bulfinch
+        passage: 1 p. 21
+        volume: bulfinch
+        pages: [33]
+        quotes:
+          - text: "Quirinus was a war god"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:08d46bf809cb72e3
+  - domain: cities
+    cites:
+      - source: smith
+        passage: Mars
+        volume: smith-2
+        pages: [975]
+        quotes:
+          - text: "Jupiter, Mars, and Quirinus, were the three tutelary divinities of Rome"
+      - source: smith
+        passage: Romulus
+        volume: smith-3
+        pages: [672]
+        quotes:
+          - text: "he would watch over them as their guardian god Qui- rinus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0dc4f66adcdffd44
+symbols:
+  - id: striped-gown
+    name:
+      en: striped gown
+      pl: "pasiasta szata"
+    cites:
+      - source: fasti
+        passage: 6.375–376
+        volume: fasti-1
+        pages: [363]
+        quotes:
+          - text: "Quirinus, in the pomp of augur’s staff and striped gown"
+      - source: fasti
+        passage: 6.795–796
+        volume: fasti-1
+        pages: [393]
+        quotes:
+          - text: "a temple was dedicated to thee, Quirinus, god of the striped gown"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a79e22f36efdaced
+  - id: augurs-staff
+    name:
+      en: augur's staff
+      pl: "laska augura"
+    cites:
+      - source: aeneid
+        passage: "7.187"
+        volume: aeneid-2
+        pages: [27]
+        quotes:
+          - text: "holding the Quirinal staff"
+      - source: fasti
+        passage: 6.375–376
+        volume: fasti-1
+        pages: [363]
+        quotes:
+          - text: "Quirinus, in the pomp of augur’s staff and striped gown"
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 543
+        volume: aeneid-2
+        pages: [555]
+        quotes:
+          - text: "Quirinalis, adj. of Quirinus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bb17e0a821035c47
+    flags:
+      - note: "The second quote under Aeneid 7.187 is not Virgil: it is Fairclough's footnote 1 on printed p. 15, and a footnote must not stand under the author's name. The tool knows no address edition-notes for that page. The symbol is carried without it. Recommended: take the quote out and cite Fairclough's index instead, edition-notes, aeneid-2, p. 543 (scan page 555): “Quirinalis, adj. of Quirinus”, which names this very line."
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The footnote is out; Fairclough's index is cited instead, as recommended (standing rule of the owner, 2026-12-24)."
+relatives:
+  - id: parent-mars
+    kind: parent
+    name:
+      en: Mars
+      pl: "Mars"
+    ref: mars
+    oneSided: The page of Mars was approved before this page was written. It records the same son under his name as a man, Romulus.
+    cites:
+      - source: fasti
+        passage: 1.199–200
+        volume: fasti-1
+        pages: [53]
+        quotes:
+          - text: "a small hut sufficed to lodge Quirinus, son of Mars"
+      - source: fasti
+        passage: 4.55–56
+        volume: fasti-1
+        pages: [221]
+        quotes:
+          - text: "Ilia found favour in the eyes of Mars and gave birth to thee, Quirinus, and thy twin brother Remus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:08ed4b0ffbf49c31
+  - id: parent-silvia
+    kind: parent
+    name:
+      en: Silvia
+      pl: "Sylwia"
+    ref: silvia
+    cites:
+      - source: fasti
+        passage: 3.41–45
+        volume: fasti-1
+        pages: [155]
+        quotes:
+          - text: "for Remus was growing, and growing, too, was Quirinus"
+          - text: "Silvia became a mother"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dc87dfc88dd9cc4f
+  - id: sibling-remus
+    kind: sibling
+    name:
+      en: Remus
+      pl: "Remus"
+    ref: remus
+    cites:
+      - source: aeneid
+        passage: 1.292–293
+        volume: aeneid-1
+        pages: [287]
+        quotes:
+          - text: "Quirinus with his brother Remus"
+      - source: fasti
+        passage: 4.55–56
+        volume: fasti-1
+        pages: [221]
+        quotes:
+          - text: "gave birth to thee, Quirinus, and thy twin brother Remus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:288ae68dbe803256
+  - id: consort-hersilia
+    kind: consort
+    name:
+      en: Hersilia
+      pl: "Hersylia"
+    ref: hersilia
+    cites:
+      - source: metamorphoses
+        passage: 14.829–851
+        volume: metamorphoses-2
+        pages: [369, 371]
+        quotes:
+          - text: "bade Iris go down to Hersilia"
+            page: 369
+          - text: "most worthy once to have been the consort of so great a man, and now of divine Quirinus"
+            page: 369
+          - text: "now as goddess is she joined once more to her Quirinus"
+            page: 371
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f309521d2071875c
+image: quirinus-denarius-chicago
+
+summary:
+  - id: s1
+    text:
+      en: Quirinus is a warlike Roman god and a son of [[mars|Mars]].
+      pl: "Kwirynus jest wojowniczym rzymskim bogiem i synem [[mars|Marsa]]."
+    cites:
+      - source: fasti
+        passage: 1.199–200
+        volume: fasti-1
+        pages: [53]
+        quotes:
+          - text: "when a small hut sufficed to lodge Quirinus, son of Mars"
+      - source: fasti
+        passage: 2.475–478
+        volume: fasti-1
+        pages: [123]
+        quotes:
+          - text: "the third is dedicated to Quirinus"
+          - text: "by his weapon the warlike god won his place among the stars"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3149a6f4526a3acf
+  - id: s2
+    text:
+      en: Ovid says that he was once [[glossary:romulus|Romulus]], the founder of Rome, who rose to the stars.
+      pl: "Owidiusz mówi, że był on niegdyś [[glossary:romulus|Romulusem]], założycielem Rzymu, który wzniósł się do gwiazd."
+    cites:
+      - source: fasti
+        passage: 2.475–496
+        volume: fasti-1
+        pages: [123]
+        quotes:
+          - text: "dedicated to Quirinus. He who owns this name was Romulus before"
+          - text: "the king upon his father’s steeds soared to the stars"
+      - source: metamorphoses
+        passage: 14.848–851
+        volume: metamorphoses-2
+        pages: [371]
+        quotes:
+          - text: "Rome's founder re- ceives, and changes her mortal body and her old-time name"
+          - text: "now as goddess is she joined once more to her Quirinus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b86484289773e4bb
+  - id: s3
+    text:
+      en: King Numa gave him a priest of his own, as he did for [[jupiter|Jupiter]] and Mars.
+      pl: "Król Numa wyznaczył mu osobnego kapłana, tak jak [[jupiter|Jowiszowi]] i Marsowi."
+    cites:
+      - source: livy
+        work: history
+        passage: 1.18.9–10
+        volume: livy-1
+        pages: [107]
+        quotes:
+          - text: "Numa was declared king"
+      - source: livy
+        work: history
+        passage: 1.20.1–2
+        volume: livy-1
+        pages: [111]
+        quotes:
+          - text: "more kings like Romulus than like Numa"
+          - text: "appointed a flamen for Jupiter, as his perpetual priest"
+          - text: "To him he added two other flamens, one for Mars, the other for Quirinus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b02b3bf3641c3f74
+myths:
+  - id: heaven
+    title:
+      en: Romulus becomes Quirinus
+      pl: "Romulus staje się Kwirynusem"
+    claims:
+      - id: heaven-1
+        text:
+          en: In Ovid's *Fasti*, Mars asks Jupiter to give him back his son Romulus.
+          pl: "W *Fasti* Owidiusza Mars prosi Jowisza, by oddał mu syna, Romulusa."
+        cites:
+          - source: fasti
+            passage: 2.481–485
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "the father, lord of arms, saw the new walls and the many wars waged by the hand of Romulus"
+              - text: "To the sire give back the son"
+          - source: metamorphoses
+            passage: 14.805–815
+            volume: metamorphoses-2
+            pages: [367, 369]
+            quotes:
+              - text: "when Mars put off his gleaming helmet and thus addressed the father of gods and men"
+                page: 367
+              - text: "to take him from earth and set him in the heavens"
+                page: 369
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:75424b3e6e352e5c
+      - id: heaven-2
+        text:
+          en: Jupiter has promised that one man will be raised to heaven, and he nods.
+          pl: "Jowisz dał już obietnicę, że jeden człowiek zostanie wyniesiony do nieba, i skinieniem głowy wyraża zgodę."
+        cites:
+          - source: fasti
+            passage: 2.483–489
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "Thou thyself hast said to me that there will be one whom thou wilt exalt to the blue welkin"
+              - text: "Jupiter nodded assent"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:986d68012df5ce18
+      - id: heaven-3
+        text:
+          en: Romulus is judging his people at a place called the She-goat's Marsh when the sun vanishes and a storm breaks.
+          pl: "Romulus sądzi swój lud w miejscu zwanym Kozim Bagnem, gdy słońce znika i rozpętuje się burza."
+        cites:
+          - source: fasti
+            passage: 2.491–495
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "There is a place which the ancients call the She-goat’s Marsh. It chanced that there, Romulus, thou wast judging thy people"
+              - text: "The sun vanished and rising clouds obscured the heaven, and there fell a heavy shower of rain in torrents"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2f4c90c99faaf00e
+      - id: heaven-4
+        text:
+          en: The people flee, and the king rises to the stars with his father's horses.
+          pl: "Lud ucieka, a król na koniach swojego ojca wznosi się do gwiazd."
+        cites:
+          - source: fasti
+            passage: "2.496"
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "The people fled, and the king upon his father’s steeds soared to the stars"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ebb6db6aee4ba211
+      - id: heaven-5
+        text:
+          en: The senators are falsely accused of murder.
+          pl: "Senatorowie zostają niesłusznie oskarżeni o morderstwo."
+        cites:
+          - source: fasti
+            passage: "2.497"
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "the senators were falsely charged with murder"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5796a95a0c1832f4
+      - id: heaven-6
+        text:
+          en: Then Romulus, larger than any human, appears on the road to a man named Julius Proculus.
+          pl: "Potem Romulus, większy niż jakikolwiek człowiek, ukazuje się na drodze niejakiemu Juliuszowi Prokulusowi."
+        cites:
+          - source: fasti
+            passage: 2.499–504
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "Julius Proculus was coming from Alba Longa"
+              - text: "Romulus, fair of aspect, in stature more than human, and clad in a goodly robe, stood there in the middle of the road"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9a9e0e82a98c9d80
+      - id: heaven-7
+        text:
+          en: The people should not mourn, he says, but bring incense to the new Quirinus and practise the art of war.
+          pl: "Lud nie powinien pogrążać się w żałobie, mówi Romulus, lecz przynosić kadzidło nowemu Kwirynusowi i ćwiczyć się w sztuce wojennej."
+        cites:
+          - source: fasti
+            passage: 2.505–508
+            volume: fasti-1
+            pages: [123, 125]
+            quotes:
+              - text: "Forbid the Quirites to mourn"
+                page: 123
+              - text: "Bid the pious throng bring incense and propitiate the new Quirinus, and bid them cultivate the arts their fathers cultivated, the art of war."
+                page: 125
+                shown:
+                  en: {}
+                  pl:
+                    text: "Każ pobożnej rzeszy przynosić kadzidło i zjednywać sobie nowego Kwirynusa i każ jej uprawiać sztuki, które uprawiali jej ojcowie, sztukę wojenną."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0f0d43982ac32c02
+  - id: hersilia
+    title:
+      en: Hersilia becomes a goddess
+      pl: "Hersylia staje się boginią"
+    claims:
+      - id: hersilia-1
+        text:
+          en: In Ovid's *Metamorphoses*, Romulus is caught up from the earth and receives a fair new form, that of Quirinus.
+          pl: "W *Metamorfozach* Owidiusza Romulus zostaje porwany z ziemi w górę i otrzymuje nową, piękną postać, postać Kwirynusa."
+        cites:
+          - source: metamorphoses
+            passage: 14.805–828
+            volume: metamorphoses-2
+            pages: [367, 369]
+            quotes:
+              - text: "Tatius had fallen and now, Romulus, you were meting equal laws to both the tribes"
+                page: 367
+              - text: "judgment to his citizens, he caught him up from earth"
+                page: 369
+              - text: "And now a fair form clothes him, worthier of the high couches of the gods, such form as has Quirinus, clad in the sacred robe."
+                page: 369
+                shown:
+                  en: {}
+          - source: przemiany
+            passage: 14.836–837
+            volume: przemiany-3
+            pages: [280]
+            quotes:
+              - text: "W tym postać świetną, godną boskiego wezgłowia Przybrał Romul, i szaty, i Kwiryna miano."
+                shown:
+                  pl:
+                    text: |-
+                      W tym postać świetną, godną boskiego wezgłowia
+                      Przybrał Romul, i szaty, i Kwiryna miano.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:771fe330b34aefb7
+      - id: hersilia-2
+        text:
+          en: His wife Hersilia mourns him as lost.
+          pl: "Jego żona Hersylia opłakuje go jako utraconego."
+        cites:
+          - source: metamorphoses
+            passage: 14.829–831
+            volume: metamorphoses-2
+            pages: [369]
+            quotes:
+              - text: "His wife was mourning him as lost, when regal Juno bade Iris go down to Hersilia"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:50740d38fb0341b4
+      - id: hersilia-3
+        text:
+          en: "[[juno|Juno]] sends the goddess Iris down the rainbow to lead her to the hill of Quirinus."
+          pl: "[[juno|Junona]] posyła po tęczy na ziemię boginię Iris, by zaprowadziła Hersylię na wzgórze Kwirynusa."
+        cites:
+          - source: metamorphoses
+            passage: 14.829–846
+            volume: metamorphoses-2
+            pages: [369, 371]
+            quotes:
+              - text: "Juno bade Iris go down to Hersilia on her arching way"
+                page: 369
+              - text: "come with me to yonder grove which stands green on Quirinus' hill"
+                page: 369
+              - text: "Iris obeyed and, gliding to earth along her rainbow arch"
+                page: 371
+              - text: "thou art a goddess"
+                page: 371
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:83fe46a08a90af77
+      - id: hersilia-4
+        text:
+          en: There a star falls from heaven, and Hersilia rises with it into the air.
+          pl: "Tam z nieba spada gwiazda, a Hersylia wznosi się razem z nią w powietrze."
+        cites:
+          - source: metamorphoses
+            passage: 14.845–848
+            volume: metamorphoses-2
+            pages: [371]
+            quotes:
+              - text: "to the hill of Romulus, There a star from high heaven came gliding down to earth, and Hersilia, her hair bursting into flame from its light, goes up together with the star into thin air"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:986768eba8b53c24
+      - id: hersilia-5
+        text:
+          en: Rome's founder receives her, changes her body and her name, and calls her Hora.
+          pl: "Przyjmuje ją założyciel Rzymu, zmienia jej ciało i imię i nazywa ją Horą."
+        cites:
+          - source: metamorphoses
+            passage: 14.847–851
+            volume: metamorphoses-2
+            pages: [371]
+            quotes:
+              - text: "Hersilia, her hair bursting into flame"
+              - text: "Rome's founder re- ceives, and changes her mortal body and her old-time name. He calls her Hora"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8a5e8b74204af63d
+      - id: hersilia-6
+        text:
+          en: Now a goddess, she is joined to her Quirinus once more.
+          pl: "Teraz, już jako bogini, Hersylia znów jest połączona ze swoim Kwirynusem."
+        cites:
+          - source: metamorphoses
+            passage: "14.851"
+            volume: metamorphoses-2
+            pages: [371]
+            quotes:
+              - text: "He calls her Hora, and now as goddess is she joined once more to her Quirinus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:396b322a0b33025c
+  - id: rome
+    title:
+      en: Quirinus and Rome
+      pl: "Kwirynus i Rzym"
+    claims:
+      - id: rome-1
+        text:
+          en: Ovid gives three explanations of the name Quirinus, the first from {{la|curis}}, a word of the ancient Sabines for a spear.
+          pl: "Owidiusz podaje trzy wyjaśnienia imienia Kwirynus: pierwsze wywodzi je od {{la|curis}}, słowa, którym dawni Sabinowie nazywali włócznię."
+        cites:
+          - source: fasti
+            passage: 2.475–480
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "dedicated to Quirinus. He who owns this name was Romulus before, whether because the ancient Sabines called a spear curis"
+              - text: "or because the Quirites gave their own name to their king; or because he united Cures to Rome"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a89684ffdc345b18
+      - id: rome-2
+        text:
+          en: In the second, the Quirites, the citizens of Rome, gave their king their own name.
+          pl: "Według drugiego Kwiryci, obywatele Rzymu, nadali swojemu królowi własne miano."
+        cites:
+          - source: fasti
+            passage: "2.479"
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "or because the Quirites gave their own name to their king"
+          - source: edition-notes
+            work: aeneid-2
+            passage: p. 543
+            volume: aeneid-2
+            pages: [555]
+            quotes:
+              - text: "Quirites, the Quirites or Roman citizens"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a66845480d032f17
+        flags:
+          - note: "The sentence rests on three passages and tells two explanations at once; the guide (section 3) asks to split such a sentence. Recommended: two sentences, “In the second, the Quirites, the citizens of Rome, gave their king their own name.” (Fasti 2.479, edition-notes) and “In the third, he united the Sabine town of Cures with Rome.” (Fasti 2.480, Livy 1.18.1)."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Split into rome-2 and the new sentence rome-5 (standing rule of the owner, 2026-12-24)."
+      - id: rome-5
+        text:
+          en: In the third, he united the Sabine town of Cures with Rome.
+          pl: "Według trzeciego król połączył z Rzymem sabińskie miasto Kures."
+        cites:
+          - source: fasti
+            passage: 2.479–480
+            volume: fasti-1
+            pages: [123]
+            quotes:
+              - text: "gave their own name to their king; or because he united Cures to Rome"
+          - source: livy
+            work: history
+            passage: 1.18.1
+            volume: livy-1
+            pages: [103]
+            quotes:
+              - text: "Cures, a town of the Sabines"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0e5a1f922eb3ceb5
+      - id: rome-3
+        text:
+          en: In Virgil's *Aeneid*, Jupiter foretells that Quirinus and his brother Remus will give laws when wars have ceased.
+          pl: "W *Eneidzie* Wergiliusza Jowisz przepowiada, że Kwirynus i jego brat Remus będą nadawać prawa, gdy ustaną wojny."
+        cites:
+          - source: aeneid
+            passage: 1.223–256
+            volume: aeneid-1
+            pages: [283, 285]
+            quotes:
+              - text: "Jupiter looked forth upon the sail-winged sea"
+                page: 283
+              - text: "the Father of men and gods gently kissed his daughter's lips, and then spake"
+                page: 285
+          - source: aeneid
+            passage: 1.291–293
+            volume: aeneid-1
+            pages: [287]
+            quotes:
+              - text: "Then shall wars cease and the rough ages soften ; hoary Faith and Vesta, Quirinus with his brother Remus"
+              - text: "shall give laws"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:78f7bab3b9b130c2
+      - id: rome-4
+        text:
+          en: When Gauls besiege the Capitol in Rome, Quirinus pleads with Jupiter for his own land, Latium; it is told on the page of [[vesta|Vesta]].
+          pl: "Gdy Galowie oblegają Kapitol w Rzymie, Kwirynus wstawia się u Jowisza za swoją własną krainą, Lacjum; można o tym przeczytać na stronie [[vesta|Westy]]."
+        cites:
+          - source: fasti
+            passage: 6.351–378
+            volume: fasti-1
+            pages: [361, 363]
+            quotes:
+              - text: "The Capitol was surrounded and hard pressed by the fierce Gauls"
+                page: 361
+              - text: "Rome lies at the foot of the Alpine foe"
+                page: 361
+              - text: "Then Venus and Quirinus, in the pomp of augur’s staff and striped gown, and Vesta pleaded hard for their own Latium. Jupiter replied"
+                page: 363
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9af3af0d86514b9c
+variants:
+  - id: v-palatine
+    of: heaven-3
+    title:
+      en: Taken from the Palatine
+      pl: "Porwany z Palatynu"
+    claims:
+      - id: v-palatine-1
+        text:
+          en: In Ovid's *Metamorphoses*, Mars drives his chariot down to the Palatine hill and catches Romulus up from there.
+          pl: "W *Metamorfozach* Owidiusza Mars zjeżdża swoim rydwanem na wzgórze Palatyn i stamtąd porywa Romulusa w górę."
+        cites:
+          - source: metamorphoses
+            passage: 14.805–824
+            volume: metamorphoses-2
+            pages: [367, 369]
+            quotes:
+              - text: "Romulus, you were meting equal laws to both the tribes, when Mars put off his gleaming helmet"
+                page: 367
+              - text: "he mounted his chariot drawn by steeds"
+                page: 369
+              - text: "he halted on the summit of the wooded Palatine. There, as Ilia’s son was giving kindly"
+                page: 369
+              - text: "judgment to his citizens, he caught him up from earth"
+                page: 369
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:478341283c11debe
+  - id: v-senators
+    of: heaven-5
+    title:
+      en: Killed by the senators
+      pl: "Zabity przez senatorów"
+    claims:
+      - id: v-senators-1
+        text:
+          en: Livy reports a rumour that the senators had killed King Romulus with their own hands.
+          pl: "Liwiusz przytacza pogłoskę, że senatorowie zabili króla Romulusa własnymi rękami."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.16.3–4
+            volume: livy-1
+            pages: [99]
+            quotes:
+              - text: "hailed Romulus as a god and a god's son"
+              - text: "There were some, I believe, even then who secretly asserted that the king had been rent in pieces by the hands of the senators, for this rumour, too, got abroad"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c5873be34697aaed
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Livy writes that Numa appointed a priest, a {{la|flamen}}, for Jupiter and added two more, one for Mars and one for Quirinus.
+          pl: "Liwiusz pisze, że Numa wyznaczył Jowiszowi kapłana, zwanego po łacinie {{la|flamen}}, i dodał dwóch kolejnych: jednego Marsowi i jednego Kwirynusowi."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.20.1–2
+            volume: livy-1
+            pages: [111]
+            quotes:
+              - text: "more kings like Romulus than like Numa"
+              - text: "appointed a flamen for Jupiter, as his perpetual priest"
+              - text: "To him he added two other flamens, one for Mars, the other for Quirinus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:af2c724e9d7a9674
+      - id: worship-2
+        text:
+          en: Smith's *Dictionary* calls these three the guardian gods of Rome.
+          pl: "*Słownik* Smitha nazywa tych trzech bogów opiekunami Rzymu."
+        cites:
+          - source: smith
+            passage: Mars
+            volume: smith-2
+            pages: [975]
+            quotes:
+              - text: "Jupiter, Mars, and Quirinus, were the three tutelary divinities of Rome, to each of whom king Numa appointed a flamen"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dfdae57fcc26a251
+      - id: worship-3
+        text:
+          en: Temples were built to Quirinus, and the Quirinal Hill was named after him.
+          pl: "Kwirynusowi wzniesiono świątynie, a od jego imienia nazwano wzgórze Kwirynał."
+        cites:
+          - source: fasti
+            passage: 2.507–511
+            volume: fasti-1
+            pages: [125]
+            quotes:
+              - text: "propitiate the new Quirinus"
+              - text: "Temples were built to the god, and the hill also was named after him"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 488
+            volume: metamorphoses-2
+            pages: [498]
+            quotes:
+              - text: "collis Quirini — the Quirinal Hill"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6469319eb6099e9c
+      - id: worship-4
+        text:
+          en: Ovid describes how the flamen of Quirinus prayed to the goddess Mildew, {{la|Robigo}}, to spare the corn.
+          pl: "Owidiusz opisuje, jak flamen Kwirynusa modlił się do bogini Rdzy, {{la|Robigo}}, by oszczędziła zboże."
+        cites:
+          - source: fasti
+            passage: 4.907–922
+            volume: fasti-1
+            pages: [279, 281]
+            quotes:
+              - text: "A flamen was on his way to the grove of ancient Mildew (Robigo)"
+                page: 279
+              - text: "Thy flamen, O Quirinus"
+                page: 279
+              - text: "pronounced these words: “‘ Thou scaly Mildew, spare the sprouting corn"
+                page: 281
+              - text: "then, dread goddess, is the hour to wreak thy wrath"
+                page: 281
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dbac9c09f68de2cb
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: According to Smith's *Dictionary*, his feast, the Quirinalia, was held on 17 February.
+          pl: "Według *Słownika* Smitha święto Kwirynusa, Kwirynalia, obchodzono 17 lutego."
+        cites:
+          - source: smith
+            passage: Romulus
+            volume: smith-3
+            pages: [672]
+            quotes:
+              - text: "their guardian god Qui- rinus"
+              - text: "The festival of the Quirinalia was celebrated in his honour on the 17th uf Fe- bruary"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f4f4d70075032a4d
+      - id: festivals-2
+        text:
+          en: Ovid explains why the same day was called the Feast of Fools.
+          pl: "Owidiusz wyjaśnia, dlaczego ten sam dzień nazywano Świętem Głupców."
+        cites:
+          - source: fasti
+            passage: 2.475–514
+            volume: fasti-1
+            pages: [123, 125]
+            quotes:
+              - text: "the third is dedicated to Quirinus"
+                page: 123
+              - text: "Learn also why the same day is called the Feast of Fools"
+                page: 125
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:16acd57d49d36615
+      - id: festivals-3
+        text:
+          en: The foolish part of the people, he says, did not know their own ward and kept the Feast of Ovens on the last possible day.
+          pl: "Głupia część ludu, jak mówi, nie wiedziała, do którego okręgu należy, i obchodziła Święto Pieców w ostatnim możliwym dniu."
+        cites:
+          - source: fasti
+            passage: 2.527–532
+            volume: fasti-1
+            pages: [125]
+            quotes:
+              - text: "the time for holding the Feast of Ovens (Fornacalia)"
+              - text: "The foolish part of the people know not which is their own ward, but hold the feast on the last day to which it can be postponed"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ad6646186a133fde
+        flags:
+          - note: "The sentence before promises why the day was called the Feast of Fools, but this one leaves out the point: Ovid calls these people “the foolish part of the people” (2.531). A reader cannot see the reason for the name. Recommended: “The foolish part of the people, he says, did not know their own ward and kept the Feast of Ovens on the last possible day.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The recommended sentence was taken (standing rule of the owner, 2026-12-24)."
+      - id: festivals-4
+        text:
+          en: Ovid writes that a temple was dedicated to Quirinus in the last days of June.
+          pl: "Owidiusz pisze, że w ostatnich dniach czerwca poświęcono Kwirynusowi świątynię."
+        cites:
+          - source: fasti
+            passage: 6.795–797
+            volume: fasti-1
+            pages: [393]
+            quotes:
+              - text: "When as many days of the month remain as the Fates have names, a temple was dedicated to thee, Quirinus, god of the striped gown"
+              - text: "To-morrow is the birthday of the Kalends of July"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ad9f141b40b45637
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:e790dc1504d24e3652311898195b315260559b41c39697dd23811bc3568738ab
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:e790dc1504d24e3652311898195b315260559b41c39697dd23811bc3568738ab

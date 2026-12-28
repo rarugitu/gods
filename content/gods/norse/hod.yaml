@@ -1,0 +1,1161 @@
+# Hod. English draft, 2026-12-28. Polish name, for the translation: Hod (Hoda).
+id: hod
+pantheon: norse
+type: god
+name:
+  en: Hod
+  pl: Hod
+original:
+  text: Hǫðr
+  lang: non
+otherNames:
+  - text: Hoth
+    lang: en
+  - text: Hoder
+    lang: en
+  - text: Hodur
+    lang: en
+  - text: Hother
+    lang: en
+domains:
+  - domain: strength
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "28"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Hoder higlit one of the asas, who is blind, but exceedingly strong
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f9f626426e53712b
+relatives:
+  - id: parent-odin
+    kind: parent
+    name:
+      en: Odin
+      pl: Odyn
+    ref: odin
+    cites:
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "13"
+        volume: juengere-edda
+        pages: [150]
+        quotes:
+          - text: Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bdead9ffbebb05bf
+  - id: sibling-baldr
+    kind: sibling
+    name:
+      en: Baldr
+      pl: Baldur
+    ref: baldr
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 25
+        volume: poetic-edda
+        pages: [65]
+        quotes:
+          - text: Baldr and his brother, Hoth, who unwittingly slew him at Loki’s instigation
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "13"
+        volume: juengere-edda
+        pages: [150]
+        quotes:
+          - text: Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:59fe564e7c225959
+  - id: sibling-vali
+    kind: sibling
+    name:
+      en: Vali
+      pl: Wali
+    ref: vali
+    cites:
+      - source: poetic-edda
+        work: baldrs-draumar
+        passage: "11"
+        volume: poetic-edda
+        pages: [238]
+        quotes:
+          - text: Rind bears Vali in Vestrsalir, And one night old fights Othin’s son;
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "13"
+        volume: juengere-edda
+        pages: [150]
+        quotes:
+          - text: Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:686d58b24e06529a
+  - id: v-parent-hothbrodd
+    kind: parent
+    name:
+      en: Hothbrodd
+      pl: Hothbrodd
+    ref: hothbrodd
+    variant: v-hother
+    cites:
+      - source: saxo
+        passage: 2 p. 64
+        volume: saxo
+        pages: [200]
+        quotes:
+          - text: Their son Hothbrodd succeeded them.
+          - text: begat two sons, Athisl and Hother
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:39d692c337c2d217
+  - id: v-sibling-athisl
+    kind: sibling
+    name:
+      en: Athisl
+      pl: Athisl
+    ref: athisl
+    variant: v-hother
+    cites:
+      - source: saxo
+        passage: 2 p. 64
+        volume: saxo
+        pages: [200]
+        quotes:
+          - text: begat two sons, Athisl and Hother
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ec91a838f18f3cbd
+  - id: v-consort-nanna
+    kind: consort
+    name:
+      en: Nanna
+      pl: Nanna
+    ref: nanna
+    variant: v-hother
+    cites:
+      - source: saxo
+        passage: 3 p. 88–89
+        volume: saxo
+        pages: [224, 225]
+        quotes:
+          - text: When Hother heard this from Gewar
+            page: 224
+          - text: to prevent any more troublesome business delaying his hopes of marriage, he went back to Gewar and enjoyed the coveted embraces of Nanna.
+            page: 225
+          - text: he brought his new queen back to Sweden
+            page: 225
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9f401b595b97fd9f
+  - id: v-child-rorik
+    kind: child
+    name:
+      en: Rorik
+      pl: Rorik
+    ref: rorik
+    otherParent: unknown
+    variant: v-hother
+    cites:
+      - source: saxo
+        passage: 3 p. 100
+        volume: saxo
+        pages: [236]
+        quotes:
+          - text: So he besought them to make his son EOKIK king
+          - text: as though the death of
+          - text: Hother set them free
+          - text: Rorik, in order to check this wrong- doing, summoned his country to arms
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ff1fa2e017f5f431
+image: hod-illustration-toronto
+
+summary:
+  - id: s1
+    text:
+      en: Hod, a son of [[odin|Odin]], is a blind but exceedingly strong god.
+      pl: Hod, syn [[odin|Odyna]], jest bogiem niewidomym, ale niezwykle silnym.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "28"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Hoder higlit one of the asas, who is blind, but exceedingly strong
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "13"
+        volume: juengere-edda
+        pages: [150]
+        quotes:
+          - text: Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:de96c844021058a8
+  - id: s2
+    text:
+      en: In the *Prose Edda*, the gods wish that he never had to be named.
+      pl: W *Eddzie prozaicznej* bogowie woleliby, żeby nigdy nie trzeba było wymieniać jego imienia.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "28"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Hoder higlit one of the asas
+          - text: the gods would wish that this asa never needed to be named
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e8787f62fed68768
+  - id: s3
+    text:
+      en: Guided by [[loki|Loki]], he shoots mistletoe at his brother [[baldr|Baldr]] and kills him.
+      pl: Kierowany przez [[loki|Lokiego]], Hod strzela jemiołą do swojego brata [[baldr|Baldura]] i zabija go.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "50"
+        volume: prose-edda
+        pages: [140]
+        quotes:
+          - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 25
+        volume: poetic-edda
+        pages: [65]
+        quotes:
+          - text: Baldr and his brother, Hoth, who unwittingly slew him at Loki’s instigation
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5aa51767490d1cf2
+  - id: s4
+    text:
+      en: Vali, another son of Odin, avenges Baldr by killing Hod.
+      pl: Inny syn Odyna, Wali, zabija Hoda i tak mści śmierć Baldura.
+    cites:
+      - source: poetic-edda
+        work: baldrs-draumar
+        passage: 9–11
+        volume: poetic-edda
+        pages: [238, 239]
+        quotes:
+          - text: Who shall vengeance win for the evil work, Or bring to the flames the slayer of Baldr?
+            page: 238
+          - text: Rind bears Vali in Vestrsalir, And one night old fights Othin’s son;
+            page: 238
+          - text: Till the slayer of Baldr he brings to the flames.
+            page: 239
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "12"
+        volume: juengere-edda
+        pages: [150]
+        quotes:
+          - text: Rächer-Afen Balders, Seind Hoͤds und deffen Töter
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b5ce4f6d103d1ba8
+  - id: s5
+    text:
+      en: After [[glossary:ragnarok|Ragnarok]], the end of the world, Hod and Baldr come back together from the realm of [[hel|Hel]], the goddess of the dead.
+      pl: Po [[glossary:ragnarok|Ragnarok]], końcu świata, Hod i Baldur wracają razem z krainy [[hel|Hel]], bogini zmarłych.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "58"
+        volume: prose-edda
+        pages: [156]
+        quotes:
+          - text: The earth rises again from the sea, and is green and fair.
+          - text: Then come Balder and Hoder from Hel.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 196
+        volume: poetic-edda
+        pages: [236]
+        quotes:
+          - text: dwelling of Hel, goddess of the dead.
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 286
+        volume: prose-edda
+        pages: [294]
+        quotes:
+          - text: Ragnarok. The last day; the dissolution of the gods and the world
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3ef7e7387dde4f76
+
+myths:
+  - id: name
+    title:
+      en: The unwelcome name
+      pl: Niechciane imię
+    claims:
+      - id: name-1
+        text:
+          en: The *Prose Edda* counts Hod among the gods and says that he is blind but exceedingly strong.
+          pl: "*Edda prozaiczna* zalicza Hoda do bogów i podaje, że jest on niewidomy, ale niezwykle silny."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "28"
+            volume: prose-edda
+            pages: [97]
+            quotes:
+              - text: Hoder higlit one of the asas, who is blind, but exceedingly strong
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d55df7e28eb337ce
+      - id: name-2
+        text:
+          en: The gods wish that they never needed to name him, for the work of his hand will long be remembered.
+          pl: Bogowie woleliby nigdy nie musieć wymieniać jego imienia, bo to, co uczyniła jego ręka, na długo pozostanie w pamięci.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "28"
+            volume: prose-edda
+            pages: [97]
+            quotes:
+              - text: Hoder higlit one of the asas
+              - text: the gods would wish that this asa never needed to be named, for the work of his hand will long be kept in memory both by gods and men.
+                shown:
+                  en:
+                    text: "[T]he gods would wish that this asa never needed to be named, for the work of his hand will long be kept in memory both by gods and men."
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 115
+            volume: edda-lelewel-1828
+            pages: [60]
+            quotes:
+              - text: Bogi chcieli go w zapomnienie podać, ale jego dzieła pamiętnym go uczyniły.
+                fromImage: true
+                shown:
+                  pl:
+                    text: Bogi chcieli go w zapomnienie podać, ale jego dzieła pamiętnym go uczyniły.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:622f0083dbd5807d
+      - id: name-3
+        text:
+          en: The passage does not say what he did, but a note in the German edition explains that it is the killing of Baldr.
+          pl: Ten fragment nie mówi, co Hod zrobił, ale przypis w niemieckim wydaniu wyjaśnia, że chodzi o zabicie Baldura.
+        cites:
+          - source: edition-notes
+            work: juengere-edda
+            passage: p. 75
+            volume: juengere-edda
+            pages: [82]
+            quotes:
+              - text: Diefe Tat (Baldrs Tötung) wird nicht nur nicht genannt, fondern nicht einmal ihrer Art nach bezeichnet
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f19e524bc49ef601
+      - id: name-4
+        text:
+          en: The German edition also lists other names for Hod, among them "the blind god" and "the shooter of the mistletoe".
+          pl: Niemieckie wydanie wymienia też inne określenia Hoda, wśród nich „niewidomy bóg” i „strzelający jemiołą”.
+        cites:
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "13"
+            volume: juengere-edda
+            pages: [150]
+            quotes:
+              - text: Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn, Helbewohner, Walis Seind.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d35687f27bbbf21f
+  - id: shot
+    title:
+      en: The branch in his hand
+      pl: Gałązka w jego dłoni
+    claims:
+      - id: shot-1
+        text:
+          en: In the *Prose Edda*, the gods amuse themselves by shooting at Baldr, and no harm comes to him.
+          pl: W *Eddzie prozaicznej* bogowie zabawiają się strzelaniem do Baldura, a jemu nic się nie dzieje.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [139]
+            quotes:
+              - text: it became the pastime of Balder and the asas that he should stand up at their meetings while some of them should shoot at him, others should hew at him, while others should throw stones at him ; but no matter what they did, no harm came to him
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6114780b6394c331
+      - id: shot-2
+        text:
+          en: Hod stands far to one side, because he is blind.
+          pl: Hod stoi daleko na uboczu, bo jest niewidomy.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: Hoder stood far to one side in the ring of men, because he was blind.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d8841638ecfd84e6
+      - id: shot-3
+        text:
+          en: When Loki asks why he does not shoot, Hod answers that he does not see where Baldr is and has no weapon.
+          pl: Gdy Loki pyta Hoda, dlaczego nie strzela, ten odpowiada, że nie widzi, gdzie jest Baldur, i że nie ma broni.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: Hoder stood far to one side in the ring of men, because he was blind. Loke addressed himself to him, and asked
+              - text: "Why do you not shoot at Balder ? He answered : Because I do not see where he is, and furthermore I have no weapons."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:926a6db4fc18cb05
+      - id: shot-4
+        text:
+          en: Loki tells him to honour Baldr as the others do and to shoot at him with a branch of mistletoe.
+          pl: Loki każe mu uczcić Baldura tak jak inni i strzelić do niego gałązką jemioły.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: Loke went and pulled up the mistletoe and proceeded to the meeting.
+              - text: "Then said Loke :"
+              - text: Do like the others and show honor to Balder; I will show you where he stands ; shoot at him with this wand.
+                shown:
+                  en:
+                    text: Do like the others and show honor to Balder; I will show you where he stands; shoot at him with this wand.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 127
+            volume: edda-lelewel-1828
+            pages: [66]
+            quotes:
+              - text: namawiając ślepego Hodura, aby także tą gałązką cisnął i wskazał mu kierunek rzutu.
+                fromImage: true
+                shown:
+                  pl:
+                    text: "[N]amawiając ślepego [Hoda], aby także tą gałązką cisnął [...]"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bef1adf414e2474b
+        flags:
+          - note: "The quote of shot-4. Lelewel prints „Hodura”, from his form „Hodur”, which differs from „Hod” in form and not only in spelling. The end of the stored words, „i wskazał mu kierunek rzutu”, is about Loki, but without the start of Lelewel's sentence it reads as if Hod did it. Recommended: „[Hoda]” in brackets, as with „[Bragiego]”, and the end left out with „[...]”."
+            by: translator
+            lang: pl
+            date: 2026-12-28
+            status: resolved
+            answer: "Yes, the brackets and the cut stay, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: shot-5
+        text:
+          en: Hod takes the mistletoe and shoots as Loki guides him, and Baldr falls dead.
+          pl: Hod bierze jemiołę i strzela tak, jak kieruje nim Loki, a Baldur pada martwy.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140]
+            quotes:
+              - text: Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4af29fa508761bb4
+      - id: shot-6
+        text:
+          en: Nobody can take revenge there, because the gods are gathered in a holy place of peace.
+          pl: Nikt nie może się tam zemścić, bo bogowie zebrali się w świętym miejscu pokoju.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "50"
+            volume: prose-edda
+            pages: [140, 141]
+            quotes:
+              - text: When Balder had fallen, the asas were struck speechless with horror
+                page: 140
+              - text: being assembled in a holy peace-stead, no one could take vengeance.
+                page: 141
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c4163975e5512803
+      - id: shot-7
+        text:
+          en: The page of [[baldr|Baldr]] tells the whole story of his death.
+          pl: Na stronie [[baldr|Baldura]] można przeczytać całą historię jego śmierci.
+        exempt: Navigation. The story and its sources stand on the page of Baldr.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8457a2c16001bced
+  - id: revenge
+    title:
+      en: The prophecy and the revenge
+      pl: Przepowiednia i zemsta
+    claims:
+      - id: revenge-1
+        text:
+          en: In the *Poetic Edda*, Odin wakes a wise-woman from her grave and asks her who will kill Baldr.
+          pl: W *Eddzie poetyckiej* Odyn budzi z grobu wieszczkę i pyta ją, kto zabije Baldura.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "4"
+            volume: poetic-edda
+            pages: [236]
+            quotes:
+              - text: Then Othin rode to the eastern door, There, he knew well, was the wise-woman’s grave ; Magic he spoke and mighty charms, Till spell-bound she rose
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "8"
+            volume: poetic-edda
+            pages: [238]
+            quotes:
+              - text: "Othin spake:"
+              - text: Who shall the bane of Baldr become, And steal the life from Othin’s son?
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4e408d54b86e183b
+      - id: revenge-2
+        text:
+          en: She answers that Hod will bring the far-famed branch and take the life of Odin's son.
+          pl: Wieszczka odpowiada, że Hod przyniesie słynną gałązkę i odbierze życie synowi Odyna.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: "9"
+            volume: poetic-edda
+            pages: [238]
+            quotes:
+              - text: "The Wise-Woman spake: 9. “Hoth thither bears"
+              - text: the far-famed branch,
+              - text: And steal the life
+              - text: from Othin’s son.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:69d3b02eda3eee47
+      - id: revenge-3
+        text:
+          en: She also names the avenger, Vali, the son of Odin and Rind, who fights when he is one night old.
+          pl: Wymienia też mściciela, Walego, syna Odyna i Rind, który staje do walki, gdy liczy sobie jedną noc.
+        cites:
+          - source: poetic-edda
+            work: baldrs-draumar
+            passage: 10–11
+            volume: poetic-edda
+            pages: [238]
+            quotes:
+              - text: Who shall vengeance win for the evil work, Or bring to the flames the slayer of Baldr?
+              - text: "The Wise-Woman spake: 11. “Rind bears Vali in Vestrsalir, And one night old fights Othin’s son;"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c2b75b5132e079de
+      - id: revenge-4
+        text:
+          en: Another poem says that the avenger does not wash his hands or comb his hair until he has brought Baldr's foe to the fire.
+          pl: Inna pieśń podaje, że mściciel nie myje rąk ani nie czesze włosów, dopóki nie odda wroga Baldura ogniowi.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 33–34
+            volume: poetic-edda
+            pages: [55]
+            quotes:
+              - text: But the brother of Baldr was born ere long, And one night old fought Othin’s son.
+              - text: His hands he washed not, his hair he combed not, Till he bore to the bale-blaze Baldr’s foe.
+                shown:
+                  en:
+                    text: |-
+                      His hands he washed not, his hair he combed not,
+                      Till he bore to the bale-blaze Baldr’s foe.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 15
+            volume: edda-lelewel-1828
+            pages: [10]
+            quotes:
+              - text: Nie umył rąk, nie czesał włosów, aż zgładził zabójcę Baldera.
+                fromImage: true
+                shown:
+                  pl:
+                    text: Nie umył rąk, nie czesał włosów, aż zgładził zabójcę Baldura.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6bcaa1006a0cd4f9
+      - id: revenge-5
+        text:
+          en: So Vali kills Hod and avenges his brother Baldr.
+          pl: Tak Wali zabija Hoda i mści śmierć swojego brata, Baldura.
+        cites:
+          - source: poetic-edda
+            work: hyndluljoth
+            passage: "30"
+            volume: poetic-edda
+            pages: [267]
+            quotes:
+              - text: When Baldr o’er the hill of death was bowed ; And this to avenge was Vali swift, When his brother’s slayer soon he slew.
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "12"
+            volume: juengere-edda
+            pages: [150]
+            quotes:
+              - text: Rächer-Afen Balders, Seind Hoͤds und deffen Töter
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:17decb1e5d18bbf7
+  - id: return
+    title:
+      en: The return with Baldr
+      pl: Powrót z Baldurem
+    claims:
+      - id: return-1
+        text:
+          en: At Ragnarok the earth sinks into the sea, and afterwards it rises again, green and new.
+          pl: W czasie Ragnarok ziemia pogrąża się w morzu, a potem znów się z niego wynurza, zielona i nowa.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: 57–59
+            volume: poetic-edda
+            pages: [64]
+            quotes:
+              - text: The sun turns black, earth sinks in the sea
+              - text: Now do I see the earth anew Rise all green from the waves again
+          - source: edition-notes
+            work: prose-edda
+            passage: p. 286
+            volume: prose-edda
+            pages: [294]
+            quotes:
+              - text: Ragnarok. The last day; the dissolution of the gods and the world
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:10b69862d6487445
+      - id: return-2
+        text:
+          en: Then Hod and Baldr live together in Odin's hall.
+          pl: Wtedy Hod i Baldur mieszkają razem we dworze Odyna.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "62"
+            volume: poetic-edda
+            pages: [65]
+            quotes:
+              - text: Baldr and Hoth dwell
+              - text: in Hropt’s battle-hall,
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 25
+            volume: poetic-edda
+            pages: [65]
+            quotes:
+              - text: "Hropt: another name for Othin. His “battle-hall” is Valhall."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1eadc9e7802f203e
+      - id: return-3
+        text:
+          en: Bellows, the translator of the *Poetic Edda*, calls their union a symbol of the new age of peace.
+          pl: Bellows, tłumacz *Eddy poetyckiej*, nazywa ich zjednoczenie symbolem nowej epoki pokoju.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 25
+            volume: poetic-edda
+            pages: [65]
+            quotes:
+              - text: Baldr and his brother, Hoth, who unwittingly slew him at Loki’s instigation, return together, their union being a symbol of the new age of peace.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2f2e5be1c2df9843
+      - id: return-4
+        text:
+          en: In the *Prose Edda*, the two come from Hel, sit with the gods who are left and talk of what happened long ago.
+          pl: W *Eddzie prozaicznej* obaj przybywają od Hel, siedzą z ocalałymi bogami i rozmawiają o tym, co wydarzyło się dawno temu.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: Vidar and Vale live.
+              - text: Then come Balder and Hoder from Hel. They all sit together and talk about the things that happened aforetime
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1db5b1a562c7751c
+  - id: hother
+    title:
+      en: Hother and the sword
+      pl: Hother i miecz
+    claims:
+      - id: hother-1
+        text:
+          en: Saxo's *Danish History* tells of a man named Hother, the son of a ruler called Hothbrodd.
+          pl: "*Gesta Danorum* Saxo Gramatyka opowiadają o człowieku imieniem Hother, synu władcy Hothbrodda."
+        cites:
+          - source: saxo
+            passage: 2 p. 64
+            volume: saxo
+            pages: [200]
+            quotes:
+              - text: Their son Hothbrodd succeeded them. Fain to extend his empire, he warred upon the East, and after a huge massacre of many peoples begat two sons, Athisl and Hother
+          - source: saxo
+            passage: 3 p. 88
+            volume: saxo
+            pages: [224]
+            quotes:
+              - text: Hother was clad in his steel-defying tunic, and charged the closest bands of the gods, assailing them as vehemently as a son of earth could assail the powers above.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4ae30996a5eb9ed1
+      - id: hother-2
+        text:
+          en: The introduction to the English translation takes this Hother to be the blind Hod.
+          pl: Wstęp do angielskiego przekładu utożsamia tego Hothera z niewidomym Hodem.
+        cites:
+          - source: edition-notes
+            work: saxo
+            passage: p. cxxii
+            volume: saxo
+            pages: [130]
+            quotes:
+              - text: Hother [H6$r], the blind, was mixed up with
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0bfb75dde8453c8c
+      - id: hother-3
+        text:
+          en: Hother grows up in the care of King Gewar, whose daughter Nanna falls in love with him.
+          pl: Hother dorasta pod opieką króla Gewara, którego córka Nanna się w nim zakochuje.
+        cites:
+          - source: saxo
+            passage: 3 p. 83
+            volume: saxo
+            pages: [219]
+            quotes:
+              - text: his son Hother passed the length of his boyhood under the tutelage of King Gewar.
+              - text: pleased Nanna, the daughter of Gewar, mightily, and she began to seek his embraces.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a7618ca16642b3d2
+      - id: hother-4
+        text:
+          en: No one plays the lyre or the harp with more skill, and his music fills people with joy or sadness.
+          pl: Nikt nie gra na lirze ani na harfie bieglej niż Hother, a jego muzyka napełnia ludzi radością albo smutkiem.
+        cites:
+          - source: saxo
+            passage: 3 p. 83
+            volume: saxo
+            pages: [219]
+            quotes:
+              - text: his son Hother passed the length of his boyhood
+              - text: None was more skilful on lyre or harp1 ; and he was cunning on the timbrel
+              - text: he knew how to fill human hearts with joy or sadness, with pity or with hatred
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7981e47d0b06d04b
+      - id: hother-5
+        text:
+          en: Baldr falls in love with Nanna too and resolves to kill Hother.
+          pl: Baldur także zakochuje się w Nannie i postanawia zabić Hothera.
+        cites:
+          - source: saxo
+            passage: 3 p. 84
+            volume: saxo
+            pages: [220]
+            quotes:
+              - text: Balder the son of Odin was troubled at the sight of Nanna bathing, and was seized with boundless love.
+              - text: Therefore he resolved to slay with the sword Hother
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:463cd8a1369f9a78
+      - id: hother-6
+        text:
+          en: Gewar tells Hother that steel cannot hurt Baldr, but that Miming, a satyr of the woods, keeps a sword that can kill him.
+          pl: Gewar mówi Hotherowi, że stal nie może zranić Baldura, ale leśny satyr Miming przechowuje miecz, który może zadać Baldurowi śmierć.
+        cites:
+          - source: saxo
+            passage: 3 p. 85
+            volume: saxo
+            pages: [221]
+            quotes:
+              - text: Gewar answered
+              - text: the sacred strength of Balder's body was proof even against steel ; adding, however, that he knew of a sword which could deal him his death
+              - text: this was in the keeping of Miming, the Satyr of the woods
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3cfcea53f4ecd649
+      - id: hother-7
+        text:
+          en: Hother overpowers the satyr, who gives up the sword to save his life.
+          pl: Hother obezwładnia satyra, a ten oddaje miecz, by ocalić życie.
+        cites:
+          - source: saxo
+            passage: 3 p. 85–86
+            volume: saxo
+            pages: [221, 222]
+            quotes:
+              - text: Aiming a spear at him, he brought him down with the blow, stopped him, and bound him
+                page: 221
+              - text: demanded the sword and bracelets. The
+                page: 221
+              - text: Satyr was not slow to tender him the ransom of his life for which he was asked.
+                page: 222
+              - text: Hother, exulting in the treasure he had gained, went home
+                page: 222
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:86782de1f417ec10
+  - id: hother-baldr
+    title:
+      en: Hother and Baldr
+      pl: Hother i Baldur
+    claims:
+      - id: hother-baldr-1
+        text:
+          en: In Saxo's story, Hother defeats Baldr in a sea battle and marries Nanna, but later Baldr defeats him twice.
+          pl: W opowieści Saxo Gramatyka Hother pokonuje Baldura w bitwie morskiej i poślubia Nannę, ale później Baldur dwukrotnie pokonuje Hothera.
+        cites:
+          - source: saxo
+            passage: 3 p. 88–89
+            volume: saxo
+            pages: [224, 225]
+            quotes:
+              - text: a naval battle was fought with Balder.
+                page: 224
+              - text: As for Balder, he took to flight and was saved.
+                page: 225
+              - text: he went back to Gewar and enjoyed the coveted embraces of Nanna.
+                page: 225
+              - text: he brought his new queen back to Sweden
+                page: 225
+          - source: saxo
+            passage: 3 p. 91
+            volume: saxo
+            pages: [227]
+            quotes:
+              - text: Hother returned from Sweden and attacked him.
+              - text: the misfortunes wherewith Balder had twice victoriously stricken him.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b76f93445007f3c9
+        flags:
+          - note: 'Missing attribution. This block tells Saxo''s version, against the main version of the page, but neither its title nor any of its sentences names Saxo; only the block before it does. Recommended: name him in this first sentence, for example "In Saxo''s story, Hother defeats Baldr in a sea battle and marries Nanna, but later Baldr defeats him twice."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Saxo is named (standing rule of the owner, 2026-12-24)."
+      - id: hother-baldr-2
+        text:
+          en: Weary of life, Hother goes off through wild forests and comes to a cave where maidens live.
+          pl: Zmęczony życiem Hother rusza przez dzikie lasy i dociera do jaskini, w której mieszkają panny.
+        cites:
+          - source: saxo
+            passage: 3 p. 91–92
+            volume: saxo
+            pages: [227, 228]
+            quotes:
+              - text: he was weary of the light of life
+                page: 227
+              - text: traversing forests uncivilised.
+                page: 227
+              - text: But Hother, when he had wandered through remotest by- ways and crossed an uninhabited forest, chanced to come upon a cave where dwelt some maidens
+                page: 228
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b6255046fafae927
+      - id: hother-baldr-3
+        text:
+          en: They tell him that he will soon win if he first gets hold of a food made to strengthen Baldr.
+          pl: Mówią mu, że wkrótce zwycięży, jeśli najpierw zdobędzie pokarm przygotowany po to, by wzmacniać Baldura.
+        cites:
+          - source: saxo
+            passage: 3 p. 92
+            volume: saxo
+            pages: [228]
+            quotes:
+              - text: But the maidens said
+              - text: the favour of victory would be speedily his, if he could first lay hands upon a food of extraordinary delightsomeness which had been devised to increase the strength of Balder.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4a9209ce3bd093be
+      - id: hother-baldr-4
+        text:
+          en: At night he follows three maidens, who carry this food, and plays the lyre for them.
+          pl: Nocą Hother idzie za trzema pannami, które niosą ten pokarm, i gra im na lirze.
+        cites:
+          - source: saxo
+            passage: 3 p. 92–93
+            volume: saxo
+            pages: [228, 229]
+            quotes:
+              - text: About the third watch, Hother, un- known to any man, went out to spy upon the enemy
+                page: 228
+              - text: three maidens had gone out carrying the secret feast of Balder. He ran after them
+                page: 229
+              - text: when the lyre was offered him, he tuned its strings
+                page: 229
+              - text: poured forth a melody pleasant to the ear.
+                page: 229
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:41a3350390928d90
+      - id: hother-baldr-5
+        text:
+          en: He gets none of the food, but they give him a shining belt and a girdle that assures victory.
+          pl: Nie dostaje nic z tego pokarmu, ale panny dają mu lśniący pas i przepaskę, która zapewnia zwycięstwo.
+        cites:
+          - source: saxo
+            passage: 3 p. 93
+            volume: saxo
+            pages: [229]
+            quotes:
+              - text: eldest of the three forbidden them
+              - text: He had said, not that he was Hother
+              - text: nymphs, in their gracious kindliness, bestowed on him a belt
+              - text: a girdle which assured victory.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e43f592357f32239
+      - id: hother-baldr-6
+        text:
+          en: On the way back he meets Baldr and stabs him with his sword, and Baldr dies of the wound three days later.
+          pl: W drodze powrotnej Hother spotyka Baldura i przebija go mieczem, a trzy dni później Baldur umiera od rany.
+        cites:
+          - source: saxo
+            passage: 3 p. 93
+            volume: saxo
+            pages: [229]
+            quotes:
+              - text: He had said, not that he was Hother
+              - text: Retracing the path by which he had come, he went back on the same road, and meeting Balder plunged his sword into his side
+              - text: when three days had passed, Balder perished from the excessive torture of his wound
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a636c848b083986f
+      - id: hother-baldr-7
+        text:
+          en: Hother avenges Gewar, who has been murdered, and then dies in battle, as seers have foretold.
+          pl: Hother mści zamordowanego Gewara, a potem ginie w bitwie, tak jak przepowiedzieli wróżbici.
+        cites:
+          - source: saxo
+            passage: 3 p. 99–100
+            volume: saxo
+            pages: [235, 236]
+            quotes:
+              - text: News came meantime that Gewar had been slain by the
+                page: 235
+              - text: Hother determined to visit his murder with the strongest and sharpest revenge. So he surprised Gunne, cast him on a blazing pyre, and burnt him
+                page: 236
+              - text: said that he knew this by no doubtful guess- work, but by sure prophecies of seers.
+                page: 236
+              - text: Then he met Boe in battle and was killed
+                page: 236
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:312348f70dced266
+
+variants:
+  - id: v-hother
+    of: s1
+    title:
+      en: A man and a king
+      pl: Człowiek i król
+    claims:
+      - id: v-hother-1
+        text:
+          en: In Saxo's *Danish History*, Hother is no god but a man, the son of Hothbrodd and the brother of Athisl.
+          pl: W *Gesta Danorum* Saxo Gramatyka Hother nie jest bogiem, lecz człowiekiem, synem Hothbrodda i bratem Athisla.
+        cites:
+          - source: saxo
+            passage: 2 p. 64
+            volume: saxo
+            pages: [200]
+            quotes:
+              - text: Their son Hothbrodd succeeded them.
+              - text: begat two sons, Athisl and Hother
+          - source: saxo
+            passage: 3 p. 88
+            volume: saxo
+            pages: [224]
+            quotes:
+              - text: One would have thought it a contest of men against gods
+              - text: Hother was clad in his steel-defying tunic, and charged the closest bands of the gods, assailing them as vehemently as a son of earth could assail the powers above.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e92da1fe853954f0
+      - id: v-hother-2
+        text:
+          en: He marries Nanna, becomes king of Sweden and Denmark, and has a son, Rorik.
+          pl: Hother poślubia Nannę, zostaje królem Szwecji i Danii i ma syna, Rorika.
+        cites:
+          - source: saxo
+            passage: 3 p. 89–91
+            volume: saxo
+            pages: [225, 226, 227]
+            quotes:
+              - text: he brought his new queen back to Sweden
+                page: 225
+              - text: There the people of the Danes met him and appointed him king
+                page: 226
+              - text: on hearing of the death of his brother Athisl, whom he had bidden rule the Swedes, he joined the Swedish
+                page: 226
+              - text: empire to that of Denmark.
+                page: 227
+          - source: saxo
+            passage: 3 p. 100
+            volume: saxo
+            pages: [236]
+            quotes:
+              - text: So he besought them to make his son EOKIK king
+              - text: Hother set them free
+              - text: Rorik, in order to check this wrong- doing, summoned his country to arms
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4836ff070ee10e2e
+  - id: v-sword
+    of: shot-5
+    title:
+      en: A sword, not the mistletoe
+      pl: Miecz, a nie jemioła
+    claims:
+      - id: v-sword-1
+        text:
+          en: In Saxo's *Danish History*, Hother kills Baldr with a sword.
+          pl: W *Gesta Danorum* Saxo Gramatyka Hother zabija Baldura mieczem.
+        cites:
+          - source: saxo
+            passage: 3 p. 93
+            volume: saxo
+            pages: [229]
+            quotes:
+              - text: He had said, not that he was Hother
+              - text: meeting Balder plunged his sword into his side, and laid him low half-dead.
+              - text: when three days had passed, Balder perished from the excessive torture of his wound
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:be9ab04e62c11943
+  - id: v-boe
+    of: revenge-5
+    title:
+      en: Another avenger
+      pl: Inny mściciel
+    claims:
+      - id: v-boe-1
+        text:
+          en: In Saxo's *Danish History*, Hother is killed in battle by Boe, Odin's son by Rinda, who dies of his wounds the next day.
+          pl: W *Gesta Danorum* Saxo Gramatyka Hother ginie w bitwie z ręki Boe, syna Odyna i Rindy, który nazajutrz umiera od ran.
+        cites:
+          - source: saxo
+            passage: 3 p. 99–100
+            volume: saxo
+            pages: [235, 236]
+            quotes:
+              - text: But Odin, now that he had regained the emblems of god- head
+                page: 235
+              - text: Then finding that Boe, his son by Rinda, was enamoured of the hardships of war, he called him, and bade him bear in mind the slaying of his brother
+                page: 235
+              - text: Then he met Boe in battle and was killed
+                page: 236
+              - text: to perish next day of the pain of his wounds.
+                page: 236
+              - text: Hother set them free
+                page: 236
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:727a9166e2e10e50
+
+notKnown: [symbols]
+
+flags:
+  - note: "Domain and symbols. Hod has the domain strength, because the Prose Edda calls him exceedingly strong, as Thor and Vidar have it; no source gives him another. The mistletoe is no symbol: it is the weapon of one deed (guide, section 7), although the German Edda has the poetic name “shooter of the mistletoe” (Dichtersprache 13). Is that right? Recommended: yes, to both."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes to both (standing rule of the owner, 2026-12-24)."
+  - note: "The father. That Hod is a son of Odin stands only in the German Edda (row 37); Saxo (row 17), who gives Hother the father Hothbrodd, ranks higher but tells of a man. Is Odin the main version, as on the approved page of Odin, with Saxo's family as a variant of the sentence that Hod is a god (s1)? Recommended: yes."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:4d9a7957d56636f59d6758e24a69d030876c2ee21a058be834cb02846d75339f
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:4d9a7957d56636f59d6758e24a69d030876c2ee21a058be834cb02846d75339f

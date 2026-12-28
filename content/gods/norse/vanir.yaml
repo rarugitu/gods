@@ -1,0 +1,972 @@
+# The Vanir. English draft for the pre-check, 2026-12-28.
+# Polish name for the translator: Wanowie (Wanów).
+# The members: Njord (Njorda), Frejr (Frejra), Freja (Frei), Kwasir (Kwasira).
+id: vanir
+pantheon: norse
+type: group
+name:
+  en: Vanir
+original:
+  text: Vanir
+  lang: non
+otherNames:
+  - text: Wanes
+    lang: en
+  - text: Vans
+    lang: en
+domains:
+  - domain: wisdom
+    cites:
+      - source: poetic-edda
+        work: skirnismol
+        passage: "17"
+        volume: poetic-edda
+        pages: [153]
+        quotes:
+          - text: "Art thou of the elves or the offspring of gods, Or of the wise Wanes?"
+      - source: poetic-edda
+        work: sigrdrifumol
+        passage: "18"
+        volume: poetic-edda
+        pages: [437]
+        quotes:
+          - text: "So the gods had them, so the elves got them, And some for the Wanes so wise,"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d73ccc324899f42e
+  - domain: magic
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "4"
+        volume: heimskringla-1
+        pages: [243]
+        quotes:
+          - text: "first taught the Asaland people the magic art, as it was in use and fashion among the Vanaland people."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:464e6f046d7e8de5
+relatives:
+  - id: member-njord
+    kind: member
+    name:
+      en: Njord
+    ref: njord
+    oneSided: The page of Njord was approved before this page was written.
+    cites:
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: "38–39"
+        volume: poetic-edda
+        pages: [119]
+        quotes:
+          - text: "Whence came up Njorth to the kin of the gods"
+          - text: "In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods"
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 10"
+        volume: poetic-edda
+        pages: [50]
+        quotes:
+          - text: "Chief among the Wanes were Njorth and his children, Freyr and Freyja"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c7058357ec891773
+  - id: member-freyr
+    kind: member
+    name:
+      en: Freyr
+    ref: freyr
+    oneSided: The page of Freyr was approved before this page was written.
+    cites:
+      - source: poetic-edda
+        work: skirnismol
+        passage: "19"
+        volume: poetic-edda
+        pages: [153]
+        quotes:
+          - text: "Here will I give thee, Gerth, To buy thy troth that Freyr shall be Deemed to be dearest to you."
+      - source: poetic-edda
+        work: skirnismol
+        passage: "38–40"
+        volume: poetic-edda
+        pages: [159]
+        quotes:
+          - text: "Though I did not believe that I should so love Ever one of the Wanes."
+          - text: "And nine nights hence to the son of Njorth Will Gerth there grant delight."
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 10"
+        volume: poetic-edda
+        pages: [50]
+        quotes:
+          - text: "Chief among the Wanes were Njorth and his children, Freyr and Freyja"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d5ed873460b0cad8
+  - id: member-freyja
+    kind: member
+    name:
+      en: Freyja
+    ref: freyja
+    oneSided: The page of Freyja was approved before this page was written.
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 10"
+        volume: poetic-edda
+        pages: [50]
+        quotes:
+          - text: "Chief among the Wanes were Njorth and his children, Freyr and Freyja"
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "20"
+        volume: juengere-edda
+        pages: [168]
+        quotes:
+          - text: "ie umfchreibt man Freyja?"
+          - text: "man nennt fie Wanengöttin,"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:31d26c75d517370a
+  - id: member-kvasir
+    kind: member
+    name:
+      en: Kvasir
+    ref: kvasir
+    variant: v-kvasir
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "4"
+        volume: heimskringla-1
+        pages: [242]
+        quotes:
+          - text: "Odin went out with a great army against the Yana- land people"
+          - text: "on both sides appointed a meeting for establishing peace, made a truce, and exchanged hostages."
+          - text: "on the other side the Yanaland people sent the wisest man in their community, who was called Quaser."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:912418e06ca26c59
+summary:
+  - id: s1
+    text:
+      en: "The Vanir are a people who fight the gods in the first war in the world."
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "21–23"
+        volume: poetic-edda
+        pages: [50, 51]
+        quotes:
+          - text: "The war I remember, the first in the world"
+            page: 50
+          - text: "Then in the world did war first come"
+            page: 51
+          - text: "The wall that girdled the gods was broken, And the field by the warlike Wanes was trodden."
+            page: 51
+      - source: prose-edda
+        work: brage
+        passage: "3"
+        volume: prose-edda
+        pages: [168]
+        quotes:
+          - text: "the gods had a war with the people that are called vans. They agreed to hold a meeting for the purpose of making peace"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:96ae3ea4681346a9
+  - id: s2
+    text:
+      en: "When peace is made, they give [[njord|Njord]] to the gods, the [[glossary:aesir-and-vanir|Aesir]], as a hostage."
+    cites:
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: "38–39"
+        volume: poetic-edda
+        pages: [119]
+        quotes:
+          - text: "Whence came up Njorth to the kin of the gods"
+          - text: "In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods"
+      - source: prose-edda
+        work: gylfe
+        passage: "23"
+        volume: prose-edda
+        pages: [92]
+        quotes:
+          - text: "he who is called Njord."
+          - text: "He was fostered in Vanaheim, but the vans"
+          - text: "gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer."
+          - text: "He established peace between the gods and vans."
+    check:
+      verdict: partly
+      note: '"The other gods" is not carried: it says that the Vanir are gods too. The cited lines set "the gods" against "the vans" and never call the Vanir gods; stanza 38 even says of Njord that "of gods he was never begot". The rest is carried: the hostage, the peace, and the Aesir by "asa-hostage".'
+      date: 2026-12-28
+      fingerprint: sha256:acad891d1e0d7738
+  - id: s3
+    text:
+      en: "Bellows, the translator of the *Poetic Edda*, counts the Vanir as divinities and names Njord and his children [[freyr|Freyr]] and [[freyja|Freyja]] as chief among them."
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 10"
+        volume: poetic-edda
+        pages: [50]
+        quotes:
+          - text: "The cult of the Wanes (Vanir) seems to have originated"
+          - text: "in opposition to the worship of the older gods"
+          - text: "Finally the two types of divinities were worshipped in common"
+          - text: "Chief among the Wanes were Njorth and his children, Freyr and Freyja"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:52e8f71e8cc981e6
+  - id: s4
+    text:
+      en: "In the poems of that book the Vanir are called wise, and they know the future well."
+    cites:
+      - source: poetic-edda
+        work: skirnismol
+        passage: "17"
+        volume: poetic-edda
+        pages: [153]
+        quotes:
+          - text: "Art thou of the elves or the offspring of gods, Or of the wise Wanes?"
+      - source: poetic-edda
+        work: thrymskvitha
+        passage: "14"
+        volume: poetic-edda
+        pages: [218]
+        quotes:
+          - text: "Then Heimdall spake, whitest of the gods, Like the Wanes he knew the future well"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:04f691be00cf6c1d
+  - id: s5
+    text:
+      en: "The *Heimskringla*, a chronicle of kings, tells of their country on a river, their war with [[odin|Odin]] and their magic."
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "1"
+        volume: heimskringla-1
+        pages: [241]
+        quotes:
+          - text: "KINGS OF NORWAY."
+          - text: "falls into the ocean at the Black Sea. The country of the people on the Vana- quisl was called Yanaland, or Yanaheim"
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "4"
+        volume: heimskringla-1
+        pages: [242, 243]
+        quotes:
+          - text: "CHRONICLE OF THE"
+            page: 242
+          - text: "Odin went out with a great army against the Yana- land people"
+            page: 242
+          - text: "first taught the Asaland people the magic art, as it was in use and fashion among the Vanaland people."
+            page: 243
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e88fbdd2fcbbfcf3
+myths:
+  - id: first-war
+    title:
+      en: The first war
+    claims:
+      - id: war-1
+        text:
+          en: "In the *Poetic Edda*, a wise-woman tells Odin that she remembers the first war in the world."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "21"
+            volume: poetic-edda
+            pages: [50]
+            quotes:
+              - text: "The war I remember, the first in the world"
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 3"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:366aa83d1a9fd2e7
+      - id: war-2
+        text:
+          en: "It comes when the gods have struck one Gollveig with spears and burned her in Odin's hall."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "21"
+            volume: poetic-edda
+            pages: [50]
+            quotes:
+              - text: "The war I remember, the first in the world"
+              - text: "When the gods with spears had smitten Gollveig, And in the hall of Hor had burned her"
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 10"
+            volume: poetic-edda
+            pages: [50]
+            quotes:
+              - text: "Hor (“The High One”) : Othin."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c06b4516ff05a504
+      - id: war-3
+        text:
+          en: "Three times she is burned and three times born, and she still lives."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "21"
+            volume: poetic-edda
+            pages: [50]
+            quotes:
+              - text: "When the gods with spears had smitten Gollveig, And in the hall of Hor had burned her"
+              - text: "Three times burned, and three times born, Oft and again, yet ever she lives."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:11095415b4abaa5f
+      - id: war-4
+        text:
+          en: "Bellows thinks that she was the first of the Vanir to come among the gods, and that this treatment caused the war."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 10"
+            volume: poetic-edda
+            pages: [50]
+            quotes:
+              - text: "Gollveig (“Gold-Might”) : apparently the first of the Wanes to come among the gods"
+              - text: "her ill- treatment being the immediate cause of the war."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5cc5c1908474b9ba
+      - id: war-5
+        text:
+          en: "Odin hurls his spear on the host, and war comes into the world for the first time."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "23"
+            volume: poetic-edda
+            pages: [51]
+            quotes:
+              - text: "On the host his spear did Othin hurl, Then in the world did war first come"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:22ee47270cbefdd8
+      - id: war-6
+        text:
+          en: "The wall around the gods is broken, and the warlike Vanir tread the field."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "23"
+            volume: poetic-edda
+            pages: [51]
+            quotes:
+              - text: "The wall that girdled the gods was broken, And the field by the warlike Wanes was trodden."
+                shown:
+                  en:
+                    text: |-
+                      The wall that girdled the gods was broken,
+                      And the field by the warlike Wanes was trodden.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: "p. 14"
+            volume: edda-lelewel-1828
+            pages: [10]
+            quotes:
+              - text: "Zburzony był, popsuty i połamane ściany ogrodu Asów przez wojska Wanów"
+                fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:058dc69aa451fc44
+      - id: war-7
+        text:
+          en: "The gods hold a council on whether to pay tribute, or whether worship should belong to all alike."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "24"
+            volume: poetic-edda
+            pages: [51]
+            quotes:
+              - text: "Then sought the gods their assembly-seats, The holy ones, and council held, Whether the gods should tribute give, Or to all alike should worship belong."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d47e88a252f49628
+      - id: war-8
+        text:
+          en: "Bellows explains that the Vanir had won, and that in the end they were given equal rights of worship."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 11"
+            volume: poetic-edda
+            pages: [51]
+            quotes:
+              - text: "the victory of the Wanes, after which the gods took council, debating whether to pay tribute to the victors, or to admit them, as was finally done, to equal rights of worship."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:41cd4f048225109c
+  - id: peace
+    title:
+      en: The peace
+    claims:
+      - id: peace-1
+        text:
+          en: "In the *Prose Edda*, the gods and the Vanir meet to make peace, and both spit into a jar."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages: [168]
+            quotes:
+              - text: "the gods had a war with the people that are called vans. They agreed to hold a meeting for the purpose of making peace, and settled their dispute in this wise, that they both went to a jar and spit into it."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cfe6e668a6b74e65
+      - id: peace-2
+        text:
+          en: "The gods do not want this sign of peace to be lost, and they shape it into a man, Kvasir."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages: [168]
+            quotes:
+              - text: "the gods, being unwilling to let this mark of peace perish, shaped it into a man whose name was Kvaser"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0f008344497f351b
+      - id: peace-3
+        text:
+          en: "He can answer every question, and he travels about the world to teach people wisdom."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages: [168]
+            quotes:
+              - text: "a man whose name was Kvaser, and who was so wise that no one could ask him any question that he could not answer. He traveled much about in the world to teach men wisdom."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3bd0335c83ba22ea
+      - id: peace-4
+        text:
+          en: "Two dwarfs kill him and mix his blood with honey into a mead that makes whoever drinks it a poet."
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "3"
+            volume: prose-edda
+            pages: [168]
+            quotes:
+              - text: "a man whose name was Kvaser"
+              - text: "the dwarfs Fjalar and Galar."
+              - text: "slew him and let his blood run into two jars"
+              - text: "They mixed honey with the blood, and thus was produced such mead that whoever drinks from it becomes a skald and sage."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b2c736a4db7a8d94
+        flags:
+          - note: 'The two translations of the Prose Edda differ (guide, section 2, rule 7). Anderson: whoever drinks the mead "becomes a skald and sage". Neckel: "Skalde oder Gelehrter", a poet or a scholar (juengere-edda, scan pages 127-128). The page of Odin has only "a poet", which both carry. Recommended: "Two dwarfs kill him and mix his blood with honey into a mead that makes whoever drinks it a poet."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: peace-5
+        text:
+          en: "The Vanir give the gods a hostage: Njord, who has grown up in Vanaheim, the home of the Vanir."
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "38–39"
+            volume: poetic-edda
+            pages: [119]
+            quotes:
+              - text: "Whence came up Njorth to the kin of the gods"
+              - text: "In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods"
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages: [92]
+            quotes:
+              - text: "he who is called Njord."
+              - text: "He was fostered in Vanaheim, but the vans"
+              - text: "gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:da498d26184bba5e
+      - id: peace-6
+        text:
+          en: "In return they receive the god [[honir|Honir]], and there is peace between the two sides."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages: [92]
+            quotes:
+              - text: "he who is called Njord."
+              - text: "He was fostered in Vanaheim, but the vans"
+              - text: "gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer."
+              - text: "He established peace between the gods and vans."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:56be81b7f24ea528
+  - id: river
+    title:
+      en: The country on the river
+    claims:
+      - id: river-1
+        text:
+          en: "In the *Heimskringla*, the country of the Vanir is called Vanaheim and lies on a river that flows into the Black Sea."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "1"
+            volume: heimskringla-1
+            pages: [241]
+            quotes:
+              - text: "falls into the ocean at the Black Sea. The country of the people on the Vana- quisl was called Yanaland, or Yanaheim"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:47eb79ad80cec803
+      - id: river-2
+        text:
+          en: "Odin leads a great army against them, but they are well prepared and defend their land."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [242]
+            quotes:
+              - text: "Odin went out with a great army against the Yana- land people ; but they were well prepared, and de- fended their land"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:39924dbc3ebd4167
+      - id: river-3
+        text:
+          en: "Each side ravages the land of the other, until both tire of it, make a truce and exchange hostages."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [242]
+            quotes:
+              - text: "Odin went out with a great army against the Yana- land people"
+              - text: "they ravaged the lands of each other, and did great damage. They tired of this at last, and on both sides appointed a meeting for establishing peace, made a truce, and exchanged hostages."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:30389450d31b1774
+      - id: river-4
+        text:
+          en: "The Vanir send their best men, Njord and his son Freyr."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [242]
+            quotes:
+              - text: "The Yanaland people sent their best men, Niord the Kich, and his son Frey."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cb217cd686815d8a
+      - id: river-5
+        text:
+          en: "Odin's people send Honir, a handsome man, and [[glossary:mimir|Mimir]], a man of great understanding."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [242]
+            quotes:
+              - text: "Odin went out with a great army against the Yana- land people"
+              - text: "The people of Asaland sent a man called HsBuer, whom they thought well suited to be a chief"
+              - text: "stout and very handsome man, and with him they sent a man of great understanding called Mimir"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:87cf84b504253dcb
+      - id: river-6
+        text:
+          en: "Honir is made a chief, but when Mimir is not near, he leaves every difficult matter to the advice of others."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [242]
+            quotes:
+              - text: "Now, when Hsener came to Yanaheim he was imme- diately made a chief"
+              - text: "if Mimir was not near him, and any difficult matter was laid before him, he always answered in one way"
+              - text: "Now let others give their advice"
+                shown:
+                  en:
+                    text: "Now let others give their advice"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8ff1b91f213e980e
+      - id: river-7
+        text:
+          en: "The Vanir suspect that they have been deceived, so they behead Mimir and send his head to Odin's people."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [242]
+            quotes:
+              - text: "Odin went out with a great army against the Yana- land people"
+              - text: "the Yanaland people got a suspicion that the Asaland people had deceived them in the exchange of men. They took Mimir, therefore, and beheaded him, and sent his head to the Asaland people."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c23998bb91e8cb1a
+      - id: river-8
+        text:
+          en: "Odin sings incantations over the head, which give it the power to speak, and it tells him many secrets."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [242, 243]
+            quotes:
+              - text: "Odin took the head, smeared it with herbs so that it should not rot, and sang incantations"
+                page: 242
+              - text: "over it. Thereby he gave it the power that it spoke"
+                page: 243
+              - text: "to him, and discovered to him many secrets."
+                page: 243
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:40e6b11e337e169c
+  - id: ways
+    title:
+      en: The ways of the Vanir
+    claims:
+      - id: ways-1
+        text:
+          en: "In the *Heimskringla*, the law of the Vanir allows Njord to marry his own sister."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [243]
+            quotes:
+              - text: "While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:12f587ecf650a5f2
+      - id: ways-2
+        text:
+          en: "Among Odin's people such a marriage is forbidden."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [242, 243]
+            quotes:
+              - text: "Odin went out with a great army against the Yana- land people"
+                page: 242
+              - text: "While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law"
+                page: 243
+              - text: "But among the Asaland people it was forbidden to come together in so near relationship."
+                page: 243
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a8e8da84435c9078
+      - id: ways-3
+        text:
+          en: "Freyja is the first to teach them the magic that the Vanir use."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [243]
+            quotes:
+              - text: "daughter Freya was priestess of the sacrifices, and first taught the Asaland people the magic art, as it was in use and fashion among the Vanaland people."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c29b63667d623c86
+      - id: ways-4
+        text:
+          en: "In the *Poetic Edda*, the god [[heimdall|Heimdall]] knows the future well, like the Vanir."
+        cites:
+          - source: poetic-edda
+            work: thrymskvitha
+            passage: "14"
+            volume: poetic-edda
+            pages: [218]
+            quotes:
+              - text: "Then Heimdall spake, whitest of the gods, Like the Wanes he knew the future well"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e99cebbe5088812c
+      - id: ways-5
+        text:
+          en: "The dwarf Alvis tells [[thor|Thor]] that the Vanir call the earth “The Ways” and the clouds “Kites of the Wind”."
+        cites:
+          - source: poetic-edda
+            work: alvissmol
+            passage: "9–10"
+            volume: poetic-edda
+            pages: [226]
+            quotes:
+              - text: "Answer me, Alvis! thou knowest all, Dwarf, of the doom of men: What call they the earth"
+              - text: "‘The Ways’ is it called by the Wanes;"
+          - source: poetic-edda
+            work: alvissmol
+            passage: "17–18"
+            volume: poetic-edda
+            pages: [229]
+            quotes:
+              - text: "Thor spake: 17."
+              - text: "What call they the clouds"
+              - text: "The Wanes call them ‘Kites of the Wind’;"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7ffd3efbdddce909
+  - id: members
+    title:
+      en: Njord, Freyr and Freyja
+    claims:
+      - id: members-1
+        text:
+          en: "According to Bellows, the three chief Vanir, Njord and his children, all became conspicuous among the gods."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 10"
+            volume: poetic-edda
+            pages: [50]
+            quotes:
+              - text: "Chief among the Wanes were Njorth and his children, Freyr and Freyja, all of whom became conspicuous among the gods."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6457f837eecef196
+      - id: njord-1
+        text:
+          en: "Njord rules the course of the wind and calms the sea and fire."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages: [92]
+            quotes:
+              - text: "he who is called Njord."
+              - text: "He rules the course of the wind and checks the fury of the sea and of fire."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fd8c09c619006588
+      - id: njord-2
+        text:
+          en: "In the *Poetic Edda*, the giant Vafthrudnir says that wise ones created him in the home of the Vanir."
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [109]
+            quotes:
+              - text: "And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match."
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "38–39"
+            volume: poetic-edda
+            pages: [119]
+            quotes:
+              - text: "Whence came up Njorth to the kin of the gods"
+              - text: "In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:284a1d2e10e0daa7
+      - id: njord-3
+        text:
+          en: "When the world falls, the giant says, Njord will go home to the Vanir."
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "38–39"
+            volume: poetic-edda
+            pages: [119]
+            quotes:
+              - text: "Whence came up Njorth to the kin of the gods"
+              - text: "At the fall of the world shall he fare once more Home to the Wanes so wise."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:919f932f522f8577
+      - id: freyr-1
+        text:
+          en: "Freyr rules over rain, sunshine and the fruits of the earth."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "24"
+            volume: prose-edda
+            pages: [94]
+            quotes:
+              - text: "Frey is the most famous of the asas. He rules over rain and sunshine, and over . the fruits of the earth."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d970851d473a6686
+      - id: freyr-2
+        text:
+          en: "Gerd, whom he woos, gives in to threats; she then says that she had not believed she would love one of the Vanir."
+        cites:
+          - source: poetic-edda
+            work: skirnismol
+            passage: "19"
+            volume: poetic-edda
+            pages: [153]
+            quotes:
+              - text: "Here will I give thee, Gerth, To buy thy troth that Freyr shall be Deemed to be dearest to you."
+          - source: poetic-edda
+            work: skirnismol
+            passage: "23"
+            volume: poetic-edda
+            pages: [154]
+            quotes:
+              - text: "Skirnir spake: 23. “Seest thou, maiden, this keen, bright sword That I hold here in my hand?"
+              - text: "If thou wilt not do my will."
+          - source: poetic-edda
+            work: skirnismol
+            passage: "38–40"
+            volume: poetic-edda
+            pages: [159]
+            quotes:
+              - text: "Though I did not believe that I should so love Ever one of the Wanes."
+              - text: "And nine nights hence to the son of Njorth Will Gerth there grant delight."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:75fc0e4ded3bb979
+        flags:
+          - note: 'Softened (guide, section 6): force is not named. Gerd refuses the gifts and says that she will not be "moved by might" (Skirnismol 24); she gives in only after Skirnir, sent by Freyr, has threatened her with the sword (23) and cursed her (26-37). With "woos" and "agrees" alone, her words read as a free change of heart. Recommended: "Gerd, whom he woos, gives in to threats; she then says that she had not believed she would love one of the Vanir.", with Skirnismol 23 or 26 (scan pages 154, 155) as a further passage.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended, with Skirnismol 23 added (standing rule of the owner, 2026-12-24)."
+      - id: freyja-1
+        text:
+          en: "The *Prose Edda* calls Freyja the most famous of the goddesses."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "24"
+            volume: prose-edda
+            pages: [94]
+            quotes:
+              - text: "Freyja is the most famous of the goddesses."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4637442756869d75
+      - id: freyja-2
+        text:
+          en: "In that book her names include Vanadis and “goddess of the Vanir”."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "36"
+            volume: prose-edda
+            pages: [105]
+            quotes:
+              - text: "Freyja has many names"
+              - text: "she is called Vanadis."
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "20"
+            volume: juengere-edda
+            pages: [168]
+            quotes:
+              - text: "ie umfchreibt man Freyja?"
+              - text: "man nennt fie Wanengöttin,"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:29dc83c72f37a83c
+variants:
+  - id: v-kvasir
+    of: peace-2
+    title:
+      en: Kvasir among the Vanir
+    claims:
+      - id: v-kvasir-1
+        text:
+          en: "In the *Heimskringla*, Kvasir is the wisest man of the Vanir, whom they send to Odin's people when peace is made."
+        cites:
+          - source: heimskringla
+            work: ynglinga-saga
+            passage: "4"
+            volume: heimskringla-1
+            pages: [242]
+            quotes:
+              - text: "Odin went out with a great army against the Yana- land people"
+              - text: "on both sides appointed a meeting for establishing peace, made a truce, and exchanged hostages."
+              - text: "on the other side the Yanaland people sent the wisest man in their community, who was called Quaser."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cba6f44bf3d45d65
+notKnown:
+  - symbols

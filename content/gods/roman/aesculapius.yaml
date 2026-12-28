@@ -1,0 +1,817 @@
+# Aesculapius. English draft, 2026-12-28; not checked yet.
+# Polish name for the translator: Eskulap (Eskulapa).
+id: aesculapius
+pantheon: roman
+type: god
+name:
+  en: Aesculapius
+original:
+  text: Aesculapius
+  lang: la
+otherNames:
+  - text: Asclepius
+    lang: la
+    cites:
+      - source: hyginus
+        work: fabulae
+        passage: "161 p. 15"
+        volume: hyginus
+        pages: [77]
+        quotes:
+          - text: "Asclepius ex Coronide Phlegyae filia"
+  - text: Coronides
+    lang: la
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 448
+        volume: metamorphoses-2
+        pages: [458]
+        quotes:
+          - text: "Aesculapius as the son of Coronis and Apollo"
+  - text: Phoebigena
+    lang: la
+    cites:
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 541
+        volume: aeneid-2
+        pages: [553]
+        quotes:
+          - text: "Phoebigena, son of Phoebus, i.e. Aesculapius"
+domains:
+  - domain: healing
+    cites:
+      - source: metamorphoses
+        passage: 15.742–744
+        volume: metamorphoses-2
+        pages: [427]
+        quotes:
+          - text: "the serpent-son of Phoebus disembarked from the Latian ship and, resuming his heavenly form, put an end to the people's woes and came to them as health- bringer to their city"
+      - source: smith
+        passage: Aesculapius
+        volume: smith-1
+        pages: [62]
+        quotes:
+          - text: "the god of the medical art. In the Homeric poems Aesculapius"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:21cb3859b08a5143
+symbols:
+  - id: snake
+    name: { en: snake }
+    cites:
+      - source: metamorphoses
+        passage: 15.653–660
+        volume: metamorphoses-2
+        pages: [421]
+        quotes:
+          - text: "health-giving god seem in your dreams to stand"
+          - text: "Only look upon this serpent which twines about my staff"
+      - source: smith
+        passage: Aesculapius
+        volume: smith-1
+        pages: [63]
+        quotes:
+          - text: "The serpent, the perpetual symbol of Aesculapius"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7085393749dc9b75
+  - id: staff
+    name: { en: staff }
+    cites:
+      - source: metamorphoses
+        passage: 15.653–656
+        volume: metamorphoses-2
+        pages: [421]
+        quotes:
+          - text: "health-giving god seem in your dreams to stand before your couch, O Roman, even as he is wont to appear in his own temple, holding his rustic staff in his left hand"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 434
+        volume: metamorphoses-2
+        pages: [444]
+        quotes:
+          - text: "Aesculapius, son of Apollo and Coronis"
+          - text: "was brought to Rome at a time of great pesti- lence in the form of a serpent"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8e0f03958500383c
+relatives:
+  - id: parent-apollo
+    kind: parent
+    name: { en: Apollo }
+    ref: apollo
+    cites:
+      - source: fasti
+        passage: "1.291"
+        volume: fasti-1
+        pages: [57]
+        quotes:
+          - text: "received him whom the nymph Coronis bore to Phoebus"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 434
+        volume: metamorphoses-2
+        pages: [444]
+        quotes:
+          - text: "Aesculapius, son of Apollo and Coronis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b7730388e41dd45c
+  - id: parent-coronis
+    kind: parent
+    name: { en: Coronis }
+    ref: coronis
+    cites:
+      - source: fasti
+        passage: "1.291"
+        volume: fasti-1
+        pages: [57]
+        quotes:
+          - text: "received him whom the nymph Coronis bore to Phoebus"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 434
+        volume: metamorphoses-2
+        pages: [444]
+        quotes:
+          - text: "Aesculapius, son of Apollo and Coronis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4c4c56ba1d95f184
+image: aesculapius-engraving-rijksmuseum
+
+summary:
+  - id: s1
+    text:
+      en: Aesculapius, the son of [[apollo|Apollo]] and the nymph Coronis, is the god of healing.
+    cites:
+      - source: fasti
+        passage: "1.291"
+        volume: fasti-1
+        pages: [57]
+        quotes:
+          - text: "received him whom the nymph Coronis bore to Phoebus"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 434
+        volume: metamorphoses-2
+        pages: [444]
+        quotes:
+          - text: "Aesculapius, son of Apollo and Coronis"
+      - source: smith
+        passage: Aesculapius
+        volume: smith-1
+        pages: [62]
+        quotes:
+          - text: "the god of the medical art. In the Homeric poems Aesculapius"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3e666946a21b576b
+  - id: s2
+    text:
+      en: Ovid tells how he comes from Epidaurus in Greece to Rome as a serpent and ends a plague.
+    cites:
+      - source: metamorphoses
+        passage: 15.641–645
+        volume: metamorphoses-2
+        pages: [421]
+        quotes:
+          - text: "sent an embassy by ship to seek out the eoast of Epidaurus"
+          - text: "the council of the Grecian elders"
+      - source: metamorphoses
+        passage: 15.736–744
+        volume: metamorphoses-2
+        pages: [427]
+        quotes:
+          - text: "And now the ship had entered Rome"
+          - text: "the serpent-son of Phoebus disembarked from the Latian ship and, resuming his heavenly form, put an end to the people's woes"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 434
+        volume: metamorphoses-2
+        pages: [444]
+        quotes:
+          - text: "Aesculapius, son of Apollo and Coronis"
+          - text: "was brought to Rome at a time of great pesti- lence in the form of a serpent"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1dec254436845cec
+  - id: s3
+    text:
+      en: His temple stood on the island in the river Tiber, in Rome.
+    cites:
+      - source: fasti
+        passage: 1.290–294
+        volume: fasti-1
+        pages: [57, 59]
+        quotes:
+          - text: "The island, which the river hems in with its parted waters, received him whom the nymph Coronis bore to Phoebus."
+            page: 57
+          - text: "the temples of the mighty grandsire and the grandson are joined together"
+            page: 59
+      - source: metamorphoses
+        passage: 15.624–625
+        volume: metamorphoses-2
+        pages: [419]
+        quotes:
+          - text: "the island bathed by the deep Tiber bring Coronis' son! and set him midst the deities of Rome"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 448
+        volume: metamorphoses-2
+        pages: [458]
+        quotes:
+          - text: "Aesculapius as the son of Coronis and Apollo"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a126c10a0af6d209
+  - id: s4
+    text:
+      en: When he brings Hippolytus, a mortal, back from the dead, [[jupiter|Jupiter]] strikes him with a thunderbolt.
+    cites:
+      - source: aeneid
+        passage: 7.765–773
+        volume: aeneid-2
+        pages: [69]
+        quotes:
+          - text: "recalled by the Healer’s herbs and Diana’s love"
+          - text: "wroth that any mortal should rise from the nether shades to the light of life, himself with his thunder hurled down to the Stygian waters the finder of such healing-craft, the Phoebus-born"
+      - source: fasti
+        passage: 6.759–760
+        volume: fasti-1
+        pages: [391]
+        quotes:
+          - text: "Jupiter aimed a thunderbolt at him who knew the resources of a too potent art"
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 528
+        volume: aeneid-2
+        pages: [540]
+        quotes:
+          - text: "Hippolytus, son of Theseus"
+          - text: "Aesculapius restored him to life"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2e5e9e6a0d0f9bb3
+    flags:
+      - note: "Hippolytus is not explained at his first mention, which is here. Recommended: “When he brings Hippolytus, a mortal, back from the dead, [[jupiter|Jupiter]] strikes him with a thunderbolt.” The cited lines of the Aeneid carry “mortal”."
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The sentence calls Hippolytus a mortal, as recommended, and the quote of the Aeneid now has the word (standing rule of the owner, 2026-12-24)."
+myths:
+  - id: voyage
+    title:
+      en: From Epidaurus to Rome
+    claims:
+      - id: voyage-1
+        text:
+          en: In the *Metamorphoses*, a deadly plague troubles the Romans, and the healers can do nothing.
+        cites:
+          - source: metamorphoses
+            passage: 15.626–637
+            volume: metamorphoses-2
+            pages: [419, 421]
+            quotes:
+              - text: "a deadly pestilence had corrupted Latium's air"
+                page: 419
+              - text: "the healers' arts were of no avail"
+                page: 419
+              - text: "from this place you should have sought, O Roman"
+                page: 421
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:71533ba411fc41e3
+      - id: voyage-2
+        text:
+          en: Through his oracle at [[glossary:delphi|Delphi]], Apollo tells them that they need his son.
+        cites:
+          - source: metamorphoses
+            passage: 15.630–640
+            volume: metamorphoses-2
+            pages: [419, 421]
+            quotes:
+              - text: "coming to Delphi, situate in the earth's central spot, the sacred oracle of Phoebus"
+                page: 419
+              - text: "Nor have you any need of Apollo to abate your troubles, but of Apollo’s son"
+                page: 421
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7bccda75a5319a3f
+      - id: voyage-3
+        text:
+          en: The senate sends an embassy by ship to Epidaurus, a Greek city sacred to Aesculapius.
+        cites:
+          - source: metamorphoses
+            passage: 15.641–645
+            volume: metamorphoses-2
+            pages: [421]
+            quotes:
+              - text: "senate, rich in wisdom, heard the commands of the god, they sought in what city the son of Phoebus dwelt, and sent an embassy by ship to seek out the eoast of Epidaurus"
+              - text: "the council of the Grecian elders"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 454
+            volume: metamorphoses-2
+            pages: [464]
+            quotes:
+              - text: "Epidaurus, a city of Argolis, sacred to Aescu- lapius"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c282317a7095f6eb
+      - id: voyage-4
+        text:
+          en: The elders there cannot agree, and many of them want to keep their god.
+        cites:
+          - source: metamorphoses
+            passage: 15.645–650
+            volume: metamorphoses-2
+            pages: [421]
+            quotes:
+              - text: "the council of the Grecian elders"
+              - text: "The elders disagreed and sat with varying minds"
+              - text: "the many advised to keep their god"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ab8043ea8bf7df84
+      - id: voyage-5
+        text:
+          en: That night he appears to a Roman in a dream and promises to come in the shape of the serpent on his staff.
+        cites:
+          - source: metamorphoses
+            passage: 15.651–662
+            volume: metamorphoses-2
+            pages: [421]
+            quotes:
+              - text: "the darkness spread its shadows over the world. Then did the health-giving god seem in your dreams to stand before your couch, O Roman"
+              - text: "I shall come and leave my shrine"
+              - text: "Only look upon this serpent which twines about my staff, and fix it on your sight that you may know it. I shall change myself to this, but shall be larger"
+                shown:
+                  en: {}
+          - source: przemiany
+            passage: 15.663–666
+            volume: przemiany-3
+            pages: [336]
+            quotes:
+              - text: "Widzisz węża , co wkoło tej laski się kręci, Byś go poznał, twarz iego zachwaj w pamięci, W niego się przeistoczę i tobie objawię , 665 Ale w większej"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f9d3e68fff3cc667
+      - id: voyage-6
+        text:
+          en: The next day he leaves his temple as a huge serpent and glides through the city to the Roman ship.
+        cites:
+          - source: metamorphoses
+            passage: 15.664–693
+            volume: metamorphoses-2
+            pages: [421, 423]
+            quotes:
+              - text: "The next morning had put the gleaming"
+                page: 421
+              - text: "god, in the form of a serpent with high crest"
+                page: 423
+              - text: "the huge serpent wound his way along the ground covered with scattered flowers, bending and coiling as he went, and proceeded through the city’s midst to the harbour"
+                page: 423
+              - text: "he took his place within the Ausonian ship"
+                page: 423
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:92d04083df9e1ef2
+      - id: voyage-7
+        text:
+          en: When the sea grows rough, he stops at Antium on the Italian coast, a guest in his father's temple.
+        cites:
+          - source: metamorphoses
+            passage: 15.700–724
+            volume: metamorphoses-2
+            pages: [425, 427]
+            quotes:
+              - text: "reached Italy,sailed past the shoresof Lacinium"
+                page: 425
+              - text: "Antium with its hard- packed shore. When to this place the sailors turned their ship with sails full spread (for the sea was rough) the god unfolded his coils"
+                page: 425
+              - text: "his father's temple set on the tawny strand. When the sea had calmed again, the Epidaurian god left his paternal altars and, having enjoyed the hospitality of his kindred deity"
+                page: 427
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6dd44714f1779d98
+      - id: voyage-8
+        text:
+          en: In Rome he lands on the island in the Tiber, takes his divine form again and ends the plague.
+        cites:
+          - source: metamorphoses
+            passage: 15.624–627
+            volume: metamorphoses-2
+            pages: [419]
+            quotes:
+              - text: "the island bathed by the deep Tiber"
+              - text: "a deadly pestilence had corrupted Latium's air"
+          - source: metamorphoses
+            passage: 15.736–744
+            volume: metamorphoses-2
+            pages: [427]
+            quotes:
+              - text: "And now the ship had entered Rome"
+              - text: "forming the place called the Island"
+              - text: "On this spot the serpent-son of Phoebus disembarked from the Latian ship and, resuming his heavenly form, put an end to the people's woes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0e0fad5c9986392d
+  - id: hippolytus
+    title:
+      en: Hippolytus and the thunderbolt
+    claims:
+      - id: hippolytus-1
+        text:
+          en: In the *Fasti*, [[diana|Diana]] is enraged when his frightened horses drag young Hippolytus to his death.
+        cites:
+          - source: fasti
+            passage: 6.739–745
+            volume: fasti-1
+            pages: [389]
+            quotes:
+              - text: "the youth was journeying to Troezen"
+              - text: "Fear seized the startled steeds; in vain their master held them back, they dragged him along the crags and flinty rocks"
+              - text: "till he gave up the ghost, much to Diana’s rage"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:90d670ca8c6fde85
+      - id: hippolytus-2
+        text:
+          en: Aesculapius tells her not to grieve, for he will bring the youth back to life unharmed.
+        cites:
+          - source: fasti
+            passage: 6.745–748
+            volume: fasti-1
+            pages: [389]
+            quotes:
+              - text: "much to Diana’s rage. ‘‘ There is no need for grief,’ said the son of Coronis, “ for I will restore the pious youth to life all unscathed"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 434
+            volume: metamorphoses-2
+            pages: [444]
+            quotes:
+              - text: "Aesculapius, son of Apollo and Coronis"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2b53454b42dbeb15
+      - id: hippolytus-3
+        text:
+          en: He takes herbs from an ivory casket, touches the youth's breast three times and speaks healing words three times.
+        cites:
+          - source: fasti
+            passage: 6.746–753
+            volume: fasti-1
+            pages: [389]
+            quotes:
+              - text: "said the son of Coronis"
+              - text: "Straightway he drew from an ivory casket simples"
+              - text: "Thrice he touched the youth’s breast, thrice he spoke healing words"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6c296d8301b4203b
+      - id: hippolytus-4
+        text:
+          en: Hippolytus lifts his head, and Diana hides him in her grove at Aricia in Italy.
+        cites:
+          - source: aeneid
+            passage: 7.774–777
+            volume: aeneid-2
+            pages: [69]
+            quotes:
+              - text: "kindly goddess, hides Hippolytus in a secret dwell- ing"
+              - text: "alone, amid Italian woods"
+          - source: fasti
+            passage: 6.753–756
+            volume: fasti-1
+            pages: [389]
+            quotes:
+              - text: "then Hippolytus lifted his head"
+              - text: "became Virbius of the Arician Lake"
+          - source: edition-notes
+            work: aeneid-2
+            passage: p. 528
+            volume: aeneid-2
+            pages: [540]
+            quotes:
+              - text: "Diana hid him in the grove of Aricia"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bf9b2882663fceda
+      - id: hippolytus-5
+        text:
+          en: In the *Aeneid*, Jupiter, angry that a mortal has risen from the dead, strikes the healer down with a thunderbolt.
+        cites:
+          - source: aeneid
+            passage: 7.770–773
+            volume: aeneid-2
+            pages: [69]
+            quotes:
+              - text: "Then the Father omnipotent, wroth that any mortal should rise from the nether shades to the light of life, himself with his thunder hurled down to the Stygian waters the finder of such healing-craft, the Phoebus-born"
+          - source: fasti
+            passage: 6.759–760
+            volume: fasti-1
+            pages: [391]
+            quotes:
+              - text: "Jupiter aimed a thunderbolt at him who knew the resources of a too potent art"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7e17d392af0026bf
+        flags:
+          - note: "The block opens “In the Fasti”, but the anger of this sentence is Virgil’s. In the Fasti (6.759) Jupiter strikes because he fears the example. Without a name the two poems read as one version (guide, section 7, rule 6). Recommended: begin the sentence with “In the *Aeneid*,”."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence begins with “In the *Aeneid*,”, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: hippolytus-6
+        text:
+          en: In the *Metamorphoses*, a prophetess foretells to him as a child that he will die and become a god again.
+        cites:
+          - source: metamorphoses
+            passage: 2.638–648
+            volume: metamorphoses-1
+            pages: [125]
+            quotes:
+              - text: "she sang prophecy"
+              - text: "she looked upon the child and cried : “O child, health-bringer to the whole world"
+              - text: "thou shalt be stayed by thy grandsire’s lightning"
+              - text: "So, from a god ‘shalt thou become but a lifeless corpse; but from this corpse shalt thou again become a god and twice renew thy fates"
+                shown:
+                  en:
+                    text: "So, from a god shalt thou become but a lifeless corpse; but from this corpse shalt thou again become a god and twice renew thy fates"
+          - source: przemiany
+            passage: 2.655–656
+            volume: przemiany-1
+            pages: [174]
+            quotes:
+              - text: "Z bożka czczeni ciałem będziesz, bożkiem z czczego ciała, I tak dwakroć cię zmieni fortuna niestała"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 434
+            volume: metamorphoses-2
+            pages: [444]
+            quotes:
+              - text: "Aesculapius, son of Apollo and Coronis"
+              - text: "his fate fore- told by Ocyrhoé"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:da89b4d332f71c0c
+      - id: hippolytus-7
+        text:
+          en: In the *Fasti*, Apollo complains, and Ovid answers him that Aesculapius is a god.
+        cites:
+          - source: fasti
+            passage: 6.759–762
+            volume: fasti-1
+            pages: [391]
+            quotes:
+              - text: "Jupiter aimed a thunderbolt at him"
+              - text: "Phoebus, thou didst complain. But Aesculapius is a god"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6af18b8bcbd10e1e
+        flags:
+          - note: "“Ovid answers Apollo, who complains, that Aesculapius is a god” can be read as if that were Apollo’s complaint. Recommended: “In the *Fasti*, Apollo complains, and Ovid answers him that Aesculapius is a god.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Changed as recommended (standing rule of the owner, 2026-12-24)."
+  - id: shared
+    title:
+      en: Shared myths
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid tells how Apollo kills Coronis and saves their unborn son from her pyre; it is told on the page of the [[greek/apollo|Greek Apollo]].
+        cites:
+          - source: metamorphoses
+            passage: 2.598–630
+            volume: metamorphoses-1
+            pages: [123, 125]
+            quotes:
+              - text: "told him that he had seen Coronis lying beside the youth of Thessaly"
+                page: 123
+              - text: "he seized his accustomed arms"
+                page: 123
+              - text: "soon her body, its life all spent, lay cold in death"
+                page: 123
+              - text: "But that his own son should perish in the same funeral fires he cannot brook. He snatched the unborn child"
+                page: 125
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 434
+            volume: metamorphoses-2
+            pages: [444]
+            quotes:
+              - text: "Aesculapius, son of Apollo and Coronis, rescued by Apollo from the body of his dying mother"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2e6bb15098cedd11
+variants:
+  - id: v-glaucus
+    of: s4
+    title:
+      en: The revival of Glaucus
+    claims:
+      - id: v-glaucus-1
+        text:
+          en: In Hyginus, Aesculapius is said to have revived Glaucus, a son of King Minos of Crete, and Jupiter strikes him for that.
+        cites:
+          - source: edition-notes
+            work: aeneid-2
+            passage: p. 535
+            volume: aeneid-2
+            pages: [547]
+            quotes:
+              - text: "Minos, a king of Crete"
+          - source: hyginus
+            work: fabulae
+            passage: "49 p. 57"
+            volume: hyginus
+            pages: [119]
+            quotes:
+              - text: "filius Glauco Minois filio vitam reddìdisse [sive Hippolyto] dicitur. quem lupiter ob id fulmine percussit"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:83f64a6c8342b6ad
+        flags:
+          - note: "The title says too much. The cited line reads “Glauco Minois filio vitam reddidisse [sive Hippolyto] dicitur”: the words “or to Hippolytus” are printed, in the brackets by which the editor marks a later addition, and the two stored quotes stop on either side of them. Recommended: the title “The revival of Glaucus”, and one stored quote that runs through the brackets."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The title is “The revival of Glaucus”, and one quote runs through the brackets, as recommended (standing rule of the owner, 2026-12-24)."
+          - note: "“of” names hippolytus-5, which does not say who was revived. The variant departs from the statement that it was Hippolytus for whom Jupiter struck. Recommended: “of: s4”."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "“of” names s4, as recommended (standing rule of the owner, 2026-12-24)."
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Ovid writes that the senate dedicated his temple on the island in the Tiber, joined to a temple of Jupiter.
+        cites:
+          - source: fasti
+            passage: 1.290–294
+            volume: fasti-1
+            pages: [57, 59]
+            quotes:
+              - text: "On this day the senate dedicated two temples"
+                page: 57
+              - text: "The island, which the river hems in with its parted waters, received him whom the nymph Coronis bore to Phoebus."
+                page: 57
+              - text: "Jupiter has his share of the site. One place found room for both, and the temples of the mighty grandsire and the grandson are joined together."
+                page: 59
+          - source: metamorphoses
+            passage: 15.624–625
+            volume: metamorphoses-2
+            pages: [419]
+            quotes:
+              - text: "the island bathed by the deep Tiber bring Coronis' son"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 448
+            volume: metamorphoses-2
+            pages: [458]
+            quotes:
+              - text: "Aesculapius as the son of Coronis and Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7ab9357b8d3cc777
+      - id: worship-2
+        text:
+          en: According to Smith's *Dictionary*, the embassy to Epidaurus was sent in 294 BC, when the plague had lasted more than two years.
+        cites:
+          - source: smith
+            passage: Ogulnius
+            volume: smith-3
+            pages: [32]
+            quotes:
+              - text: "In B. c. 294 Q. Ogulnius was sent at the head of an embassy to Epidaurus, in order to fetch Aescu- lapius to Rome, that the plague might be stayed which had been raging in the city for more than two years."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b3157f22b0589d4a
+      - id: worship-3
+        text:
+          en: Smith dates the beginning of his worship in Rome to 293 BC.
+        cites:
+          - source: smith
+            passage: Aesculapius
+            volume: smith-1
+            pages: [64]
+            quotes:
+              - text: "At Rome the worship of Aesculapius was introduced from Epidaurus at the command of the Delphic oracle or of the Sibylline books, in B. c. 293"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9a63bce212b5d59a
+      - id: worship-4
+        text:
+          en: In his temples, Smith writes, the sick usually had to spend a night or more, and the god usually revealed the cure in a dream.
+        cites:
+          - source: smith
+            passage: Aesculapius
+            volume: smith-1
+            pages: [64]
+            quotes:
+              - text: "The sick, who visited the temples of Aescula- pius, had usually to spend one or more nights in his sanctuary"
+              - text: "The god then usually revealed the remedies for the disease in a dream"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d6942896b2d2cd2b
+      - id: worship-5
+        text:
+          en: Smith adds that he was worshipped all over Greece; his Greek name is [[glossary:asclepius|Asclepius]].
+        cites:
+          - source: smith
+            passage: Aesculapius
+            volume: smith-1
+            pages: [62, 63]
+            quotes:
+              - text: "AESCULA'PIUS {'AaKX7im6s\\ the god of the medical art"
+                page: 62
+              - text: "Aesculapius was worshipped all over Greece"
+                page: 63
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9ddf87efc3de6bec
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Ovid gives 1 January as the day on which the two temples on the island were dedicated.
+        cites:
+          - source: fasti
+            passage: 1.165–175
+            volume: fasti-1
+            pages: [51]
+            quotes:
+              - text: "Next I wondered why the first day was not exempt from lawsuits"
+              - text: "the birthday of the year"
+              - text: "why are glad words spoken on thy Calends"
+          - source: fasti
+            passage: 1.289–294
+            volume: fasti-1
+            pages: [57, 59]
+            quotes:
+              - text: "On this day the senate dedicated two temples"
+                page: 57
+              - text: "The island, which the river hems in with its parted waters"
+                page: 57
+              - text: "One place found room for both"
+                page: 59
+          - source: fasti
+            passage: 2.47–51
+            volume: fasti-1
+            pages: [93]
+            quotes:
+              - text: "the month that follows January"
+              - text: "For the month of Janus came first"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:469a90373261cdfb
+        flags:
+          - note: "The quote “For the month of Janus came first” is line 51 of the Latin, outside the cited 2.47–49. Recommended: cite 2.47–51."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The passage is 2.47–51, as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:88a68bac975aff4be608b54f7bef1d946badde97b65e18012631ee6b97353351

@@ -1,0 +1,1319 @@
+# Prometheus. English draft for the pre-check, 2026-12-28.
+# Polish name for the translator: Prometeusz (genitive Prometeusza).
+id: prometheus
+pantheon: greek
+type: god
+name:
+  en: Prometheus
+original:
+  text: Προμηθεύς
+  lang: grc
+otherNames:
+  - text: Son of Iapetus
+    lang: en
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "54–55"
+        volume: hesiod-hymns
+        pages: [63]
+        quotes:
+          - text: "Son of Iapetus, surpassing all in cunning, you are glad that you have outwitted me and stolen fire"
+domains:
+  - domain: creation
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.7.1"
+        volume: apollodorus-1
+        pages: [115]
+        quotes:
+          - text: "Prometheus moulded men out of water and earth"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:af1096f5e44d7124
+  - domain: fire
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.7.1"
+        volume: apollodorus-1
+        pages: [115]
+        quotes:
+          - text: "Prometheus moulded men out of water and earth® and gave them aiso fire"
+      - source: smith
+        passage: "Prometheus"
+        volume: smith-3
+        pages: [556]
+        quotes:
+          - text: "Prometheus himself is an immortal god, the friend of the human race, the giver of fire"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:985f357c40acd53d
+  - domain: cunning
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "546–551"
+        volume: hesiod-hymns
+        pages: [175]
+        quotes:
+          - text: "But wily Prometheus answered him, smiling"
+          - text: "softly and not forgetting his cunning trick"
+      - source: hesiod
+        work: works-and-days
+        passage: "47–48"
+        volume: hesiod-hymns
+        pages: [61]
+        quotes:
+          - text: "because Prometheus the crafty deceived him"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:637c219041efdd9f
+  - domain: prophecy
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.13.5"
+        volume: apollodorus-2
+        pages: [79]
+        quotes:
+          - text: "Prometheus declared that the son borne to him by her would be lord of heaven"
+      - source: smith
+        passage: "Prometheus"
+        volume: smith-3
+        pages: [556]
+        quotes:
+          - text: "Prometheus himself is an immortal god"
+          - text: "an omniscient seer"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:52bce6809edc6c7e
+  - domain: craft
+    cites:
+      - source: smith
+        passage: "Prometheus"
+        volume: smith-3
+        pages: [556]
+        quotes:
+          - text: "Prometheus himself is an immortal god"
+          - text: "the inventor of the useful arts"
+          - text: "working in metal, and all the other arts"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:37274821f9bf9cce
+symbols:
+  - id: ring
+    name: { en: ring }
+    cites:
+      - source: edition-notes
+        work: apollodorus-1
+        passage: "p. 229"
+        volume: apollodorus-1
+        pages: [295]
+        quotes:
+          - text: "rings on the fingers was a memorial of the shackles once worn for their sake by their great benefactor Prometheus"
+          - text: "a ring made out of his iron fetters and of the rock to which he had been chained"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a5a00189164ebaed
+relatives:
+  - id: parent-iapetus
+    kind: parent
+    name: { en: Iapetus }
+    ref: iapetus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "507–511"
+        volume: hesiod-hymns
+        pages: [173]
+        quotes:
+          - text: "Now lapetus took to wife the neat-ankled maid Clymene, daughter of Ocean"
+          - text: "also she bare very glorious Menoetius and clever Prometheus, full of various wiles"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ac857520e560d493
+  - id: parent-clymene
+    kind: parent
+    name: { en: Clymene }
+    ref: clymene
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "507–511"
+        volume: hesiod-hymns
+        pages: [173]
+        quotes:
+          - text: "Now lapetus took to wife the neat-ankled maid Clymene, daughter of Ocean"
+          - text: "also she bare very glorious Menoetius and clever Prometheus, full of various wiles"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cd2941d8212230f5
+  - id: parent-asia
+    kind: parent
+    name: { en: Asia }
+    ref: asia
+    variant: v-asia
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.2.3"
+        volume: apollodorus-1
+        pages: [77]
+        quotes:
+          - text: "to Iapetus and Asia was born Atlas, who has the sky on his shoulders, and Prometheus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6dbee4d6eb171505
+  - id: sibling-atlas
+    kind: sibling
+    name: { en: Atlas }
+    ref: atlas
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "507–511"
+        volume: hesiod-hymns
+        pages: [173]
+        quotes:
+          - text: "she bare him a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus"
+      - source: apollodorus
+        work: library
+        passage: "1.2.3"
+        volume: apollodorus-1
+        pages: [77]
+        quotes:
+          - text: "to Iapetus and Asia was born Atlas, who has the sky on his shoulders, and Prometheus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:95b54833a3d911d5
+  - id: sibling-menoetius
+    kind: sibling
+    name: { en: Menoetius }
+    ref: menoetius
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "507–511"
+        volume: hesiod-hymns
+        pages: [173]
+        quotes:
+          - text: "she bare him a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus"
+      - source: apollodorus
+        work: library
+        passage: "1.2.3"
+        volume: apollodorus-1
+        pages: [77]
+        quotes:
+          - text: "and Prometheus, and Epimetheus, and Menoetius"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aeef5872993ba794
+  - id: sibling-epimetheus
+    kind: sibling
+    name: { en: Epimetheus }
+    ref: epimetheus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "507–511"
+        volume: hesiod-hymns
+        pages: [173]
+        quotes:
+          - text: "she bare him a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus, full of various wiles, and scatter-brained Epimetheus"
+      - source: apollodorus
+        work: library
+        passage: "1.2.3"
+        volume: apollodorus-1
+        pages: [77]
+        quotes:
+          - text: "and Prometheus, and Epimetheus, and Menoetius"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a73830c313a9a06f
+  - id: consort-pronoia
+    kind: consort
+    name: { en: Pronoia }
+    ref: pronoia
+    cites:
+      - source: edition-notes
+        work: hesiod-hymns
+        passage: "p. xxii"
+        volume: hesiod-hymns
+        pages: [30]
+        quotes:
+          - text: "and Pronoia sprang Deucalion and Pyrrha, the only survivors of the deluge"
+      - source: edition-notes
+        work: hesiod-hymns
+        passage: "p. 621"
+        volume: hesiod-hymns
+        pages: [677]
+        quotes:
+          - text: "Pronoea, w. of Prometheus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7c3de31163c8018e
+  - id: child-deucalion
+    kind: child
+    name: { en: Deucalion }
+    ref: deucalion
+    otherParent: consort-pronoia
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.7.2"
+        volume: apollodorus-1
+        pages: [117]
+        quotes:
+          - text: "Prometheus had a son Deucalion"
+      - source: edition-notes
+        work: hesiod-hymns
+        passage: "p. xxii"
+        volume: hesiod-hymns
+        pages: [30]
+        quotes:
+          - text: "and Pronoia sprang Deucalion and Pyrrha, the only survivors of the deluge"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2d5154200742c8ed
+summary:
+  - id: s1
+    text:
+      en: "Prometheus is a son of the [[titans|Titan]] Iapetus and of Clymene, a daughter of Ocean."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "507–511"
+        volume: hesiod-hymns
+        pages: [173]
+        quotes:
+          - text: "Now lapetus took to wife the neat-ankled maid Clymene, daughter of Ocean"
+          - text: "also she bare very glorious Menoetius and clever Prometheus, full of various wiles"
+      - source: smith
+        passage: "Prometheus"
+        volume: smith-3
+        pages: [556]
+        quotes:
+          - text: "but was only a son of the Titan lapetus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:edd6f7ca63a7e18e
+  - id: s2
+    text:
+      en: "He steals fire for mortal men after [[zeus|Zeus]] has refused it to them."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "558–569"
+        volume: hesiod-hymns
+        pages: [175, 177]
+        quotes:
+          - text: "But Zeus who drives the clouds was greatly vexed"
+            page: 175
+          - text: "would not give the power of unweatying fire to the Melian"
+            page: 177
+          - text: "race of mortal men who live on the earth. But the noble son of Iapetus outwitted him and stole the far-seen gleam of unwearying fire"
+            page: 177
+      - source: hesiod
+        work: works-and-days
+        passage: "47–52"
+        volume: hesiod-hymns
+        pages: [61, 63]
+        quotes:
+          - text: "because Prometheus the crafty deceived him"
+            page: 61
+          - text: "stole again for men from Zeus the counsellor in a hollow fennel-stalk"
+            page: 63
+    check:
+      verdict: partly
+      note: "The cited lines do not say for whom he steals it. Theogony 558–569: Zeus would not give fire to mortal men, “but the noble son of Iapetus outwitted him and stole” it, and Zeus then sees it amongst men; “for mortal men” is only implied. Works and Days 47–52 says it: he “stole again for men from Zeus”."
+      date: 2026-12-28
+      fingerprint: sha256:f363180d6324def0
+  - id: s3
+    text:
+      en: "Zeus binds him in chains and sets on him an eagle that eats his liver."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "520–525"
+        volume: hesiod-hymns
+        pages: [173]
+        quotes:
+          - text: "this lot wise Zeus assigned"
+          - text: "Prometheus he bound with inextricable bonds, cruel chains"
+          - text: "set on him a long-winged eagle, which used to eat"
+          - text: "his immortal liver"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6cef87b77ebfc6c5
+  - id: s4
+    text:
+      en: "[[glossary:heracles|Heracles]], a son of Zeus, kills the bird and sets him free."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "526–534"
+        volume: hesiod-hymns
+        pages: [173, 175]
+        quotes:
+          - text: "That bird Heracles, the valiant son of shapely-ankled"
+            page: 173
+          - text: "slew; and delivered the son of Iapetus from the cruel plague, and released him from his affliction"
+            page: 173
+          - text: "not without the will of Olympian Zeus who reigns on high"
+            page: 173
+          - text: "This, then, he regarded, and honoured his famous son"
+            page: 175
+          - text: "because Prometheus matched himself in wit with the almighty son of Cronos"
+            page: 175
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3dc5d0a912e22bc9
+  - id: s5
+    text:
+      en: "In Apollodorus, it is also Prometheus who moulds men out of water and earth."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.7.1"
+        volume: apollodorus-1
+        pages: [115]
+        quotes:
+          - text: "Prometheus moulded men out of water and earth"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8d9b1dfcc6d75b2b
+myths:
+  - id: ox
+    title:
+      en: "The ox at Mecone"
+    claims:
+      - id: ox-1
+        text:
+          en: "When the gods and mortal men are divided at a place called Mecone, Prometheus cuts up a great ox to trick Zeus."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "535–537"
+            volume: hesiod-hymns
+            pages: [175]
+            quotes:
+              - text: "when the gods and mortal men were divided at Mecone, even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1abe10ee55bdd7fc
+      - id: ox-2
+        text:
+          en: "Before the others he sets the meat and the fat inner parts, covered with the paunch of the ox."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "535–539"
+            volume: hesiod-hymns
+            pages: [175]
+            quotes:
+              - text: "Prometheus was forward to cut up a great ox"
+              - text: "Before the rest he set flesh and inner parts thick with fat upon the hide, covering them with an ox paunch"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:698fba1229d03e57
+      - id: ox-3
+        text:
+          en: "Before Zeus he sets the white bones, covered with shining fat."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "535–541"
+            volume: hesiod-hymns
+            pages: [175]
+            quotes:
+              - text: "Prometheus was forward to cut up a great ox"
+              - text: "Zeus he put the white bones dressed up with cunning art and covered with shining fat"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ff7ee6b0e4a8998a
+      - id: ox-4
+        text:
+          en: "Zeus sees the trick, yet he takes up the fat, and he is angry when he sees the bones."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "550–555"
+            volume: hesiod-hymns
+            pages: [175]
+            quotes:
+              - text: "But Zeus, whose wisdom is everlasting, saw and failed not to perceive the trick"
+              - text: "With both hands he took up the white fat and was angry at heart, and wrath came to his spirit when he saw the white ox-bones craftily tricked out"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:47cae346130c46b6
+      - id: ox-5
+        text:
+          en: "Because of this, Hesiod says, men burn white bones to the gods upon altars."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "556–557"
+            volume: hesiod-hymns
+            pages: [175]
+            quotes:
+              - text: "because of this the tribes of men upon earth burn white bones to the deathless gods upon fragrant altars"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6f07ea4cb7e61e12
+  - id: theft
+    title:
+      en: "The theft of fire"
+    claims:
+      - id: theft-1
+        text:
+          en: "Zeus does not forget the trick, and he will not give fire to mortal men."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "561–564"
+            volume: hesiod-hymns
+            pages: [177]
+            quotes:
+              - text: "So spake Zeus in anger"
+              - text: "from that time he was always mindful of the trick, and would not give the power of unweatying fire to the Melian"
+              - text: "race of mortal men who live on the earth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2e0298c79ccfe548
+      - id: theft-2
+        text:
+          en: "Prometheus steals it for them in a hollow fennel stalk, and Zeus does not see it."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "565–567"
+            volume: hesiod-hymns
+            pages: [177]
+            quotes:
+              - text: "But the noble son of Iapetus outwitted him and stole the far-seen gleam of unwearying fire in a hollow fennel stalk."
+                shown:
+                  en: {}
+          - source: hesiod
+            work: works-and-days
+            passage: "47–52"
+            volume: hesiod-hymns
+            pages: [61, 63]
+            quotes:
+              - text: "because Prometheus the crafty deceived him"
+                page: 61
+              - text: "stole again for men from Zeus the counsellor in a hollow fennel-stalk, so that Zeus who delights in thunder did not see it"
+                page: 63
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4ce50f7db18c43d8
+      - id: theft-3
+        text:
+          en: "When Zeus sees fire among men, he makes an evil thing for them as its price."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "567–570"
+            volume: hesiod-hymns
+            pages: [177]
+            quotes:
+              - text: "Zeus who thunders on high was stung in spirit, and his dear heart was angered when he saw amongst men the far-seen ray of fire. Forthwith he made an evil thing for men as the price of fire"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bcb1c4e08be604b0
+      - id: theft-4
+        text:
+          en: "This is Pandora, a maiden whom [[hephaestus|Hephaestus]] moulds out of clay at his command."
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: "57–71"
+            volume: hesiod-hymns
+            pages: [63]
+            quotes:
+              - text: "But I will give men as the price for fire an evil thing"
+              - text: "And he bade famous Hephaestus make haste and mix earth with water"
+              - text: "And they obeyed the lord Zeus the son of Cronos. Forthwith the famous Lame God moulded clay in the likeness of a modest maid"
+          - source: hesiod
+            work: works-and-days
+            passage: "80–82"
+            volume: hesiod-hymns
+            pages: [65]
+            quotes:
+              - text: "Pandora.! because all they"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f2b2db0adfbfe8c7
+      - id: theft-5
+        text:
+          en: "Prometheus has told his brother Epimetheus never to take a gift from Zeus, but to send it back."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "507–511"
+            volume: hesiod-hymns
+            pages: [173]
+            quotes:
+              - text: "clever Prometheus, full of various wiles, and scatter-brained Epimetheus"
+          - source: hesiod
+            work: works-and-days
+            passage: "85–88"
+            volume: hesiod-hymns
+            pages: [65]
+            quotes:
+              - text: "And Epimetheus did not think on what Prometheus had said to him, bidding him never take a gift of Olympian Zeus, but to send it back"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:11dd78c466edd109
+      - id: theft-6
+        text:
+          en: "Epimetheus does not think of this when Pandora is sent to him, and he understands only after he has taken her."
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: "80–89"
+            volume: hesiod-hymns
+            pages: [65]
+            quotes:
+              - text: "Pandora.! because all they"
+              - text: "to take it to Epimetheus as a gift. And Epimetheus did not think on what Prometheus had said to him"
+              - text: "But he took the gift, and afterwards, when the evil thing was already his, he understood"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f4e3d74c6d6d0cf4
+      - id: theft-7
+        text:
+          en: "She takes the lid off a great jar and scatters ills among men, as the page of [[zeus|Zeus]] tells."
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: "90–95"
+            volume: hesiod-hymns
+            pages: [65]
+            quotes:
+              - text: "remote and free from ills and hard toil and heavy"
+              - text: "But the woman took"
+              - text: "off the great lid of the jar? with her hands and scattered all these and her thought caused sorrow"
+              - text: "and mischief to men"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:42702224eda2e584
+  - id: eagle
+    title:
+      en: "The eagle and the release"
+    claims:
+      - id: eagle-1
+        text:
+          en: "Zeus binds Prometheus himself in cruel chains and sets a long-winged eagle on him."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "520–525"
+            volume: hesiod-hymns
+            pages: [173]
+            quotes:
+              - text: "this lot wise Zeus assigned"
+              - text: "Prometheus he bound with inextricable bonds, cruel chains"
+              - text: "set on him a long-winged eagle"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2f879e9882498408
+      - id: eagle-2
+        text:
+          en: "By night his liver grows again by as much as the bird has eaten in the day."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "521–525"
+            volume: hesiod-hymns
+            pages: [173]
+            quotes:
+              - text: "Prometheus he bound with inextricable bonds"
+              - text: "by night the liver grew as much again everyway as the long-winged bird devoured in the whole day"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b79e07de4f2f7e95
+      - id: eagle-3
+        text:
+          en: "In Apollodorus, Zeus orders Hephaestus to nail him to Mount Caucasus, where he is kept bound for many years."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.7.1"
+            volume: apollodorus-1
+            pages: [117]
+            quotes:
+              - text: "Zeus learned of it, he ordered Hephaestus to nail his body to Mount Caucasus"
+              - text: "On it Prometheus was nailed and kept bound for many years"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dc6079c72054dad2
+      - id: eagle-4
+        text:
+          en: "Heracles kills the eagle and releases Prometheus."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "521–528"
+            volume: hesiod-hymns
+            pages: [173]
+            quotes:
+              - text: "Prometheus he bound with inextricable bonds"
+              - text: "That bird Heracles, the valiant son of shapely-ankled"
+              - text: "slew; and delivered the son of Iapetus from the cruel plague, and released him from his affliction"
+          - source: apollodorus
+            work: library
+            passage: "2.5.11"
+            volume: apollodorus-1
+            pages: [295]
+            quotes:
+              - text: "he shot on the Caucasus the eagle, offspring of Echidna and Typhon, that was devouring the liver of Prometheus, and he released Prometheus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cd0515aec33ece3b
+        flags:
+          - note: "The Theogony citation is too narrow for its first quote. “Prometheus he bound with inextricable bonds” is line 521 (counted on the Greek page, scan page 172), and the citation begins at 523. Recommended: cite 521–528, as eagle-2 begins at 521."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The Theogony is cited as 521–528 (standing rule of the owner, 2026-12-24)."
+      - id: eagle-5
+        text:
+          en: "Zeus allows it, so that the glory of his son may be greater than before."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "526–532"
+            volume: hesiod-hymns
+            pages: [173, 175]
+            quotes:
+              - text: "released him from his affliction—not without the will of Olympian Zeus who reigns on high"
+                page: 173
+              - text: "the glory of Heracles the Theban-born might be yet greater than it was before over the plenteous earth. This, then, he regarded, and honoured his famous son"
+                page: 175
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:11878983d9114aa9
+      - id: eagle-6
+        text:
+          en: "He gives up the anger that he has felt because Prometheus matched himself in wit with him."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "529–534"
+            volume: hesiod-hymns
+            pages: [173, 175]
+            quotes:
+              - text: "the will of Olympian Zeus who reigns on high"
+                page: 173
+              - text: "he ceased from the wrath which he had before because Prometheus matched himself in wit with the almighty son of Cronos"
+                page: 175
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ad428de3b07b1039
+      - id: eagle-7
+        text:
+          en: "According to Frazer, the translator of Apollodorus, the freed Prometheus must wear a ring made of his iron fetters and of the rock."
+        cites:
+          - source: edition-notes
+            work: apollodorus-1
+            passage: "p. 229"
+            volume: apollodorus-1
+            pages: [295]
+            quotes:
+              - text: "Prometheus on obtaining his freedom was ordered to wear on his finger a ring made out of his iron fetters and of the rock to which he had been chained"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d4e6c0a75f973214
+        flags:
+          - note: "Frazer is named here for the first time without a word of who he is; “the translator of Apollodorus” stands only in worship-1, two blocks later (guide, section 3, first mention). Recommended: “According to Frazer, the translator of Apollodorus, the freed Prometheus must wear a ring …” here, and only “Frazer writes that …” in worship-1."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "“The translator of Apollodorus” now stands here, and worship-1 says only “Frazer writes that” (standing rule of the owner, 2026-12-24)."
+  - id: men
+    title:
+      en: "Maker and helper of men"
+    claims:
+      - id: men-1
+        text:
+          en: "In Apollodorus, Prometheus moulds men out of water and earth, and he also gives them fire."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.7.1"
+            volume: apollodorus-1
+            pages: [115]
+            quotes:
+              - text: "Prometheus moulded men out of water and earth® and gave them aiso fire"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:aec9c0488f8989dd
+      - id: men-2
+        text:
+          en: "In the plays of Aeschylus, Smith's *Dictionary* says, Prometheus teaches them building, writing, sailing, medicine and work in metal."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [556]
+            quotes:
+              - text: "Aeschylus, in his trilogy Prometheus, added various new features to it"
+              - text: "made them acquainted with architecture, astronomy, mathematics, the art of writing, the treatment of domestic animals, navigation, medicine, the art of prophecy, working in metal, and all the other arts"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dbcc10f96d275f0f
+      - id: men-3
+        text:
+          en: "There he also saves them when Zeus wants to destroy mankind and put a new race in its place."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [556]
+            quotes:
+              - text: "Aeschylus, in his trilogy Prometheus, added various new features to it"
+              - text: "But when Zeus succeeded to the kingdom of heaven, and wanted to extirpate"
+              - text: "the place of which he proposed to give to quite a new race of beings, Prometheus prevented the execution of the scheme, and saved the human race from destruction"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:113178e8de41a6d3
+      - id: men-4
+        text:
+          en: "Apollodorus names a son of Prometheus, Deucalion, who marries Pyrrha, the daughter of Epimetheus and Pandora."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.7.2"
+            volume: apollodorus-1
+            pages: [117]
+            quotes:
+              - text: "Prometheus had a son Deucalion"
+              - text: "married Pyrrha, the daughter of Epimetheus and Pandora"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d8fe0ff7ef08d835
+      - id: men-5
+        text:
+          en: "Evelyn-White's introduction to Hesiod names Pronoia as Deucalion's mother."
+        cites:
+          - source: edition-notes
+            work: hesiod-hymns
+            passage: "p. xxii"
+            volume: hesiod-hymns
+            pages: [30]
+            quotes:
+              - text: "and Pronoia sprang Deucalion and Pyrrha, the only survivors of the deluge"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:001c2569cd4bf692
+      - id: men-6
+        text:
+          en: "When Zeus wants to destroy the men of the Bronze Age, Deucalion builds a chest on the advice of Prometheus."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.7.2"
+            volume: apollodorus-1
+            pages: [117, 119]
+            quotes:
+              - text: "And when Zeus would"
+                page: 117
+              - text: "destroy the men of the Bronze Age, Deucalion by the advice of Prometheus constructed a chest"
+                page: 119
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5e97a2e7be6d6815
+      - id: men-7
+        text:
+          en: "Zeus floods most of Greece with rain, and Deucalion floats with Pyrrha for nine days and nights until it ends and he lands."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.7.2"
+            volume: apollodorus-1
+            pages: [119]
+            quotes:
+              - text: "having stored it with provisions he embarked in it with Pyrrha"
+              - text: "But Zeus by pouring heavy rain from heaven flooded the greater part of Greece"
+              - text: "But Deucalion, floating in the chest over the sea for nine days and as many nights, drifted to Parnassus, and there, when the rain ceased, he landed"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:83a21d2a17de559e
+        flags:
+          - note: "The flood is never told. The reader hears of a chest, of the sea and of “the rain”, but not that Zeus floods the land, so men-6 and men-7 do not hang together. The cited passage has it: Zeus “by pouring heavy rain from heaven flooded the greater part of Greece”. Recommended: “Zeus floods most of Greece with rain, and Deucalion floats with Pyrrha for nine days and nights until it ends and he lands.”, with that line as a further quote."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says that Zeus floods most of Greece, with that line as a further quote (standing rule of the owner, 2026-12-24)."
+  - id: help
+    title:
+      en: "Heracles, Chiron and Thetis"
+    claims:
+      - id: help-1
+        text:
+          en: "In Apollodorus, Heracles has to fetch golden apples, and Prometheus tells him not to go himself but to send Atlas."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.11"
+            volume: apollodorus-1
+            pages: [285, 297]
+            quotes:
+              - text: "Eurystheus ordered Hercules, as an eleventh labour, to fetch golden apples"
+                page: 285
+              - text: "Prometheus had told Hercules not to go"
+                page: 297
+              - text: "the apples but to send Atlas, first relieving him of the burden of the sphere"
+                page: 297
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5e92c6f63295c418
+      - id: help-2
+        text:
+          en: "Atlas, a brother of Prometheus, has the sky on his shoulders, and Heracles takes it from him."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.2.3"
+            volume: apollodorus-1
+            pages: [77]
+            quotes:
+              - text: "to Iapetus and Asia was born Atlas, who has the sky on his shoulders, and Prometheus"
+          - source: apollodorus
+            work: library
+            passage: "2.5.11"
+            volume: apollodorus-1
+            pages: [297]
+            quotes:
+              - text: "he took the advice and relieved Atlas"
+              - text: "bade Hercules hold up the sky in his stead"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:24cfb4e4ab6e1400
+      - id: help-3
+        text:
+          en: "Atlas brings three apples, but he does not want to take back the sky."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.11"
+            volume: apollodorus-1
+            pages: [297]
+            quotes:
+              - text: "when Atlas had received three apples from the Hesperides, he came"
+              - text: "to Hercules, and not wishing to support the sphere"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:456703606f56b237
+      - id: help-4
+        text:
+          en: "On the advice of Prometheus, Heracles asks Atlas to hold it while he puts a pad on his head, and leaves with the apples."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.11"
+            volume: apollodorus-1
+            pages: [297]
+            quotes:
+              - text: "at the advice of Prometheus he begged Atlas to hold up the sky till he should"
+              - text: "put a pad on his head"
+              - text: "he laid the apples down on the ground and took the sphere from Hercules. And so Hercules picked up the apples and departed"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:152b1f64f695cd8b
+        flags:
+          - note: "After “On the advice of Prometheus, Heracles asks him” the word “him” reads as Prometheus; the passage says that he begged Atlas. Recommended: “Heracles asks Atlas to hold it while he puts a pad on his head, …”."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says “asks Atlas” (standing rule of the owner, 2026-12-24)."
+      - id: help-5
+        text:
+          en: "The centaur Chiron, hurt by an arrow of Heracles, wants to die but cannot, because he is immortal."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.4"
+            volume: apollodorus-1
+            pages: [259]
+            quotes:
+              - text: "Hercules shot an arrow at them"
+              - text: "stuck in the knee of Chiron"
+              - text: "there he wished to die, but he could not, for he was immortal"
+          - source: apollodorus
+            work: library
+            passage: "1.2.4"
+            volume: apollodorus-1
+            pages: [77]
+            quotes:
+              - text: "Chiron, a centaur of double form"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b7b6600c838c0b18
+      - id: help-6
+        text:
+          en: "Prometheus offers himself to Zeus to be immortal in his place, and so Chiron dies."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.4"
+            volume: apollodorus-1
+            pages: [259]
+            quotes:
+              - text: "Prometheus offered himself to Zeus to be immortal in his stead, and so Chiron died"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7c36812a86b00b0d
+      - id: help-7
+        text:
+          en: "Some say, Apollodorus adds, that when Zeus desires [[thetis|Thetis]], Prometheus foretells that her son by him would be lord of heaven."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.5"
+            volume: apollodorus-2
+            pages: [79]
+            quotes:
+              - text: "Afterwards he married Thetis, daughter of Nereus"
+              - text: "But some say that when Zeus was bent on gratifying his passion for her, Prometheus declared that the son borne to him by her would be lord of heaven"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b86e61c8d49e30fc
+      - id: help-8
+        text:
+          en: "Thetis becomes the wife of a mortal, Peleus."
+        cites:
+          - source: iliad
+            passage: "18.428–437"
+            volume: iliad-2
+            pages: [331]
+            quotes:
+              - text: "And Thetis made answer to him"
+              - text: "Of all the daughters of the sea he subdued me alone to a mortal, even to Peleus"
+          - source: apollodorus
+            work: library
+            passage: "3.13.5"
+            volume: apollodorus-2
+            pages: [79]
+            quotes:
+              - text: "Peleus married Polydora"
+              - text: "Afterwards he married Thetis, daughter of Nereus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2fbb2497a9ee6d59
+  - id: name-and-worship
+    title:
+      en: "Name, birth of Athena and worship"
+    claims:
+      - id: name-1
+        text:
+          en: "Smith's *Dictionary* explains the name Prometheus as “forethought” and that of his brother Epimetheus as “afterthought”."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [556]
+            quotes:
+              - text: "PROMETHEUS"
+              - text: 'His name signifies " forethought," as that of his brother Epimetheus denotes "afterthought."'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:103b3b6607930c1d
+      - id: name-2
+        text:
+          en: "It says that he is sometimes called a Titan, but is only the son of one."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [556]
+            quotes:
+              - text: "is sometimes called a Titan, though in reality he did not belong to the Titans, but was only a son of the Titan lapetus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e1d8d7ffe5a717a5
+      - id: name-3
+        text:
+          en: "In Aeschylus, it adds, he belongs to the Titans himself, and yet he helps Zeus against them."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [556]
+            quotes:
+              - text: "Aeschylus, in his trilogy Prometheus, added various new features to it"
+              - text: "Although he himself belonged to the Titans, he is nevertheless represented as having assisted Zeus against the Titans"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:409b596897bf64ba
+      - id: athena-1
+        text:
+          en: "In Apollodorus, Prometheus or, as others say, Hephaestus strikes the head of Zeus with an axe when [[athena|Athena]] is born from it."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.6"
+            volume: apollodorus-1
+            pages: [89]
+            quotes:
+              - text: "Prometheus or, as others say, Hephaestus, smote the head of Zeus with an axe, and Athena, fully armed, leaped up from the top of his head"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:03fe92939db1f158
+      - id: worship-1
+        text:
+          en: "Frazer writes that Prometheus appears not to have been worshipped by the Greeks."
+        cites:
+          - source: edition-notes
+            work: apollodorus-1
+            passage: "p. 229"
+            volume: apollodorus-1
+            pages: [295]
+            quotes:
+              - text: "though Prometheus was supposed to have attained to immortality and to be the great benefactor"
+              - text: "he appears not to have been worshipped by the Greeks"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:98ade077e4b35e8a
+      - id: worship-2
+        text:
+          en: "Smith's *Dictionary*, however, says that he had a sanctuary in the Academy at Athens, where a torch-race in his honour began."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [557]
+            quotes:
+              - text: "At Athens Prometheus had a sanctuary in the Academy, from wlience a torch-race took place in honour of him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:67660684da67aad2
+variants:
+  - id: v-asia
+    of: parent-clymene
+    title:
+      en: "Asia as the mother"
+    claims:
+      - id: v-asia-1
+        text:
+          en: "In Apollodorus, the mother of Prometheus and his brothers is Asia, another daughter of Ocean."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.2.2–3"
+            volume: apollodorus-1
+            pages: [75, 77]
+            quotes:
+              - text: "to Ocean and Tethys were born Oceanids, to wit, Asia, Styx"
+                page: 75
+              - text: "to Iapetus and Asia was born Atlas, who has the sky on his shoulders, and Prometheus, and Epimetheus, and Menoetius"
+                page: 77
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b5495a4c144a0b16
+  - id: v-ovid
+    of: men-1
+    title:
+      en: "Two answers in Ovid"
+    claims:
+      - id: v-ovid-1
+        text:
+          en: "In the *Metamorphoses*, Ovid leaves open whether a god made man or the son of Iapetus moulded him from earth and water."
+        cites:
+          - source: metamorphoses
+            passage: "1.78–83"
+            volume: metamorphoses-1
+            pages: [29]
+            quotes:
+              - text: "whether the god who made all else, designing a more perfect world, made man of his own divine substance, or whether the new earth"
+              - text: "that earth which the son of Iapetus mixed with fresh, running water, and moulded into the form of the all-controlling gods"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: "p. 487"
+            volume: metamorphoses-2
+            pages: [497]
+            quotes:
+              - text: "Prometheus, the son of Iapetus, represented as making man out of clay"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0acde5451af11f95
+      - id: v-ovid-2
+        text:
+          en: "Man is told to stand upright and look to heaven, while all other animals look down at the earth."
+        cites:
+          - source: metamorphoses
+            passage: "1.84–86"
+            volume: metamorphoses-1
+            pages: [29]
+            quotes:
+              - text: "though all other animals are prone, and fix their gaze upon the earth, he gave to man an uplifted face and bade him stand erect and turn his eyes to heaven."
+                shown:
+                  en:
+                    text: "[T]hough all other animals are prone, and fix their gaze upon the earth, he gave to man an uplifted face and bade him stand erect and turn his eyes to heaven."
+          - source: przemiany
+            passage: "1.83–86"
+            volume: przemiany-1
+            pages: [60]
+            quotes:
+              - text: "A gdy każde ze zwierząt wzrok w ziemię spuszczało, Postawę człowiekowi nadaje wspaniałą, I w niebo patrzeć każe, i do gwiazd sklepienia"
+              - text: "Pozwala mu wyniosłe obracać wejrzenia."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:586bd6f2592b57eb
+  - id: v-torch
+    of: theft-2
+    title:
+      en: "Fire from the sun"
+    claims:
+      - id: v-torch-1
+        text:
+          en: "Smith's *Dictionary* also tells that he goes up to heaven with Athena's help and secretly lights his torch at the chariot of [[helios|Helios]]."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [557]
+            quotes:
+              - text: "Prometheus, in the legend, often appears in connection with Athena"
+              - text: "with her assistance, to have ascended into heaven, and there secretly to have lighted his torch at the chariot of Helios, in order to bring down the fire to man"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:130dce9ed7969cde
+  - id: v-tartarus
+    of: eagle-1
+    title:
+      en: "Hurled into Tartarus"
+    claims:
+      - id: v-tartarus-1
+        text:
+          en: "In Aeschylus, Smith's *Dictionary* says, the chained Prometheus knows that a certain woman will bear Zeus a son who dethrones him."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [556]
+            quotes:
+              - text: "Aeschylus, in his trilogy Prometheus, added various new features to it"
+              - text: "to chain him to a rock in Scythia"
+              - text: "Prometheus knew that by a certain woman Zeus would beget a son, who was to dethrone his father"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4e5bb44499eeff67
+      - id: v-tartarus-2
+        text:
+          en: "He refuses to reveal more, and Zeus hurls him, with the rock he is chained to, into [[glossary:tartarus|Tartarus]]; the eagle comes only after his return."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [556]
+            quotes:
+              - text: "Zeus wanted to have a more accurate knowledge of this decree of fate. But Prometheus steadfastly refused to reveal the decree of fate, whereupon Zeus, by a thunderbolt, sent Prometheus, together with the rock to which he was chained, into Tartarus"
+              - text: "After the lapse of a long time, Prometheus returned to the upper world"
+              - text: "he was now fastened to mount Caucasus, and tormented by an eagle"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4a211dc27b733fff
+        flags:
+          - note: "“With his rock” speaks of a rock that this variant has not named, and the story stops in Tartarus, though the same article goes on: he “returned to the upper world”, fastened to Mount Caucasus and tormented by the eagle. That return is also what sets the variant against eagle-1. Recommended: “He refuses to reveal more, and Zeus hurls him, with the rock he is chained to, into Tartarus; the eagle comes only after his return.”, with the quote “After the lapse of a long time, Prometheus returned to the upper world” and the words on the eagle."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The rock is named and the return is told, with two further quotes (standing rule of the owner, 2026-12-24)."
+  - id: v-secret
+    of: eagle-4
+    title:
+      en: "Freed for a secret"
+    claims:
+      - id: v-secret-1
+        text:
+          en: "According to others, Smith's *Dictionary* reports, Zeus himself frees Prometheus, who at last reveals that a son by Thetis would take his rule."
+        cites:
+          - source: smith
+            passage: "Prometheus"
+            volume: smith-3
+            pages: [557]
+            quotes:
+              - text: "According to others, however, Zeus himself delivered Prometheus, when at length the Titan was prevailed upon to reveal to Zeus the decree of fate, that, if he should become by Thetis"
+              - text: "that son should deprive him of the sovereignty"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:24763335355b30e1
+flags:
+  - note: "The heading “Help for Heracles, Chiron and Zeus” says more than its sentences. No sentence says that Prometheus helps Zeus: in help-7 he only foretells what a son of Thetis would be. Recommended: “Heracles, Chiron and Thetis”."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "The heading is now “Heracles, Chiron and Thetis” (standing rule of the owner, 2026-12-24)."
+  - note: "The sentence athena-1, on the birth of Athena, stands under the heading “Name and worship”, which does not cover it. Recommended: the heading “Name, birth of Athena and worship”; the sentence stays where it is."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "The heading is now “Name, birth of Athena and worship” (standing rule of the owner, 2026-12-24)."

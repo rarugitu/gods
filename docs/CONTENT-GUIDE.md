@@ -554,6 +554,7 @@ Old Norse forms are in normalised spelling and are not yet verified in a listed 
 | `honir` | Honir | Honir (Honira) | Hœnir | Hönir (`poetic-edda`); Honer (`prose-edda`); Hoener (`prose-edda` notes); Hæner (`heimskringla`) |
 | `vanir` | Vanir | Wanowie (Wanów) | Vanir | Wanes (`poetic-edda`; `saxo` notes); vans (`prose-edda`); Vanaland people (`heimskringla`) |
 | `ull` | Ull | Ull (Ulla) | Ullr | Uller (`prose-edda`) |
+| `asynjur` | Asynjur | Asynie (Asyń) | Ásynjur | Asynjes (`prose-edda`); Asinnen (`juengere-edda`) |
 | `gefjon` | Gefjon | Gefjon (Gefjon) | Gefjun (normalised) | Gefjun (`poetic-edda`, `prose-edda`); Gefion (`heimskringla`) |
 
 - Each English main form is recorded in the name map of at least one listed English edition, except Skadi: Bellows prints Skathi and Anderson Skade, and only the German edition prints Skadi.

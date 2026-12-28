@@ -1,0 +1,1211 @@
+# Khonsu. English draft, 2026-12-28.
+# Polish name for the translator: Chonsu (Chonsu), not declined.
+# Other Polish names: Mut (Mut); Bekhten, Bechten (not declined); Bent-Resht, Bent-Reszt (not declined);
+# Nefer-hetep and Pa-ari-sekher stay as printed (not declined); King Unas, Unas (Unasa); Rameses III, Ramzes III (Ramzesa III).
+id: khonsu
+pantheon: egyptian
+type: god
+name:
+  en: Khonsu
+original:
+  text: Khensu
+  lang: egy-Latn
+otherNames:
+  - text: Khensu
+    lang: en
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "83 p. 269"
+        volume: book-of-the-dead-2
+        pages: [65]
+        quotes:
+          - text: "I am the god Khensu"
+  - text: Chonsu
+    lang: en
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-renouf
+        passage: "p. 152"
+        volume: book-of-the-dead-renouf
+        pages: [234]
+        quotes:
+          - text: "But in the early copies Chonsu is taken in its"
+  - text: Khons
+    lang: en
+    cites:
+      - source: mueller
+        passage: "p. 34"
+        volume: mythology-of-all-races-12
+        pages: [60]
+        quotes:
+          - text: "Khons(u), the least important"
+domains:
+  - domain: moon
+    cites:
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. 149"
+        volume: legends-of-the-gods
+        pages: [275]
+        quotes:
+          - text: "He was the messenger of the gods, and travelled across the sky under the form of the Moon"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 33"
+        volume: gods-of-the-egyptians-2
+        pages: [63]
+        quotes:
+          - text: "identified by the Thebans with the Moon-god"
+          - text: "Khensu the Moon-god of later times"
+      - source: mueller
+        passage: "p. 34"
+        volume: mythology-of-all-races-12
+        pages: [60]
+        quotes:
+          - text: "also Khons(u)"
+          - text: "sumed the character of a moon-god"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0542957832500c71
+  - domain: healing
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 115"
+        volume: legends-of-the-gods
+        pages: [241]
+        quotes:
+          - text: "before Khensu"
+          - text: "he worked upon the daughter of the Prince of Bekhten with his magical power, and she"
+          - text: "became better (ie, was healed)"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 41"
+        volume: gods-of-the-egyptians-2
+        pages: [77]
+        quotes:
+          - text: "as soon as he had made use of his magical power the demon left her and she was healed straightway"
+          - text: "spoke to Khensu"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d1700d83290198ca
+  - domain: fertility
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 448"
+        volume: gods-of-the-egyptians-1
+        pages: [521]
+        quotes:
+          - text: 'her son Khensu was declared " to make women fruitful'
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 35"
+        volume: gods-of-the-egyptians-2
+        pages: [67]
+        quotes:
+          - text: "As Khensu-pa- khart"
+          - text: "through his agency women conceived, cattle became fertile, the germ grew in the egg"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 37"
+        volume: gods-of-the-egyptians-2
+        pages: [71]
+        quotes:
+          - text: "under the name of Khensu Nefer-hetep"
+          - text: "who made plants to grow, and fruit to ripen, and animals to conceive"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f2e4dddf17607ada
+  - domain: love
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 37"
+        volume: gods-of-the-egyptians-2
+        pages: [71]
+        quotes:
+          - text: "under the name of Khensu Nefer-hetep"
+          - text: "to men and women he was the god of love"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8354ed8a414d7c1c
+  - domain: messages
+    cites:
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. 149"
+        volume: legends-of-the-gods
+        pages: [275]
+        quotes:
+          - text: "He was the messenger of the gods"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 33"
+        volume: gods-of-the-egyptians-2
+        pages: [63]
+        quotes:
+          - text: 'Khensu occupied a very important position in the mythology of the period as the " messenger " of the great gods'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2bd8b555bcb0e189
+symbols:
+  - id: moon
+    name:
+      en: Crescent moon and disk
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 36"
+        volume: gods-of-the-egyptians-2
+        pages: [68]
+        quotes:
+          - text: "The forms in which Khensu is depicted"
+          - text: "He wears on his head the lunar disk in a crescent"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 37"
+        volume: gods-of-the-egyptians-2
+        pages: [71]
+        quotes:
+          - text: 'As " Khensu, the mighty'
+          - text: "heads rest the lunar crescent and disk"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fc50a7cd8e36fcc8
+  - id: hawk
+    name:
+      en: Hawk
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 117"
+        volume: legends-of-the-gods
+        pages: [243]
+        quotes:
+          - text: "by the command of Khensu"
+          - text: "now he was in the form of a golden hawk"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 36"
+        volume: gods-of-the-egyptians-2
+        pages: [68]
+        quotes:
+          - text: "The forms in which Khensu is depicted"
+          - text: "with the head of a hawk"
+      - source: mueller
+        passage: "p. 34"
+        volume: mythology-of-all-races-12
+        pages: [60]
+        quotes:
+          - text: "also Khons(u)"
+          - text: "he sometimes has the head of a hawk"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d12d903ae340659f
+  - id: lock-of-youth
+    name:
+      en: Lock of youth
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 36"
+        volume: gods-of-the-egyptians-2
+        pages: [68]
+        quotes:
+          - text: "As Khensu Nefer-hetep he appears"
+          - text: "the side of his head is the lock of youth"
+      - source: mueller
+        passage: "p. 34"
+        volume: mythology-of-all-races-12
+        pages: [60]
+        quotes:
+          - text: "also Khons(u)"
+          - text: "presented in human form, wearing a side- lock to indicate youth"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:336444cab6a6cfdd
+relatives:
+  - id: amun
+    kind: parent
+    name:
+      en: Amun
+    ref: amun
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 33"
+        volume: gods-of-the-egyptians-2
+        pages: [63]
+        quotes:
+          - text: "The third member of the great triad of Thebes was Khensu"
+          - text: "declared to be the son of Amen-Ra and Mut"
+      - source: mueller
+        passage: "p. 34"
+        volume: mythology-of-all-races-12
+        pages: [60]
+        quotes:
+          - text: "also Khons(u), the least important"
+          - text: "the union of Amen-Re* as the sun with Mut as the sky led to the theory that the moon was their child"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:64a065a8b1c1b0fe
+  - id: mut
+    kind: parent
+    name:
+      en: Mut
+    ref: mut
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 33"
+        volume: gods-of-the-egyptians-2
+        pages: [63]
+        quotes:
+          - text: "The third member of the great triad of Thebes was Khensu"
+          - text: "declared to be the son of Amen-Ra and Mut"
+      - source: mueller
+        passage: "p. 34"
+        volume: mythology-of-all-races-12
+        pages: [60]
+        quotes:
+          - text: "also Khons(u), the least important"
+          - text: "the union of Amen-Re* as the sun with Mut as the sky led to the theory that the moon was their child"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9f9c829368d41060
+  - id: sobek
+    kind: parent
+    name:
+      en: Sobek
+    ref: sobek
+    variant: v-sobek
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 366"
+        volume: mythology-of-all-races-12
+        pages: [474]
+        quotes:
+          - text: "Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a846d746e4cad44b
+  - id: hathor
+    kind: parent
+    name:
+      en: Hathor
+    ref: hathor
+    variant: v-sobek
+    oneSided: The page of Hathor was approved before this page was written.
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 366"
+        volume: mythology-of-all-races-12
+        pages: [474]
+        quotes:
+          - text: "Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:120bd9b1089dff04
+  - id: osiris
+    kind: parent
+    name:
+      en: Osiris
+    ref: osiris
+    variant: v-osiris
+    oneSided: The page of Osiris was approved before this page was written.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 36"
+        volume: gods-of-the-egyptians-2
+        pages: [68]
+        quotes:
+          - text: "he was readily identified with many forms of the young Sun-god, whether Horus or Ra"
+          - text: 'As a Horus god he became the son of Osiris, the " Bull of Amentet," and of one of the forms of'
+          - text: "Khensu, and they represent the Sun and the Moon"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:316a583347757005
+  - id: isis
+    kind: parent
+    name:
+      en: Isis
+    ref: isis
+    variant: v-osiris
+    oneSided: The page of Isis was approved before this page was written.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 36"
+        volume: gods-of-the-egyptians-2
+        pages: [68]
+        quotes:
+          - text: "he was readily identified with many forms of the young Sun-god, whether Horus or Ra"
+          - text: 'As a Horus god he became the son of Osiris, the " Bull of Amentet," and of one of the forms of'
+          - text: 'Isis, and as the " Bull of his mother'
+          - text: "Khensu, and they represent the Sun and the Moon"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fcd727abe769d997
+image: khonsu-pendant-met
+
+summary:
+  - id: summary-1
+    text:
+      en: "Khonsu, the scholar Budge writes, is the Egyptian god whom the people of Thebes took for the moon god."
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 33"
+        volume: gods-of-the-egyptians-2
+        pages: [63]
+        quotes:
+          - text: "Khensu was, in fact, the"
+          - text: "identified by the Thebans with the Moon-god"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:55b8902efd5bbd8d
+  - id: summary-2
+    text:
+      en: "There, Budge writes, he stands in a group of three as the son of [[amun|Amun]], the king of the gods, and the goddess Mut."
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 362"
+        volume: mythology-of-all-races-12
+        pages: [470]
+        quotes:
+          - text: "Sometimes the Theban triad was Amon, Amonet, and Mut"
+          - text: "the minor male god Khons(u), who usually took the place here occupied by Amonet"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 28"
+        volume: gods-of-the-egyptians-2
+        pages: [54]
+        quotes:
+          - text: "Amen-Ra, the king of the"
+          - text: "gods, in the New Empire was Mut"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 33"
+        volume: gods-of-the-egyptians-2
+        pages: [63]
+        quotes:
+          - text: "The third member of the great triad of Thebes was Khensu"
+          - text: "declared to be the son of Amen-Ra and Mut"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:23b825bdd300446b
+    flags:
+      - note: "The sentence rests only on group B (Müller and Budge) and names neither (guide, section 5). Recommended: “There, Budge writes, he stands in a group of three as the son of [[amun|Amun]], the king of the gods, and the goddess Mut.” The citations can stay."
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The sentence now names Budge, as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-3
+    text:
+      en: "Budge calls him the “traveller”, who journeys through the sky in the form of the moon."
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 33–34"
+        volume: gods-of-the-egyptians-2
+        pages: [63, 64]
+        quotes:
+          - text: "thus we see that, under the Early Empire, Khensu occupied"
+            page: 63
+          - text: 'the "traveller" who journeyed through the sky'
+            page: 63
+          - text: "under the form of the moon"
+            page: 64
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5510f25685633c62
+  - id: summary-4
+    text:
+      en: "In an Egyptian legend he travels to the land of Bekhten and heals a princess possessed by an evil spirit."
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 111"
+        volume: legends-of-the-gods
+        pages: [237]
+        quotes:
+          - text: "he found Bent-Resht..in the condition of a. woman who is possessed by @ spirit"
+          - text: "this spirit to be an evil one"
+      - source: legends-of-the-gods
+        passage: "p. 115"
+        volume: legends-of-the-gods
+        pages: [241]
+        quotes:
+          - text: "when this ged arrived in Bekhten"
+          - text: "before Khensu"
+          - text: "he worked upon the daughter of the Prince of Bekhten with his magical power, and she"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5009aa14ffb8916b
+myths:
+  - id: bekhten
+    title:
+      en: The princess of Bekhten
+    claims:
+      - id: bekhten-1
+        text:
+          en: "In an Egyptian legend a king of Egypt marries the beautiful eldest daughter of the Prince of Bekhten."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 109"
+            volume: legends-of-the-gods
+            pages: [235]
+            quotes:
+              - text: "the Prince of Bekhten [also] caused his gifts to be brought, and he set his eldest daughter at the head of them all"
+              - text: "maiden was beautiful"
+              - text: "he wrote down as her title, “Great Royal Wife"
+              - text: "when His® Majesty arrived in Egypt"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:96d204ee946feef1
+      - id: bekhten-2
+        text:
+          en: "Later her younger sister Bent-Resht falls ill, and an ambassador asks the king to send a man of learning."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 109–111"
+            volume: legends-of-the-gods
+            pages: [235, 237]
+            quotes:
+              - text: "An ambassador of the Prince of Bekhten"
+                page: 235
+              - text: "on behalf of Bent-Resht"
+                page: 237
+              - text: "younger sister of the Royal Wife Ra-neferu"
+                page: 237
+              - text: "disease hath penetrated into her members"
+                page: 237
+              - text: "I beseech Thy Majesty to send a man of learning"
+                page: 237
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6734db10f15125fb
+      - id: bekhten-3
+        text:
+          en: "The scribe who is sent finds that an evil spirit possesses her, and the Prince then asks for a god."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 111–113"
+            volume: legends-of-the-gods
+            pages: [237, 239]
+            quotes:
+              - text: "And the royal scribe"
+                page: 237
+              - text: "he found Bent-Resht..in the condition of a. woman who is possessed by @ spirit"
+                page: 237
+              - text: "this spirit to be an evil one"
+                page: 237
+              - text: "command that a god be brought hither"
+                page: 239
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:382e30b3e35fcede
+      - id: bekhten-4
+        text:
+          en: "The king prays to the god as Khonsu Nefer-hetep, whose statue is carried to that of a second form, Khonsu Pa-ari-sekher."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 113"
+            volume: legends-of-the-gods
+            pages: [239]
+            quotes:
+              - text: "His Majesty spake a second time? in the presence of Khensu in Thebes, [called] “ Nefer-Hetep"
+              - text: "Then Khensu in Thebes, [called] “ Nefer-Hetep,” was carried to Khensu, [called] “Pa-ari-sekher"
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. lvi"
+            volume: legends-of-the-gods
+            pages: [92]
+            quotes:
+              - text: "carried the statue of this god to the place where was thé statue of Khensu surnamed “ Pa-ari-sekher"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a1092b2e2a9df3ab
+      - id: bekhten-5
+        text:
+          en: "This second Khonsu is the god who drives away the spirits that attack."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 113"
+            volume: legends-of-the-gods
+            pages: [239]
+            quotes:
+              - text: "Khensu, [called] “Pa-ari-sekher,” the great god who driveth away the spirits which attack"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6896191236527e8a
+      - id: bekhten-6
+        text:
+          en: "The king asks that he may go to Bekhten, and Nefer-hetep bows his head deeply twice."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 113"
+            volume: legends-of-the-gods
+            pages: [239]
+            quotes:
+              - text: "spake before Khensu in Thebes, [called] “ Nefer-Hetep"
+              - text: "permit thou that he may"
+              - text: "depart to Bekhten"
+              - text: "inclined his head with a deep inclination twice"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:54eb684474f969ed
+      - id: bekhten-7
+        text:
+          en: "Then Nefer-hetep passes his protective power into the other Khonsu in a fourfold measure."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 113–115"
+            volume: legends-of-the-gods
+            pages: [239, 241]
+            quotes:
+              - text: "And Khensu in Thebes, [called] “ Nefer-Hetep"
+                page: 239
+              - text: "he made [his] protective power to pass into Khensu"
+                page: 241
+              - text: "in a fourfold mea- sure"
+                page: 241
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:97edcb8206e2b5ca
+  - id: hawk-of-gold
+    title:
+      en: The golden hawk
+    claims:
+      - id: gold-1
+        text:
+          en: "Khonsu sets out in a great boat with five smaller ones, and reaches Bekhten after one year and five months."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 115"
+            volume: legends-of-the-gods
+            pages: [241]
+            quotes:
+              - text: "commanded that Khensu"
+              - text: "should set out on his journey in a great boat, [accompanied by] five smaller boats"
+              - text: "arrived in Bekhten at the end of. a period of one year and five months"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a1ec3bfcb5c3a382
+      - id: gold-2
+        text:
+          en: "He works on Bent-Resht with his magical power, and she is healed at once."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 115"
+            volume: legends-of-the-gods
+            pages: [241]
+            quotes:
+              - text: "before Khensu"
+              - text: "place where Bent-Resht was, he worked upon the daughter of the Prince of Bekhten with his magical power, and she"
+              - text: "became better (ie, was healed)"
+              - text: "straightway"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1bf465eee7eeb111
+      - id: gold-3
+        text:
+          en: "The spirit calls itself his servant and says that it will return to the place it came from."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 115"
+            volume: legends-of-the-gods
+            pages: [241]
+            quotes:
+              - text: "this spirit which had been with her said, in the presence of Khensu"
+              - text: "O great god, who dost drive “away the spirits which attack! Bekhten is thy city, “the people thereof, both men and women, are thy “servants, and I myself am thy servant"
+                shown:
+                  en:
+                    text: "O great god, who dost drive away the spirits which attack! Bekhten is thy city, the people thereof, both men and women, are thy servants, and I myself am thy servant."
+              - text: "depart unto the place whence I came"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b5b9f5ec8afe2e97
+      - id: gold-4
+        text:
+          en: "At its wish the Prince holds a festival for the god and the spirit, and the spirit departs in peace."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 117"
+            volume: legends-of-the-gods
+            pages: [243]
+            quotes:
+              - text: "Majesty will command that a happy day"
+              - text: "with the Prince of Bekhten"
+              - text: "he made a happy day (i.e., festival) on their. behalf, and [then] the. spirit departed in peace unto the place which he loved, by the command of Khensu"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4c3f2279e8206157
+      - id: gold-5
+        text:
+          en: "The Prince then decides not to let the god go back to Egypt."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 117"
+            volume: legends-of-the-gods
+            pages: [243]
+            quotes:
+              - text: "It hath happened that this god hath been"
+              - text: "I will not permit him “to depart to Egypt"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:56373956c91bc2c9
+      - id: gold-6
+        text:
+          en: "After three years and nine months the sleeping Prince sees the god leave his shrine as a golden hawk and fly away to Egypt."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 117"
+            volume: legends-of-the-gods
+            pages: [243]
+            quotes:
+              - text: "this god had tarried for three years and nine months in Bekhten"
+              - text: "the Prince of Bekhten, who was lying down asleep on his bed, saw this god come forth outside his shrine (now he was in the form of a golden hawk), and he flew up into the heavens and departed to Egypt"
+                shown:
+                  en:
+                    text: "[T]he Prince of Bekhten [...] saw this god come forth outside his shrine (now he was in the form of a golden hawk), and he flew up into the heavens and departed to Egypt"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3424fc0281425026
+      - id: gold-7
+        text:
+          en: "He sends the god’s image home with many gifts, and in Thebes Khonsu places them all before Nefer-hetep."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 119"
+            volume: legends-of-the-gods
+            pages: [245]
+            quotes:
+              - text: "the Prince of Bekhten permitted [the image of] the god to set out for Egypt, and he gave him many great gifts"
+              - text: "when they had arrived in peace in Thebes, Khensu"
+              - text: "he placed the offerings which the Prince of Bekhten kad given unto him, beautiful things of all kinds, before Khensu in Thebes, [called] “Nefer-Hetep"
+              - text: "he gave nothing thereof whatsoever to his [own] temple"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ed16e5d17dc24997
+  - id: traveller
+    title:
+      en: The traveller in the sky
+    claims:
+      - id: traveller-1
+        text:
+          en: "In a spell for a cat stung by a scorpion, Khonsu travels over the Two Lands, that is, Egypt, by day and by night."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 145"
+            volume: legends-of-the-gods
+            pages: [271]
+            quotes:
+              - text: "THE CHAPTER OF CASTING A SPELL ON THE CAT"
+              - text: "A scorpion hath “stung her"
+          - source: legends-of-the-gods
+            passage: "p. 149"
+            volume: legends-of-the-gods
+            pages: [275]
+            quotes:
+              - text: "thy leg-bones are the leg-bones of “Khensu,’ 29 who ‘travelleth over all the Two Lands “by day and by night"
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. lxxviii"
+            volume: legends-of-the-gods
+            pages: [118]
+            quotes:
+              - text: "the Two Lands, ie., Egypt."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:59c1a48a8632b05c
+      - id: traveller-2
+        text:
+          en: "Budge explains that he is the messenger of the gods and crosses the sky in the form of the moon."
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. 149"
+            volume: legends-of-the-gods
+            pages: [275]
+            quotes:
+              - text: "He was the messenger of the gods, and travelled across the sky under the form of the Moon"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:381e9424e2141165
+      - id: traveller-3
+        text:
+          en: "His name, Budge writes after the scholar Brugsch, comes from a word that means “to travel, to move about, to run”."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 33"
+            volume: gods-of-the-egyptians-2
+            pages: [63]
+            quotes:
+              - text: 'to Dr. Brugsch,1 the name " Khensu " is derived from the root'
+              - text: '"to travel, to move about, to run,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0afa57206d927498
+      - id: traveller-4
+        text:
+          en: "The scholar Müller writes that it seems to mean “the Roamer, the Wanderer”, perhaps the reason why the Greeks identified him with Heracles."
+        cites:
+          - source: mueller
+            passage: "p. 34"
+            volume: mythology-of-all-races-12
+            pages: [60]
+            quotes:
+              - text: "also Khons(u)"
+              - text: 'His name seems to mean "the Roamer, the Wanderer," and it was perhaps for this reason that the Greeks identified him with Herakles'
+        check:
+          verdict: partly
+          note: "“Takes it to mean” is stronger than the passage, which says that the name only “seems to mean” this. The rest is carried."
+          date: 2026-12-28
+          fingerprint: sha256:f331aa1ae991e799
+      - id: traveller-5
+        text:
+          en: "Inscriptions on his temple at Thebes, Budge writes, call him the “moon by night” and liken him as the new moon to a mighty bull."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 35"
+            volume: gods-of-the-egyptians-2
+            pages: [67]
+            quotes:
+              - text: "inscriptions on the temple of Khensu at Thebes"
+              - text: '" moon by night "'
+              - text: "new moon he is likened to a mighty, or fiery bull"
+        check:
+          verdict: partly
+          note: "The passage speaks of inscriptions “on the temple”, not in it, and it likens the god himself, “as the new moon”, to a mighty or fiery bull; it does not compare the new moon to a bull."
+          date: 2026-12-28
+          fingerprint: sha256:668d1202d7ecb041
+  - id: giver
+    title:
+      en: God of growth and love
+    claims:
+      - id: giver-1
+        text:
+          en: "As “the Babe”, Budge writes, Khonsu makes the light of the crescent moon shine upon the earth."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 35"
+            volume: gods-of-the-egyptians-2
+            pages: [67]
+            quotes:
+              - text: "the god Khensu-pa-khart"
+              - text: '"Khensu the Babe,"'
+              - text: "As Khensu-pa- khart"
+              - text: "he caused to shine upon the earth the beautiful light of the crescent moon"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7313c74da8871391
+      - id: giver-2
+        text:
+          en: "Through him women conceive, cattle become fertile and the germ grows in the egg."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 35"
+            volume: gods-of-the-egyptians-2
+            pages: [67]
+            quotes:
+              - text: "As Khensu-pa- khart"
+              - text: "through his agency women conceived, cattle became fertile, the germ grew in the egg"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9f31868f306a831f
+      - id: giver-3
+        text:
+          en: "As Khonsu Nefer-hetep, Budge adds, he makes plants grow and fruit ripen, and he is the god of love to men and women."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 37"
+            volume: gods-of-the-egyptians-2
+            pages: [71]
+            quotes:
+              - text: "under the name of Khensu Nefer-hetep"
+              - text: "who made plants to grow, and fruit to ripen"
+              - text: "to men and women he was the god of love"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6fe3ace1e8b283bd
+      - id: giver-4
+        text:
+          en: "This Khonsu was thought to have absolute power over the evil spirits that bring sickness, madness and death."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 37"
+            volume: gods-of-the-egyptians-2
+            pages: [71]
+            quotes:
+              - text: "under the name of Khensu Nefer-hetep"
+              - text: "he was also supposed to possess absolute power over the evil spirits"
+              - text: "pains, sicknesses, and diseases, and produced decay, and madness, and death"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:39178d5fcf15be82
+  - id: dead
+    title:
+      en: Khonsu and the dead
+    claims:
+      - id: dead-1
+        text:
+          en: "A text about the dead King Unas, Budge writes, tells how he hunts the gods and eats them."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 37–38"
+            volume: gods-of-the-egyptians-1
+            pages: [64, 65]
+            quotes:
+              - text: "The dead king in the texts of Unas"
+                page: 64
+              - text: "The gods upon whose bodies Unas fed were snared"
+                page: 65
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 33"
+            volume: gods-of-the-egyptians-2
+            pages: [63]
+            quotes:
+              - text: "describes how he hunted, and killed, and ate the gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5e91a89dc845d3f7
+      - id: dead-2
+        text:
+          en: "In it Khonsu is the messenger whom the king sends out to meet the gods, and he kills them for the king."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 33"
+            volume: gods-of-the-egyptians-2
+            pages: [63]
+            quotes:
+              - text: 'mention is made of the god " Khensu the'
+              - text: 'who "cut their throats for'
+              - text: 'described as the " messenger whom he sent out to meet them.'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:84b8be9e64794aad
+      - id: dead-3
+        text:
+          en: "In the *Book of the Dead* a dead man, changed into a Bennu bird, calls himself Khonsu, who drives back all that oppose him."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "83 p. 268–269"
+            volume: book-of-the-dead-2
+            pages: [64, 65]
+            quotes:
+              - text: "THE CHAPTER OF MAKING THE TRANS- FORMATION INTO (2) A Bennu Birp"
+                page: 64
+              - text: "the overseer of the seal, Nu, trium- phant, saith"
+                page: 64
+              - text: "I am the god Khensu,’ “who driveth back all that oppose him"
+                page: 65
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:eed7cad50ab1164e
+      - id: dead-4
+        text:
+          en: "In the early copies of this chapter, the translator Renouf notes, the name Khonsu has its original sense, “the chaser”."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-renouf
+            passage: "p. 152"
+            volume: book-of-the-dead-renouf
+            pages: [234]
+            quotes:
+              - text: 'The later recensions have " I am Chonsu'
+              - text: "But in the early copies Chonsu is taken in its"
+              - text: "primitive sense the chaser"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:82f851f33379fd5e
+        flags:
+          - note: "“The word” has nothing to refer to: no word was spoken of before, and the reader has to guess that the name Khonsu is meant. Recommended: “In the early copies of this chapter, the translator Renouf notes, the name Khonsu has its original sense, “the chaser”.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says “the name Khonsu”, as recommended (standing rule of the owner, 2026-12-24)."
+variants:
+  - id: v-sobek
+    of: summary-2
+    title:
+      en: Son of Sobek and Hathor
+    claims:
+      - id: v-sobek-1
+        text:
+          en: "At Ombos, Müller writes, Khonsu appears as the son of [[sobek|Sobek]], who had become a sun god, and of [[hathor|Hathor]], the sky."
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: "p. 366"
+            volume: mythology-of-all-races-12
+            pages: [474]
+            quotes:
+              - text: "Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d579ccf78357e2cd
+  - id: v-osiris
+    of: summary-2
+    title:
+      en: Son of Osiris and Isis
+    claims:
+      - id: v-osiris-1
+        text:
+          en: "As a god identified with [[horus|Horus]], Budge writes, Khonsu became the son of [[osiris|Osiris]] and of one of the forms of [[isis|Isis]]."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 36"
+            volume: gods-of-the-egyptians-2
+            pages: [68]
+            quotes:
+              - text: "he was readily identified with many forms of the young Sun-god, whether Horus or Ra"
+              - text: 'As a Horus god he became the son of Osiris, the " Bull of Amentet," and of one of the forms of'
+              - text: 'Isis, and as the " Bull of his mother'
+              - text: "Khensu, and they represent the Sun and the Moon"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d32e35988b331f96
+  - id: v-bastet
+    of: summary-2
+    title:
+      en: Son of Bastet
+    noRelative: Bastet stands here for Mut, with whom she was identified at Thebes, and the father is still Amun; it is no other family.
+    claims:
+      - id: v-bastet-1
+        text:
+          en: "At Thebes, Budge writes, [[bastet|Bastet]] was identified with Mut, and Khonsu is called her son too."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 447–448"
+            volume: gods-of-the-egyptians-1
+            pages: [520, 521]
+            quotes:
+              - text: "Bast is identified with Mut at Thebes"
+                page: 520
+              - text: "the offspring of the two deities is Khensu"
+                page: 520
+              - text: "her son Khensu was declared"
+                page: 521
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3be0a2c3e80df666
+  - id: v-youth
+    of: worship-5
+    title:
+      en: A youth with a side-lock
+    claims:
+      - id: v-youth-1
+        text:
+          en: "Müller writes that he usually has a human form with a side-lock, a sign of youth, and only later sometimes a hawk’s head."
+        cites:
+          - source: mueller
+            passage: "p. 34"
+            volume: mythology-of-all-races-12
+            pages: [60]
+            quotes:
+              - text: "also Khons(u)"
+              - text: "presented in human form, wearing a side- lock to indicate youth; but later, like Horus, he sometimes has the head of a hawk"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d040a9fc5a679659
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: "The chief centre of his worship in later times, Budge writes, was Thebes, where King Rameses III built him a temple."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 34"
+            volume: gods-of-the-egyptians-2
+            pages: [64]
+            quotes:
+              - text: "The chief centre of the worship of Khensu in the latter part of the dynastic period was Thebes, where Rameses III. built the"
+              - text: "House of Khensu in Thebes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c9276a2cb71a9680
+      - id: worship-2
+        text:
+          en: "The legend of Bekhten, Budge explains, was written for the priests of his temple there, who wished to magnify their god."
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. liii–liv"
+            volume: legends-of-the-gods
+            pages: [89, 90]
+            quotes:
+              - text: "in the temple of Khensu at Thebes"
+                page: 89
+              - text: "the legend was written in the interests of the priests of the temple of, Kheisu"
+                page: 89
+              - text: "wished to magnify their god and his power to cast out devils"
+                page: 90
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9e4e1860487c595e
+      - id: worship-3
+        text:
+          en: "Sacred dog-headed apes, Budge writes, were kept in many temples of moon gods, such as his at Thebes."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 364–365"
+            volume: gods-of-the-egyptians-2
+            pages: [480, 481]
+            quotes:
+              - text: "commonly known as the Dog-headed Ape"
+                page: 480
+              - text: "sacred cynocephali were kept in many temples which were dedicated to lunar gods, e.g., of Khensu at Thebes"
+                page: 481
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d4613858cd2f0a24
+        flags:
+          - note: "The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended: “Sacred dog-headed apes, Budge writes, were kept in many temples of moon gods, such as his at Thebes.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now names Budge, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-4
+        text:
+          en: "At Hermopolis, Budge writes, he was in late times wholly identified with [[thoth|Thoth]], who is also a moon god."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 33"
+            volume: gods-of-the-egyptians-2
+            pages: [63]
+            quotes:
+              - text: "Thoth as the Moon-god"
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 35"
+            volume: gods-of-the-egyptians-2
+            pages: [67]
+            quotes:
+              - text: "at Khemennu (Hermopolis)"
+              - text: "in the late dynastic times he was wholly identified with Thoth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:82fbed2272fdc838
+      - id: worship-5
+        text:
+          en: "On the monuments, Budge writes, he usually has a man’s body and a hawk’s head, and may wear the disk and crescent of the moon."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 36"
+            volume: gods-of-the-egyptians-2
+            pages: [68]
+            quotes:
+              - text: "The forms in which Khensu is depicted on the monuments"
+              - text: "he has usually the body of a man with the head of a hawk"
+              - text: "He wears on his head the lunar disk in a crescent"
+        check:
+          verdict: partly
+          note: "The passage gives the disk and crescent as one of three headdresses (“or the solar disk with a uraeus, or the solar disk with the plumes and a uraeus”); the sentence says that he wears it, as if always or usually. The body and the head are carried."
+          date: 2026-12-28
+          fingerprint: sha256:7178325062c120d4
+        flags:
+          - note: "The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended, together with the verdict: “On the monuments, Budge writes, he usually has a man’s body and a hawk’s head, and may wear the disk and crescent of the moon.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now names Budge and says “may wear”, as recommended (standing rule of the owner, 2026-12-24)."
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: "In a list of the gods of the months that Budge prints, the ninth month of the year belongs to Khonsu."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 292–293"
+            volume: gods-of-the-egyptians-2
+            pages: [402, 403]
+            quotes:
+              - text: "The Gods and Goddesses of the Months of the Year"
+                page: 402
+              - text: "9. n^xcjurf ="
+                page: 403
+              - text: "God Khensu"
+                page: 403
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:753716a3b8e4b1d0
+flags:
+  - note: "The title of the block “giver”, “Giver of life and love”, says more than its sentences: no passage calls him a giver of life or of love. They tell of fertility, growth, love and power over evil spirits. Recommended: “God of growth and love”."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "The title is now “God of growth and love”, as recommended (standing rule of the owner, 2026-12-24)."

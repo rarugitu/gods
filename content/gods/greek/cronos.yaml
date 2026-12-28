@@ -5,6 +5,7 @@ pantheon: greek
 type: god
 name:
   en: Cronos
+  pl: Kronos
 original:
   text: Κρόνος
   lang: grc
@@ -46,6 +47,7 @@ symbols:
   - id: sickle
     name:
       en: sickle
+      pl: sierp
     cites:
       - source: hesiod
         work: theogony
@@ -85,6 +87,7 @@ relatives:
     kind: parent
     name:
       en: Gaia
+      pl: Gaja
     ref: gaia
     cites:
       - source: hesiod
@@ -111,6 +114,7 @@ relatives:
     kind: parent
     name:
       en: Heaven
+      pl: Niebo
     ref: heaven
     cites:
       - source: hesiod
@@ -135,6 +139,7 @@ relatives:
     kind: sibling
     name:
       en: Ocean
+      pl: Okeanos
     ref: ocean
     cites:
       - source: hesiod
@@ -154,6 +159,7 @@ relatives:
     kind: sibling
     name:
       en: Coeus
+      pl: Kojos
     ref: coeus
     cites:
       - source: hesiod
@@ -174,6 +180,7 @@ relatives:
     kind: sibling
     name:
       en: Crius
+      pl: Krios
     ref: crius
     cites:
       - source: hesiod
@@ -194,6 +201,7 @@ relatives:
     kind: sibling
     name:
       en: Hyperion
+      pl: Hyperion
     ref: hyperion
     cites:
       - source: hesiod
@@ -214,6 +222,7 @@ relatives:
     kind: sibling
     name:
       en: Iapetus
+      pl: Japet
     ref: iapetus
     cites:
       - source: hesiod
@@ -234,6 +243,7 @@ relatives:
     kind: sibling
     name:
       en: Theia
+      pl: Teja
     ref: theia
     cites:
       - source: hesiod
@@ -254,6 +264,7 @@ relatives:
     kind: sibling
     name:
       en: Rhea
+      pl: Rea
     ref: rhea
     cites:
       - source: hesiod
@@ -274,6 +285,7 @@ relatives:
     kind: sibling
     name:
       en: Themis
+      pl: Temida
     ref: themis
     cites:
       - source: hesiod
@@ -294,6 +306,7 @@ relatives:
     kind: sibling
     name:
       en: Mnemosyne
+      pl: Mnemosyne
     ref: mnemosyne
     cites:
       - source: hesiod
@@ -314,6 +327,7 @@ relatives:
     kind: sibling
     name:
       en: Phoebe
+      pl: Fojbe
     ref: phoebe
     cites:
       - source: hesiod
@@ -334,6 +348,7 @@ relatives:
     kind: sibling
     name:
       en: Tethys
+      pl: Tetys
     ref: tethys
     cites:
       - source: hesiod
@@ -354,6 +369,7 @@ relatives:
     kind: consort
     name:
       en: Rhea
+      pl: Rea
     ref: rhea
     cites:
       - source: hesiod
@@ -381,6 +397,7 @@ relatives:
     kind: consort
     name:
       en: Philyra
+      pl: Filyra
     ref: philyra
     cites:
       - source: apollodorus
@@ -399,6 +416,7 @@ relatives:
     kind: consort
     name:
       en: Euonyme
+      pl: Euonyme
     ref: euonyme
     variant: v-epimenides
     cites:
@@ -418,6 +436,7 @@ relatives:
     kind: child
     name:
       en: Hestia
+      pl: Hestia
     ref: hestia
     otherParent: consort-rhea
     cites:
@@ -438,6 +457,7 @@ relatives:
     kind: child
     name:
       en: Demeter
+      pl: Demeter
     ref: demeter
     otherParent: consort-rhea
     cites:
@@ -459,6 +479,7 @@ relatives:
     kind: child
     name:
       en: Hera
+      pl: Hera
     ref: hera
     otherParent: consort-rhea
     cites:
@@ -486,6 +507,7 @@ relatives:
     kind: child
     name:
       en: Hades
+      pl: Hades
     ref: hades
     otherParent: consort-rhea
     cites:
@@ -506,6 +528,7 @@ relatives:
     kind: child
     name:
       en: Poseidon
+      pl: Posejdon
     ref: poseidon
     otherParent: consort-rhea
     cites:
@@ -534,6 +557,7 @@ relatives:
     kind: child
     name:
       en: Zeus
+      pl: Zeus
     ref: zeus
     otherParent: consort-rhea
     cites:
@@ -554,6 +578,7 @@ relatives:
     kind: child
     name:
       en: Chiron
+      pl: Chiron
     ref: chiron
     otherParent: consort-philyra
     cites:
@@ -573,6 +598,7 @@ relatives:
     kind: child
     name:
       en: Furies
+      pl: Erynie
     ref: furies
     variant: v-epimenides
     otherParent: consort-euonyme
@@ -593,6 +619,7 @@ relatives:
     kind: member-of
     name:
       en: Titans
+      pl: Tytani
     ref: titans
     cites:
       - source: hesiod
@@ -620,6 +647,7 @@ relatives:
     kind: counterpart
     name:
       en: Saturn
+      pl: Saturn
     ref: roman/saturn
     cites:
       - source: smith
@@ -639,6 +667,7 @@ summary:
   - id: s1
     text:
       en: Cronos is the youngest of the [[titans|Titans]], who are children of [[gaia|Gaia]], the Earth, and of Heaven.
+      pl: "Kronos jest najmłodszym z [[titans|Tytanów]], dzieci [[gaia|Gai]], czyli Ziemi, i Nieba."
     cites:
       - source: hesiod
         work: theogony
@@ -665,6 +694,7 @@ summary:
   - id: s2
     text:
       en: He attacks his father with a sickle, and he is king of the gods before [[zeus|Zeus]].
+      pl: "Atakuje sierpem swojego ojca, a przed [[zeus|Zeusem]] to on jest królem bogów."
     cites:
       - source: hesiod
         work: theogony
@@ -696,6 +726,7 @@ summary:
   - id: s3
     text:
       en: His wife is his sister Rhea, who bears him [[hestia|Hestia]], [[demeter|Demeter]], [[hera|Hera]], [[hades|Hades]], [[poseidon|Poseidon]] and Zeus.
+      pl: "Za żonę ma swoją siostrę Reę, która rodzi mu [[hestia|Hestię]], [[demeter|Demeter]], [[hera|Herę]], [[hades|Hadesa]], [[poseidon|Posejdona]] i Zeusa."
     cites:
       - source: hesiod
         work: theogony
@@ -726,6 +757,7 @@ summary:
   - id: s4
     text:
       en: Because he has learned that his own son will overcome him, he swallows his children at birth.
+      pl: "Ponieważ dowiedział się, że pokona go własny syn, połyka swoje dzieci zaraz po ich narodzinach."
     cites:
       - source: hesiod
         work: theogony
@@ -743,6 +775,7 @@ summary:
   - id: s5
     text:
       en: Zeus escapes, because Cronos is given a stone to swallow in his place, and later overcomes him.
+      pl: "Zeus unika tego losu, ponieważ zamiast niego Kronos dostaje do połknięcia kamień, a później syn pokonuje ojca."
     cites:
       - source: hesiod
         work: theogony
@@ -764,10 +797,12 @@ myths:
   - id: fall
     title:
       en: The fall of Heaven
+      pl: Upadek Nieba
     claims:
       - id: fall-1
         text:
           en: Heaven hides his children by [[gaia|Gaia]] in a secret place within her as soon as each is born.
+          pl: "Niebo ukrywa każde dziecko, które rodzi mu [[gaia|Gaja]], w tajemnym miejscu w jej wnętrzu, gdy tylko przyjdzie ono na świat."
         cites:
           - source: hesiod
             work: theogony
@@ -786,6 +821,7 @@ myths:
       - id: fall-2
         text:
           en: Gaia shapes a great sickle of grey flint and asks her sons to punish their father.
+          pl: "Gaja sporządza wielki sierp z szarego krzemienia i prosi synów, by ukarali swojego ojca."
         cites:
           - source: hesiod
             work: theogony
@@ -805,6 +841,7 @@ myths:
       - id: fall-3
         text:
           en: Fear seizes them all, but then Cronos takes courage and tells his mother that he will do the deed.
+          pl: "Wszystkich ogarnia strach, ale potem Kronos zdobywa się na odwagę i mówi matce, że dokona tego czynu."
         cites:
           - source: hesiod
             work: theogony
@@ -818,6 +855,9 @@ myths:
               - text: Mother, I will undertake to do this deed, for I reverence not our father of evil name, for he first thought of doing shameful things.
                 shown:
                   en: {}
+                  pl:
+                    text: Matko, podejmę się tego dokonać, bo nie czczę naszego ojca o złej sławie, gdyż to on pierwszy obmyślił haniebne czyny.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -825,6 +865,7 @@ myths:
       - id: fall-4
         text:
           en: She hides him in an ambush, puts the sickle in his hands and reveals the whole plot to him.
+          pl: "Gaja ukrywa go w zasadzce, wkłada mu w ręce sierp i wyjawia cały plan."
         cites:
           - source: hesiod
             work: theogony
@@ -843,6 +884,7 @@ myths:
       - id: fall-5
         text:
           en: When Heaven comes at night and lies about Gaia, Cronos reaches out from the ambush and castrates him with the sickle.
+          pl: "Gdy Niebo przychodzi nocą i rozpościera się wokół Gai, Kronos wyciąga rękę z zasadzki i kastruje ojca sierpem."
         cites:
           - source: hesiod
             work: theogony
@@ -867,6 +909,7 @@ myths:
       - id: fall-6
         text:
           en: From the blood Gaia later bears the [[furies|Furies]], the Giants and the nymphs called Meliae.
+          pl: "Z krwi Nieba Gaja rodzi później [[furies|Erynie]], Gigantów i nimfy zwane Meliadami."
         cites:
           - source: hesiod
             work: theogony
@@ -892,6 +935,7 @@ myths:
       - id: fall-7
         text:
           en: Cronos throws what he has cut off into the sea, and in the foam around it [[aphrodite|Aphrodite]] grows.
+          pl: "To, co odciął, Kronos wrzuca do morza, a w pianie, która zbiera się wokół, wyrasta [[aphrodite|Afrodyta]]."
         cites:
           - source: hesiod
             work: theogony
@@ -916,6 +960,7 @@ myths:
       - id: fall-8
         text:
           en: Heaven calls his sons Titans in reproach and says that vengeance for the deed will come afterwards.
+          pl: "Niebo z wyrzutem nazywa swoich synów Tytanami i mówi, że później nadejdzie zemsta za ten czyn."
         cites:
           - source: hesiod
             work: theogony
@@ -934,10 +979,12 @@ myths:
   - id: reign
     title:
       en: The reign of Cronos
+      pl: Panowanie Kronosa
     claims:
       - id: reign-1
         text:
           en: In Apollodorus, the Titans dethrone Heaven, bring their brothers up from [[glossary:tartarus|Tartarus]] and give the rule to Cronos.
+          pl: "U Apollodorosa Tytani pozbawiają Niebo tronu, wyprowadzają swoich braci z [[glossary:tartarus|Tartaru]] i oddają władzę Kronosowi."
         cites:
           - source: apollodorus
             work: library
@@ -962,6 +1009,7 @@ myths:
       - id: reign-2
         text:
           en: He binds these brothers, the [[glossary:cyclopes|Cyclopes]] among them, and shuts them up in Tartarus again.
+          pl: "Kronos wiąże tych braci, wśród nich [[glossary:cyclopes|Cyklopów]], i znów zamyka ich w Tartarze."
         cites:
           - source: apollodorus
             work: library
@@ -987,6 +1035,7 @@ myths:
       - id: reign-3
         text:
           en: In *Works and Days*, Hesiod tells that the first people, a golden race, live while Cronos reigns in heaven.
+          pl: "W *Pracach i dniach* Hezjod opowiada, że pierwsi ludzie, złoty ród, żyją w czasach, gdy w niebie króluje Kronos."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1006,6 +1055,7 @@ myths:
       - id: reign-4
         text:
           en: They live like gods, free from toil, grief and old age.
+          pl: "Żyją jak bogowie, wolni od trudu, smutku i starości."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1018,6 +1068,9 @@ myths:
                 shown:
                   en:
                     text: And they lived like gods without sorrow of heart, remote and free from toil and grief
+                  pl:
+                    text: I żyli jak bogowie, z sercem bez trosk, dalecy i wolni od trudu i smutku
+                    ours: true
               - text: miserable age rested not on them
         check:
           verdict: supported
@@ -1026,6 +1079,7 @@ myths:
       - id: reign-5
         text:
           en: The earth bears them plenty of fruit of its own accord.
+          pl: "Ziemia sama z siebie rodzi im mnóstwo owoców."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1042,6 +1096,7 @@ myths:
       - id: reign-6
         text:
           en: When they die, it is as if sleep overcomes them.
+          pl: "Gdy umierają, jest tak, jakby zmorzył ich sen."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1058,6 +1113,7 @@ myths:
       - id: reign-7
         text:
           en: Afterwards they roam the earth as kindly spirits and guard mortals.
+          pl: "Potem krążą po ziemi jako życzliwe duchy i strzegą śmiertelnych."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1076,10 +1132,12 @@ myths:
   - id: children
     title:
       en: The swallowed children
+      pl: Połknięte dzieci
     claims:
       - id: children-1
         text:
           en: Cronos learns from his parents that his own son is destined to overcome him.
+          pl: "Kronos dowiaduje się od swoich rodziców, że jest mu przeznaczone ulec własnemu synowi."
         cites:
           - source: hesiod
             work: theogony
@@ -1111,6 +1169,7 @@ myths:
       - id: children-2
         text:
           en: So that no other god of his family shall be king, he keeps watch and swallows each child of Rhea at birth.
+          pl: "Aby żaden inny bóg z jego rodu nie został królem, Kronos czuwa i połyka każde dziecko Rei zaraz po narodzinach."
         cites:
           - source: hesiod
             work: theogony
@@ -1130,6 +1189,7 @@ myths:
       - id: children-3
         text:
           en: When Rhea is about to bear [[zeus|Zeus]], she asks her parents, Gaia and Heaven, to help her hide the birth.
+          pl: "Gdy Rea ma już urodzić [[zeus|Zeusa]], prosi swoich rodziców, Gaję i Niebo, by pomogli jej ukryć narodziny."
         cites:
           - source: hesiod
             work: theogony
@@ -1148,6 +1208,7 @@ myths:
       - id: children-4
         text:
           en: She also wants Cronos to pay for what he did to his father and to the children.
+          pl: "Chce też, by Kronos zapłacił za to, co zrobił swojemu ojcu i dzieciom."
         cites:
           - source: hesiod
             work: theogony
@@ -1170,6 +1231,7 @@ myths:
       - id: children-5
         text:
           en: Gaia hides the child in Crete and gives Cronos a great stone in swaddling clothes, which he swallows instead.
+          pl: "Gaja ukrywa dziecko na Krecie i daje Kronosowi wielki kamień owinięty w powijaki, a on połyka go zamiast syna."
         cites:
           - source: hesiod
             work: theogony
@@ -1190,6 +1252,7 @@ myths:
       - id: children-6
         text:
           en: Years later, beguiled by Gaia and vanquished by Zeus, Cronos brings his children up again, and the stone comes first.
+          pl: "Po latach Kronos, zwiedziony przez Gaję i pokonany przez Zeusa, zwraca swoje dzieci, a przed nimi kamień."
         cites:
           - source: hesiod
             work: theogony
@@ -1208,6 +1271,7 @@ myths:
       - id: children-7
         text:
           en: Zeus sets the stone at Pytho, under Mount Parnassus, as a sign for mortals.
+          pl: "Zeus osadza kamień w Pyto, pod górą Parnas, jako znak dla śmiertelnych."
         cites:
           - source: hesiod
             work: theogony
@@ -1225,6 +1289,7 @@ myths:
       - id: children-8
         text:
           en: According to Frazer's notes on Apollodorus, the stone was shown at [[glossary:delphi|Delphi]] until the 2nd century AD, and oil was poured on it daily.
+          pl: "Według przypisów Frazera do Apollodorosa kamień pokazywano w [[glossary:delphi|Delfach]] do II w. n.e. i codziennie polewano go oliwą."
         cites:
           - source: edition-notes
             work: apollodorus-1
@@ -1241,10 +1306,12 @@ myths:
   - id: defeat
     title:
       en: Defeat and release
+      pl: Klęska i uwolnienie
     claims:
       - id: defeat-1
         text:
           en: For ten full years the Titans fight the gods whom Rhea has borne to Cronos.
+          pl: "Przez dziesięć pełnych lat Tytani walczą z bogami, których Rea urodziła Kronosowi."
         cites:
           - source: hesiod
             work: theogony
@@ -1263,6 +1330,7 @@ myths:
       - id: defeat-2
         text:
           en: Apollodorus says that Zeus wages this war against Cronos too.
+          pl: "Apollodoros mówi, że Zeus toczy tę wojnę także przeciw Kronosowi."
         cites:
           - source: apollodorus
             work: library
@@ -1279,6 +1347,7 @@ myths:
       - id: defeat-3
         text:
           en: The Titans are defeated, and by the counsel of Zeus they are hidden in Tartarus.
+          pl: "Tytani ponoszą klęskę i zgodnie z zamysłem Zeusa zostają ukryci w Tartarze."
         cites:
           - source: hesiod
             work: theogony
@@ -1301,6 +1370,7 @@ myths:
       - id: defeat-8
         text:
           en: Hesiod says that the Titans under Tartarus live with Cronos.
+          pl: "Hezjod mówi, że Tytani pod Tartarem żyją razem z Kronosem."
         cites:
           - source: hesiod
             work: theogony
@@ -1317,6 +1387,7 @@ myths:
       - id: defeat-4
         text:
           en: In the *Iliad*, Hera says that Zeus thrust Cronos down to live beneath the earth and the sea.
+          pl: "W *Iliadzie* Hera mówi, że Zeus strącił Kronosa pod ziemię i morze, by tam mieszkał."
         cites:
           - source: iliad
             passage: 14.197–204
@@ -1333,6 +1404,7 @@ myths:
       - id: defeat-5
         text:
           en: Zeus says there that Cronos and his brother Iapetus have joy of neither sun nor breeze, with deep Tartarus around them.
+          pl: "Zeus mówi w tym samym poemacie, że Kronosa i jego brata Japeta nie cieszy ani słońce, ani powiew wiatru, a wokół nich jest głęboki Tartar."
         cites:
           - source: hesiod
             work: theogony
@@ -1364,6 +1436,7 @@ myths:
       - id: defeat-6
         text:
           en: In *Works and Days*, Zeus releases Cronos from his bonds.
+          pl: "W *Pracach i dniach* Zeus uwalnia Kronosa z więzów."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1383,6 +1456,7 @@ myths:
       - id: defeat-7
         text:
           en: He then rules over heroes who live happily in the islands of the blessed, on the shore of Ocean at the ends of the earth.
+          pl: "Kronos panuje potem nad herosami, którzy żyją szczęśliwie na Wyspach Błogosławionych, nad brzegiem Okeanosa, na krańcach ziemi."
         cites:
           - source: hesiod
             work: works-and-days
@@ -1403,10 +1477,12 @@ myths:
   - id: chiron
     title:
       en: The father of Chiron
+      pl: Ojciec Chirona
     claims:
       - id: chiron-1
         text:
           en: The centaur Chiron, half man and half horse, is a son of Cronos and Philyra.
+          pl: "Centaur Chiron, pół człowiek, pół koń, jest synem Kronosa i Filyry."
         cites:
           - source: apollodorus
             work: library
@@ -1431,6 +1507,7 @@ myths:
       - id: chiron-2
         text:
           en: In Ovid's *Metamorphoses*, the weaver Arachne pictures in her web how Cronos begets him in the shape of a horse.
+          pl: "W *Metamorfozach* Owidiusza tkaczka Arachne przedstawia na swojej tkaninie, jak Kronos pod postacią konia płodzi Chirona."
         cites:
           - source: metamorphoses
             passage: 6.103–126
@@ -1450,6 +1527,7 @@ myths:
       - id: chiron-3
         text:
           en: Hyginus says that this happens in Thrace, while Cronos is searching the earth for Zeus.
+          pl: "Hyginus mówi, że dzieje się to w Tracji, gdy Kronos przemierza ziemię w poszukiwaniu Zeusa."
         cites:
           - source: hyginus
             work: fabulae
@@ -1467,6 +1545,7 @@ myths:
       - id: chiron-4
         text:
           en: In Hyginus, Philyra, a daughter of Ocean, sees that she has borne a being never seen before and asks Zeus to change her.
+          pl: "U Hyginusa Filyra, córka Okeanosa, widzi, że urodziła istotę, jakiej nigdy dotąd nie widziano, i prosi Zeusa, by przemienił ją samą."
         cites:
           - source: hyginus
             work: fabulae
@@ -1491,6 +1570,7 @@ myths:
       - id: chiron-5
         text:
           en: Hyginus says that she becomes a linden tree.
+          pl: "Hyginus mówi, że Filyra zamienia się w lipę."
         cites:
           - source: hyginus
             work: fabulae
@@ -1510,10 +1590,12 @@ variants:
     of: fall-6
     title:
       en: The Furies as his daughters
+      pl: Erynie jako jego córki
     claims:
       - id: v-epimenides-1
         text:
           en: "According to Smith's *Dictionary*, Epimenides, a poet of Crete, calls the [[furies|Furies]] daughters of Cronos and Euonyme."
+          pl: "Według *Słownika* Smitha Epimenides, poeta z Krety, nazywa [[furies|Erynie]] córkami Kronosa i Euonyme."
         cites:
           - source: smith
             passage: Eumenides
@@ -1538,10 +1620,12 @@ variants:
     of: fall-5
     title:
       en: The Titans attack together
+      pl: Tytani atakują razem
     claims:
       - id: v-attack-1
         text:
           en: In Apollodorus, all the Titans but Ocean attack their father, and Cronos uses a sickle of adamant.
+          pl: "U Apollodorosa wszyscy Tytani oprócz Okeanosa atakują swojego ojca, a Kronos używa sierpa z adamantu."
         cites:
           - source: apollodorus
             work: library
@@ -1566,10 +1650,12 @@ variants:
     of: reign-1
     title:
       en: The rule of Ophion
+      pl: Panowanie Ofiona
     claims:
       - id: v-ophion-1
         text:
           en: Smith's *Dictionary* also reports that the Titan Ophion and his wife rule before Cronos and Rhea, who overcome them.
+          pl: "*Słownik* Smitha podaje też, że Tytan Ofion i jego żona panują przed Kronosem i Reą, którzy ich pokonują."
         cites:
           - source: smith
             passage: Ophion
@@ -1587,10 +1673,12 @@ variants:
     of: children-2
     title:
       en: A foal for Poseidon
+      pl: Źrebię zamiast Posejdona
     claims:
       - id: v-foal-1
         text:
           en: Frazer's notes on Apollodorus and Smith's *Dictionary* report that Rhea gives Cronos a foal to devour in place of the newborn [[poseidon|Poseidon]].
+          pl: "Przypisy Frazera do Apollodorosa i *Słownik* Smitha podają, że Rea daje Kronosowi do pożarcia źrebię zamiast nowo narodzonego [[poseidon|Posejdona]]."
         cites:
           - source: edition-notes
             work: apollodorus-1
@@ -1615,10 +1703,12 @@ variants:
     of: children-6
     title:
       en: The drug of Metis
+      pl: Mikstura Metydy
     claims:
       - id: v-drug-1
         text:
           en: In Apollodorus, Metis, a daughter of Ocean, gives Cronos a drug that makes him bring up the stone and the children.
+          pl: "U Apollodorosa Metyda, córka Okeanosa, daje Kronosowi miksturę, która zmusza go do zwrócenia kamienia i dzieci."
         cites:
           - source: apollodorus
             work: library
@@ -1636,6 +1726,10 @@ checked:
   en:
     date: 2026-12-28
     fingerprint: sha256:911515b9bda9a5a01691258fffbfa13e458eaf923959adf59b9b1cf8085fea26
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:b3c95cb0a61153df109fc5dc2460e7e682aa27f2e644a7cf046cd0d0f87f898c
+    of: sha256:3d2708477bb1f77a6cf6b88ebbaf897f324c1d2a5e1cb6475ab00ed3bcde3f5a
 approvals:
   en:
     by: checks

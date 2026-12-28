@@ -1,0 +1,750 @@
+# Anna Perenna. English draft, 2026-12-28; not checked yet.
+# Polish name for the translator: Anna Perenna (Anny Perenny).
+# Dido: Dydona (Dydony); Pygmalion: Pigmalion (Pigmaliona); Belus: Belus (Belusa).
+id: anna-perenna
+pantheon: roman
+type: god
+name:
+  en: Anna Perenna
+  pl: "Anna Perenna"
+original:
+  text: Anna Perenna
+  lang: la
+otherNames:
+  - text: Anna
+    lang: la
+    cites:
+      - source: fasti
+        passage: "3.677"
+        volume: fasti-1
+        pages: [199]
+        quotes:
+          - text: "When Anna had been but lately made a goddess"
+  - text: Perenna
+    lang: la
+    cites:
+      - source: fasti
+        passage: "3.673"
+        volume: fasti-1
+        pages: [199]
+        quotes:
+          - text: "they set up a statue to Perenna"
+domains:
+  - domain: long-life
+    cites:
+      - source: fasti
+        passage: 3.523–532
+        volume: fasti-1
+        pages: [189]
+        quotes:
+          - text: "On the Ides is held the jovial feast of Anna Perenna"
+          - text: "they pray for as many years as they take cups"
+      - source: smith
+        passage: Anna Perenna
+        volume: smith-1
+        pages: [198]
+        quotes:
+          - text: "Perenna was originally an Italian divinity, who was regarded as the giver of life, health, and plenty"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f0932b1614c8ab75
+relatives:
+  - id: parent-belus
+    kind: parent
+    name:
+      en: Belus
+      pl: "Belus"
+    ref: belus
+    cites:
+      - source: aeneid
+        passage: 1.613–622
+        volume: aeneid-1
+        pages: [309, 311]
+        quotes:
+          - text: "Sidonian Dido was amazed"
+            page: 309
+          - text: "my father Belus was then wasting rich"
+            page: 311
+      - source: smith
+        passage: Anna Perenna
+        volume: smith-1
+        pages: [197]
+        quotes:
+          - text: "she was a daughter of Belus and sister of Dido"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d159f8ddcab6b9ab
+  - id: sibling-dido
+    kind: sibling
+    name:
+      en: Dido
+      pl: "Dydona"
+    ref: dido
+    cites:
+      - source: fasti
+        passage: "3.597"
+        volume: fasti-1
+        pages: [193]
+        quotes:
+          - text: "then for the first time did she call her sister Dido happy"
+      - source: fasti
+        passage: 3.639–654
+        volume: fasti-1
+        pages: [195, 197]
+        quotes:
+          - text: "Before her sister’s bed it seemed that Dido stood"
+            page: 195
+          - text: "Anna Perenna is my name"
+            page: 197
+      - source: smith
+        passage: Anna Perenna
+        volume: smith-1
+        pages: [197]
+        quotes:
+          - text: "she was a daughter of Belus and sister of Dido"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0af98a4d02e9f2e9
+  - id: sibling-pygmalion
+    kind: sibling
+    name:
+      en: Pygmalion
+      pl: "Pigmalion"
+    ref: pygmalion
+    cites:
+      - source: aeneid
+        passage: 1.344–347
+        volume: aeneid-1
+        pages: [291]
+        quotes:
+          - text: "by unhappy Dido"
+          - text: "the kingdom of Tyre was in the hands of her brother Pygmalion"
+      - source: fasti
+        passage: 3.574–578
+        volume: fasti-1
+        pages: [191]
+        quotes:
+          - text: "he feared Pygmalion’s mighty power"
+          - text: "Anna was compelled to seek a new land of exile. Her brother came and demanded her surrender with threat of war"
+      - source: smith
+        passage: Anna Perenna
+        volume: smith-1
+        pages: [197]
+        quotes:
+          - text: "she was a daughter of Belus and sister of Dido"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d1ce1df925e2114f
+  - id: parent-atlas
+    kind: parent
+    name:
+      en: Atlas
+      pl: "Atlas"
+    ref: atlas
+    variant: v-atlas
+    cites:
+      - source: fasti
+        passage: 3.659–660
+        volume: fasti-1
+        pages: [197]
+        quotes:
+          - text: "You shall find some to say that thou, Anna, art a nymph, daughter of Atlas"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:81a891ad502038f4
+image: anna-perenna-lithograph-rijksmuseum
+
+summary:
+  - id: s1
+    text:
+      en: Anna Perenna is a Roman goddess whose merry feast was held in March, near the river Tiber.
+      pl: "Anna Perenna jest rzymską boginią, której wesołe święto obchodzono w marcu, w pobliżu rzeki Tyber."
+    cites:
+      - source: fasti
+        passage: 3.145–146
+        volume: fasti-1
+        pages: [161]
+        quotes:
+          - text: "Anna Perenna begins to be worshipped in this month"
+          - text: "the years of old began with March"
+      - source: fasti
+        passage: 3.523–524
+        volume: fasti-1
+        pages: [189]
+        quotes:
+          - text: "On the Ides is held the jovial feast of Anna Perenna"
+          - text: "far from thy banks, O Tiber"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0609ffb69db4863a
+    flags:
+      - note: 'The quote "With March, too" stands in line 3.147, outside the cited lines 3.145–146, and speaks of the magistrates. Recommended: replace it by "the years of old began with March", which is in line 3.145 and names the month.'
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The quote is replaced (standing rule of the owner, 2026-12-24)."
+  - id: s2
+    text:
+      en: "Ovid tells different stories of who she was: in one she is the sister of Dido of Carthage, in another a poor old woman."
+      pl: "Owidiusz opowiada różne historie o tym, kim była: w jednej jest siostrą Dydony z Kartaginy, w innej ubogą starą kobietą."
+    cites:
+      - source: fasti
+        passage: 3.543–545
+        volume: fasti-1
+        pages: [189]
+        quotes:
+          - text: "since erroneous rumours are rife as to who this"
+          - text: "Poor Dido had burned with the fire of love for Aeneas"
+      - source: fasti
+        passage: 3.661–668
+        volume: fasti-1
+        pages: [197]
+        quotes:
+          - text: "Yet another report"
+          - text: "There was a certain Anna, born at suburban Bovillae, a poor old woman"
+      - source: smith
+        passage: Anna Perenna
+        volume: smith-1
+        pages: [197]
+        quotes:
+          - text: "she was a daughter of Belus and sister of Dido. After the death of the latter, she fled from Carthage"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4730abc8a4957dc3
+  - id: s3
+    text:
+      en: As a new goddess she tricks [[mars|Mars]], who is in love with the goddess [[minerva|Minerva]].
+      pl: "Jako nowa bogini zwodzi [[mars|Marsa]], zakochanego w bogini [[minerva|Minerwie]]."
+    cites:
+      - source: fasti
+        passage: 3.677–694
+        volume: fasti-1
+        pages: [199]
+        quotes:
+          - text: "When Anna had been but lately made a goddess"
+          - text: "fallen in love with the armed goddess Minerva"
+          - text: "She duped the god by a false promise"
+          - text: "Mars suddenly perceived Anna"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ec29262c4bcbd6cc
+myths:
+  - id: dido
+    title:
+      en: The sister of Dido
+      pl: "Siostra Dydony"
+    claims:
+      - id: dido-1
+        text:
+          en: In Virgil's *Aeneid*, Anna, the sister of Queen Dido of Carthage, builds a pyre, not knowing that Dido means to die.
+          pl: "W *Eneidzie* Wergiliusza Anna, siostra Dydony, królowej Kartaginy, wznosi stos, nie wiedząc, że Dydona chce umrzeć."
+        cites:
+          - source: aeneid
+            passage: 4.1–9
+            volume: aeneid-1
+            pages: [423]
+            quotes:
+              - text: "But the queen, long since smitten with a grievous love-pang"
+              - text: "Anna, my sister, what dreams thrill me with fears"
+          - source: aeneid
+            passage: 4.494–503
+            volume: aeneid-1
+            pages: [455]
+            quotes:
+              - text: "Do thou secretly raise up a pyre in the inner court"
+              - text: "Yet Anna thinks not that her sister veils her death under these strange rites"
+              - text: "So she makes ready as bidden"
+          - source: smith
+            passage: Anna Perenna
+            volume: smith-1
+            pages: [197]
+            quotes:
+              - text: "sister of Dido. After the death of the latter, she fled from Carthage"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d22be06bfd1ad987
+      - id: dido-2
+        text:
+          en: In Ovid's *Fasti*, Dido kills herself for love of the hero [[glossary:aeneas|Aeneas]], and enemies invade her kingdom.
+          pl: "W *Fasti* Owidiusza Dydona odbiera sobie życie z miłości do herosa [[glossary:aeneas|Eneasza]], a wrogowie najeżdżają jej królestwo."
+        cites:
+          - source: fasti
+            passage: 3.545–552
+            volume: fasti-1
+            pages: [189, 191]
+            quotes:
+              - text: "Poor Dido had burned with the fire of love for Aeneas"
+                page: 189
+              - text: "Aeneas caused her death and lent the blade: Dido by her own hand in dust was laid"
+                page: 191
+              - text: "Straightway the Numidians invaded the defenceless realm"
+                page: 191
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1c87f996553a82db
+      - id: dido-3
+        text:
+          en: Anna, driven from home, finds refuge on the island of Melite, until her brother Pygmalion demands her with threats of war.
+          pl: "Anna, wygnana z domu, znajduje schronienie na wyspie Melite, aż jej brat Pigmalion, grożąc wojną, żąda jej wydania."
+        cites:
+          - source: aeneid
+            passage: 1.344–347
+            volume: aeneid-1
+            pages: [291]
+            quotes:
+              - text: "by unhappy Dido"
+              - text: "the kingdom of Tyre was in the hands of her brother Pygmalion"
+          - source: fasti
+            passage: 3.559–578
+            volume: fasti-1
+            pages: [191]
+            quotes:
+              - text: "Anna was driven from home, and weeping left her sister’s walls"
+              - text: "There is a fertile island Melite"
+              - text: "small though it be, is thine"
+              - text: "he feared Pygmalion’s mighty power"
+              - text: "Her brother came and demanded her surrender with threat of war"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cddc655f47be2276
+      - id: dido-4
+        text:
+          en: She flees again, and a storm wrecks her ship on the coast of Italy, where Aeneas now rules.
+          pl: "Anna znów ucieka, a burza rozbija jej statek u wybrzeży Italii, gdzie panuje teraz Eneasz."
+        cites:
+          - source: fasti
+            passage: 3.579–606
+            volume: fasti-1
+            pages: [193]
+            quotes:
+              - text: "At his bidding she fled and committed her bark to the wind"
+              - text: "A mighty blast drove the ship on the Laurentine shore ; she went down and perished"
+              - text: "By this time Aeneas had gained the kingdom and the daughter of Latinus"
+          - source: smith
+            passage: Anna Perenna
+            volume: smith-1
+            pages: [197]
+            quotes:
+              - text: "she fled from Carthage to lUily, where she was kindly received by Aeneas"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6a6acaeb4dfbcb9c
+      - id: dido-5
+        text:
+          en: Aeneas takes her into his palace, but his wife Lavinia hates her and hatches a plot.
+          pl: "Eneasz przyjmuje ją do swojego pałacu, ale jego żona Lawinia nienawidzi jej i knuje spisek."
+        cites:
+          - source: fasti
+            passage: 3.621–638
+            volume: fasti-1
+            pages: [195]
+            quotes:
+              - text: "enjoy my kingdom’s comforts"
+              - text: "when she entered the palace"
+              - text: "My wife Lavinia, I have a dutiful reason for entrusting this lady to thy care"
+              - text: "She hated like a fury, and hatched a plot"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b2db847dd383c785
+      - id: dido-6
+        text:
+          en: At night Dido seems to stand by Anna's bed and tell her to flee, and Anna runs from the house.
+          pl: "W nocy Annie wydaje się, że Dydona staje przy jej łóżku i każe jej uciekać, i Anna wybiega z domu."
+        cites:
+          - source: fasti
+            passage: 3.639–646
+            volume: fasti-1
+            pages: [195, 197]
+            quotes:
+              - text: "Before her sister’s bed it seemed that Dido stood"
+                page: 195
+              - text: "Fly, fly this dismal house"
+                page: 195
+              - text: "she threw herself out of the low window upon the ground"
+                page: 197
+              - text: "where her terror carried her, she ran"
+                page: 197
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6b92dc74b926f98d
+      - id: dido-7
+        text:
+          en: Ovid writes that the river Numicius is thought to have swept her away and hidden her in his pools.
+          pl: "Owidiusz pisze, że, jak się sądzi, porwała ją rzeka Numicjusz i ukryła w swoich toniach."
+        cites:
+          - source: fasti
+            passage: 3.647–652
+            volume: fasti-1
+            pages: [197]
+            quotes:
+              - text: "’Tis thought the horned Numicius swept her"
+              - text: "away in his swollen stream and hid her in his pools"
+              - text: "The conscious river checked and hushed his stream"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:51d0e1f01685f0d7
+      - id: dido-8
+        text:
+          en: To the people who search for her she appears to say that she is now a nymph of the river, Anna Perenna.
+          pl: "Ludziom, którzy jej szukają, Anna zdaje się mówić, że jest teraz nimfą tej rzeki, Anną Perenną."
+        cites:
+          - source: fasti
+            passage: 3.649–654
+            volume: fasti-1
+            pages: [197]
+            quotes:
+              - text: "they sought the lost Sidonian lady through the fields"
+              - text: "I am a nymph of the calm Numicius. In a perennial river I hide, and Anna Perenna is my name."
+                shown:
+                  en: {}
+                  pl:
+                    text: "Jestem nimfą spokojnego Numicjusza. Kryję się w wiecznie płynącej rzece, a na imię mam Anna Perenna."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5c3e06dbba37ff50
+  - id: bovillae
+    title:
+      en: The old woman of Bovillae
+      pl: "Stara kobieta z Bowilli"
+    claims:
+      - id: bovillae-1
+        text:
+          en: Ovid tells another story too, not far from the truth in his view, of a poor old woman named Anna.
+          pl: "Owidiusz opowiada też inną historię, jego zdaniem niedaleką od prawdy, o ubogiej starej kobiecie imieniem Anna."
+        cites:
+          - source: fasti
+            passage: 3.661–668
+            volume: fasti-1
+            pages: [197]
+            quotes:
+              - text: "Yet another report, which I will relate, has come to my ears, and it is not far from what we"
+              - text: "There was a certain Anna, born at suburban Bovillae, a poor old woman, but very industrious"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fb7fe6005ef6fbe8
+      - id: bovillae-2
+        text:
+          en: The common people have fled to the top of the Sacred Mount, and their food runs out.
+          pl: "Lud uciekł na szczyt Świętej Góry i kończy mu się żywność."
+        cites:
+          - source: fasti
+            passage: 3.663–666
+            volume: fasti-1
+            pages: [197]
+            quotes:
+              - text: "The common folk of old, not yet protected by tribunes, had fled, and abode upon the top of the Sacred Mount"
+              - text: "the provisions which they had brought with them and the bread fit for human use had failed them"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b7b461d961b305a0
+      - id: bovillae-3
+        text:
+          en: Anna, who comes from nearby Bovillae, makes country cakes and hands them out hot in the mornings.
+          pl: "Anna, która pochodzi z pobliskich Bowilli, robi wiejskie placki i rankami rozdaje je gorące."
+        cites:
+          - source: fasti
+            passage: 3.667–672
+            volume: fasti-1
+            pages: [197, 199]
+            quotes:
+              - text: "There was a certain Anna, born at suburban Bovillae"
+                page: 197
+              - text: "used to mould country cakes with"
+                page: 197
+              - text: "it was her wont at morn to distribute them piping hot among the people"
+                page: 199
+          - source: smith
+            passage: Anna Perenna
+            volume: smith-1
+            pages: [198]
+            quotes:
+              - text: "there came from the neigh- bouring Bovillae an aged woman of the name of Anna"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1192d48f2cc7ce86
+      - id: bovillae-4
+        text:
+          en: When there is peace at home, the people set up a statue to her because she helped them in need.
+          pl: "Gdy w kraju nastaje pokój, lud stawia jej posąg, ponieważ pomogła mu w potrzebie."
+        cites:
+          - source: fasti
+            passage: 3.673–674
+            volume: fasti-1
+            pages: [199]
+            quotes:
+              - text: "When peace was made at home, they set up a statue to Perenna, because she had supplied them in their time of need"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6dad81b87a1a7e17
+  - id: mars
+    title:
+      en: Anna tricks Mars
+      pl: "Anna zwodzi Marsa"
+    claims:
+      - id: mars-1
+        text:
+          en: Soon after Anna has become a goddess, Mars tells her that he loves Minerva and asks for her help.
+          pl: "Wkrótce po tym, jak Anna została boginią, Mars mówi jej, że kocha Minerwę, i prosi ją o pomoc."
+        cites:
+          - source: fasti
+            passage: 3.677–684
+            volume: fasti-1
+            pages: [199]
+            quotes:
+              - text: "When Anna had been but lately made a goddess"
+              - text: "God (Gradivus) came to her"
+              - text: "I have fallen in love with the armed goddess Minerva"
+              - text: "contrive to unite us"
+          - source: fasti
+            passage: "3.691"
+            volume: fasti-1
+            pages: [199]
+            quotes:
+              - text: "Mars suddenly perceived Anna"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3e9111222da20ff7
+      - id: mars-2
+        text:
+          en: She makes him a false promise, keeps putting him off, and then says that Minerva has yielded.
+          pl: "Anna składa mu fałszywą obietnicę, wciąż odwleka sprawę, a potem mówi, że Minerwa uległa."
+        cites:
+          - source: fasti
+            passage: 3.681–688
+            volume: fasti-1
+            pages: [199]
+            quotes:
+              - text: "the armed goddess Minerva"
+              - text: "She duped the god by a false promise, and kept him dangling on in foolish hope by dubious delays"
+              - text: "she is conquered and has yielded at last to thine entreaties"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:378d4cf14c240d78
+      - id: mars-3
+        text:
+          en: Mars prepares the bridal chamber, and Anna is led there like a bride, with a veil over her face.
+          pl: "Mars przygotowuje komnatę ślubną, a Annę prowadzą tam jak pannę młodą, z welonem na twarzy."
+        cites:
+          - source: fasti
+            passage: 3.689–691
+            volume: fasti-1
+            pages: [199]
+            quotes:
+              - text: "The lover believed her"
+              - text: "and made ready the bridal chamber. Thither they escorted Anna, like a bride, with a veil upon her face"
+              - text: "Mars suddenly perceived Anna"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b62d889e711a4950
+      - id: mars-4
+        text:
+          en: When he wants to kiss her, he sees who she is, and the new goddess laughs at him.
+          pl: "Gdy Mars chce ją pocałować, widzi, kim ona jest, a nowa bogini śmieje się z niego."
+        cites:
+          - source: fasti
+            passage: 3.691–693
+            volume: fasti-1
+            pages: [199]
+            quotes:
+              - text: "When he would have kissed her, Mars suddenly perceived Anna"
+              - text: "The new goddess laughed at dear Minerva’s lover"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:771f178ee81af036
+variants:
+  - id: v-atlas
+    of: parent-belus
+    title:
+      en: A daughter of Atlas
+      pl: "Córka Atlasa"
+    claims:
+      - id: v-atlas-1
+        text:
+          en: Some, Ovid writes, call Anna a nymph, a daughter of Atlas, who gave [[jupiter|Jupiter]] his first food.
+          pl: "Niektórzy, pisze Owidiusz, nazywają Annę nimfą, córką Atlasa, która dała [[jupiter|Jowiszowi]] jego pierwszy pokarm."
+        cites:
+          - source: fasti
+            passage: 3.659–660
+            volume: fasti-1
+            pages: [197]
+            quotes:
+              - text: "You shall find some to say that thou, Anna, art a nymph, daughter of Atlas"
+              - text: "give Jupiter his first food"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:10d85b035bace4bf
+  - id: v-moon
+    of: dido
+    title:
+      en: Anna as the moon
+      pl: "Anna jako księżyc"
+    noRelative: The version is about who the goddess is and names no relative.
+    claims:
+      - id: v-moon-1
+        text:
+          en: Others, Ovid writes, think that she is the moon, because the moon with its months fills up the year, in Latin {{la|annus}}.
+          pl: "Inni, pisze Owidiusz, sądzą, że bogini jest księżycem, ponieważ księżyc swoimi miesiącami wypełnia rok, po łacinie {{la|annus}}."
+        cites:
+          - source: fasti
+            passage: "3.657"
+            volume: fasti-1
+            pages: [197]
+            quotes:
+              - text: "Some think that this goddess is the moon, because the moon fills up the measure of the year"
+              - text: "by her months"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2566490a7d6abd67
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Smith's *Dictionary* concludes that she was at first an Italian goddess, regarded as the giver of life, health and plenty.
+          pl: "*Słownik* Smitha dochodzi do wniosku, że początkowo była to bogini italska, uważana za dawczynię życia, zdrowia i dostatku."
+        cites:
+          - source: smith
+            passage: Anna Perenna
+            volume: smith-1
+            pages: [198]
+            quotes:
+              - text: "it seems clear that Anna Perenna was originally an Italian divinity, who was regarded as the giver of life, health, and plenty"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fcadf4c254c7b327
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Her feast fell on the Ides of March, the 15th day of the month.
+          pl: "Jej święto przypadało w idy marcowe, 15. dzień miesiąca."
+        cites:
+          - source: fasti
+            passage: "3.523"
+            volume: fasti-1
+            pages: [189]
+            quotes:
+              - text: "On the Ides is held the jovial feast of Anna Perenna"
+          - source: smith
+            passage: Anna Perenna
+            volume: smith-1
+            pages: [198]
+            quotes:
+              - text: "which fell on the 15th of March"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:031160144e02fa47
+      - id: festivals-2
+        text:
+          en: The common people drank on the grass near the Tiber, some under the open sky, a few in tents, some in huts of boughs.
+          pl: "Lud pił na trawie w pobliżu Tybru, jedni pod gołym niebem, nieliczni w namiotach, inni w szałasach z gałęzi."
+        cites:
+          - source: fasti
+            passage: 3.523–528
+            volume: fasti-1
+            pages: [189]
+            quotes:
+              - text: "far from thy banks, O Tiber"
+              - text: "common folk come, and scattered here and there over the green grass they drink"
+              - text: "Some camp under the open sky; a few pitch tents; some make a leafy hut of boughs"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0d16de9b5a25c2a9
+      - id: festivals-3
+        text:
+          en: They counted their cups of wine and prayed for as many years.
+          pl: "Ludzie liczyli swoje kubki wina i modlili się o tyle samo lat."
+        cites:
+          - source: fasti
+            passage: 3.531–532
+            volume: fasti-1
+            pages: [189]
+            quotes:
+              - text: "they grow warm with sun and wine"
+              - text: "they pray for as many years as they take cups, and they count the cups they drink"
+                shown:
+                  en:
+                    text: "[T]hey pray for as many years as they take cups, and they count the cups they drink"
+                  pl:
+                    text: "Modlą się o tyle lat, ile kubków wychylą, i liczą kubki, które piją"
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6767ec1fb84f8146
+      - id: festivals-4
+        text:
+          en: Girls sang ribald songs, and Ovid explains them by the trick that Anna played on Mars.
+          pl: "Dziewczęta śpiewały sprośne pieśni, a Owidiusz tłumaczy je figlem, który Anna spłatała Marsowi."
+        cites:
+          - source: fasti
+            passage: 3.675–696
+            volume: fasti-1
+            pages: [199]
+            quotes:
+              - text: "Now it remains for me to tell why girls chant ribald songs"
+              - text: "Mars suddenly perceived Anna"
+              - text: "So old jokes are cracked and ribald songs are sung, and people love to remember how Anna choused the great god"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fe73b4a228f13541
+      - id: festivals-5
+        text:
+          en: Ovid takes her worship in March as a sign that the year once began with that month.
+          pl: "W tym, że Annę Perennę czczono w marcu, Owidiusz widzi znak, że rok zaczynał się niegdyś od tego miesiąca."
+        cites:
+          - source: fasti
+            passage: 3.145–146
+            volume: fasti-1
+            pages: [161]
+            quotes:
+              - text: "no small proof that the years of old began with March is furnished by the observa- tion that Anna Perenna begins to be worshipped in this month"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1a102cc7eeeffb5b
+notKnown: [symbols]
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:2bf99d91ce355f4f9de26403087764c67d770c2a13ba6d0bb716ed93c6aa6f94
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:ab2594f84180e1f9520003a2921fa03091bb31a6bd6bd5c5abe781f50408a0b7
+    of: sha256:00392f48c2d8c381a74de5e99a8b16c63d2cf495ec4aed7c63ad362bf4cab3f5
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:2bf99d91ce355f4f9de26403087764c67d770c2a13ba6d0bb716ed93c6aa6f94

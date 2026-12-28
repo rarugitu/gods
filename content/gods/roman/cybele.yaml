@@ -1,0 +1,1165 @@
+# Cybele. English draft, 2026-12-28; not checked yet.
+# Polish name for the translator: Kybele (Kybele, not declined).
+# Attis: Attis (Attisa). Maeon: Meon (Meona). Dindyme, Sagaritis: not declined.
+# Gordius: Gordios (Gordiosa). Midas: Midas (Midasa).
+id: cybele
+pantheon: roman
+type: god
+name:
+  en: Cybele
+original:
+  text: Cybele
+  lang: la
+otherNames:
+  - text: Cybebe
+    lang: la
+    cites:
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 522
+        volume: aeneid-2
+        pages: [534]
+        quotes:
+          - text: "another name of Cybele"
+  - text: Magna Mater
+    lang: la
+    cites:
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 522
+        volume: aeneid-2
+        pages: [534]
+        quotes:
+          - text: "a Phrygian goddess, the Magna Mater of the Romans"
+  - text: Berecyntia
+    lang: la
+    cites:
+      - source: smith
+        passage: Berecynthia
+        volume: smith-1
+        pages: [500]
+        quotes:
+          - text: "a surname of Cybele, which she derived either from mount"
+      - source: smith
+        passage: Rhea
+        volume: smith-3
+        pages: [661]
+        quotes:
+          - text: "Cybele, Cybebe, Agdistis, Berecyntia, Brimo, Dindymene,"
+  - text: Dindymene
+    lang: la
+    cites:
+      - source: smith
+        passage: Dindymene
+        volume: smith-1
+        pages: [1027]
+        quotes:
+          - text: "sumame of Cybele, derived either from mount Dindymus in Phrygia"
+domains:
+  - domain: motherhood
+    cites:
+      - source: aeneid
+        passage: 6.784–787
+        volume: aeneid-1
+        pages: [587]
+        quotes:
+          - text: "Berecyntian Mother,^ turret-crowned, rides in her car through the Phrygian cities, glad in her offspring of gods.and clasping a hundred of her children's children"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 449
+        volume: metamorphoses-2
+        pages: [459]
+        quotes:
+          - text: "Cybele, mother of the gods"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:61f4068cc7faab28
+  - domain: earth
+    cites:
+      - source: smith
+        passage: Rhea
+        volume: smith-3
+        pages: [661]
+        quotes:
+          - text: 'of the gods," Cybele, Cybebe, Agdistis'
+          - text: "The lion was sacred to the mother of the gods, because she was the divinity of the earth"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7f7f5ed3337e0a26
+  - domain: wild-animals
+    cites:
+      - source: fasti
+        passage: 4.191–218
+        volume: fasti-1
+        pages: [229, 231]
+        quotes:
+          - text: "The Cybelean goddess spied her learned"
+            page: 229
+          - text: "Why for her sake doth the fierce breed of lions yield their unwonted manes"
+            page: 231
+          - text: "the wildness of the brute was tamed by her"
+            page: 231
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:014fd333edb2cf57
+  - domain: frenzy
+    cites:
+      - source: fasti
+        passage: 4.236–246
+        volume: fasti-1
+        pages: [233]
+        quotes:
+          - text: "His madness set an example"
+          - text: "the cause of the madness of the votaries"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 441
+        volume: metamorphoses-2
+        pages: [451]
+        quotes:
+          - text: "beloved by Cybele, who made him her priest"
+          - text: "he was driven insane by the goddess"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f7bf42f76ca9731a
+symbols:
+  - id: lions
+    name:
+      en: lions
+    cites:
+      - source: aeneid
+        passage: 3.111–113
+        volume: aeneid-1
+        pages: [383]
+        quotes:
+          - text: "Hence came the Mother who haunts Cybele"
+          - text: "yoked lions passed under our lady's chariot"
+      - source: metamorphoses
+        passage: "10.704"
+        volume: metamorphoses-2
+        pages: [125]
+        quotes:
+          - text: "now as lions, to others terrible, with tamed mouths they champed the bits of Cybele"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2c995fab997e48e6
+  - id: crown-of-towers
+    name:
+      en: crown of towers
+    cites:
+      - source: aeneid
+        passage: 6.784–785
+        volume: aeneid-1
+        pages: [587]
+        quotes:
+          - text: "Berecyntian Mother,^ turret-crowned"
+      - source: fasti
+        passage: 6.321–322
+        volume: fasti-1
+        pages: [359]
+        quotes:
+          - text: "Cybele, whose brow is crowned with a coronet of towers"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:20b5017d69ed6d36
+  - id: pine
+    name:
+      en: pine
+    cites:
+      - source: metamorphoses
+        passage: 10.103–105
+        volume: metamorphoses-2
+        pages: [81]
+        quotes:
+          - text: "the bare-trunked pine with broad, leafy top, pleasing to the mother of the gods, since Attis, dear to Cybele"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d0a3f032b879c56a
+  - id: cymbals-and-drums
+    name:
+      en: cymbals and drums
+    cites:
+      - source: aeneid
+        passage: "3.111"
+        volume: aeneid-1
+        pages: [383]
+        quotes:
+          - text: "Hence came the Mother who haunts Cybele, the Corybantian cymbals"
+      - source: fasti
+        passage: 4.191–214
+        volume: fasti-1
+        pages: [229, 231]
+        quotes:
+          - text: "The Cybelean goddess spied her learned"
+            page: 229
+          - text: "cymbals they strike instead of helmets, and drums instead of shields"
+            page: 231
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b6c976e05ae9e006
+  - id: black-stone
+    name:
+      en: black stone
+    cites:
+      - source: smith
+        passage: Attalus
+        volume: smith-1
+        pages: [428]
+        quotes:
+          - text: "to bring away the Idaean Mother from Pes- sinus"
+          - text: "the black stone which was the symbol of the goddess"
+      - source: smith
+        passage: Rhea
+        volume: smith-3
+        pages: [661]
+        quotes:
+          - text: 'of the gods," Cybele, Cybebe, Agdistis'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5f36d5607afc07b2
+relatives:
+  - id: consort-saturn
+    kind: consort
+    name: { en: Saturn }
+    ref: saturn
+    oneSided: The page of Saturn was approved before this page was written. It names Ops as his wife, and Rhea in a variant.
+    cites:
+      - source: smith
+        passage: Saturnus
+        volume: smith-3
+        pages: [738]
+        quotes:
+          - text: "the ancients themselves invariably identify Saturnus with the Greek Cronos"
+      - source: bulfinch
+        passage: 18 p. 197
+        volume: bulfinch
+        pages: [209]
+        quotes:
+          - text: "Cybele is the Latin name of the goddess called by tlie Greeks Rhea and Ops. She was the wife of Cronos and mother of Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8402070493a8a380
+  - id: consort-gordius
+    kind: consort
+    name: { en: Gordius }
+    ref: gordius
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 470
+        volume: metamorphoses-2
+        pages: [480]
+        quotes:
+          - text: "Midas, king of Phrygia, son of Gordius and Cybele"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:002d68a4d50d5645
+  - id: consort-attis
+    kind: consort
+    name: { en: Attis }
+    ref: attis
+    variant: v-mortal
+    cites:
+      - source: smith
+        passage: Atys
+        volume: smith-1
+        pages: [435]
+        quotes:
+          - text: "she afterwards se- cretly married Atys"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4627528cfbed50cd
+  - id: parent-maeon
+    kind: parent
+    name: { en: Maeon }
+    ref: maeon
+    variant: v-mortal
+    cites:
+      - source: smith
+        passage: Atys
+        volume: smith-1
+        pages: [435]
+        quotes:
+          - text: "exposed by her father, the Phry- gian king Maeon"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:425c7576ae3c5cb9
+  - id: parent-dindyme
+    kind: parent
+    name: { en: Dindyme }
+    ref: dindyme
+    variant: v-mortal
+    cites:
+      - source: smith
+        passage: Dindymene
+        volume: smith-1
+        pages: [1027]
+        quotes:
+          - text: "Dindyme, the wife of Maeon and mother of Cybele"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b252806eaa261809
+  - id: child-jupiter
+    kind: child
+    name: { en: Jupiter }
+    ref: jupiter
+    otherParent: consort-saturn
+    oneSided: The page of Jupiter was approved before this page was written. It names Ops as his mother, after Ovid, and Rhea in a variant.
+    cites:
+      - source: aeneid
+        passage: 9.80–84
+        volume: aeneid-2
+        pages: [129, 131]
+        quotes:
+          - text: "the very Mother of gods, ’tis said, the Berecyntian queen, thus spake to"
+            page: 129
+          - text: "mighty Jove : “Grant, O son, to my prayer, what thy dear mother asks of thee"
+            page: 131
+      - source: aeneid
+        passage: 12.829–830
+        volume: aeneid-2
+        pages: [369]
+        quotes:
+          - text: "True sister of Jove art thou, and Saturn’s other child"
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 517
+        volume: aeneid-2
+        pages: [529]
+        quotes:
+          - text: "adj. of Berecyntus, a mountain in Phrygia, sacred to Cybele"
+    flags:
+      - note: "Virgil calls Jupiter the son of the “Mother of gods, the Berecyntian queen” (Aeneid 9.80–84), and the Aeneid outranks the Fasti, from which the approved page of Jupiter takes Ops (main version) and Rhea (variant). Virgil does not name a father here. Should the relation stand in the main version on this page? Recommended: yes, one-sided, with “unknown” as the other parent, because the story of the ships rests on it; the page of Jupiter stays as it is."
+        by: drafter
+        date: 2026-12-28
+        status: resolved
+        answer: "Yes, it stays in the main version, one-sided. The other parent is Saturn, by a union cited from Bulfinch, who calls her the wife of Cronos (standing rule of the owner, 2026-12-24)."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:939338e924b0804f
+  - id: child-midas
+    kind: child
+    name: { en: Midas }
+    ref: midas
+    otherParent: consort-gordius
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 470
+        volume: metamorphoses-2
+        pages: [480]
+        quotes:
+          - text: "Midas, king of Phrygia, son of Gordius and Cybele"
+      - source: hyginus
+        work: fabulae
+        passage: 274 p. 149
+        volume: hyginus
+        pages: [211]
+        quotes:
+          - text: "Midas rex Cybeles filius Phryx"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4e926d0365bf1ae5
+  - id: counterpart-rhea
+    kind: counterpart
+    name: { en: Rhea }
+    ref: greek/rhea
+    cites:
+      - source: smith
+        passage: Rhea
+        volume: smith-3
+        pages: [660]
+        quotes:
+          - text: "where Rhea became identified with Cybele"
+      - source: bulfinch
+        passage: 18 p. 197
+        volume: bulfinch
+        pages: [209]
+        quotes:
+          - text: "Cybele is the Latin name of the goddess called by tlie Greeks Rhea and Ops"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:82d27e8d79015d41
+image: cybele-statuette-met
+
+summary:
+  - id: s1
+    text:
+      en: Cybele, the mother of the gods, is a Phrygian goddess and the Great Mother of the Romans.
+    cites:
+      - source: aeneid
+        passage: 10.219–235
+        volume: aeneid-2
+        pages: [199]
+        quotes:
+          - text: "gracious Cybele"
+          - text: "the Great Mother gave us in pity"
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 522
+        volume: aeneid-2
+        pages: [534]
+        quotes:
+          - text: "a Phrygian goddess, the Magna Mater of the Romans"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 449
+        volume: metamorphoses-2
+        pages: [459]
+        quotes:
+          - text: "Cybele, mother of the gods"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:96bced31d1b28d60
+  - id: s2
+    text:
+      en: In Ovid's *Fasti*, the Romans fetch her by ship from Phrygia, a country in Asia Minor.
+    cites:
+      - source: fasti
+        passage: 4.263–276
+        volume: fasti-1
+        pages: [235]
+        quotes:
+          - text: "‘ Fetch the Mother of the Gods"
+          - text: "Nobles were sent. The sceptre of Phrygia was then held by Attalus"
+          - text: "the Mother of the Gods is lodged in a"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 449
+        volume: metamorphoses-2
+        pages: [459]
+        quotes:
+          - text: "Cybele, mother of the gods"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 485
+        volume: metamorphoses-2
+        pages: [495]
+        quotes:
+          - text: "Phrygia, a country in Asia Minor"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:87ce2e868cce7c52
+  - id: s3
+    text:
+      en: She rides in a chariot drawn by lions and wears a crown of towers.
+    cites:
+      - source: fasti
+        passage: 4.191–219
+        volume: fasti-1
+        pages: [229, 231]
+        quotes:
+          - text: "The Cybelean goddess spied her learned"
+            page: 229
+          - text: "that she testifies by her (lion-drawn) car"
+            page: 231
+          - text: "why is her head weighted with a turreted crown"
+            page: 231
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ae1addc151b9a7d8
+  - id: s4
+    text:
+      en: In Virgil's *Aeneid* she is the mother of [[jupiter|Jupiter]].
+    cites:
+      - source: aeneid
+        passage: 9.80–84
+        volume: aeneid-2
+        pages: [129, 131]
+        quotes:
+          - text: "the very Mother of gods, ’tis said, the Berecyntian queen, thus spake to"
+            page: 129
+          - text: "mighty Jove : “Grant, O son, to my prayer, what thy dear mother asks of thee"
+            page: 131
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 517
+        volume: aeneid-2
+        pages: [529]
+        quotes:
+          - text: "adj. of Berecyntus, a mountain in Phrygia, sacred to Cybele"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a01d68fedc92fa91
+myths:
+  - id: arrival
+    title:
+      en: The goddess comes to Rome
+    claims:
+      - id: arrival-1
+        text:
+          en: Ovid tells how a prophecy bids the Romans seek "the Mother" and receive her with chaste hands.
+        cites:
+          - source: fasti
+            passage: 4.257–260
+            volume: fasti-1
+            pages: [235]
+            quotes:
+              - text: "The Mother is absent; thou Roman, I bid thee seek the Mother. When she shall come, she must be received by chaste hands"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0e3044bb653487c1
+      - id: arrival-2
+        text:
+          en: "[[apollo|Apollo]] explains that they must fetch the mother of the gods from Mount Ida."
+        cites:
+          - source: fasti
+            passage: 4.261–264
+            volume: fasti-1
+            pages: [235]
+            quotes:
+              - text: "puzzled the senators to know who the Parent"
+              - text: "Paean was consulted and said, ‘ Fetch the Mother of the Gods; she is to be found on Mount Ida"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 478
+            volume: metamorphoses-2
+            pages: [488]
+            quotes:
+              - text: "Paean, a name of Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:98982d122abedb4a
+      - id: arrival-3
+        text:
+          en: King Attalus of Phrygia refuses to give her up.
+        cites:
+          - source: fasti
+            passage: 4.263–266
+            volume: fasti-1
+            pages: [235]
+            quotes:
+              - text: "‘ Fetch the Mother of the Gods"
+              - text: "The sceptre of Phrygia was then held by Attalus; he refused the favour to the Ausonian lords"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:db13d9332a6b9304
+      - id: arrival-4
+        text:
+          en: Then the earth trembles, and the goddess says that she wants to go.
+        cites:
+          - source: fasti
+            passage: 4.267–270
+            volume: fasti-1
+            pages: [235]
+            quotes:
+              - text: "the earth trembled"
+              - text: "in her shrine thus did the goddess speak: ‘’Twas my own will that they should send for me"
+              - text: "Rome is a place meet to be the resort of every god."
+                shown:
+                  en: {}
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:071774950a16fbc6
+      - id: arrival-9
+        text:
+          en: Attalus gives way.
+        cites:
+          - source: fasti
+            passage: 4.271–272
+            volume: fasti-1
+            pages: [235]
+            quotes:
+              - text: "Quaking with terror at the words Attalus said, ‘Go forth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3f05267c752ffaa8
+      - id: arrival-5
+        text:
+          en: Her ship reaches Ostia, at the mouth of the river Tiber, and sticks fast in the shallows.
+        cites:
+          - source: fasti
+            passage: 4.275–276
+            volume: fasti-1
+            pages: [235]
+            quotes:
+              - text: "the Mother of the Gods is lodged in a"
+          - source: fasti
+            passage: 4.291–303
+            volume: fasti-1
+            pages: [237]
+            quotes:
+              - text: "She had arrived at Ostia, where the Tiber divides to join the sea"
+              - text: "the loaded bark sank in the muddy shallows"
+              - text: "Yet the ship stuck fast"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c4b62de2edf2b455
+      - id: arrival-6
+        text:
+          en: Claudia Quinta, a noblewoman wrongly accused of being unchaste, asks the goddess to prove her innocence.
+        cites:
+          - source: fasti
+            passage: 4.305–324
+            volume: fasti-1
+            pages: [237, 239]
+            quotes:
+              - text: "Claudia Quinta traced her descent from Clausus of old, and her beauty matched her nobility. Chaste was she, though not reputed so"
+                page: 237
+              - text: "a false charge had been trumped up against her"
+                page: 237
+              - text: "if I am free of crime, give by thine act a proof of my innocency, and, chaste as thou art, do thou yield to my chaste hands"
+                page: 239
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ff257051a7c38dba
+      - id: arrival-7
+        text:
+          en: She pulls the rope with little effort, and the goddess follows her.
+        cites:
+          - source: fasti
+            passage: "4.305"
+            volume: fasti-1
+            pages: [237]
+            quotes:
+              - text: "Claudia Quinta"
+          - source: fasti
+            passage: 4.325–327
+            volume: fasti-1
+            pages: [239]
+            quotes:
+              - text: "drew the rope with a slight effort"
+              - text: "The goddess was moved, and followed her leader"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:63f4c98058058490
+      - id: arrival-8
+        text:
+          en: The goddess enters Rome in a waggon drawn by oxen.
+        cites:
+          - source: fasti
+            passage: 4.345–346
+            volume: fasti-1
+            pages: [239]
+            quotes:
+              - text: "The goddess herself, seated in a waggon, drove in through the Capene Gate; fresh flowers were scattered on the yoked oxen"
+          - source: smith
+            passage: Rhea
+            volume: smith-3
+            pages: [661]
+            quotes:
+              - text: "the image of the goddess was carried from Pessinus to Rome"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5f0eb8eaf7fec076
+  - id: attis
+    title:
+      en: The madness of Attis
+    claims:
+      - id: attis-1
+        text:
+          en: In the *Fasti*, Attis, a handsome Phrygian boy, wins the chaste love of the goddess.
+        cites:
+          - source: fasti
+            passage: 4.223–224
+            volume: fasti-1
+            pages: [231]
+            quotes:
+              - text: "In the woods a Phrygian boy of handsome face, Attis by name, had attached the tower-bearing goddess to himself by a chaste passion"
+          - source: metamorphoses
+            passage: "10.104"
+            volume: metamorphoses-2
+            pages: [81]
+            quotes:
+              - text: "Attis, dear to Cybele"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bc33bd482dc2bbdb
+      - id: attis-2
+        text:
+          en: She wants him to guard her temple and stay a boy for ever, and he promises.
+        cites:
+          - source: fasti
+            passage: 4.223–227
+            volume: fasti-1
+            pages: [231]
+            quotes:
+              - text: "Attis by name, had attached the tower-bearing goddess to himself"
+              - text: "should guard her temple, and she said, ‘Resolve to be a boy for ever.’ He promised obedience"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:41f9d8b955edb889
+      - id: attis-3
+        text:
+          en: He breaks his promise with the nymph Sagaritis.
+        cites:
+          - source: fasti
+            passage: 4.223–230
+            volume: fasti-1
+            pages: [231, 233]
+            quotes:
+              - text: "Attis by name"
+                page: 231
+              - text: "He promised obedience"
+                page: 231
+              - text: "faith ; for, meeting the nymph Sagaritis, he ceased to be what he had been before"
+                page: 233
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:003cc08c84059575
+      - id: attis-4
+        text:
+          en: The angry goddess strikes the tree to which the nymph's life is bound, and the nymph dies.
+        cites:
+          - source: fasti
+            passage: 4.229–232
+            volume: fasti-1
+            pages: [233]
+            quotes:
+              - text: "the nymph Sagaritis"
+              - text: "For that the angry goddess wreaked vengeance. By wounds inflicted on the tree she cut down the Naiad, who perished thus; for the fate of the Naiad was bound up with the tree"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2abacec5d2192da2
+      - id: attis-5
+        text:
+          en: Attis goes mad and runs to the top of Mount Dindymus.
+        cites:
+          - source: fasti
+            passage: 4.233–234
+            volume: fasti-1
+            pages: [233]
+            quotes:
+              - text: "Attis went mad"
+              - text: "he fled and ran for the top of Mount Dindymus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e11121196fcd6c6b
+      - id: attis-6
+        text:
+          en: In his madness he castrates himself.
+        cites:
+          - source: fasti
+            passage: 4.233–243
+            volume: fasti-1
+            pages: [233]
+            quotes:
+              - text: "Attis went mad"
+              - text: "He retrenched the burden of his groin"
+              - text: "His madness set an example"
+        flags:
+          - note: "Which word for the act, on a page that is read aloud to a school group? Ovid describes it; Miller's index says “emasculated himself”, Smith “unmanned himself”. Recommended: “castrates himself”, once, in a sentence of its own: the guide (section 6) asks for one neutral word, no detail and no softening. The page returns to the subject only with “eunuchs” in attis-7."
+            by: drafter
+            date: 2026-12-28
+            status: resolved
+            answer: "Yes, the neutral sentence stays (standing rule of the owner, 2026-12-24)."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1694a1651ad78632
+      - id: attis-7
+        text:
+          en: This, Ovid says, is why the goddess's attendants are eunuchs.
+        cites:
+          - source: fasti
+            passage: 4.183–186
+            volume: fasti-1
+            pages: [229]
+            quotes:
+              - text: "Eunuchs will march"
+              - text: "her attendants, the goddess herself will be borne"
+          - source: fasti
+            passage: 4.243–246
+            volume: fasti-1
+            pages: [233]
+            quotes:
+              - text: "His madness set an example"
+              - text: "answered my question as to the cause of the madness of the votaries"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4663b7dc80e947c8
+      - id: attis-8
+        text:
+          en: In the *Metamorphoses*, Attis turns into a pine, the tree dear to the goddess.
+        cites:
+          - source: metamorphoses
+            passage: 10.103–105
+            volume: metamorphoses-2
+            pages: [81]
+            quotes:
+              - text: "the bare-trunked pine with broad, leafy top, pleasing to the mother of the gods, since Attis, dear to Cybele, exchanged for this his human form and stiffened in its trunk"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c214671ca2f566b1
+  - id: ships
+    title:
+      en: The ships that became nymphs
+    claims:
+      - id: ships-1
+        text:
+          en: In the *Aeneid*, the goddess gives [[glossary:aeneas|Aeneas]] trees from her grove on Mount Ida for his fleet.
+        cites:
+          - source: aeneid
+            passage: 9.80–89
+            volume: aeneid-2
+            pages: [129, 131]
+            quotes:
+              - text: "when on Phrygian Ida, Aeneas was first fashioning his fleet"
+                page: 129
+              - text: "the very Mother of gods"
+                page: 129
+              - text: "A grove I had upon the mountain’s crest"
+                page: 131
+              - text: "These, when he lacked a fleet, I gave gladly to the Dardan youth"
+                page: 131
+          - source: aeneid
+            passage: 10.219–221
+            volume: aeneid-2
+            pages: [199]
+            quotes:
+              - text: "the nymphs whom gracious Cybele had bidden be deities of the sea, and turn from ships to nymphs"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:46c5455173756b31
+      - id: ships-2
+        text:
+          en: She asks her son [[jupiter|Jupiter]] that no voyage or storm may overcome the ships.
+        cites:
+          - source: aeneid
+            passage: 9.82–92
+            volume: aeneid-2
+            pages: [129, 131]
+            quotes:
+              - text: "the very Mother of gods"
+                page: 129
+              - text: "mighty Jove : “Grant, O son, to my prayer"
+                page: 131
+              - text: "that they be overcome neither by stress of voyage nor by blast of wind"
+                page: 131
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1703e92ab34efc1e
+      - id: ships-3
+        text:
+          en: He promises that the ships which survive the voyage will become goddesses of the sea.
+        cites:
+          - source: aeneid
+            passage: 9.93–103
+            volume: aeneid-2
+            pages: [131]
+            quotes:
+              - text: "replied her son, who sways the starry world"
+              - text: "from all that have escaped the waves, and borne the Dardan chief to the fields of Laurentum, will I take away their mortal shape, and bid them be goddesses of the great sea"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b9390a958e9fe272
+      - id: ships-4
+        text:
+          en: When Turnus, an enemy of the Trojans, tries to burn the fleet, she keeps the flames away.
+        cites:
+          - source: aeneid
+            passage: 9.57–72
+            volume: aeneid-2
+            pages: [129]
+            quotes:
+              - text: "By what path hurl the prisoned Teucrians"
+              - text: "Hard by the camp’s side lay the fleet"
+              - text: "this he assails, calling for fire to his exulting comrades"
+              - text: "spurred on by Turnus’ presence"
+          - source: aeneid
+            passage: 9.108–109
+            volume: aeneid-2
+            pages: [131]
+            quotes:
+              - text: "Turnus’ outrage warned the Mother to ward off the brands from her sacred ships"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3d3ef0c0cefc5a3d
+      - id: ships-5
+        text:
+          en: Her voice from the sky sets the ships free.
+        cites:
+          - source: aeneid
+            passage: 9.111–117
+            volume: aeneid-2
+            pages: [133]
+            quotes:
+              - text: "through the air fell an awful voice"
+              - text: "Go ye free; go, goddesses of ocean; the Mother bids it."
+                shown:
+                  en: {}
+          - source: eneida
+            passage: 9.117–118
+            volume: eneida
+            pages: [303]
+            quotes:
+              - text: "Wy zerwawszy wiązanie, idźcie iuż swobodne, Idźcie, tak rozkazuie matka, Nimfy wodne."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:872a7624372af2d5
+      - id: ships-6
+        text:
+          en: They dive like dolphins and come up as maidens.
+        cites:
+          - source: aeneid
+            passage: 9.117–122
+            volume: aeneid-2
+            pages: [133]
+            quotes:
+              - text: "at once each ship rends her cable from the bank, and like dolphins they dip their beaks and dive to the water’s depths; then as maiden forms—O wondrous portent !—they emerge"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:96269c22f44bb244
+  - id: shared
+    title:
+      en: Shared myths
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid says that the noise of her rites recalls the birth of Jupiter, which is told on the page of [[greek/zeus|Zeus]].
+        cites:
+          - source: fasti
+            passage: 4.191–214
+            volume: fasti-1
+            pages: [229, 231]
+            quotes:
+              - text: "The Cybelean goddess spied her learned"
+                page: 229
+              - text: "disclose the reason why the Great Goddess delights in a perpetual din"
+                page: 229
+              - text: "Then Jove"
+                page: 229
+              - text: "was born."
+                page: 231
+              - text: "Now rang steep Ida loud and long with clangorous music, that the boy"
+                page: 231
+              - text: "might pule in safety with his infant mouth"
+                page: 231
+              - text: "the ancient deed is still acted"
+                page: 231
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:530f5039b45f7f3b
+variants:
+  - id: v-mortal
+    of: s1
+    title:
+      en: A king's daughter
+    claims:
+      - id: v-mortal-1
+        text:
+          en: Smith's *Dictionary* reports a story in which Cybele is the abandoned daughter of Maeon, a king of Phrygia.
+        cites:
+          - source: smith
+            passage: Atys
+            volume: smith-1
+            pages: [435]
+            quotes:
+              - text: "A third account says, that Cybele, v/hen exposed by her father, the Phry- gian king Maeon, was fed by panthers"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0ee954529654e546
+      - id: v-mortal-2
+        text:
+          en: She secretly marries Attis, her father has him killed, and later an oracle commands divine honours for her.
+        cites:
+          - source: smith
+            passage: Atys
+            volume: smith-1
+            pages: [435]
+            quotes:
+              - text: "she afterwards se- cretly married Atys"
+              - text: "Maeon ordered Attis, and the shepherdesses among whom she had lived, to be put to death"
+              - text: "The oracle commanded that Attis should be buried, and divine honours paid to Cybele"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:27da39e60210e073
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Smith's *Dictionary*, her temple stood on the Palatine, a hill in Rome.
+        cites:
+          - source: smith
+            passage: Rhea
+            volume: smith-3
+            pages: [661]
+            quotes:
+              - text: "the image of the goddess was carried from Pessinus to Rome"
+              - text: "A temple was built to her on the Palatine"
+          - source: smith
+            passage: Palatinus
+            volume: smith-3
+            pages: [105]
+            quotes:
+              - text: "a surname of Apollo at Rome"
+              - text: "dedicated a temple to the god on the Pala- tine hill"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2de6adcb3a1594ef
+      - id: worship-4
+        text:
+          en: Smith adds that M. Junius Brutus dedicated it in 191 BC.
+        cites:
+          - source: smith
+            passage: Brutus
+            volume: smith-1
+            pages: [526]
+            quotes:
+              - text: "9. M. Junius Brutus"
+              - text: "praetor in 191"
+              - text: "During his praetorship he dediaited the temple of the Great Idaean Mother"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:635daceb866d91c9
+        flags:
+          - note: "Is this a variant? Smith says that Brutus dedicated the temple, Ovid that Metellus built it; the two do not exclude each other, and Ovid says just before (Fasti 4.347–348) that the name of the founder has not survived and that it was “formerly” Metellus. The guide (section 7) calls a detail that no source contradicts no variant. Recommended: move the sentence into the section on worship, after worship-1, and take out the variant v-temple."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence stands in the section on worship, after worship-1, and the variant is taken out (standing rule of the owner, 2026-12-24)."
+      - id: worship-2
+        text:
+          en: Ovid writes that Metellus built it with the copper coins of the people.
+        cites:
+          - source: fasti
+            passage: 4.350–352
+            volume: fasti-1
+            pages: [241]
+            quotes:
+              - text: "does the goddess collect money in small coins"
+              - text: "The people contributed their coppers, with which Metellus built her fane"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ec609d28519a9b32
+      - id: worship-3
+        text:
+          en: Her priests were called Galli, after the Gallus, Ovid says, a river whose water drives people mad.
+        cites:
+          - source: fasti
+            passage: 4.361–366
+            volume: fasti-1
+            pages: [241]
+            quotes:
+              - text: "Why then do we give the name of Galli to the men who unman themselves"
+              - text: "a river of mad water flows, ’tis named the Gallus. Who drinks of it goes mad"
+          - source: smith
+            passage: Rhea
+            volume: smith-3
+            pages: [661]
+            quotes:
+              - text: "her castrated priests were called Galli"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b47cbf2d8fb40b1e
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Her festival, the Megalesia, was held in April with games and plays.
+        cites:
+          - source: fasti
+            passage: 4.85–90
+            volume: fasti-1
+            pages: [223]
+            quotes:
+              - text: "they say that April was named"
+              - text: "Venus claims the month"
+          - source: fasti
+            passage: 4.181–196
+            volume: fasti-1
+            pages: [229]
+            quotes:
+              - text: "the festival of the Idaean Mother will have come"
+              - text: "The stage is clattering, the games are calling"
+              - text: "it fell to her to speak of Venus’ month"
+          - source: smith
+            passage: Rhea
+            volume: smith-3
+            pages: [661]
+            quotes:
+              - text: "honoured her with the festival of the Me- galesia"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ea6c0f1277f051c2
+      - id: festivals-2
+        text:
+          en: Her attendants carried the goddess through the city, with drums, cymbals and a flute.
+        cites:
+          - source: fasti
+            passage: 4.181–190
+            volume: fasti-1
+            pages: [229]
+            quotes:
+              - text: "Berecyntian flute will blow a blast on its bent horn, and the festival of the Idaean Mother will have come. Eunuchs will march and thump their hollow drums, and cymbals clashed"
+              - text: "her attendants, the goddess herself will be borne with howls through the streets in the city’s midst"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5aa5783373a1abb3
+      - id: festivals-3
+        text:
+          en: People invited one another to feasts, hoping for the luck the goddess had in changing her home.
+        cites:
+          - source: fasti
+            passage: 4.353–356
+            volume: fasti-1
+            pages: [241]
+            quotes:
+              - text: "more than at other times people entertain each other to feasts"
+              - text: "the Berecyntian goddess luckily changed her home, people try to get the same good luck by going from house to house"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dc077993b367b34e
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:c1abba5ef7ce20f5d2da8e9fffefb01fc209fa9bdeb5def8628cc5927132a486
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:c1abba5ef7ce20f5d2da8e9fffefb01fc209fa9bdeb5def8628cc5927132a486

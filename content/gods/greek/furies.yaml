@@ -1,0 +1,1324 @@
+# The Furies. English draft for the pre-check, 2026-12-28.
+# Polish name for the translator: Erynie (Erynii).
+# The three in Polish (genitive): Alekto (Alekto), Tyzyfone (Tyzyfone),
+# Megajra (Megajry).
+id: furies
+pantheon: greek
+type: group
+name:
+  en: Furies
+original:
+  text: Ἐρινύες
+  lang: grc
+otherNames:
+  - text: Erinyes
+    lang: en
+  - text: Erinnyes
+    lang: en
+  - text: Eumenides
+    lang: en
+  - text: Furiae
+    lang: la
+  - text: Dirae
+    lang: la
+domains:
+  - domain: vengeance
+    cites:
+      - source: iliad
+        passage: "19.258–260"
+        volume: iliad-2
+        pages: [365]
+        quotes:
+          - text: "the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: "p. 454"
+        volume: metamorphoses-2
+        pages: [464]
+        quotes:
+          - text: "Erinnys, a Fury, or goddess of vengeance"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bb1768157c613015
+  - domain: frenzy
+    cites:
+      - source: odyssey
+        passage: "15.233–234"
+        volume: odyssey-2
+        pages: [103]
+        quotes:
+          - text: "and the terrible blindness of heart which the goddess, the Erinys, who brings houses to ruin"
+      - source: apollodorus
+        work: library
+        passage: "3.7.5"
+        volume: apollodorus-1
+        pages: [449]
+        quotes:
+          - text: "was visited by the Fury of his mother’s murder, and going mad"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ea7894193c63d4fc
+symbols:
+  - id: snake
+    name: { en: snake }
+    cites:
+      - source: metamorphoses
+        passage: "4.451–454"
+        volume: metamorphoses-1
+        pages: [231]
+        quotes:
+          - text: "the Furies, sisters born of Night"
+          - text: "combing the while black snakes from their hair"
+      - source: bulfinch
+        passage: "1 p. 20"
+        volume: bulfinch
+        pages: [32]
+        quotes:
+          - text: "The heads of the Furies were wreathed with serpents"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4c86218657736e55
+  - id: torch
+    name: { en: torch }
+    cites:
+      - source: metamorphoses
+        passage: "6.430–431"
+        volume: metamorphoses-1
+        pages: [339]
+        quotes:
+          - text: "The Furies lighted them with torches stolen from a funeral"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: "p. 454"
+        volume: metamorphoses-2
+        pages: [464]
+        quotes:
+          - text: "the Furies were three sisters"
+          - text: "hair and torches in hand they pursue the guilty"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cc44a88d6a150a26
+  - id: turtle-dove
+    name: { en: white turtle-dove }
+    cites:
+      - source: smith
+        passage: "Eumenides"
+        volume: smith-2
+        pages: [106]
+        quotes:
+          - text: "Among the things sacred to them we hear of white turtle- doves, and the narcissus"
+          - text: "their names are Tisi- phoue, Alecto, and Megaera"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:476b575df599dafc
+  - id: narcissus
+    name: { en: narcissus }
+    cites:
+      - source: smith
+        passage: "Eumenides"
+        volume: smith-2
+        pages: [106]
+        quotes:
+          - text: "Among the things sacred to them we hear of white turtle- doves, and the narcissus"
+          - text: "their names are Tisi- phoue, Alecto, and Megaera"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:937ecbf797a61f40
+relatives:
+  - id: parent-gaia
+    kind: parent
+    name: { en: Gaia }
+    ref: gaia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "183–185"
+        volume: hesiod-hymns
+        pages: [149]
+        quotes:
+          - text: "the bloody drops that gushed forth"
+          - text: "as the seasons moved round she bare the strong Erinyes"
+      - source: smith
+        passage: "Eumenides"
+        volume: smith-2
+        pages: [105]
+        quotes:
+          - text: "calls the Erinnyes the daughters of Ge, who conceived them in the drops of blood that fell upon her from the body of Uranus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0127b3f6ff455f61
+  - id: parent-heaven
+    kind: parent
+    name: { en: Heaven }
+    ref: heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "176–185"
+        volume: hesiod-hymns
+        pages: [147, 149]
+        quotes:
+          - text: "And Heaven came, bringing on night"
+            page: 147
+          - text: "the bloody drops that gushed forth"
+            page: 149
+          - text: "as the seasons moved round she bare the strong Erinyes"
+            page: 149
+      - source: edition-notes
+        work: hesiod-hymns
+        passage: "p. 609"
+        volume: hesiod-hymns
+        pages: [665]
+        quotes:
+          - text: "(the Furies), assist at birth"
+          - text: "from the blood of Heaven"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fa5ae751336bd403
+  - id: parent-cronos
+    kind: parent
+    name: { en: Cronos }
+    ref: cronos
+    variant: v-epimenides
+    cites:
+      - source: smith
+        passage: "Eumenides"
+        volume: smith-2
+        pages: [105]
+        quotes:
+          - text: "calls the Erinnyes the daughters of Ge"
+          - text: "Epimenides called them the daughters of Cronos and Euonyme, and sisters of the Moerae"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:15de7115db26195a
+  - id: parent-euonyme
+    kind: parent
+    name: { en: Euonyme }
+    ref: euonyme
+    variant: v-epimenides
+    cites:
+      - source: smith
+        passage: "Eumenides"
+        volume: smith-2
+        pages: [105]
+        quotes:
+          - text: "calls the Erinnyes the daughters of Ge"
+          - text: "Epimenides called them the daughters of Cronos and Euonyme, and sisters of the Moerae"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:add9cf4821026170
+  - id: parent-night
+    kind: parent
+    name: { en: Night }
+    ref: night
+    variant: v-night
+    cites:
+      - source: metamorphoses
+        passage: "4.451–452"
+        volume: metamorphoses-1
+        pages: [231]
+        quotes:
+          - text: "the Furies, sisters born of Night"
+      - source: smith
+        passage: "Eumenides"
+        volume: smith-2
+        pages: [105]
+        quotes:
+          - text: "calls the Erinnyes the daughters of Ge"
+          - text: "calls them the daughters of Night"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b829945de6d95919
+  - id: parent-hades
+    kind: parent
+    name: { en: Hades }
+    ref: hades
+    variant: v-hades
+    oneSided: The page of Hades was approved before this page was written.
+    cites:
+      - source: smith
+        passage: "Hades"
+        volume: smith-2
+        pages: [333]
+        quotes:
+          - text: "the Furies are called his daughters"
+      - source: smith
+        passage: "Persephone"
+        volume: smith-3
+        pages: [216]
+        quotes:
+          - text: "the Erinnyes are said to have been daughters of her by Pluto"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dcef3c17a9f723b6
+  - id: parent-persephone
+    kind: parent
+    name: { en: Persephone }
+    ref: persephone
+    variant: v-hades
+    cites:
+      - source: smith
+        passage: "Persephone"
+        volume: smith-3
+        pages: [216]
+        quotes:
+          - text: "majestic queen of the Shades"
+          - text: "the Erinnyes are said to have been daughters of her by Pluto"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fdb6d34ec5160e77
+  - id: sibling-fates
+    kind: sibling
+    name: { en: Fates }
+    ref: fates
+    variant: v-epimenides
+    cites:
+      - source: smith
+        passage: "Eumenides"
+        volume: smith-2
+        pages: [105]
+        quotes:
+          - text: "calls the Erinnyes the daughters of Ge"
+          - text: "Epimenides called them the daughters of Cronos and Euonyme, and sisters of the Moerae"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:41bb2ebbbd0364e1
+  - id: member-alecto
+    kind: member
+    name: { en: Alecto }
+    ref: alecto
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.1.4"
+        volume: apollodorus-1
+        pages: [69]
+        quotes:
+          - text: "from the drops of the flowing blood were born Furies, to wit, Alecto, Tisiphone, and Megaera"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:22b6a94723b2bcb2
+  - id: member-tisiphone
+    kind: member
+    name: { en: Tisiphone }
+    ref: tisiphone
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.1.4"
+        volume: apollodorus-1
+        pages: [69]
+        quotes:
+          - text: "from the drops of the flowing blood were born Furies, to wit, Alecto, Tisiphone, and Megaera"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ed265c8836e42ecd
+  - id: member-megaera
+    kind: member
+    name: { en: Megaera }
+    ref: megaera
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.1.4"
+        volume: apollodorus-1
+        pages: [69]
+        quotes:
+          - text: "from the drops of the flowing blood were born Furies, to wit, Alecto, Tisiphone, and Megaera"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:29f7ace5427d1eb7
+summary:
+  - id: s1
+    text:
+      en: "The Furies, or Erinyes, are goddesses of vengeance."
+    cites:
+      - source: iliad
+        passage: "19.258–260"
+        volume: iliad-2
+        pages: [365]
+        quotes:
+          - text: "the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: "p. 454"
+        volume: metamorphoses-2
+        pages: [464]
+        quotes:
+          - text: "Erinnys, a Fury, or goddess of vengeance"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:172c294f665e2d0e
+  - id: s2
+    text:
+      en: "In Hesiod's *Theogony*, [[gaia|Gaia]] bears them from the blood of Heaven."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "176–185"
+        volume: hesiod-hymns
+        pages: [147, 149]
+        quotes:
+          - text: "And Heaven came, bringing on night"
+            page: 147
+          - text: "the bloody drops that gushed forth"
+            page: 149
+          - text: "as the seasons moved round she bare the strong Erinyes"
+            page: 149
+      - source: edition-notes
+        work: hesiod-hymns
+        passage: "p. 609"
+        volume: hesiod-hymns
+        pages: [665]
+        quotes:
+          - text: "(the Furies), assist at birth"
+          - text: "from the blood of Heaven"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:542f3b46afa88b2a
+  - id: s3
+    text:
+      en: "In the *Iliad*, they take vengeance under the earth on men who have sworn falsely."
+    cites:
+      - source: iliad
+        passage: "19.258–260"
+        volume: iliad-2
+        pages: [365]
+        quotes:
+          - text: "the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dc844ec592287726
+  - id: s4
+    text:
+      en: "In the same poem, a father who curses his son calls on them."
+    cites:
+      - source: iliad
+        passage: "9.447–456"
+        volume: iliad-1
+        pages: [441]
+        quotes:
+          - text: "my father was ware thereof forthwith and cursed: me mightily, and invoked the dire Erinyes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b86df181db080b43
+  - id: s5
+    text:
+      en: "They pursue Orestes, who has killed his mother, and he is tried and acquitted in Athens."
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "6.24–25"
+        volume: apollodorus-2
+        pages: [283]
+        quotes:
+          - text: "And when Orestes was grown up"
+          - text: "killed both his mother and Aegisthus"
+          - text: "pursued by the Furies, he repaired to Athens and was tried in the Areopagus"
+          - text: "the votes at his trial being equal he was acquitted"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bf3792b7992450f4
+myths:
+  - id: birth
+    title:
+      en: Born of blood
+    claims:
+      - id: birth-1
+        text:
+          en: "In the *Theogony*, Heaven hides his children away in the earth as soon as each is born."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "154–159"
+            volume: hesiod-hymns
+            pages: [147]
+            quotes:
+              - text: "born of Earth and Heaven"
+              - text: "And he used to hide them all away"
+              - text: "in a secret place of Earth so soon as each was born"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:81061373c1efddbe
+      - id: birth-2
+        text:
+          en: "Gaia asks her sons to punish him, and [[cronos|Cronos]] castrates his father with a sickle."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "159–182"
+            volume: hesiod-hymns
+            pages: [147, 149]
+            quotes:
+              - text: "we should punish the vile outrage of your father"
+                page: 147
+              - text: "But great Cronos the wily took courage and answered his dear mother"
+                page: 147
+              - text: "long sickle with jagged teeth, and swiftly lopped off his own father’s members"
+                page: 149
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:668dba0dda312539
+      - id: birth-3
+        text:
+          en: "Drops of blood fall on Gaia, and as the seasons move round she bears the Furies."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "183–185"
+            volume: hesiod-hymns
+            pages: [149]
+            quotes:
+              - text: "the bloody drops that gushed forth"
+              - text: "as the seasons moved round she bare the strong Erinyes"
+          - source: edition-notes
+            work: apollodorus-1
+            passage: "p. 5"
+            volume: apollodorus-1
+            pages: [69]
+            quotes:
+              - text: "according to whom the Furies sprang"
+              - text: "from the drops of his blood which fell on Earth and impregnated her"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ec58424e06054b9d
+      - id: birth-4
+        text:
+          en: "From the same blood come the great Giants and the nymphs called Meliae."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "183–187"
+            volume: hesiod-hymns
+            pages: [149]
+            quotes:
+              - text: "the bloody drops that gushed forth"
+              - text: "bare the strong Erinyes and the great Giants with gleaming armour, holding long spears in their hands, and the Nymphs whom they call Meliae"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a7a7843fed0d9049
+  - id: three-sisters
+    title:
+      en: The three sisters
+    claims:
+      - id: sisters-1
+        text:
+          en: "According to Smith's *Dictionary*, neither Homer nor Hesiod gives the Furies names or a number."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [105]
+            quotes:
+              - text: "Homer does not mention any particular names of the Erinnyes, nor does he seem to know of any definite number. Hesiod, who is likewise silent upon these points"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e8cc21b99456f269
+      - id: sisters-2
+        text:
+          en: "Apollodorus names three: Alecto, Tisiphone and Megaera."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.1.4"
+            volume: apollodorus-1
+            pages: [69]
+            quotes:
+              - text: "from the drops of the flowing blood were born Furies, to wit, Alecto, Tisiphone, and Megaera"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2eeb83272acd78d0
+      - id: sisters-3
+        text:
+          en: "According to Smith's *Dictionary*, the tragic poet Aeschylus describes them as like the [[glossary:medusa|Gorgons]], with snakes twined in their hair."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [105]
+            quotes:
+              - text: "The Greek tragedians, with whom, as in the Eumenides of Aeschylus"
+              - text: "The Erinnyes were more an- cient divinities than the Olympian gods"
+              - text: "Their appearance is described by Aeschylus as Gorgo-like, their bodies covered with black, serpents twined in their hair"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f70ff173163cc005
+      - id: alecto-1
+        text:
+          en: "In Virgil's *Aeneid*, Alecto is called up to sow war in Italy, as the page of [[roman/juno|Juno]] tells."
+        cites:
+          - source: aeneid
+            passage: "7.323–340"
+            volume: aeneid-2
+            pages: [37, 39]
+            quotes:
+              - text: "calls baleful Allecto from the home of the Dread Goddesses and the infernal shades"
+                page: 37
+              - text: "beset the borders of Italy"
+                page: 39
+              - text: "sow seeds of wicked war"
+                page: 39
+          - source: smith
+            passage: "Amata"
+            volume: smith-1
+            pages: [155]
+            quotes:
+              - text: "instigated by Alecto, who acted according to the request of Juno, to stir up the war"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8a211ae0658f16f8
+      - id: tisiphone-1
+        text:
+          en: "Tisiphone is the avenger of murder, according to Smith's *Dictionary*."
+        cites:
+          - source: smith
+            passage: "Tisiphone"
+            volume: smith-3
+            pages: [1166]
+            quotes:
+              - text: "one of the Erinnyes (the avenger of murder"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b10007e1a6d169d4
+      - id: tisiphone-2
+        text:
+          en: "In Ovid's *Metamorphoses*, she drives Athamas and his wife Ino mad at the wish of [[hera|Hera]]."
+        cites:
+          - source: metamorphoses
+            passage: "4.430–431"
+            volume: metamorphoses-1
+            pages: [229]
+            quotes:
+              - text: "Why should not Ino be stung to madness too"
+          - source: metamorphoses
+            passage: "4.470–506"
+            volume: metamorphoses-1
+            pages: [231, 233]
+            quotes:
+              - text: "the Fury-sisters should drive Athamas to madness"
+                page: 231
+              - text: "When Juno had done, Tisiphone"
+                page: 231
+              - text: "consider done all that you ask"
+                page: 231
+              - text: "Ino was mad with terror at the monstrous sight, and her husband, Athamas, was filled with fear"
+                page: 233
+              - text: "'tis their minds that feel the deadly stroke"
+                page: 233
+              - text: "over the breasts of both she poured this maddening poison brew"
+                page: 233
+        check:
+          verdict: partly
+          note: "4.470–499 carry the wish of Juno (Hera) that the Fury-sisters drive Athamas mad, Tisiphone's promise, and the snakes whose stroke the minds of both feel. Not carried is that Ino goes mad too, and that Hera wishes it: there she is only “mad with terror” at the sight. The poison poured over the breasts of both, “this maddening poison brew”, follows in 4.500–506, on the same scan page; the wish “Why should not Ino be stung to madness too” stands in 4.430–431 (scan page 229)."
+          date: 2026-12-28
+          fingerprint: sha256:085ba81af583a95c
+      - id: megaera-1
+        text:
+          en: "The *Aeneid* calls Megaera hellish and makes her a daughter of Night."
+        cites:
+          - source: aeneid
+            passage: "12.845–847"
+            volume: aeneid-2
+            pages: [369]
+            quotes:
+              - text: "whom with hellish Megaera untimely Night bore in one and the same birth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:03ea1097602385bc
+  - id: oaths-and-curses
+    title:
+      en: Oaths and curses
+    claims:
+      - id: oaths-1
+        text:
+          en: "In the *Iliad*, King Agamemnon calls on [[zeus|Zeus]], Gaia, [[helios|Helios]] and the Furies to witness his oath."
+        cites:
+          - source: iliad
+            passage: "19.249–261"
+            volume: iliad-2
+            pages: [365]
+            quotes:
+              - text: "Agamemnon rose up"
+              - text: "hearkening as was meet unto the king"
+              - text: "Be Zeus my witness first, highest and best of gods, and Earth and Sun, and the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath"
+                shown:
+                  en:
+                    text: "Be Zeus my witness first, highest and best of gods, and Earth and Sun, and the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath"
+          - source: iliada
+            passage: "19.253–256"
+            volume: iliada-2
+            pages: [207]
+            quotes:
+              - text: |-
+                  „Jowiszu! piaftuiący berło nieśmiertelne,
+                  Ty ziemio! i ty Słońce! wy Jędze pitkiełne,
+                  Srogą krzywoprzysiezcom gotuiące kare! „
+                  Zaświadczcie mą przysięgę i ftwierdźcie iey wiarę;
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:00c2f03ad05b3242
+        flags:
+          - note: '“Earth” and “Sun” are the goddess and the god whom the site calls Gaia and Helios (this page has “Gaia bears them”, and the page of Helios lets Agamemnon call on Helios): a reader takes them for two others. Recommended: "In the *Iliad*, King Agamemnon calls on [[zeus|Zeus]], Gaia, [[helios|Helios]] and the Furies to witness his oath."'
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now names Gaia and Helios, with a link to Helios (standing rule of the owner, 2026-12-24)."
+      - id: oaths-2
+        text:
+          en: "Hesiod's *Works and Days* reports that they assist at the birth of Oath, who troubles those who swear falsely."
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: "802–804"
+            volume: hesiod-hymns
+            pages: [119]
+            quotes:
+              - text: "On a fifth, they say, the Erinyes assisted at the birth of Horcus (Oath)"
+              - text: "bare to trouble the forsworn"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:680b7925012bf8ac
+      - id: curses-1
+        text:
+          en: "In the *Iliad*, the old horseman Phoenix tells how he slept with his father's concubine because his mother begged him to."
+        cites:
+          - source: iliad
+            passage: "9.432–433"
+            volume: iliad-1
+            pages: [439]
+            quotes:
+              - text: "spake among them the old horseman Phoenix"
+          - source: iliad
+            passage: "9.447–453"
+            volume: iliad-1
+            pages: [441]
+            quotes:
+              - text: "by reason of his fair-. haired concubine"
+              - text: "and scorned his wife, my mother. So she besought. me by my knees continually, to have dalliance with that other first myself"
+              - text: "I hearkened to her and did the deed"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b7187c5ef5e5b957
+        flags:
+          - note: 'What Phoenix tells of himself stands as told by the poet, and curses-4 then says that he “also tells” of Althaea. Recommended: "In the *Iliad*, the old horseman Phoenix tells how he slept with his father''s concubine because his mother begged him to."'
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says that Phoenix tells it (standing rule of the owner, 2026-12-24)."
+      - id: curses-2
+        text:
+          en: "His father curses him and calls on the Furies, so that no child of Phoenix may ever sit on his knees."
+        cites:
+          - source: iliad
+            passage: "9.432–433"
+            volume: iliad-1
+            pages: [439]
+            quotes:
+              - text: "spake among them the old horseman Phoenix"
+          - source: iliad
+            passage: "9.453–456"
+            volume: iliad-1
+            pages: [441]
+            quotes:
+              - text: "my father was ware thereof forthwith and cursed: me mightily, and invoked the dire Erinyes that never should there sit upon his knees a dear child begotten of me"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:539331142f5ce37f
+      - id: curses-3
+        text:
+          en: "The gods fulfil the curse."
+        cites:
+          - source: iliad
+            passage: "9.456–457"
+            volume: iliad-1
+            pages: [441]
+            quotes:
+              - text: "and the gods fulfilled his curse"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ceca204eb6b81460
+      - id: curses-4
+        text:
+          en: "Phoenix also tells of Althaea, who grieves for her slain brother and prays for the death of her son Meleager."
+        cites:
+          - source: iliad
+            passage: "9.432–433"
+            volume: iliad-1
+            pages: [439]
+            quotes:
+              - text: "spake among them the old horseman Phoenix"
+          - source: iliad
+            passage: "9.553–571"
+            volume: iliad-1
+            pages: [449]
+            quotes:
+              - text: "Meleager, wrath that maketh the heart to swell"
+              - text: "Althaea, abode beside his wedded wife"
+              - text: "being grieved for her brother’s slaying"
+              - text: "that they should bring death upon her son"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cbd6f6f35ac39d89
+      - id: curses-5
+        text:
+          en: "The Fury who walks in darkness hears her."
+        cites:
+          - source: iliad
+            passage: "9.571"
+            volume: iliad-1
+            pages: [449]
+            quotes:
+              - text: "the Erinys that walketh in darkness heard her from Erebus"
+                shown:
+                  en:
+                    text: "[T]he Erinys that walketh in darkness heard her from Erebus"
+          - source: iliada
+            passage: "9.572–576"
+            volume: iliada-1
+            pages: [264]
+            quotes:
+              - text: "Twarde Jędze z Erebu słyszały te śluby."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5775f50fef8b48b4
+      - id: curses-6
+        text:
+          en: "Smith's *Dictionary* adds that she overtakes Meleager, who never comes home from battle."
+        cites:
+          - source: smith
+            passage: "Meleager"
+            volume: smith-2
+            pages: [1030]
+            quotes:
+              - text: "never returned home, for the Erinnys, who had heard the curse of his mother, overtook him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9bf233dd19ceb472
+      - id: order-1
+        text:
+          en: "The Furies always support the elder-born, as the goddess Iris reminds [[poseidon|Poseidon]] when he defies his elder brother Zeus."
+        cites:
+          - source: iliad
+            passage: "15.165–206"
+            volume: iliad-2
+            pages: [129, 131]
+            quotes:
+              - text: "for I avow me to be better far than he in might, and the elder born"
+                page: 129
+              - text: "For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades"
+                page: 131
+              - text: "Wherefore will I not in any wise walk after the will of Zeus"
+                page: 131
+              - text: "how the Erinyes ever follow to aid the elder-born"
+                page: 131
+              - text: "Then answered her again Poseidon, the Shaker of Earth: “‘ Goddess Iris, this word of thine is right"
+                page: 131
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:391b3a2f85c8fcf5
+      - id: horse-1
+        text:
+          en: "When the horse Xanthus foretells the death of [[glossary:achilles|Achilles]], they stop its voice."
+        cites:
+          - source: iliad
+            passage: "19.404–419"
+            volume: iliad-2
+            pages: [377, 379]
+            quotes:
+              - text: "horse Xanthus, of the swift-glancing feet"
+                page: 377
+              - text: "it is thine own self that art fated to be slain in fight by a god and a mortal"
+                page: 377
+              - text: "When he had thus spoken, the Erinyes"
+                page: 377
+              - text: "his voice. Then, his heart mightily stirred, spake to him swift-footed Achilles"
+                page: 379
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c8bb90f00e0d1426
+  - id: avengers-of-mothers
+    title:
+      en: Avengers of mothers
+    claims:
+      - id: orestes-1
+        text:
+          en: "In Apollodorus, Clytaemnestra murders her husband Agamemnon, with her lover Aegisthus, when he comes home to Mycenae."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "2.16"
+            volume: apollodorus-2
+            pages: [183]
+            quotes:
+              - text: "And Agamemnon reigned over the Mycenaeans and married Clytaemnestra"
+          - source: apollodorus
+            work: epitome
+            passage: "6.9"
+            volume: apollodorus-2
+            pages: [261]
+            quotes:
+              - text: "the wives of the Greeks should play their hus- bands false, Clytaemnestra with Aegisthus"
+          - source: apollodorus
+            work: epitome
+            passage: "6.23"
+            volume: apollodorus-2
+            pages: [281]
+            quotes:
+              - text: "After Agamemnon had returned to Mycenae with Cassandra, he was murdered by Aegisthus and Clytaemnestra"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5899fc66ba3121fd
+        flags:
+          - note: 'Aegisthus is named without a word on who he is, and that Clytaemnestra is the wife of Agamemnon is left unsaid (guide, section 3, “Say who someone is at first mention”). Recommended: "In Apollodorus, Clytaemnestra murders her husband Agamemnon, with her lover Aegisthus, when he comes home to Mycenae.", with Epitome 2.16 (apollodorus-2, scan page 183: “And Agamemnon reigned over the Mycenaeans and married Clytaemnestra”) and Epitome 6.9 (scan page 261: “Clytaemnestra with Aegisthus”) added.'
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says that Agamemnon is her husband and Aegisthus her lover, with Epitome 2.16 and 6.9 added (standing rule of the owner, 2026-12-24)."
+      - id: orestes-2
+        text:
+          en: "With the leave of the god at [[glossary:delphi|Delphi]], his son Orestes kills them both, though Clytaemnestra is his mother."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "6.23–25"
+            volume: apollodorus-2
+            pages: [281, 283]
+            quotes:
+              - text: "he was murdered by Aegisthus and Clytaemnestra"
+                page: 281
+              - text: "one of Agamemnon’s daughters, smuggled away her brother Orestes"
+                page: 283
+              - text: "he repaired to Delphi and asked the god whether he should take vengeance on his father’s murderers. The god gave him leave"
+                page: 283
+              - text: "killed both his mother and Aegisthus"
+                page: 283
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2c511a8c5f3fa3fd
+      - id: orestes-3
+        text:
+          en: "Mad and pursued by the Furies, he comes to Athens and is tried in the court of the Areopagus."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "6.25"
+            volume: apollodorus-2
+            pages: [283]
+            quotes:
+              - text: "being afflicted with madness and pursued by the Furies, he repaired to Athens and was tried in the Areopagus"
+          - source: smith
+            passage: "Orestes"
+            volume: smith-3
+            pages: [54]
+            quotes:
+              - text: "appointed the court of the Areio- pagus to decide his fate"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4f7d35b06809a9d5
+      - id: orestes-4
+        text:
+          en: "According to Apollodorus, some say that the Furies bring him to trial, and others name other accusers."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "6.25"
+            volume: apollodorus-2
+            pages: [283]
+            quotes:
+              - text: "He is variously said to have been brought to trial by the Furies, or by Tyndareus, or by Erigone"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:224cc864912df4d7
+        flags:
+          - note: 'The source reports hearsay (“He is variously said”), and the sentence keeps the hedge without naming the source (guide, section 5, rule 4). Recommended: "According to Apollodorus, some say that the Furies bring him to trial, and others name other accusers."'
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now names Apollodorus (standing rule of the owner, 2026-12-24)."
+      - id: orestes-5
+        text:
+          en: "The votes are equal, and he is acquitted, at the command of [[athena|Athena]] according to Smith's *Dictionary*."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "6.25"
+            volume: apollodorus-2
+            pages: [283]
+            quotes:
+              - text: "the votes at his trial being equal he was acquitted"
+          - source: smith
+            passage: "Orestes"
+            volume: smith-3
+            pages: [54]
+            quotes:
+              - text: "Orestes was acquitted by the command of Athena"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d1d8e21a02d6468e
+      - id: alcmaeon-1
+        text:
+          en: "Alcmaeon, too, kills his mother, Eriphyle, in accordance with an oracle of [[apollo|Apollo]]."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.7.5"
+            volume: apollodorus-1
+            pages: [447, 449]
+            quotes:
+              - text: "Alcmaeon learned that his mother Eriphyle had been bribed"
+                page: 447
+              - text: "in accordance with an oracle given to him by Apollo he killed his mother"
+                page: 449
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d669c5e4d14fd52e
+      - id: alcmaeon-2
+        text:
+          en: "The Fury of her murder visits him, and he goes mad."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.7.5"
+            volume: apollodorus-1
+            pages: [449]
+            quotes:
+              - text: "was visited by the Fury of his mother’s murder, and going mad"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b7423cd5a513fd22
+      - id: alcmaeon-3
+        text:
+          en: "In the end he goes to the springs of the river Achelous, and the river god purifies him."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.7.5"
+            volume: apollodorus-1
+            pages: [449]
+            quotes:
+              - text: "to depart to Achelous and to stand another trial on the river bank"
+              - text: "and finally he went to the springs of Achelous, and was purified by him"
+          - source: edition-notes
+            work: apollodorus-1
+            passage: "p. 383"
+            volume: apollodorus-1
+            pages: [449]
+            quotes:
+              - text: "Achelous here seems to be conceived partly as a river and partly as a man, or rather a god"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4859630bed4e888a
+  - id: kinder-name
+    title:
+      en: A kinder name
+    claims:
+      - id: name-1
+        text:
+          en: "The Furies are also called the Eumenides, “well-meaning” or “soothed goddesses” according to Smith's *Dictionary*."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [105]
+            quotes:
+              - text: "also called Erin- NYES, and by the Romans Furiae or Dirae"
+              - text: '" the well-meaning," or " soothed goddesses," is a mere euphemism'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e325d57170ecacf1
+      - id: name-2
+        text:
+          en: "It explains that people were afraid to call them by their real name."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [105]
+            quotes:
+              - text: "because people dreaded to call these fearful goddesses by their real name"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ad07d8143fb86db9
+      - id: oedipus-1
+        text:
+          en: "In Apollodorus, King Oedipus of Thebes blinds himself after it comes to light that he has married his mother."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.8–9"
+            volume: apollodorus-1
+            pages: [415, 417]
+            quotes:
+              - text: "Oedipus both succeeded to the kingdom and unwittingly married his mother"
+                page: 415
+              - text: "When the secret afterwards came to light"
+                page: 415
+              - text: "was driven from Thebes, after he had put out his eyes"
+                page: 417
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9271346e25c61185
+      - id: oedipus-2
+        text:
+          en: "Driven from Thebes, he sits down as a suppliant in the precinct of the Eumenides at Colonus in Attica."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.9"
+            volume: apollodorus-1
+            pages: [415, 417]
+            quotes:
+              - text: "and Oedipus"
+                page: 415
+              - text: "was driven from Thebes"
+                page: 417
+              - text: "to Colonus in Attica, where is the precinct of the Eumenides, he sat down there as a suppliant"
+                page: 417
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:530786da9bf984f0
+      - id: oedipus-3
+        text:
+          en: "He is received kindly there, and he dies not long afterwards."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.9"
+            volume: apollodorus-1
+            pages: [415, 417]
+            quotes:
+              - text: "and Oedipus"
+                page: 415
+              - text: "was kindly received by Theseus, and died not long afterwards"
+                page: 417
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ce300286777aae56
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: "According to Smith's *Dictionary*, the Furies had a sanctuary and a cave near the Areopagus in Athens."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [105, 106]
+            quotes:
+              - text: "also called Erin- NYES, and by the Romans Furiae or Dirae"
+                page: 105
+              - text: "They were worshipped at Athens, where they had a sanctuary and a grotto near the Areiopagus"
+                page: 106
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:48af1d79c889f393
+      - id: worship-2
+        text:
+          en: "Their statues there had nothing frightening about them."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [106]
+            quotes:
+              - text: "They were worshipped at Athens"
+              - text: "their statues, how- ever, had nothing formidable"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:218c28e0de61ac89
+      - id: worship-3
+        text:
+          en: "They received black sheep and a drink of honey mixed with water."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [106]
+            quotes:
+              - text: "The sacrifices which were offered to them consisted of black sheep and nephalia, i. e. a drink of honey mixed with water"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c2c296bd538e5848
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: "Smith's *Dictionary* names a festival in their honour at Athens, the Eumenideia."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [106]
+            quotes:
+              - text: "They were worshipped at Athens"
+              - text: "and a festival Euraenideia was there celebrated in their honour"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:eca32caae74922db
+variants:
+  - id: v-night
+    of: parent-gaia
+    title:
+      en: Daughters of Night
+    claims:
+      - id: v-night-1
+        text:
+          en: "In Ovid's *Metamorphoses*, the Furies are sisters born of Night."
+        cites:
+          - source: metamorphoses
+            passage: "4.451–452"
+            volume: metamorphoses-1
+            pages: [231]
+            quotes:
+              - text: "the Furies, sisters born of Night"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:241b61eac82aa750
+      - id: v-night-2
+        text:
+          en: "Smith's *Dictionary* says that Aeschylus, too, calls them the daughters of Night."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [105]
+            quotes:
+              - text: "calls the Erinnyes the daughters of Ge"
+              - text: "Aeschylus {Eum. 821) calls them the daughters of Night"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:02118a96c7cd700d
+  - id: v-epimenides
+    of: parent-heaven
+    title:
+      en: Daughters of Cronos
+    claims:
+      - id: v-epimenides-1
+        text:
+          en: "According to Smith's *Dictionary*, Epimenides, a poet of Crete, calls them daughters of Cronos and Euonyme and sisters of the [[fates|Fates]]."
+        cites:
+          - source: smith
+            passage: "Eumenides"
+            volume: smith-2
+            pages: [105]
+            quotes:
+              - text: "calls the Erinnyes the daughters of Ge"
+              - text: "Epimenides called them the daughters of Cronos and Euonyme, and sisters of the Moerae"
+          - source: smith
+            passage: "Epimenides"
+            volume: smith-2
+            pages: [51]
+            quotes:
+              - text: "A poet and prophet of Crete"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f06866bb8536f93e
+  - id: v-hades
+    of: parent-heaven
+    title:
+      en: Daughters of Hades
+    claims:
+      - id: v-hades-1
+        text:
+          en: "Smith's *Dictionary* also reports that they are said to be daughters of [[persephone|Persephone]] and [[hades|Hades]]."
+        cites:
+          - source: smith
+            passage: "Hades"
+            volume: smith-2
+            pages: [333]
+            quotes:
+              - text: "the Furies are called his daughters"
+          - source: smith
+            passage: "Persephone"
+            volume: smith-3
+            pages: [216]
+            quotes:
+              - text: "the Erinnyes are said to have been daughters of her by Pluto"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4681e3dc96d33ddf
+flags:
+  - note: "Guide, section 8: the Greek Furies in Virgil and Ovid. The war that Alecto sows belongs to the Roman page of Juno and gets one line with a link; Ovid's Tisiphone gets one sentence, because Apollodorus (3.4.3) tells of the madness of Athamas and Ino too and the page of Dionysus has it. Recommended: keep it so, and leave out the wedding of Tereus and the love of Myrrha."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes, both stay, each with its link or its name (standing rule of the owner, 2026-12-24)."
+  - note: "Sophocles calls them daughters of Darkness and Ge (Smith, Eumenides), and Hyginus lists them among the children of Aether and Earth. Should these be variants too? Recommended: no; Gaia is their mother in the main version, and three other families are enough."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "No, the three variants are enough (standing rule of the owner, 2026-12-24)."
+  - note: "Targets exceeded (guide, sections 4.1 and 4.3): the block “Oaths and curses” has 10 sentences, where 8 are the aim (153 words, within the 160). The rest is within the targets. Recommended: accept, since each sentence is short and the stories belong to one subject."
+    by: checker
+    lang: en
+    date: 2026-12-28
+    status: resolved
+    answer: "The length of the block “Oaths and curses” is accepted (standing rule of the owner, 2026-12-24)."

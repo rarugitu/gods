@@ -1,0 +1,1009 @@
+# Liber. English draft, 2026-12-28; not checked yet.
+# Polish name for the translator: Liber (Libera). Libera, the goddess: Libera
+# (Libery). The genitive of Liber and the name of the goddess look alike.
+id: liber
+pantheon: roman
+type: god
+name:
+  en: Liber
+  pl: "Liber"
+original:
+  text: Liber
+  lang: la
+otherNames:
+  - text: Bacchus
+    lang: la
+    cites:
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 532
+        volume: aeneid-2
+        pages: [544]
+        quotes:
+          - text: "Liber, the same as Bacchus"
+  - text: Liber pater
+    lang: la
+    cites:
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [790]
+        quotes:
+          - text: "This name, or Liber pater, is fre- quently applied by the Roman poets"
+  - text: Lyaeus
+    lang: la
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 467
+        volume: metamorphoses-2
+        pages: [477]
+        quotes:
+          - text: "the deliverer from care"
+          - text: "an epithet of Bacchus"
+  - text: Lenaeus
+    lang: la
+    cites:
+      - source: metamorphoses
+        passage: 11.132–135
+        volume: metamorphoses-2
+        pages: [139]
+        quotes:
+          - text: "Lenaeus, father! Ihave sinned"
+          - text: "Bacchus restored him"
+domains:
+  - domain: farming
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 467
+        volume: metamorphoses-2
+        pages: [477]
+        quotes:
+          - text: "Liber, an old Italian god who pre- sided over planting and fructi- fication"
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [790]
+        quotes:
+          - text: "Liber and the feminine Libera were ancient Italian divi- nities, presiding over the cultivation of the vine and fertility of the fields"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:780fe686900c0d20
+  - domain: fertility
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 467
+        volume: metamorphoses-2
+        pages: [477]
+        quotes:
+          - text: "Liber, an old Italian god who pre- sided over planting and fructi- fication"
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [790]
+        quotes:
+          - text: "Liber and the feminine Libera were ancient Italian divi- nities, presiding over the cultivation of the vine and fertility of the fields"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e244664dac88d424
+  - domain: wine
+    cites:
+      - source: fasti
+        passage: 1.403–404
+        volume: fasti-1
+        pages: [65]
+        quotes:
+          - text: "Liber bestowed the wine"
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [790]
+        quotes:
+          - text: "Liber and the feminine Libera were ancient Italian divi- nities, presiding over the cultivation of the vine"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cf68cf736285aa00
+  - domain: frenzy
+    cites:
+      - source: aeneid
+        passage: 7.580–582
+        volume: aeneid-2
+        pages: [55]
+        quotes:
+          - text: "they, whose mothers, frenzied by Bacchus, tread the pathless woods in dancing bands"
+      - source: fasti
+        passage: 3.763–764
+        volume: fasti-1
+        pages: [205]
+        quotes:
+          - text: "Bacchus rouses bands of women by his thyrsus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:481de31ccd6c313d
+symbols:
+  - id: vine
+    name:
+      en: vine
+      pl: "winorośl"
+    cites:
+      - source: aeneid
+        passage: 6.804–805
+        volume: aeneid-1
+        pages: [589]
+        quotes:
+          - text: "guides iiis car with vine-leaf reins, triimiphant Liber"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fb754f1c7bee151f
+  - id: ivy
+    name:
+      en: ivy
+      pl: "bluszcz"
+    cites:
+      - source: fasti
+        passage: "3.767"
+        volume: fasti-1
+        pages: [205]
+        quotes:
+          - text: "Ivy is most dear to Bacchus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5b64c24c4ae16d6b
+  - id: thyrsus
+    name:
+      en: thyrsus
+      pl: "tyrs"
+    cites:
+      - source: fasti
+        passage: 3.763–764
+        volume: fasti-1
+        pages: [205]
+        quotes:
+          - text: "Bacchus rouses bands of women by his thyrsus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6928291e2506ee30
+  - id: tiger
+    name:
+      en: tiger
+      pl: "tygrys"
+    cites:
+      - source: aeneid
+        passage: 6.804–805
+        volume: aeneid-1
+        pages: [589]
+        quotes:
+          - text: "triimiphant Liber, driving his tigers down from Nysa's lofty crest"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ddc793378cc2f12a
+  - id: horns
+    name:
+      en: horns
+      pl: "rogi"
+    cites:
+      - source: fasti
+        passage: 3.497–500
+        volume: fasti-1
+        pages: [187]
+        quotes:
+          - text: "Bacchus, keep faith"
+          - text: "The horns of a handsome bull"
+          - text: "won my mother’s heart, thine won mine"
+      - source: fasti
+        passage: 3.789–790
+        volume: fasti-1
+        pages: [207]
+        quotes:
+          - text: "Thou Father God, hither turn thy horned head"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cf5c66cd17e531d7
+    flags:
+      - note: "The quote 'Bacchus, keep faith' is line 497 of the Latin, outside the cited lines 3.499–500. Recommendation: cite 3.497–500."
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The citation is now 3.497–500 (standing rule of the owner, 2026-12-24)."
+relatives:
+  - id: parent-jupiter
+    kind: parent
+    name: { en: Jupiter, pl: Jowisz }
+    ref: jupiter
+    oneSided: The page of Jupiter was approved before this page was written; it records this son under the name Bacchus.
+    cites:
+      - source: fasti
+        passage: 3.714–718
+        volume: fasti-1
+        pages: [201]
+        quotes:
+          - text: "O Bacchus, be gracious to thy bard"
+          - text: "But I shall not tell of Semele; if Jupiter had not brought his thunderbolts with him to her"
+          - text: "the function of a mother was completed in thy father’s body"
+      - source: metamorphoses
+        passage: 3.260–261
+        volume: metamorphoses-1
+        pages: [163]
+        quotes:
+          - text: "Semele was pregnant with the seed of mighty Jove"
+      - source: metamorphoses
+        passage: 3.519–520
+        volume: metamorphoses-1
+        pages: [181]
+        quotes:
+          - text: "Liber, son of Semele"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f45b5f596f15e8d3
+  - id: parent-semele
+    kind: parent
+    name: { en: Semele, pl: Semele }
+    ref: glossary:semele
+    cites:
+      - source: metamorphoses
+        passage: 3.519–520
+        volume: metamorphoses-1
+        pages: [181]
+        quotes:
+          - text: "the new god shall come hither, Liber, son of Semele"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c4e52bb15dd36093
+  - id: parent-ceres
+    kind: parent
+    name: { en: Ceres, pl: Ceres }
+    ref: ceres
+    variant: v-ceres
+    oneSided: The page of Ceres was approved before this page was written.
+    cites:
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [791]
+        quotes:
+          - text: "calls Liber and Libera children of Ceres"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:37d445d041025411
+  - id: sibling-libera
+    kind: sibling
+    name: { en: Libera, pl: Libera }
+    ref: libera
+    variant: v-ceres
+    cites:
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [791]
+        quotes:
+          - text: "calls Liber and Libera children of Ceres"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:38f119bc27a6ad5c
+  - id: consort-ariadne
+    kind: consort
+    name: { en: Ariadne, pl: Ariadna }
+    ref: ariadne
+    cites:
+      - source: fasti
+        passage: 3.460–462
+        volume: fasti-1
+        pages: [185]
+        quotes:
+          - text: "Ariadne was made a goddess. Already had she happily exchanged a perjured spouse for Bacchus"
+      - source: fasti
+        passage: 3.507–512
+        volume: fasti-1
+        pages: [187]
+        quotes:
+          - text: "Long time had Liber heard her plaint"
+          - text: "As thou hast shared my bed, so shalt thou share my name"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a3bc87e4d259442b
+  - id: counterpart-dionysus
+    kind: counterpart
+    name: { en: Dionysus, pl: Dionizos }
+    ref: greek/dionysus
+    oneSided: The page of Dionysus was approved before this page was written.
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 467
+        volume: metamorphoses-2
+        pages: [477]
+        quotes:
+          - text: "Liber, an old Italian god who pre- sided over planting and fructi- fication; afterwards identified with the Greek Bacchus"
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [790]
+        quotes:
+          - text: "the Greek Bacchus or Dionysus, who was accordingly regarded as identical with the Italian Liber"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a43469d7a4b5fc59
+image: liber-denarius-chicago
+
+summary:
+  - id: s1
+    text:
+      en: Liber is a Roman god of wine, whom Ovid also calls Bacchus.
+      pl: "Liber jest rzymskim bogiem wina, którego Owidiusz nazywa też Bachusem."
+    cites:
+      - source: fasti
+        passage: 1.403–404
+        volume: fasti-1
+        pages: [65]
+        quotes:
+          - text: "Liber bestowed the wine"
+      - source: fasti
+        passage: 3.727–736
+        volume: fasti-1
+        pages: [203]
+        quotes:
+          - text: "Before thy birth, Liber, the altars were without offerings"
+          - text: "they say that honey was discovered by Bacchus"
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [790]
+        quotes:
+          - text: "This name, or Liber pater, is fre- quently applied by the Roman poets to the Greek Bacchus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c6ebc1bd698a6404
+  - id: s2
+    text:
+      en: According to Smith's *Dictionary*, he was an ancient Italian god who presided over the growing of the vine and the fertility of the fields.
+      pl: "Według *Słownika* Smitha był starożytnym bogiem italskim, który czuwał nad uprawą winorośli i żyznością pól."
+    cites:
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [790]
+        quotes:
+          - text: "Liber and the feminine Libera were ancient Italian divi- nities, presiding over the cultivation of the vine and fertility of the fields"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8f38b8b248d32d72
+  - id: s3
+    text:
+      en: Smith adds that the Greek [[greek/dionysus|Dionysus]] was regarded as the same god.
+      pl: "Smith dodaje, że greckiego [[greek/dionysus|Dionizosa]] uważano za tego samego boga."
+    cites:
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [790]
+        quotes:
+          - text: "the Greek Bacchus or Dionysus, who was accordingly regarded as identical with the Italian Liber"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:774e9d29fb668416
+  - id: s4
+    text:
+      en: In Ovid he is a son of [[jupiter|Jupiter]] and [[glossary:semele|Semele]].
+      pl: "U Owidiusza jest synem [[jupiter|Jowisza]] i [[glossary:semele|Semele]]."
+    cites:
+      - source: fasti
+        passage: 3.714–718
+        volume: fasti-1
+        pages: [201]
+        quotes:
+          - text: "O Bacchus, be gracious to thy bard"
+          - text: "But I shall not tell of Semele; if Jupiter had not brought his thunderbolts with him to her"
+          - text: "the function of a mother was completed in thy father’s body"
+      - source: metamorphoses
+        passage: 3.260–261
+        volume: metamorphoses-1
+        pages: [163]
+        quotes:
+          - text: "Semele was pregnant with the seed of mighty Jove"
+      - source: metamorphoses
+        passage: 3.519–520
+        volume: metamorphoses-1
+        pages: [181]
+        quotes:
+          - text: "the new god shall come hither, Liber, son of Semele"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2b695ac4e2a01af0
+myths:
+  - id: honey
+    title:
+      en: Liber discovers honey
+      pl: "Liber odkrywa miód"
+    claims:
+      - id: honey-1
+        text:
+          en: In Ovid's *Fasti*, Liber is travelling with the satyrs when the cymbals in the hands of his companions clash.
+          pl: "W *Fasti* Owidiusza Liber wędruje z satyrami, gdy w rękach jego towarzyszy rozbrzmiewają cymbały."
+        cites:
+          - source: fasti
+            passage: 3.737–744
+            volume: fasti-1
+            pages: [203]
+            quotes:
+              - text: "Attended by the satyrs he was going from sandy Hebrus"
+              - text: "when the cymbals in the hands of his companions clashed"
+              - text: "Liber collected the stragglers"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5797534b3551b9e0
+      - id: honey-2
+        text:
+          en: The sound draws bees, winged creatures that are not yet known.
+          pl: "Ten dźwięk przywabia pszczoły, skrzydlate stworzenia, których jeszcze nikt nie zna."
+        cites:
+          - source: fasti
+            passage: 3.741–742
+            volume: fasti-1
+            pages: [203]
+            quotes:
+              - text: "drawn by the tinkle, winged things, as yet unknown, assemble, and the bees follow the sounding brass"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f35431c042a5a3c6
+      - id: honey-3
+        text:
+          en: Liber shuts them up in a hollow tree and so discovers honey.
+          pl: "Liber zamyka je w dziupli drzewa i tak odkrywa miód."
+        cites:
+          - source: fasti
+            passage: 3.743–744
+            volume: fasti-1
+            pages: [203]
+            quotes:
+              - text: "Liber collected the stragglers and shut them up in a hollow tree; and he was rewarded by the discovery of honey"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6cfda2349280596e
+      - id: honey-4
+        text:
+          en: Old Silenus, the father of the satyrs, finds honeycombs in a hollow elm and tells nobody.
+          pl: "Stary Sylen, ojciec satyrów, znajduje plastry miodu w dziupli wiązu i nikomu o tym nie mówi."
+        cites:
+          - source: fasti
+            passage: 3.745–748
+            volume: fasti-1
+            pages: [203]
+            quotes:
+              - text: "Once the satyrs and the bald-pated ancient had tasted it"
+              - text: "In a hollow elm the old fellow heard the humming of a swarm; he spied the combs and kept his counsel"
+          - source: fasti
+            passage: 3.757–760
+            volume: fasti-1
+            pages: [205]
+            quotes:
+              - text: "The satyrs ran to the spot and laughed at their parent’s swollen face"
+              - text: "Silenus took the hint"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f8b25c6165a93434
+      - id: honey-5
+        text:
+          en: He stands on his ass to reach the honey, but hornets sting him and he falls.
+          pl: "Sylen staje na swoim ośle, by dosięgnąć miodu, ale żądlą go szerszenie, a on spada."
+        cites:
+          - source: fasti
+            passage: 3.751–755
+            volume: fasti-1
+            pages: [203, 205]
+            quotes:
+              - text: "Then he stood on the ass, and leaning upon a branching stump he greedily reached at the honey"
+                page: 203
+              - text: "Thousands of hornets gathered, and thrust their stings into his bald pate"
+                page: 203
+              - text: "long he fell, and the ass kicked him"
+                page: 205
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ce506b8df092b0e8
+      - id: honey-6
+        text:
+          en: Liber laughs and teaches him to smear mud on the stings.
+          pl: "Liber śmieje się i uczy Sylena smarować użądlenia błotem."
+        cites:
+          - source: fasti
+            passage: 3.753–754
+            volume: fasti-1
+            pages: [203]
+            quotes:
+              - text: "Thousands of hornets gathered, and thrust their stings into his bald pate"
+          - source: fasti
+            passage: 3.759–760
+            volume: fasti-1
+            pages: [205]
+            quotes:
+              - text: "Bacchus himself laughed and taught him to smear mud on his wounds; Silenus took the hint"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6923529fe197d83d
+  - id: libera
+    title:
+      en: Ariadne becomes Libera
+      pl: "Ariadna zostaje Liberą"
+    claims:
+      - id: libera-1
+        text:
+          en: Ovid tells that Ariadne, whom Theseus has deserted, is happy as the wife of Liber.
+          pl: "Owidiusz opowiada, że Ariadna, którą porzucił Tezeusz, jest szczęśliwa jako żona Libera."
+        cites:
+          - source: fasti
+            passage: 3.460–464
+            volume: fasti-1
+            pages: [185]
+            quotes:
+              - text: "Already had she happily exchanged a perjured spouse for Bacchus"
+              - text: "Joying in her lot of love"
+          - source: fasti
+            passage: 3.469–474
+            volume: fasti-1
+            pages: [185]
+            quotes:
+              - text: "His loving spouse wept"
+              - text: "‘ Forsworn and faithless Theseus!’ He deserted me"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:19e2b0ffb6e73e55
+      - id: libera-2
+        text:
+          en: Then Liber returns from the conquest of India, and a captive girl, a king's daughter, pleases him all too well.
+          pl: "Potem Liber wraca z podboju Indii, a młoda branka, córka króla, aż za bardzo mu się podoba."
+        cites:
+          - source: fasti
+            passage: 3.465–468
+            volume: fasti-1
+            pages: [185]
+            quotes:
+              - text: "Liber had conquered the straight-haired Indians and returned"
+              - text: "Amongst the fair captive girls there was one, the daughter of a king, who pleased Bacchus all too well"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0910a17d4f9aed48
+      - id: libera-3
+        text:
+          en: Weeping on the shore, Ariadne says that he has wronged her as Theseus did.
+          pl: "Ariadna, płacząc na brzegu, mówi, że Liber skrzywdził ją tak samo jak Tezeusz."
+        cites:
+          - source: fasti
+            passage: 3.460–474
+            volume: fasti-1
+            pages: [185]
+            quotes:
+              - text: "Ariadne was made a goddess"
+              - text: "His loving spouse wept, and pacing the winding shore"
+              - text: "He deserted me: now Bacchus does me the same wrong"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5a680664a69dcd44
+      - id: libera-4
+        text:
+          en: Liber, who has followed close behind her, hears her complaint and embraces her.
+          pl: "Liber, który szedł tuż za nią, słyszy jej skargę i bierze ją w objęcia."
+        cites:
+          - source: fasti
+            passage: 3.507–509
+            volume: fasti-1
+            pages: [187]
+            quotes:
+              - text: "Long time had Liber heard her plaint, for as it chanced he followed close behind"
+              - text: "about her, with kisses dried her tears"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:de60b6b3cd0a3c84
+      - id: libera-5
+        text:
+          en: He asks her to come with him to the height of heaven, where she will share his name and be called Libera.
+          pl: "Prosi, by ruszyła z nim na wyżyny nieba, gdzie będzie dzielić z nim imię i nazywać się Libera."
+        cites:
+          - source: fasti
+            passage: 3.507–512
+            volume: fasti-1
+            pages: [187]
+            quotes:
+              - text: "Long time had Liber heard her plaint"
+              - text: "Let us fare together"
+              - text: "quoth he, ‘to heaven’s height"
+              - text: "so shalt thou share my name, for in thy changed state thy name shall be Libera"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fe78c4723c1d8042
+      - id: libera-6
+        text:
+          en: He turns the nine jewels of her crown into nine stars.
+          pl: "Dziewięć klejnotów z jej korony Liber zamienia w dziewięć gwiazd."
+        cites:
+          - source: fasti
+            passage: 3.513–516
+            volume: fasti-1
+            pages: [187]
+            quotes:
+              - text: "changed the nine jewels of her crown into fires. Now the golden crown doth sparkle with nine stars"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a427677b2901f9c9
+  - id: midas
+    title:
+      en: The golden touch of Midas
+      pl: "Złoty dotyk Midasa"
+    claims:
+      - id: midas-1
+        text:
+          en: In Ovid's *Metamorphoses*, Phrygian peasants capture Silenus, the foster-father of Liber, and take him to their king, Midas.
+          pl: "W *Metamorfozach* Owidiusza frygijscy wieśniacy chwytają Sylena, przybranego ojca Libera, i prowadzą go do swojego króla, Midasa."
+        cites:
+          - source: metamorphoses
+            passage: 11.85–101
+            volume: metamorphoses-2
+            pages: [137]
+            quotes:
+              - text: "Noris this enough for Bacchus"
+              - text: "but Silenus was not there"
+              - text: "the Phrygian rustics took captive, bound him with wreaths, and led him to Midas, their king"
+              - text: "rejoicing in his foster-father's safe return"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fb0313ac5f6b2ff0
+        flags:
+          - note: "The quote 'rejoicing in his foster-father's safe return' is lines 100–101 of the Latin, outside the cited lines 11.85–99 (line 99 has only 'foster-child'). Recommendation: cite 11.85–101."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The citation is now 11.85–101 (standing rule of the owner, 2026-12-24)."
+      - id: midas-2
+        text:
+          en: Midas gives a feast for him and then returns him to the god.
+          pl: "Midas wyprawia dla niego ucztę, a potem oddaje go bogu."
+        cites:
+          - source: metamorphoses
+            passage: 11.92–99
+            volume: metamorphoses-2
+            pages: [137]
+            quotes:
+              - text: "led him to Midas, their king"
+              - text: "to celebrate the coming of his guest he ordered a festival"
+              - text: "gave Silenus back to his dear foster-child"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:13184f8c35870c92
+      - id: midas-3
+        text:
+          en: The glad god lets him choose a gift, and Midas asks that everything he touches should turn to gold.
+          pl: "Uradowany bóg pozwala Midasowi wybrać dar, a król prosi, by wszystko, czego dotknie, zamieniało się w złoto."
+        cites:
+          - source: metamorphoses
+            passage: 11.100–105
+            volume: metamorphoses-2
+            pages: [137]
+            quotes:
+              - text: "Then did the god, rejoicing in his foster-father's safe return, grant to the king the free choice of a boon"
+              - text: "Midas, fated to make an ill use of his gift, exclaimed: “Grant that whatsoever I may touch with my body may be turned to yellow gold"
+              - text: "Bacchus granted his prayer"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:31228dc88bf81996
+      - id: midas-4
+        text:
+          en: But his food and drink turn to gold too, and Midas, hungry and thirsty, begs for mercy.
+          pl: "Ale w złoto zamienia się też jego jedzenie i picie, a Midas, głodny i spragniony, błaga o litość."
+        cites:
+          - source: metamorphoses
+            passage: 11.121–133
+            volume: metamorphoses-2
+            pages: [139]
+            quotes:
+              - text: "where his teeth touched the food they touched but yellow plates of gold"
+              - text: "through his jaws you would see the molten gold go trickling"
+              - text: "No store of food can relieve his hunger; his throat is parched with burning thirst"
+              - text: "Oh, pardon me, Lenaeus, father! Ihave sinned. Yet have mercy, I pray thee, and save me from this curse that looks so fair"
+                shown:
+                  en:
+                    text: "Oh, pardon me, Lenaeus, father! I have sinned. Yet have mercy, I pray thee, and save me from this curse that looks so fair."
+          - source: przemiany
+            passage: 11.134–136
+            volume: przemiany-3
+            pages: [22]
+            quotes:
+              - text: "Przebacz Ojcze Leneju! zgrzeszyłem, zawoła. Lecz zlituj się łaskawie nad kornie proszącym"
+                shown:
+                  pl:
+                    text: |-
+                      Przebacz ojcze Leneju! zgrzeszyłem, zawoła.
+                      Lecz zlituj się łaskawie nad kornie proszącym
+              - text: "l wybaw dobroczyńco! przed zgonem błyszczącym."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e09117597f64b390
+      - id: midas-5
+        text:
+          en: Liber takes the gift back and sends him to wash at the source of the stream by the city of Sardis.
+          pl: "Liber cofa dar i każe królowi obmyć się u źródła strumienia, który płynie obok miasta Sardes."
+        cites:
+          - source: metamorphoses
+            passage: 11.134–141
+            volume: metamorphoses-2
+            pages: [139, 141]
+            quotes:
+              - text: "Bacchus restored him to his former condition when he confessed his fault"
+                page: 139
+              - text: "Hows by mighty Sardis town"
+                page: 141
+              - text: "until you come to the river’s source. There plunge your head and body beneath the foaming fountain"
+                page: 141
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:460d591a4f70b82e
+      - id: midas-6
+        text:
+          en: The power of the golden touch passes from the king into the water.
+          pl: "Moc złotego dotyku przechodzi z króla do wody."
+        cites:
+          - source: metamorphoses
+            passage: 11.142–143
+            volume: metamorphoses-2
+            pages: [141]
+            quotes:
+              - text: "The king went to the stream as he was bid. The power of the golden touch imbued the water and passed from the man’s body into the stream"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:17e833ed213ab532
+  - id: shared
+    title:
+      en: Shared myths
+      pl: "Wspólne mity"
+    claims:
+      - id: shared-1
+        text:
+          en: Ovid passes on a report that the unborn Liber was sewn into his father's thigh; it is told on the page of [[greek/dionysus|Dionysus]].
+          pl: "Owidiusz powtarza wieść, że nienarodzonego Libera zaszyto w udzie jego ojca; można o tym przeczytać na stronie [[greek/dionysus|Dionizosa]]."
+        cites:
+          - source: metamorphoses
+            passage: 3.310–317
+            volume: metamorphoses-1
+            pages: [167]
+            quotes:
+              - text: "The babe still not wholly fashioned is snatched from the mother's womb and (if report may be believed) sewed up in his father's thigh, there to await its full time of birth"
+              - text: "the cradle of Bacchus, twice born"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a7e384db37e076b3
+      - id: shared-2
+        text:
+          en: Ovid tells how Pentheus, the son of Echion, refuses to honour Liber and dies for it; the story is told on the page of [[greek/dionysus|Dionysus]].
+          pl: "Owidiusz opowiada, jak Penteusz, syn Echiona, nie chce oddawać czci Liberowi i ginie za to; można o tym przeczytać na stronie [[greek/dionysus|Dionizosa]]."
+        cites:
+          - source: metamorphoses
+            passage: 3.513–527
+            volume: metamorphoses-1
+            pages: [181]
+            quotes:
+              - text: "Echion’s son, Pentheus, the scoffer at gods"
+              - text: "Liber, son of Semele. Unless thou worship him as is his due, thou shalt be torn into a thousand pieces"
+              - text: "thou shalt refuse to honour the god"
+              - text: "his prophecies were accomplished"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6af884982f9bb75f
+variants:
+  - id: v-ceres
+    of: parent-semele
+    title:
+      en: A child of Ceres
+      pl: "Dziecko Cerery"
+    claims:
+      - id: v-ceres-1
+        text:
+          en: According to Smith's *Dictionary*, Cicero calls Liber and the goddess Libera children of [[ceres|Ceres]].
+          pl: "Według *Słownika* Smitha Cyceron nazywa Libera i boginię Liberę dziećmi [[ceres|Cerery]]."
+        cites:
+          - source: smith
+            passage: Liber
+            volume: smith-2
+            pages: [790, 791]
+            quotes:
+              - text: "Liber and the feminine Libera were ancient Italian divi- nities"
+                page: 790
+              - text: "whence Cicero {de Nat. Deor. ii. 24) calls Liber and Libera children of Ceres"
+                page: 791
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c1100b37ec1e572d
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Smith writes that the early Italians worshipped Liber together with [[ceres|Ceres]] and Libera.
+          pl: "Smith pisze, że dawni mieszkańcy Italii czcili Libera razem z [[ceres|Cererą]] i Liberą."
+        cites:
+          - source: smith
+            passage: Liber
+            volume: smith-2
+            pages: [790]
+            quotes:
+              - text: "the Liber who was worshipped by the early Ita- lians in conjunction with Ceres and Libera"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:45f30a4b93fc27e0
+      - id: worship-2
+        text:
+          en: In 496 BC, he adds, the Roman dictator Postumius vowed a temple to the three of them.
+          pl: "W 496 r. p.n.e., jak dodaje, rzymski dyktator Postumiusz ślubował im trojgu świątynię."
+        cites:
+          - source: smith
+            passage: Liber
+            volume: smith-2
+            pages: [790]
+            quotes:
+              - text: "in conjunction with Ceres and Libera"
+              - text: "A temple of these three divinities was vowed by the dictator, A. Postumius, in b. c. 496"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:359f04febd4a4b79
+      - id: worship-3
+        text:
+          en: Ovid explains that he-goats were sacrificed to Liber because a goat gnawed at a vine.
+          pl: "Owidiusz wyjaśnia, że Liberowi składano w ofierze kozły, ponieważ kozioł obgryzał winorośl."
+        cites:
+          - source: fasti
+            passage: 1.353–360
+            volume: fasti-1
+            pages: [63]
+            quotes:
+              - text: "Watching a he-goat nibbling at a vine"
+              - text: "when thou standest at the altar"
+              - text: "Thy foe, Bacchus, is given up to thee for punishment"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:610194b0f2bbbaa6
+        flags:
+          - note: "'To him' has no clear reference: the sentence before speaks of Smith ('he adds'), Postumius and three gods. Recommendation: write 'sacrificed to Liber'."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says 'sacrificed to Liber' (standing rule of the owner, 2026-12-24)."
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Smith calls his festival, kept every year on 17 March, the Liberalia.
+          pl: "Smith nazywa jego święto, obchodzone co roku 17 marca, Liberaliami."
+        cites:
+          - source: fasti
+            passage: 3.713–714
+            volume: fasti-1
+            pages: [201]
+            quotes:
+              - text: "The third day after the Ides is a very popular celebration of Bacchus"
+          - source: smith
+            passage: Liber
+            volume: smith-2
+            pages: [791]
+            quotes:
+              - text: "The festival of the Liberalia was celebrated by the Romans every year on the I7th of March"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e6b86b36a52b3b49
+        flags:
+          - note: "The name Liberalia rests only on Smith (group B), and the sentence does not name him (guide, section 5, point 3); Ovid gives the day but not the name. Recommendation: 'Smith calls his festival, kept every year on 17 March, the Liberalia.'"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now names Smith, in the recommended words (standing rule of the owner, 2026-12-24)."
+      - id: festivals-2
+        text:
+          en: Ovid explains that old women wreathed with ivy sold honey cakes, because the god enjoys honey and ivy is dear to him.
+          pl: "Owidiusz wyjaśnia, że stare kobiety w wieńcach z bluszczu sprzedawały placki z miodem, ponieważ bóg lubi miód, a bluszcz jest mu drogi."
+        cites:
+          - source: fasti
+            passage: 3.725–726
+            volume: fasti-1
+            pages: [203]
+            quotes:
+              - text: "why a vulgar old woman hawks cakes to the people"
+          - source: fasti
+            passage: 3.761–767
+            volume: fasti-1
+            pages: [205]
+            quotes:
+              - text: "The father god enjoys honey, and it is right that we should give to its discoverer clear honey infused in hot cakes"
+              - text: "Why is she wreathed with ivy? Ivy is most dear to Bacchus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3aea640ac7395672
+        flags:
+          - note: "The sentence gives an explanation ('because …') as fact; it is Ovid's, and he is not named (guide, section 5, point 2). Recommendation: 'Ovid explains that old women wreathed with ivy sold honey cakes, because the god enjoys honey and ivy is dear to him.'"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now names Ovid, in the recommended words (standing rule of the owner, 2026-12-24)."
+      - id: festivals-3
+        text:
+          en: Boys were given the gown of liberty on this day, and Ovid offers several reasons, among them the god's name.
+          pl: "Tego dnia chłopcom dawano togę wolności, a Owidiusz podaje kilka powodów, wśród nich imię boga."
+        cites:
+          - source: fasti
+            passage: 3.771–778
+            volume: fasti-1
+            pages: [205]
+            quotes:
+              - text: "the gown of liberty is given to boys, fair Bacchus, on thy day, whether it be because thou seemest ever to be a boy"
+              - text: "because thou art Liber, the gown of liberty is assumed and a freer (/zberzor) life is entered upon under thine auspices"
+                shown:
+                  en:
+                    text: "[B]ecause thou art Liber, the gown of liberty is assumed and a freer (liberior) life is entered upon under thine auspices."
+                  pl:
+                    text: "Ponieważ jesteś Liberem, przywdziewa się togę wolności i pod twoją opieką wkracza się w wolniejsze (liberior) życie."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:971a0186d2cb15f3
+flags:
+  - note: "First mentions without a word of explanation: Pentheus (shared-2) and the satyrs (honey-1). Recommendation: in shared-2 write 'Pentheus, the son of Echion,', which the cited lines carry; leave the satyrs as they are, since Silenus, their father, is told of on the page, until a glossary entry explains them."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "shared-2 now says 'Pentheus, the son of Echion,'; the satyrs stay as they are (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:b3571456931b792f44630be5c0f23c2163c21607fe610239abfef4ef421d72c7
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:c725026ff1f8c0f95a644e4db41b481959be0256a80e946c6b1ce3f9359af0be
+    of: sha256:b56a164cb13978be45d81add985ebda933ccbd3f4c0009632a8be98f12ef100f
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:b3571456931b792f44630be5c0f23c2163c21607fe610239abfef4ef421d72c7

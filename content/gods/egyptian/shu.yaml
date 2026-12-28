@@ -1,0 +1,1502 @@
+# Polish name: Szu, genitive Szu (not declined).
+id: shu
+pantheon: egyptian
+type: god
+name:
+  en: Shu
+  pl: Szu
+original:
+  text: Shu
+  lang: egy-Latn
+otherNames:
+  - text: Shou
+    lang: en
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 369"
+        volume: mythology-of-all-races-12
+        pages:
+          - 477
+        quotes:
+          - text: "The pronunciation is not quite certain; it may be Shou"
+domains:
+  - domain: air
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "55 p. 198"
+        volume: book-of-the-dead-1
+        pages:
+          - 306
+        quotes:
+          - text: "I am Shu, and [1] draw"
+          - text: "“air from the presence of the god of Light"
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. xx"
+        volume: legends-of-the-gods
+        pages:
+          - 50
+        quotes:
+          - text: "Shu, the atmosphere"
+      - source: breasted
+        passage: "p. 11"
+        volume: breasted
+        pages:
+          - 35
+        quotes:
+          - text: "Shu the god of the atmosphere"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ab512f5bef57ebd2
+  - domain: sun
+    cites:
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. xx"
+        volume: legends-of-the-gods
+        pages:
+          - 50
+        quotes:
+          - text: "In early times the sun, or his light, was regarded as a form of Shu"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 90"
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 142
+        quotes:
+          - text: "light personified, who made himself manifest in the beams of the sun by day"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:37daa1b5078b6c8c
+  - domain: weather
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 91"
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 145
+        quotes:
+          - text: "he was a personification of the wind of the North"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:89c65b7add14a190
+symbols:
+  - id: feather
+    name:
+      en: Feather on the head
+      pl: pióro na głowie
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 89"
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 141
+        quotes:
+          - text: "Shu is represented in the form of a man who wears upon his head one feather"
+      - source: mueller
+        passage: "p. 144"
+        volume: mythology-of-all-races-12
+        pages:
+          - 174
+        quotes:
+          - text: "because of the similar head dress of four feathers"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8d7ae8ad60c0b15a
+  - id: lion
+    name:
+      en: Lion
+      pl: lew
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: "p. 50"
+        volume: book-of-the-dead-1
+        pages:
+          - 158
+        quotes:
+          - text: "the god Shu and the goddess Tefnut"
+      - source: mueller
+        passage: "p. 44"
+        volume: mythology-of-all-races-12
+        pages:
+          - 70
+        quotes:
+          - text: "his leonine form, although this shape was evi dently original"
+      - source: mueller
+        passage: "p. 164"
+        volume: mythology-of-all-races-12
+        pages:
+          - 194
+        quotes:
+          - text: "A lion was kept, we are told, at Leontopolis for Shu"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:655f1de5d6882929
+  - id: pillars
+    name:
+      en: Pillars of the sky
+      pl: filary nieba
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "17 p. 93"
+        volume: book-of-the-dead-1
+        pages:
+          - 201
+        quotes:
+          - text: "The pillars? of the god Shu* were not as yet created"
+      - source: book-of-the-dead
+        work: chapters
+        passage: "109 p. 318"
+        volume: book-of-the-dead-2
+        pages:
+          - 114
+        quotes:
+          - text: "supports of Shu"
+      - source: edition-notes
+        work: book-of-the-dead-2
+        passage: "p. 318"
+        volume: book-of-the-dead-2
+        pages:
+          - 114
+        quotes:
+          - text: "upon which the heavens were believed to rest"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 92"
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 146
+        quotes:
+          - text: 'The four pillars which held up the sky at the four cardinal points were called the "pillars of Shu"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d77bcec4be28a2f9
+relatives:
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+      pl: Ra
+    ref: ra
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 27"
+        volume: legends-of-the-gods
+        pages:
+          - 153
+        quotes:
+          - text: "And the Majesty of Ra said, “O “my son Shu"
+      - source: legends-of-the-gods
+        passage: "p. 177"
+        volume: legends-of-the-gods
+        pages:
+          - 303
+        quotes:
+          - text: "right eye 150 is like Shu, and thy left eye like Tefnut, “who are the children 151 of Ra"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1bc093e084a37e99
+  - id: atum
+    kind: parent
+    name:
+      en: Atum
+      pl: Atum
+    ref: atum
+    variant: v-atum
+    cites:
+      - source: breasted
+        passage: "p. 77"
+        volume: breasted
+        pages:
+          - 101
+        quotes:
+          - text: "That which thou didst spew out was Shu"
+          - text: "O Atum"
+      - source: breasted
+        passage: "p. 114"
+        volume: breasted
+        pages:
+          - 138
+        quotes:
+          - text: "King Teti is Shu who came forth from Atum"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b523ce224226309d
+  - id: hathor
+    kind: parent
+    name:
+      en: Hathor
+      pl: Hathor
+    ref: hathor
+    variant: v-hathor
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: "p. 93"
+        volume: book-of-the-dead-1
+        pages:
+          - 201
+        quotes:
+          - text: "Shu was the first-born son of Ra, by the goddess Hathor"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c1aef6b06e55b3aa
+  - id: tefnut-sibling
+    kind: sibling
+    name:
+      en: Tefnut
+      pl: Tefnut
+    ref: tefnut
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 177"
+        volume: legends-of-the-gods
+        pages:
+          - 303
+        quotes:
+          - text: "right eye 150 is like Shu, and thy left eye like Tefnut, “who are the children 151 of Ra"
+      - source: edition-notes
+        work: book-of-the-dead-renouf
+        passage: "p. 229"
+        volume: book-of-the-dead-renouf
+        pages:
+          - 357
+        quotes:
+          - text: "Shu and Tefnut, who are brother and sister"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aca81d4baf082d4c
+  - id: tefnut-consort
+    kind: consort
+    name:
+      en: Tefnut
+      pl: Tefnut
+    ref: tefnut
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 7"
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: "Shu and “Tefnut brought forth [Seb and] Nut"
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. xx"
+        volume: legends-of-the-gods
+        pages:
+          - 50
+        quotes:
+          - text: "Tefnut were united, and their offspring were Keb"
+      - source: breasted
+        passage: "p. 11"
+        volume: breasted
+        pages:
+          - 35
+        quotes:
+          - text: "begat Shu the Air-god, and Tefnut his wife"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:35a670ea846b50d3
+  - id: geb
+    kind: child
+    name:
+      en: Geb
+      pl: Geb
+    ref: geb
+    otherParent: tefnut-consort
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 7"
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: "Shu and “Tefnut brought forth [Seb and] Nut"
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. xx"
+        volume: legends-of-the-gods
+        pages:
+          - 50
+        quotes:
+          - text: "their offspring were Keb, the Earth-god, and Nut, the Sky-goddess"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dfe973a42656056b
+  - id: nut
+    kind: child
+    name:
+      en: Nut
+      pl: Nut
+    ref: nut
+    otherParent: tefnut-consort
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 7"
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: "Shu and “Tefnut brought forth [Seb and] Nut"
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. xx"
+        volume: legends-of-the-gods
+        pages:
+          - 50
+        quotes:
+          - text: "their offspring were Keb, the Earth-god, and Nut, the Sky-goddess"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3855e7391f972d4b
+  - id: osiris
+    kind: child
+    name:
+      en: Osiris
+      pl: Ozyrys
+    ref: osiris
+    variant: v-osiris
+    otherParent: tefnut-consort
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 13"
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: "Then Shu and Tefnut brought forth Osiris"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e6dc65273071c653
+  - id: isis
+    kind: child
+    name:
+      en: Isis
+      pl: Izyda
+    ref: isis
+    variant: v-osiris
+    otherParent: tefnut-consort
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 13"
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: "Then Shu and Tefnut brought forth Osiris"
+          - text: "and Set, ‘and Isis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:da2cb5ad756a91f6
+  - id: set
+    kind: child
+    name:
+      en: Set
+      pl: Set
+    ref: set
+    variant: v-osiris
+    otherParent: tefnut-consort
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 13"
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: "Then Shu and Tefnut brought forth Osiris"
+          - text: "and Set, ‘and Isis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a66b1638debd07dd
+  - id: nephthys
+    kind: child
+    name:
+      en: Nephthys
+      pl: Neftyda
+    ref: nephthys
+    variant: v-osiris
+    otherParent: tefnut-consort
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 13"
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: "Then Shu and Tefnut brought forth Osiris"
+          - text: "and Isis, and “Nephthys"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1ab48fdd16e0d045
+image: shu-amulet-met
+
+summary:
+  - id: s1
+    text:
+      en: "Shu, the scholar Breasted writes, is the air god who parted earth and sky and then went on holding up the sky."
+      pl: "Szu, pisze uczony Breasted, jest bogiem powietrza, który rozdzielił ziemię i niebo, a potem nadal podtrzymywał niebo."
+    cites:
+      - source: breasted
+        passage: "p. 10–11"
+        volume: breasted
+        pages:
+          - 34
+          - 35
+        quotes:
+          - text: "This separation of"
+            page: 34
+          - text: "earth and sky had been accomplished by Shu the god of the atmosphere, who afterward continued to support the sky"
+            page: 35
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4494b3ba4e11d233
+  - id: s2
+    text:
+      en: "In *The Destruction of Mankind*, an Egyptian text, the sun god [[ra|Ra]] calls him his son."
+      pl: "W *Zagładzie ludzkości*, tekście egipskim, bóg słońca [[ra|Ra]] nazywa go swoim synem."
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 27"
+        volume: legends-of-the-gods
+        pages:
+          - 153
+        quotes:
+          - text: "THE DESTRUCTION OF MANKIND"
+          - text: "And the Majesty of Ra said, “O “my son Shu"
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. xxix"
+        volume: legends-of-the-gods
+        pages:
+          - 59
+        quotes:
+          - text: "Sun-god in the place of Ra"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:237f83aa03827c2a
+  - id: s3
+    text:
+      en: "His children by the goddess Tefnut are the earth god [[geb|Geb]] and the sky goddess [[nut|Nut]]."
+      pl: "Dziećmi Szu i bogini Tefnut są bóg ziemi [[geb|Geb]] i bogini nieba [[nut|Nut]]."
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 3"
+        volume: legends-of-the-gods
+        pages:
+          - 129
+        quotes:
+          - text: "myself the goddess Tefnut"
+      - source: legends-of-the-gods
+        passage: "p. 7"
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: "Shu and “Tefnut brought forth [Seb and] Nut"
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: "p. xx"
+        volume: legends-of-the-gods
+        pages:
+          - 50
+        quotes:
+          - text: "Tefnut were united, and their offspring were Keb, the Earth-god, and Nut, the Sky-goddess"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:98521455f897a6bc
+  - id: s4
+    text:
+      en: "When Nut trembles at the height, Ra asks Shu to stand under her and take her upon his head."
+      pl: "Gdy Nut drży z powodu wysokości, Ra prosi Szu, by stanął pod nią i wziął ją na głowę."
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 27"
+        volume: legends-of-the-gods
+        pages:
+          - 153
+        quotes:
+          - text: "Then the goddess Nut trembled ‘because of the height"
+          - text: "my son Shu, I pray thee to set thyself under [my] “daughter Nut"
+          - text: "Take thou the - goddess “upon thy head"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d8f26d20ef07edaf
+  - id: s5
+    text:
+      en: "In the *Book of the Dead* a dead man speaks as Shu and draws air to the bounds of heaven and earth."
+      pl: "W *Księdze Umarłych* pewien zmarły przemawia jako Szu i doprowadza powietrze aż do krańców nieba i ziemi."
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "55 p. 198"
+        volume: book-of-the-dead-1
+        pages:
+          - 306
+        quotes:
+          - text: "I am Shu, and [1] draw “air from the presence of the god of Light"
+          - text: "bounds of heaven, and to the bounds of (8) earth"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:058e8937b72d2971
+myths:
+  - id: birth
+    title:
+      en: Born of one god
+      pl: Zrodzony z jednego boga
+    claims:
+      - id: birth-1
+        text:
+          en: "In *The Book of Knowing the Evolutions of Ra*, an Egyptian text, the god Neb-er-tcher says that he created everything."
+          pl: "W *Księdze poznania przemian Ra*, tekście egipskim, bóg Neb-er-dżer mówi, że stworzył wszystko."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 3"
+            volume: legends-of-the-gods
+            pages:
+              - 129
+            quotes:
+              - text: "THE Book OF KNOWING THE EVOLUTIONS* OF RA"
+              - text: "words which the god Neb-er-tcher spake after he had come into being"
+              - text: "the creator of everything which came into being"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dd661569e6acd1d0
+      - id: birth-2
+        text:
+          en: "He came into being, he says, in the form of the god Khepri."
+          pl: "Zaistniał, jak mówi, pod postacią boga Chepriego."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 3"
+            volume: legends-of-the-gods
+            pages:
+              - 129
+            quotes:
+              - text: "I am he who came into being in “the form of the god Khepera"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:78d89cca08a0f8ae
+        flags:
+          - note: "Two statements in one sentence on three passages, and a reader is not told who Khepri is (guide, sections 3 and 5). Recommended: split it. “He came into being, he says, in the form of the god Khepri.” (p. 3) and “In another legend Ra says that he is Khepri in the morning.” (p. 51 and p. 53)."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Split as recommended: birth-2 and the new birth-7 (standing rule of the owner, 2026-12-24)."
+      - id: birth-7
+        text:
+          en: "In another legend Ra says that he is Khepri in the morning."
+          pl: "W innej legendzie Ra mówi, że rano jest Cheprim."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 51"
+            volume: legends-of-the-gods
+            pages:
+              - 177
+            quotes:
+              - text: "[And Ra said], “I am the maker of the heavens and the earth"
+          - source: legends-of-the-gods
+            passage: "p. 53"
+            volume: legends-of-the-gods
+            pages:
+              - 179
+            quotes:
+              - text: "I am Khepera in the morning, and Ra"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:efc67e0e8297eeb5
+      - id: birth-3
+        text:
+          en: "At first Neb-er-tcher is alone, for he has not yet sent forth Shu or spat out Tefnut."
+          pl: "Na początku Neb-er-dżer jest sam, bo nie wydał jeszcze z siebie Szu ani nie wypluł Tefnut."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 3"
+            volume: legends-of-the-gods
+            pages:
+              - 129
+            quotes:
+              - text: "I “was [then] one by myself, for I had not emitted from “myself the god Shu, and I had not spit out from “myself the goddess Tefnut"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bdc2481fb9499b3e
+      - id: birth-4
+        text:
+          en: "Then he sends the two forth from himself and so, he says, turns from one god into three."
+          pl: "Potem wydaje z siebie ich oboje i tak, jak mówi, z jednego boga staje się trzema."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 5"
+            volume: legends-of-the-gods
+            pages:
+              - 131
+            quotes:
+              - text: "I sent forth from myself “issue in the form of the gods Shu and Tefnut"
+              - text: "from being one god I “became three gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f22d96e4a15eff69
+      - id: birth-5
+        text:
+          en: "Shu and Tefnut rejoice from out of the motionless waters in which they were, and bring him his Eye, the sun."
+          pl: "Szu i Tefnut radują się w głębi nieruchomych wód, w których przebywają, i przynoszą mu jego Oko, czyli słońce."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 5"
+            volume: legends-of-the-gods
+            pages:
+              - 131
+            quotes:
+              - text: "Then Shu and Tefnut rejoiced from “out of the inert watery mass wherein they “were, and. they brought to me my Eye (i.e, “the. Sun)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0e2967e90a8723a3
+      - id: birth-6
+        text:
+          en: "The pair bring forth Geb and Nut, and these bring forth five gods, among them [[osiris|Osiris]], [[set|Set]], [[isis|Isis]] and [[nephthys|Nephthys]]."
+          pl: "Szu i Tefnut wydają na świat Geba i Nut, a ci wydają na świat pięcioro bogów, wśród nich [[osiris|Ozyrysa]], [[set|Seta]], [[isis|Izydę]] i [[nephthys|Neftydę]]."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 7"
+            volume: legends-of-the-gods
+            pages:
+              - 133
+            quotes:
+              - text: "Shu and “Tefnut brought forth [Seb and] Nut; and Seb and “Nut brought forth Osiris, and Heru-khent-an-maati"
+              - text: "and Set, and [sis, and Nephthys at one birth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:18b963b1b3b89ae1
+        flags:
+          - note: "“Bring forth Osiris, Set, Isis and Nephthys with another god” can be read as if another god were the father. The passage lists a fifth child, Heru-khent-an-maati. Recommended: “The pair bring forth Geb and Nut, and these bring forth five gods, among them Osiris, Set, Isis and Nephthys.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says five gods, among them the four named, as recommended (standing rule of the owner, 2026-12-24)."
+  - id: parting
+    title:
+      en: The parting of sky and earth
+      pl: Niebo oddzielone od ziemi
+    claims:
+      - id: parting-1
+        text:
+          en: "The *Book of the Dead* says that when Ra rose as king at the beginning, the pillars of Shu did not yet exist."
+          pl: "*Księga Umarłych* mówi, że gdy na początku Ra wzeszedł jako król, filary Szu jeszcze nie istniały."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "17 p. 93"
+            volume: book-of-the-dead-1
+            pages:
+              - 201
+            quotes:
+              - text: "It is Ra when at the beginning he rose in (8) the"
+              - text: "crowned like a king in [his] rising. The pillars? of the god Shu* were not as yet created"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ffc6452ec633942d
+      - id: parting-2
+        text:
+          en: "Pictures, writes Renouf, a translator of the book, very often show Shu raising the sky."
+          pl: "Na obrazach, pisze Renouf, tłumacz tej księgi, bardzo często widać, jak Szu podnosi niebo."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-renouf
+            passage: "p. 43"
+            volume: book-of-the-dead-renouf
+            pages:
+              - 95
+            quotes:
+              - text: "The raising of the Sky by Shu is very frequently represented in pictures"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:79c64449c4e787ca
+      - id: parting-3
+        text:
+          en: "During the night, he explains, Geb, the earth, and Nut, the sky, have been sleeping in each other’s arms."
+          pl: "Przez noc, wyjaśnia Renouf, Geb, czyli ziemia, i Nut, czyli niebo, spali w swoich objęciach."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-renouf
+            passage: "p. 43"
+            volume: book-of-the-dead-renouf
+            pages:
+              - 95
+            quotes:
+              - text: "Seb (the Earth) and Nut (the Sky) have been sleeping in each other's arms during the night"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3912ca3ebed26c1a
+      - id: parting-4
+        text:
+          en: "Shu, whom he calls the daylight at sunrise, parts them, and the sky is seen raised high above the earth."
+          pl: "Szu, którego Renouf nazywa światłem dnia o wschodzie słońca, rozdziela ich i widać niebo wzniesione wysoko nad ziemią."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-renouf
+            passage: "p. 43"
+            volume: book-of-the-dead-renouf
+            pages:
+              - 95
+            quotes:
+              - text: "Shu (Daylight at sunrise) parts them, and the sky is seen to be raised high above the earth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9f097a6c339691f8
+        flags:
+          - note: "That Shu is the daylight at sunrise is the explanation of Renouf, but the sentence does not name him and so states it as a fact (guide, section 5, naming the source). Recommended: “Shu, whom he calls the daylight at sunrise, parts them, and the sky is seen raised high above the earth.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now gives the daylight at sunrise as Renouf’s words, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: parting-5
+        text:
+          en: "For this deed, he adds, Shu is called “The Lifter up of the Heaven”."
+          pl: "Z powodu tego czynu, dodaje, Szu nazywany jest „Tym, który podnosi niebo”."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-renouf
+            passage: "p. 43"
+            volume: book-of-the-dead-renouf
+            pages:
+              - 95
+            quotes:
+              - text: "is in consequence of this act called"
+              - text: "The Lifter up of the Heaven"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4993e2ffff918539
+      - id: parting-6
+        text:
+          en: "On several papyri, the scholar Budge writes, Geb lies on the ground and Shu, beside him, holds up Nut on his hands."
+          pl: "Na kilku papirusach, pisze uczony Budge, Geb leży na ziemi, a Szu, obok niego, podtrzymuje Nut dłońmi."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 97–98"
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 155
+              - 156
+            quotes:
+              - text: "In several papyri we find pictures of the first act of creation"
+                page: 155
+              - text: "lying upon the ground"
+                page: 155
+              - text: "By his side stands the god Shu, who supports on his"
+                page: 156
+              - text: "upraised hands the heavens which are depicted in the form of a woman"
+                page: 156
+              - text: "goddess Nut"
+                page: 156
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1edab7bc5b793b1a
+      - id: parting-7
+        text:
+          en: "Breasted writes that Shu stands with his feet on the earth, and a falcon brings him food from the sun god."
+          pl: "Breasted pisze, że Szu stoi stopami na ziemi, a sokół przynosi mu pokarm od boga słońca."
+        cites:
+          - source: breasted
+            passage: "p. 11"
+            volume: breasted
+            pages:
+              - 35
+            quotes:
+              - text: "Shu the god of the atmosphere"
+              - text: "he stood with his feet on earth"
+              - text: "he was fed by provisions of the Sun-god brought by a falcon"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c677972a48e8be18
+      - id: parting-8
+        text:
+          en: "In the [[glossary:pyramid-texts|Pyramid Texts]], which he translates, men and gods are called to lift a king as Shu lifts the sky."
+          pl: "W [[glossary:pyramid-texts|Tekstach Piramid]], które przekłada Breasted, wzywa się ludzi i bogów, by podnieśli króla, tak jak Szu podnosi niebo."
+        cites:
+          - source: breasted
+            passage: "p. 113"
+            volume: breasted
+            pages:
+              - 137
+            quotes:
+              - text: "PYRAMID TEXTS"
+              - text: "O men and gods! Your arms under king Pepi ! Raise ye him, lift ye him to the sky, as"
+              - text: "the arms of Shu are under the sky and he raises it."
+                shown:
+                  en:
+                    text: "[T]he arms of Shu are under the sky and he raises it."
+                  pl:
+                    text: "Ramiona Szu są pod niebem, a on je podnosi."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ad8ac849a3bc13d9
+  - id: cow
+    title:
+      en: Under the heavenly cow
+      pl: Pod niebiańską krową
+    claims:
+      - id: cow-1
+        text:
+          en: "In *The Destruction of Mankind* Nut becomes a cow and sets Ra upon her back."
+          pl: "W *Zagładzie ludzkości* Nut zamienia się w krowę i sadza Ra na swoim grzbiecie."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 25"
+            volume: legends-of-the-gods
+            pages:
+              - 151
+            quotes:
+              - text: "THE DESTRUCTION OF MANKIND"
+              - text: "the goddess straightway became [a cow], and she set the Majesty of Ra upon [her] back"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e67994df1ee7b8fe
+      - id: cow-2
+        text:
+          en: "He is departing from mankind; what drives him to it is told on the page of [[ra|Ra]]."
+          pl: "Ra odchodzi od ludzi; o tym, co go do tego skłania, można przeczytać na stronie [[ra|Ra]]."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 27"
+            volume: legends-of-the-gods
+            pages:
+              - 153
+            quotes:
+              - text: "Then said the Majesty of this god, “I am departing “from them (i.e., from men)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:65c221a630f3127f
+      - id: cow-3
+        text:
+          en: "At the height Nut trembles, and at Ra’s decree the props of heaven come into being."
+          pl: "Nut drży z powodu wysokości, a z postanowienia Ra powstają podpory nieba."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 27"
+            volume: legends-of-the-gods
+            pages:
+              - 153
+            quotes:
+              - text: "Then the goddess Nut trembled ‘because of the height"
+              - text: "of Ra said, “I decree that supports be to bear [the “goddess up];” thereupon the props of heaven (heh) came into being"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e09553d76a7cfb57
+      - id: cow-4
+        text:
+          en: "Ra then asks Shu to set himself under Nut and to guard the supports for him."
+          pl: "Potem Ra prosi Szu, by stanął pod Nut i strzegł dla niego podpór."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 27"
+            volume: legends-of-the-gods
+            pages:
+              - 153
+            quotes:
+              - text: "O “my son Shu, I pray thee to set thyself under [my] “daughter Nut"
+                shown:
+                  en:
+                    text: "O my son Shu, I pray thee to set thyself under [my] daughter Nut"
+                  pl:
+                    text: "O mój synu Szu, proszę cię, stań pod [moją] córką Nut"
+                    ours: true
+              - text: "guard thou for me the supports"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f1a06e071af8a0e5
+      - id: cow-5
+        text:
+          en: "Shu is to take the goddess upon his head and be her nurse."
+          pl: "Szu ma wziąć boginię na głowę i być jej piastunem."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 27"
+            volume: legends-of-the-gods
+            pages:
+              - 153
+            quotes:
+              - text: "my son Shu"
+              - text: "Take thou the - goddess “upon thy head, and act thou as nurse for her"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1bab6a631c0b81d9
+      - id: cow-6
+        text:
+          en: "From this, the text says, came the custom of a father carrying a son upon his head."
+          pl: "Stąd, mówi tekst, wziął się zwyczaj, że ojciec nosi syna na głowie."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 27"
+            volume: legends-of-the-gods
+            pages:
+              - 153
+            quotes:
+              - text: "thereupon came into being [the custom] of a son nursing a daughter, and [the custom] of a father carrying a son upon his head"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:437766b54ebb9af7
+      - id: cow-7
+        text:
+          en: "Directions for a picture of the cow put Shu, painted green, under her belly, with his arms under the stars."
+          pl: "Wskazówki, jak namalować krowę, umieszczają pod jej brzuchem Szu, pomalowanego na zielono, z rękami pod gwiazdami."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 29"
+            volume: legends-of-the-gods
+            pages:
+              - 155
+            quotes:
+              - text: "OF] THE Cow"
+              - text: "Shu, under her belly, and he shall be made (i.e, painted) in green"
+              - text: "His two arms shall be under the stars"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:530ad70ae81dcd53
+        flags:
+          - note: "“Under her belly, painted green” reads as if the belly were green; the passage paints Shu. Recommended: “Directions for a picture of the cow put Shu, painted green, under her belly, with his arms under the stars.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The words were put in the recommended order (standing rule of the owner, 2026-12-24)."
+  - id: helper
+    title:
+      en: Defender of the sun god
+      pl: Obrońca boga słońca
+    claims:
+      - id: helper-1
+        text:
+          en: "The temple of Ombos, the scholar Müller writes, boasted of being the place of Shu at the beginning."
+          pl: "Świątynia w Ombos, pisze uczony Müller, szczyciła się tym, że na początku była miejscem Szu."
+        cites:
+          - source: mueller
+            passage: "p. 86"
+            volume: mythology-of-all-races-12
+            pages:
+              - 112
+            quotes:
+              - text: 'the temple of Ombos boasts of being "The place of Shu at the beginning'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6a974cf24143a4a4
+      - id: helper-2
+        text:
+          en: "Ra, its text says, comes there to his son, hiding from those who plot against him."
+          pl: "Ra, jak mówi tekst tej świątyni, przychodzi tam do swojego syna i kryje się przed tymi, którzy spiskują przeciw niemu."
+        cites:
+          - source: mueller
+            passage: "p. 86"
+            volume: mythology-of-all-races-12
+            pages:
+              - 112
+            quotes:
+              - text: "To which came his father Re', Hiding himself from those who plotted against him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d139e1268e5500cd
+      - id: helper-3
+        text:
+          en: "When the wicked come to seek him, Shu takes the form of [[horus|Horus]] with his spear."
+          pl: "Gdy niegodziwcy przychodzą szukać Ra, Szu przybiera postać [[horus|Horusa]] z włócznią."
+        cites:
+          - source: mueller
+            passage: "p. 86"
+            volume: mythology-of-all-races-12
+            pages:
+              - 112
+            quotes:
+              - text: "When the wicked came to seek him. Then Shu made his form (As that) of Horus, the fighter (?) with his spear"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0cb5f80cf26b346d
+      - id: helper-4
+        text:
+          en: "He kills them at once."
+          pl: "Zabija ich natychmiast."
+        cites:
+          - source: mueller
+            passage: "p. 86"
+            volume: mythology-of-all-races-12
+            pages:
+              - 112
+            quotes:
+              - text: "Then Shu made his form"
+              - text: "He killed them immediately in this district"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:df97c03780413a43
+      - id: helper-5
+        text:
+          en: "The heart of the sun god is glad over what his son has done for him."
+          pl: "Serce boga słońca raduje się z tego, co zrobił dla niego syn."
+        cites:
+          - source: mueller
+            passage: "p. 86"
+            volume: mythology-of-all-races-12
+            pages:
+              - 112
+            quotes:
+              - text: "The heart of the sun-god was glad over this, Over that which his son Shu had done for him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ea40489349378cfd
+      - id: helper-6
+        text:
+          en: "In very late texts, Müller writes, the sun god also sends Shu to bring back his sister Tefnut from Nubia."
+          pl: "W bardzo późnych tekstach, pisze Müller, bóg słońca wysyła też Szu, by sprowadził z Nubii swoją siostrę Tefnut."
+        cites:
+          - source: mueller
+            passage: "p. 86"
+            volume: mythology-of-all-races-12
+            pages:
+              - 112
+            quotes:
+              - text: "been preserved only in very late texts"
+              - text: "The sun's eye, as Tefenet or Hat-hor, had retired from Egypt to Nubia"
+              - text: "As messengers to bring her back the sun-god sent Tefenet's brother, the lion-formed Shu"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5bb58a38a83e3f1d
+      - id: helper-7
+        text:
+          en: "That story is told on the page of [[hathor|Hathor]]."
+          pl: "Tę opowieść można przeczytać na stronie [[hathor|Hathor]]."
+        exempt: "It only points to another page."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8de01135be2dd6ae
+  - id: dead
+    title:
+      en: Shu and the dead
+      pl: Szu i zmarli
+    claims:
+      - id: dead-1
+        text:
+          en: "In the *Book of the Dead*, in a chapter of giving air in the underworld, a dead man says that he is Shu."
+          pl: "W *Księdze Umarłych*, w rozdziale o dawaniu powietrza w świecie podziemnym, pewien zmarły mówi, że jest bogiem Szu."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "55 p. 198"
+            volume: book-of-the-dead-1
+            pages:
+              - 306
+            quotes:
+              - text: "THE CHAPTER OF GIVING AIR IN THE UNDERWORLD"
+              - text: "I am Shu, and [1] draw “air from the presence of the god of Light"
+          - source: book-of-the-dead-renouf
+            passage: "55 p. 109"
+            volume: book-of-the-dead-renouf
+            pages:
+              - 183
+            quotes:
+              - text: "Another chapter whereby air is given"
+              - text: "I am Shu, who convey breezes, in presence of the Glorious one (i), to the ends of the sky, to the ends of the earth"
+                shown:
+                  en:
+                    text: "I am Shu, who convey breezes, in presence of the Glorious one, to the ends of the sky, to the ends of the earth"
+                  pl:
+                    text: "Jestem Szu, który niesie powiewy, w obecności Wspaniałego, aż po krańce nieba, aż po krańce ziemi"
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0db4c0da02053d8d
+      - id: dead-2
+        text:
+          en: "The dead scribe Ani asks that Shu open his mouth with the iron knife that opened the mouth of the gods."
+          pl: "Zmarły skryba Ani prosi, by Szu otworzył mu usta żelaznym nożem, który otworzył usta bogów."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "23 p. 133"
+            volume: book-of-the-dead-1
+            pages:
+              - 241
+            quotes:
+              - text: "OPENING THE MOUTH OF THE DECEASED"
+              - text: "THE SCRIBE ANI, TRIUMPHANT, saith"
+              - text: "be unclosed by Shu® (4) with his iron knife wherewith “he opened the mouth of the gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:47f946cf99e55409
+      - id: dead-3
+        text:
+          en: "Some texts, Budge notes, name [[ptah|Ptah]] here."
+          pl: "Niektóre teksty, zauważa Budge, wymieniają tu [[ptah|Ptaha]]."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: "p. 133"
+            volume: book-of-the-dead-1
+            pages:
+              - 241
+            quotes:
+              - text: "Some texts call the god Ptah"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f5894c64442942ce
+      - id: dead-4
+        text:
+          en: "In another chapter a dead man who has journeyed from earth to heaven says that Shu made him stand up."
+          pl: "W innym rozdziale zmarły, który odbył drogę z ziemi do nieba, mówi, że wstał za sprawą Szu."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "98 p. 295–296"
+            volume: book-of-the-dead-2
+            pages:
+              - 91
+              - 92
+            quotes:
+              - text: "journeyed from the earth to heaven, The god Shu"
+                page: 91
+              - text: "hath [made] me to stand up"
+                page: 92
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a84c1614714157f5
+      - id: dead-5
+        text:
+          en: "At the hall of the two Maats the door leaf’s guardian is named “Elbow of the god Shu when he placeth himself to protect Osiris”."
+          pl: "W sali dwóch Maat strażnik skrzydła drzwi nosi imię „Łokieć boga Szu, gdy staje on, by chronić Ozyrysa”."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "125 p. 375–376"
+            volume: book-of-the-dead-2
+            pages:
+              - 171
+              - 172
+            quotes:
+              - text: "saith the guardian of the"
+                page: 171
+              - text: "leaf of| this door"
+                page: 172
+              - text: "‘Elbow of the god Shu when he placeth him- “self to protect Osiris’ is thy name"
+              - text: "this Hall of double Maati"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6440e1f7bb616f4e
+        flags:
+          - note: "Length. The sentence has 27 words; the ceiling is 25 (guide, section 3). Recommended: “At the hall of the two Maats the door leaf’s guardian is named “Elbow of the god Shu when he placeth himself to protect Osiris”.” (25 words)"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Shortened to 25 words as recommended (standing rule of the owner, 2026-12-24)."
+variants:
+  - id: v-atum
+    of: ra
+    title:
+      en: Son of Atum
+      pl: Syn Atuma
+    claims:
+      - id: v-atum-1
+        text:
+          en: "In the Pyramid Texts, as Breasted translates them, Shu comes forth from the god Atum."
+          pl: "W Tekstach Piramid, w przekładzie Breasteda, Szu wychodzi z boga Atuma."
+        cites:
+          - source: breasted
+            passage: "p. 114"
+            volume: breasted
+            pages:
+              - 138
+            quotes:
+              - text: "King Teti is Shu who came forth from Atum"
+              - text: "Pyr. § 603"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:10ce31463ebbf5d7
+      - id: v-atum-2
+        text:
+          en: "A spell there says that Atum spewed out Shu and spat out Tefnut."
+          pl: "Jedno z zawartych tam zaklęć mówi, że Atum wyrzucił Szu z ust, a Tefnut wypluł."
+        cites:
+          - source: breasted
+            passage: "p. 77"
+            volume: breasted
+            pages:
+              - 101
+            quotes:
+              - text: "That which thou didst spew out was Shu; that which thou didst spit out was Tefnut"
+              - text: "O Atum, put thou thy arms"
+              - text: "Pyr. Ut. 600"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5468527f32fd0b16
+  - id: v-hathor
+    of: birth-4
+    title:
+      en: Son of Hathor
+      pl: Syn Hathor
+    claims:
+      - id: v-hathor-1
+        text:
+          en: "In a note on the *Book of the Dead* Budge calls Shu the first-born son of Ra by the goddess [[hathor|Hathor]]."
+          pl: "W przypisie do *Księgi Umarłych* Budge nazywa Szu pierworodnym synem Ra i bogini [[hathor|Hathor]]."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: "p. 93"
+            volume: book-of-the-dead-1
+            pages:
+              - 201
+            quotes:
+              - text: "Shu was the first-born son of Ra, by the goddess Hathor"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:010730c040cb86e1
+        flags:
+          - note: "The variant is marked as differing from the relative Ra, but Ra is the father here too. What it departs from is the birth from one god alone. Recommended: “of: birth-4”."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The variant now differs from birth-4, as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-abyss
+    of: ra
+    title:
+      en: Born of the abyss
+      pl: Zrodzony z otchłani
+    noRelative: "The other version names the abyss as his source and no other parent."
+    claims:
+      - id: v-abyss-1
+        text:
+          en: "Shu was mostly taken for a son of the sun god, Müller writes, but also for an emanation of the abyss that preceded the sun."
+          pl: "Szu uważano najczęściej za syna boga słońca, pisze Müller, ale także za emanację otchłani, która istniała przed słońcem."
+        cites:
+          - source: mueller
+            passage: "p. 44"
+            volume: mythology-of-all-races-12
+            pages:
+              - 70
+            quotes:
+              - text: "Whether he was a son of"
+              - text: "most common acceptation"
+              - text: "was an emanation from the source of the gods, the abyss, which preceded the sun"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:23127fcac4c62f8b
+        flags:
+          - note: "The title “Older than the sun” says more than the sentence: the passage says that the abyss preceded the sun, not that Shu did. Recommended title: “Born of the abyss”."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The title is now “Born of the abyss”, as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-osiris
+    of: birth-6
+    title:
+      en: Father of Osiris
+      pl: Ojciec Ozyrysa
+    claims:
+      - id: v-osiris-1
+        text:
+          en: "In a second version of the creation story Shu and Tefnut themselves bring forth Osiris, Set, Isis and Nephthys."
+          pl: "W drugiej wersji opowieści o stworzeniu świata to Szu i Tefnut wydają na świat Ozyrysa, Seta, Izydę i Neftydę."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 13"
+            volume: legends-of-the-gods
+            pages:
+              - 139
+            quotes:
+              - text: "THE HISTORY OF CREATION—B"
+              - text: "Then Shu and Tefnut brought forth Osiris"
+              - text: "and Set, ‘and Isis, and “Nephthys"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:63fc2992632e39a6
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: "In an Egyptian legend about [[khnum|Khnum]], Shu is among the gods who dwell in that god’s temple at Elephantine."
+          pl: "Egipska legenda o bogu [[khnum|Chnumie]] wymienia Szu wśród bogów, którzy mieszkają w świątyni Chnuma na Elefantynie."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 129"
+            volume: legends-of-the-gods
+            pages:
+              - 255
+            quotes:
+              - text: "Abu (Elephantine)"
+              - text: "the names of the gods who dwell “in the Divine House of Khnemu"
+              - text: "Shu, Keb, Nut"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:20ea922f1e5cb08c
+      - id: worship-2
+        text:
+          en: "Shu and Tefnut, Budge writes, do not seem to have had a city of their own."
+          pl: "Szu i Tefnut, pisze Budge, nie mieli, jak się zdaje, własnego miasta."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 92–93"
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 146
+              - 147
+            quotes:
+              - text: "Unlike most of the gods of Egypt, Shu and Tefnut do not appear"
+                page: 146
+              - text: "set apart for them any special city or district"
+                page: 147
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:29c4360e157c659f
+      - id: worship-3
+        text:
+          en: "Yet Dendera, he adds, was called the “House of Shu” and Memphis the “Palace of Shu”."
+          pl: "Jednak miasto Dendera, dodaje Budge, nazywano „Domem Szu”, a Memfis „Pałacem Szu”."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 93"
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 147
+            quotes:
+              - text: "Dendera was called Per-Shu"
+              - text: '" House of Shu,"'
+              - text: 'Memphis bore the name of " Palace of Shu'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:733e02537c565ef5
+      - id: worship-4
+        text:
+          en: "Müller names a local place of his worship, Leontopolis, so called after his first shape, that of a lion."
+          pl: "Müller wymienia lokalne miejsce kultu Szu, Leontopolis, nazwane tak od jego pierwotnej postaci, czyli lwa."
+        cites:
+          - source: mueller
+            passage: "p. 44"
+            volume: mythology-of-all-races-12
+            pages:
+              - 70
+            quotes:
+              - text: "his leonine form, although this shape was evi dently original, so that his local place of worship was called Leontopolis"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:01a60c8821e3c37f
+      - id: worship-5
+        text:
+          en: "A lion, he reports from others, was kept there for Shu."
+          pl: "Trzymano tam dla Szu lwa, podaje Müller za innymi."
+        cites:
+          - source: mueller
+            passage: "p. 164"
+            volume: mythology-of-all-races-12
+            pages:
+              - 194
+            quotes:
+              - text: "A lion was kept, we are told, at Leontopolis for Shu"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:25acff12f68af23c
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: "The return of Tefnut, whom Shu and [[thoth|Thoth]] had brought back from Nubia, was celebrated in many temples, Müller writes."
+          pl: "W wielu świątyniach, pisze Müller, świętowano powrót Tefnut, którą Szu i [[thoth|Thot]] sprowadzili z Nubii."
+        cites:
+          - source: mueller
+            passage: "p. 86"
+            volume: mythology-of-all-races-12
+            pages:
+              - 112
+            quotes:
+              - text: "As messengers to bring her back the sun-god sent Tefenet's brother, the lion-formed Shu"
+              - text: "the baboon or ibis Thout"
+              - text: "they finally brought her back to Egypt"
+              - text: "the memory of her return was cele brated in many temples"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d62b4b83d087853a
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:6a4bbf5019d06b92f198a19d66c59407d55274d0c475b4f326d0d805dd6b360b
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:7979cf7ddc755656da8c91ded88eb57a4d986d7c9e2622a08b556448359e0bd9
+    of: sha256:516d0bccb5901ad4ec17cc46be3bfa475b558a6632a9faca5ed71a056343e2a6
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:6a4bbf5019d06b92f198a19d66c59407d55274d0c475b4f326d0d805dd6b360b

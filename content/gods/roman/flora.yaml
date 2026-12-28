@@ -1,0 +1,782 @@
+# Flora. English draft, 2026-12-28; not checked yet.
+# Polish name: Flora (genitive Flory). Zephyr: Zefir (Zefira).
+id: flora
+pantheon: roman
+type: god
+name:
+  en: Flora
+  pl: "Flora"
+original:
+  text: Flora
+  lang: la
+otherNames:
+  - text: Chloris
+    lang: la
+    cites:
+      - source: fasti
+        passage: 5.195–196
+        volume: fasti-1
+        pages: [299]
+        quotes:
+          - text: "now am called Flora was formerly Chloris: a Greek letter of my name is corrupted in the Latin speech"
+domains:
+  - domain: flowers
+    cites:
+      - source: fasti
+        passage: 5.183–195
+        volume: fasti-1
+        pages: [299]
+        quotes:
+          - text: "Come, Mother of Flowers, that we may honour thee with merry games"
+          - text: "now am called Flora"
+      - source: smith
+        passage: Flora
+        volume: smith-2
+        pages: [189]
+        quotes:
+          - text: "FLORA, the Roman goddess of flowers and spring"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ee6fafb06c078754
+  - domain: spring
+    cites:
+      - source: fasti
+        passage: 5.195–207
+        volume: fasti-1
+        pages: [299]
+        quotes:
+          - text: "now am called Flora"
+          - text: "I enjoy perpetual spring"
+      - source: smith
+        passage: Flora
+        volume: smith-2
+        pages: [189]
+        quotes:
+          - text: "FLORA, the Roman goddess of flowers and spring"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a0d3aef5cd76592d
+  - domain: plants
+    cites:
+      - source: fasti
+        passage: "5.195"
+        volume: fasti-1
+        pages: [299]
+        quotes:
+          - text: "now am called Flora"
+      - source: fasti
+        passage: 5.261–265
+        volume: fasti-1
+        pages: [303]
+        quotes:
+          - text: "my divinity has to do also with the tilled fields"
+          - text: "if the vines have blossomed well, there will be wine"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f1e765661273ef28
+symbols:
+  - id: garland
+    name:
+      en: garland of flowers
+      pl: "girlanda kwiatów"
+    cites:
+      - source: fasti
+        passage: 4.945–947
+        volume: fasti-1
+        pages: [283]
+        quotes:
+          - text: "there comes a goddess decked"
+          - text: "with garlands of a thousand varied flowers"
+          - text: "The rites of Flora also extend into the Calends of May"
+      - source: fasti
+        passage: 5.261–262
+        volume: fasti-1
+        pages: [303]
+        quotes:
+          - text: "Perhaps you may think that I am queen only of dainty garlands"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f9cfb647aba7b6b8
+relatives:
+  - id: consort-zephyr
+    kind: consort
+    name: { en: Zephyr, pl: Zefir }
+    ref: zephyr
+    cites:
+      - source: fasti
+        passage: 5.195–206
+        volume: fasti-1
+        pages: [299]
+        quotes:
+          - text: "now am called Flora"
+          - text: "Zephyr caught sight of me"
+          - text: "by giving me the name of bride"
+      - source: smith
+        passage: Chloris
+        volume: smith-1
+        pages: [713]
+        quotes:
+          - text: "3. The wife of Zephynis, and the goddess of flowers, so that she is identical with the Roman Flora"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:77db0e542c01a9ec
+image: flora-statuette-met
+
+summary:
+  - id: s1
+    text:
+      en: Flora is the Roman goddess of flowers and spring.
+      pl: "Flora jest rzymską boginią kwiatów i wiosny."
+    cites:
+      - source: fasti
+        passage: 5.183–207
+        volume: fasti-1
+        pages: [299]
+        quotes:
+          - text: "Come, Mother of Flowers"
+          - text: "now am called Flora"
+          - text: "I enjoy perpetual spring"
+      - source: smith
+        passage: Flora
+        volume: smith-2
+        pages: [189]
+        quotes:
+          - text: "FLORA, the Roman goddess of flowers and spring"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e5b83de054a379e8
+  - id: s2
+    text:
+      en: In Ovid's *Fasti* she tells the poet that she was once a nymph called Chloris.
+      pl: "W *Fasti* Owidiusza opowiada poecie, że była niegdyś nimfą imieniem Chloris."
+    cites:
+      - source: fasti
+        passage: 5.193–198
+        volume: fasti-1
+        pages: [299]
+        quotes:
+          - text: "So I spoke, and the goddess answered my question thus"
+          - text: "now am called Flora was formerly Chloris"
+          - text: "a nymph of the happy fields"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8f3e84ae5342e146
+  - id: s3
+    text:
+      en: She also has power over the tilled fields, for the yield of crops, vines and olive trees depends on their blossom.
+      pl: "Ma też władzę nad polami uprawnymi, bo plony zbóż, winorośli i drzew oliwnych zależą od ich kwitnienia."
+    cites:
+      - source: fasti
+        passage: "5.195"
+        volume: fasti-1
+        pages: [299]
+        quotes:
+          - text: "now am called Flora"
+      - source: fasti
+        passage: 5.261–266
+        volume: fasti-1
+        pages: [303]
+        quotes:
+          - text: "my divinity has to do also with the tilled fields"
+          - text: "have blossomed well, the threshing-floor will be piled high"
+          - text: "if the vines have blossomed well, there will be wine"
+          - text: "olive-trees have blossomed well, most buxom will be the year"
+          - text: "the fruitage will be according to the time of blossoming"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8d48df96329a4cf8
+myths:
+  - id: garden
+    title:
+      en: Zephyr and the garden of flowers
+      pl: "Zefir i ogród kwiatów"
+    claims:
+      - id: garden-1
+        text:
+          en: In the *Fasti*, Chloris is roaming in spring when Zephyr, the west wind, catches sight of her.
+          pl: "W *Fasti* Chloris wędruje wiosną, gdy dostrzega ją Zefir, wiatr zachodni."
+        cites:
+          - source: fasti
+            passage: 5.197–201
+            volume: fasti-1
+            pages: [299]
+            quotes:
+              - text: "Chloris I was"
+              - text: "’Twas spring, and I was roaming; Zephyr caught sight of me"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 500
+            volume: metamorphoses-2
+            pages: [510]
+            quotes:
+              - text: "Zephyrus, the west wind"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b0f407a83b884a95
+      - id: garden-2
+        text:
+          en: She flees, but he is the stronger and takes her by force.
+          pl: "Chloris ucieka, ale on jest silniejszy i bierze ją siłą."
+        cites:
+          - source: fasti
+            passage: 5.201–205
+            volume: fasti-1
+            pages: [299]
+            quotes:
+              - text: "Zephyr caught sight of me; I retired; he pursued and I fled; but he was the stronger"
+              - text: "he made amends for his violence"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:14695f8d12a63e73
+        flags:
+          - note: "Which words for the act? Ovid's Flora says that she fled, that Zephyr “was the stronger”, that his brother had given him “full right of rape” by carrying off a bride, and that he “made amends for his violence” (Fasti 5.201–205). The Latin word (rapina) means carrying off, and she tells no more. Recommended: “takes her by force”, which names the force and claims neither more nor less than she says."
+            by: drafter
+            date: 2026-12-28
+            status: resolved
+            answer: "“takes her by force” stays (standing rule of the owner, 2026-12-24)."
+      - id: garden-3
+        text:
+          en: Flora says that he made amends by making her his bride, and that she has no complaint of the marriage.
+          pl: "Flora mówi, że Zefir wynagrodził jej to, czyniąc ją swoją żoną, i że ona na to małżeństwo się nie skarży."
+        cites:
+          - source: fasti
+            passage: 5.195–206
+            volume: fasti-1
+            pages: [299]
+            quotes:
+              - text: "now am called Flora"
+              - text: "Zephyr caught sight of me"
+              - text: "he made amends for his violence"
+              - text: "by giving me the name of bride, and in my marriage-bed I have"
+              - text: "naught to complain of"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1e1a97af577dabc8
+      - id: garden-4
+        text:
+          en: In the fields of her dowry she has a garden, and her husband fills it with flowers.
+          pl: "Na polach, które są jej posagiem, bogini ma ogród, a mąż napełnia go kwiatami."
+        cites:
+          - source: fasti
+            passage: 5.209–212
+            volume: fasti-1
+            pages: [301]
+            quotes:
+              - text: "In the fields that are my dower, I have a fruitful garden"
+              - text: "This garden my husband filled with noble flowers and said, ‘ Goddess, be queen of flowers.’"
+                shown:
+                  en:
+                    text: "This garden my husband filled with noble flowers and said, ‘Goddess, be queen of flowers.’"
+                  pl:
+                    text: "Ten ogród mój mąż napełnił szlachetnymi kwiatami i rzekł: »Bogini, bądź królową kwiatów«."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:da456d04f5398ac9
+      - id: garden-5
+        text:
+          en: The earth, she says, had only one colour until she was the first to scatter new seeds.
+          pl: "Ziemia, jak mówi Flora, miała tylko jedną barwę, dopóki bogini jako pierwsza nie rozsiała nowych nasion."
+        cites:
+          - source: fasti
+            passage: 5.221–222
+            volume: fasti-1
+            pages: [301]
+            quotes:
+              - text: "the first to scatter new seeds among the countless peoples ; till then the earth had been of but one colour"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:abf12599175ceb02
+      - id: garden-6
+        text:
+          en: She also says that by her art beauty springs from the wounds of Adonis, whom [[venus|Venus]] loves.
+          pl: "Mówi też, że dzięki jej sztuce z ran Adonisa, którego kocha [[venus|Wenus]], rodzi się piękno."
+        cites:
+          - source: fasti
+            passage: 5.227–228
+            volume: fasti-1
+            pages: [301]
+            quotes:
+              - text: "the son of Cinyras, from whose wounds by my art doth beauty spring"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 432
+            volume: metamorphoses-2
+            pages: [442]
+            quotes:
+              - text: "Adonis, son of Myrrha by her father, Cinyras"
+              - text: "beloved by Venus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a0a0ee925117aef5
+  - id: birth-of-mars
+    title:
+      en: Flora and the birth of Mars
+      pl: "Flora i narodziny Marsa"
+    claims:
+      - id: mars-1
+        text:
+          en: Flora tells how [[juno|Juno]], tired by a journey, stops at her door and wants to become a mother without a husband.
+          pl: "Flora opowiada, jak [[juno|Junona]], zmęczona podróżą, zatrzymuje się u jej drzwi i chce zostać matką bez udziału męża."
+        cites:
+          - source: fasti
+            passage: "5.195"
+            volume: fasti-1
+            pages: [299]
+            quotes:
+              - text: "now am called Flora"
+          - source: fasti
+            passage: 5.231–241
+            volume: fasti-1
+            pages: [301, 303]
+            quotes:
+              - text: "Holy Juno grieved"
+                page: 301
+              - text: "tired by the journey, she halted at my door"
+                page: 301
+              - text: "why should I despair of"
+                page: 301
+              - text: "becoming a mother without a husband"
+                page: 303
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c1868b5738da01a8
+      - id: mars-2
+        text:
+          en: Flora is afraid of the anger of [[jupiter|Jupiter]], but Juno promises to keep the helper's name secret.
+          pl: "Flora boi się gniewu [[jupiter|Jowisza]], ale Junona obiecuje, że imię tej, która jej pomoże, pozostanie tajemnicą."
+        cites:
+          - source: fasti
+            passage: 5.247–256
+            volume: fasti-1
+            pages: [303]
+            quotes:
+              - text: "the anger of great Jupiter filled me with fear"
+              - text: "the helper’s name will be kept secret"
+              - text: "touched Juno"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:728243377583071f
+      - id: mars-3
+        text:
+          en: She plucks a flower, the only one of its kind in her garden, and touches Juno with it.
+          pl: "Flora zrywa kwiat, jedyny taki w swoim ogrodzie, i dotyka nim Junony."
+        cites:
+          - source: fasti
+            passage: 5.251–256
+            volume: fasti-1
+            pages: [303]
+            quotes:
+              - text: "It is the only flower of the kind in my garden"
+              - text: "Straightway I plucked with my thumb the clinging flower and touched Juno"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c9826c8109909455
+      - id: mars-4
+        text:
+          en: Juno conceives, and [[mars|Mars]] is born.
+          pl: "Junona zachodzi w ciążę i rodzi się [[mars|Mars]]."
+        cites:
+          - source: fasti
+            passage: 5.256–258
+            volume: fasti-1
+            pages: [303]
+            quotes:
+              - text: "touched Juno, and she conceived when it touched her bosom"
+              - text: "her wish was granted, and Mars was born"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:28812d321afe42c5
+      - id: mars-5
+        text:
+          en: In memory of the birth he owes to Flora, Mars tells her that she too shall have a place in the city of [[glossary:romulus|Romulus]].
+          pl: "Na pamiątkę narodzin, które zawdzięcza Florze, Mars mówi jej, że i ona będzie miała miejsce w mieście [[glossary:romulus|Romulusa]]."
+        cites:
+          - source: fasti
+            passage: 5.258–260
+            volume: fasti-1
+            pages: [303]
+            quotes:
+              - text: "Mars was born"
+              - text: "memory of the birth he owed to me, he said, ‘ Do thou also have a place in the city of Romulus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:60f6412da8c9b775
+  - id: neglect
+    title:
+      en: The senate neglects Flora
+      pl: "Senat zaniedbuje Florę"
+    claims:
+      - id: neglect-1
+        text:
+          en: Flora tells Ovid that the Roman senate once neglected her.
+          pl: "Flora opowiada Owidiuszowi, że rzymski senat niegdyś ją zaniedbał."
+        cites:
+          - source: fasti
+            passage: "5.195"
+            volume: fasti-1
+            pages: [299]
+            quotes:
+              - text: "now am called Flora"
+          - source: fasti
+            passage: "5.312"
+            volume: fasti-1
+            pages: [307]
+            quotes:
+              - text: "I myself was once neglected by the Roman senate"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2651bb9454fd99e7
+      - id: neglect-2
+        text:
+          en: In her gloom she gives up her office and no longer guards the countryside.
+          pl: "W przygnębieniu bogini porzuca swój urząd i nie strzeże już wiejskich okolic."
+        cites:
+          - source: fasti
+            passage: 5.315–316
+            volume: fasti-1
+            pages: [307]
+            quotes:
+              - text: "In my gloom I relinquished my office. I guarded not the country- side"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:29a6512da9336dd4
+      - id: neglect-3
+        text:
+          en: The lilies drop, the violets wither, and wind, hail and rain spoil the olive blossom, the crops and the vines.
+          pl: "Lilie opadają, fiołki więdną, a wiatr, grad i deszcz niszczą kwiaty oliwek, zboża i winorośl."
+        cites:
+          - source: fasti
+            passage: 5.317–324
+            volume: fasti-1
+            pages: [307]
+            quotes:
+              - text: "The lilies had dropped ; you might see the violets withering"
+              - text: "The olive-trees were in blossom ; the wanton winds blighted them"
+              - text: "the crop was blasted by the hail: the vines were promising"
+              - text: "the leaves were shaken down by a sudden shower"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:38fd317741dd307d
+      - id: neglect-4
+        text:
+          en: She says that she did not want this, but did not care to prevent it either.
+          pl: "Flora mówi, że tego nie chciała, ale też nie dbała o to, by temu zapobiec."
+        cites:
+          - source: fasti
+            passage: 5.325–326
+            volume: fasti-1
+            pages: [307]
+            quotes:
+              - text: "I did not will it so, nor am I cruel in my anger; but I did not care to ward off these ills"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:634f32c93b7db7ba
+      - id: neglect-5
+        text:
+          en: The senate then vows her a yearly festival if the year proves fruitful.
+          pl: "Wtedy senat ślubuje jej doroczne święto, jeśli rok okaże się urodzajny."
+        cites:
+          - source: fasti
+            passage: 5.327–328
+            volume: fasti-1
+            pages: [307]
+            quotes:
+              - text: "The senate assembled and voted an annual festival to my divinity if the year should prove fruitful"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:df19dc88d96a3bbe
+      - id: neglect-6
+        text:
+          en: Two consuls, Laenas and Postumius, hold the games that were vowed to her.
+          pl: "Dwaj konsulowie, Lenas i Postumiusz, urządzają igrzyska, które jej ślubowano."
+        cites:
+          - source: fasti
+            passage: 5.329–330
+            volume: fasti-1
+            pages: [307]
+            quotes:
+              - text: "The consuls Laenas and Postumius celebrated the games which had been vowed to me"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6b9a610a8db5c4bb
+variants:
+  - id: v-adonis
+    of: garden-6
+    title:
+      en: The flower of Adonis
+      pl: "Kwiat Adonisa"
+    noRelative: The version is about who makes a flower, not about the family.
+    claims:
+      - id: v-adonis-1
+        text:
+          en: In Ovid's *Metamorphoses*, it is [[venus|Venus]] who makes a flower spring from the blood of Adonis.
+          pl: "W *Metamorfozach* Owidiusza to [[venus|Wenus]] sprawia, że z krwi Adonisa wyrasta kwiat."
+        cites:
+          - source: metamorphoses
+            passage: 10.725–735
+            volume: metamorphoses-2
+            pages: [127]
+            quotes:
+              - text: "My grief, Adonis, shall have an enduring monument"
+              - text: "your blood shall be changed to a flower"
+              - text: "a flower sprang up of blood-red hue"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 432
+            volume: metamorphoses-2
+            pages: [442]
+            quotes:
+              - text: "from his blood Venus caused the anemone flower to spring"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:243b57e3bac03e4e
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Smith's *Dictionary*, her worship in Rome was very old, and King Tatius was said to have vowed her a temple.
+          pl: "Według *Słownika* Smitha kult Flory w Rzymie był bardzo stary, a świątynię miał jej ślubować król Tacjusz."
+        cites:
+          - source: smith
+            passage: Flora
+            volume: smith-2
+            pages: [189, 190]
+            quotes:
+              - text: "her worship was established at Rome in the very earliest times, for a temple is said to have been vowed to her by king"
+                page: 189
+              - text: "Tatius (Varro, de L. L. v. 74)"
+                page: 190
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:29f9f07d0ede8f27
+      - id: worship-2
+        text:
+          en: Smith adds that King Numa appointed a {{la|flamen}}, a priest, for her.
+          pl: "Smith dodaje, że król Numa wyznaczył jej kapłana, zwanego po łacinie {{la|flamen}}."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.18.10
+            volume: livy-1
+            pages: [107]
+            quotes:
+              - text: "Numa was declared king"
+          - source: livy
+            work: history
+            passage: 1.20.1–2
+            volume: livy-1
+            pages: [111]
+            quotes:
+              - text: "appointed a flamen for Jupiter, as his perpetual priest"
+          - source: smith
+            passage: Flora
+            volume: smith-2
+            pages: [190]
+            quotes:
+              - text: "Niima ap- pointed a flamen to her"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5ca1e9d870a2bc12
+      - id: worship-3
+        text:
+          en: Smith also writes that two brothers named Publicius built the temple of Flora during their term as aediles, Roman officials.
+          pl: "Smith pisze też, że świątynię Flory zbudowali dwaj bracia Publicjusze, gdy byli edylami, czyli rzymskimi urzędnikami."
+        cites:
+          - source: smith
+            passage: Malleolus
+            volume: smith-2
+            pages: [922]
+            quotes:
+              - text: "It was this M. Publicius and his brother L. Publicius who built in their aedileship the temple of Flora"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:91dc37334be5024a
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Her festival, the Floralia, began in April and ran into May; Smith's *Dictionary* gives 28 April to 1 May.
+          pl: "Jej święto, Floralia, zaczynało się w kwietniu i trwało jeszcze w maju; *Słownik* Smitha podaje daty od 28 kwietnia do 1 maja."
+        cites:
+          - source: fasti
+            passage: 5.183–185
+            volume: fasti-1
+            pages: [299]
+            quotes:
+              - text: "Come, Mother of Flowers"
+              - text: "Thou dost begin in April and passest into the time of May"
+          - source: smith
+            passage: Flora
+            volume: smith-2
+            pages: [189, 190]
+            quotes:
+              - text: "the annual festival of the Flo- ralia"
+                page: 189
+              - text: "her festival was celebrated from the 28th of April till the first of"
+                page: 190
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:859fa567aed76e51
+      - id: festivals-2
+        text:
+          en: In the *Fasti*, Flora explains that men were fined for grazing the public pastures, and that part of the fine went to her.
+          pl: "W *Fasti* Flora wyjaśnia, że za wypas na publicznych pastwiskach karano ludzi grzywną i że część tej grzywny przypadła jej."
+        cites:
+          - source: fasti
+            passage: "5.195"
+            volume: fasti-1
+            pages: [299]
+            quotes:
+              - text: "now am called Flora"
+          - source: fasti
+            passage: 5.283–292
+            volume: fasti-1
+            pages: [305]
+            quotes:
+              - text: "it had become a custom to graze the public pastures"
+              - text: "the guilty were fined"
+              - text: "Part of the fine was given to me"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:be8a97f771b89ffb
+      - id: festivals-3
+        text:
+          en: The Publicius brothers, who had brought the case as aediles, then founded new games, which were not yet yearly.
+          pl: "Bracia Publicjusze, którzy jako edylowie wnieśli tę sprawę, ustanowili potem nowe igrzyska, które nie odbywały się jeszcze co roku."
+        cites:
+          - source: fasti
+            passage: 5.287–295
+            volume: fasti-1
+            pages: [305]
+            quotes:
+              - text: "Such licence was brought to the notice of the plebeian aediles, the Publicii"
+              - text: "the winners of the suit instituted new games with great applause"
+              - text: "I had thought that the shows were annual; the goddess denied it"
+          - source: smith
+            passage: Malleolus
+            volume: smith-2
+            pages: [922]
+            quotes:
+              - text: "It was this M. Publicius and his brother L. Publicius who built in their aedileship the temple of Flora, instituted the Florales Ludi"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:be5dd4b6a2e6b629
+      - id: festivals-4
+        text:
+          en: Ovid writes that these games had coarser jokes than others, and that lights belonged to them.
+          pl: "Owidiusz pisze, że na tych igrzyskach żartowano grubiej niż na innych i że częścią obchodów były światła."
+        cites:
+          - source: fasti
+            passage: 5.331–332
+            volume: fasti-1
+            pages: [307, 309]
+            quotes:
+              - text: "I was about to ask why these games are marked by greater"
+                page: 307
+              - text: "wantonness and broader jests"
+                page: 309
+          - source: fasti
+            passage: 5.361–364
+            volume: fasti-1
+            pages: [309, 311]
+            quotes:
+              - text: "There yet remained the lights"
+                page: 309
+              - text: "are thought to befit my days"
+                page: 311
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a2f31c8d1c62eebb
+      - id: festivals-5
+        text:
+          en: White robes were given out at the festival of [[ceres|Ceres]], he adds, but Flora wears many colours, as flowers do.
+          pl: "Na święto [[ceres|Cerery]] rozdawano białe szaty, dodaje, ale Flora ubiera się w wiele barw, tak jak kwiaty."
+        cites:
+          - source: fasti
+            passage: 5.355–359
+            volume: fasti-1
+            pages: [309]
+            quotes:
+              - text: "whereas white robes are given out at the festival of Ceres, Flora is neatly clad in attire of many colours"
+              - text: "but flowers are of every hue and every shape? She nodded assent"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:68739899085770f4
+      - id: festivals-6
+        text:
+          en: According to Ovid, she wanted her rites to be open to the common people.
+          pl: "Według Owidiusza bogini chciała, by jej obrzędy były otwarte dla prostego ludu."
+        cites:
+          - source: fasti
+            passage: 5.347–353
+            volume: fasti-1
+            pages: [309]
+            quotes:
+              - text: "A rakish stage fits Flora well"
+              - text: "she wishes her rites to be open to the common herd"
+              - text: "she warns us to use life’s flower, while it still blooms"
+                shown:
+                  en:
+                    text: "[S]he warns us to use life’s flower, while it still blooms"
+                  pl:
+                    text: "Napomina nas, byśmy korzystali z kwiatu życia, póki jeszcze kwitnie"
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:988125d33245f764
+flags:
+  - note: "Length. Guide, section 4.2: worship and festivals together have two to six sentences. Here there are nine (three and six), 165 words; the page as a whole keeps to its 500 words. Is that acceptable? Recommended: let it stand; every sentence says something of its own, and the festival is what the sources tell most about."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes, the nine sentences stand, as on the pages of Janus and Vesta (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:ad80562de0f87ff4d55ccc4a23dcf34deb412e19ef276f9dd7d7a27e4af95e70
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:8bcd020f48142cfb00c04f85fa895bc2345099b71e98f5a5120e6ee33273a4ea
+    of: sha256:a2a8f118b3fc5c63cfa33e67e7e7453120ee78634c12af9bb64f3a072e362af8
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:ad80562de0f87ff4d55ccc4a23dcf34deb412e19ef276f9dd7d7a27e4af95e70

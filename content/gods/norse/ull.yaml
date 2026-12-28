@@ -1,0 +1,797 @@
+# Ull. English draft, 2026-12-28. Polish name, for the translation: Ull (Ulla).
+id: ull
+pantheon: norse
+type: god
+name:
+  en: Ull
+original:
+  text: Ullr
+  lang: non
+otherNames:
+  - text: Uller
+    lang: en
+domains:
+  - domain: archery
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor. He is so good an archer
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aa456857f8e48cc1
+  - domain: skiing
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
+          - text: so fast on his skees, that no one can contend with him.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:65c49225d95f7a95
+  - domain: hunting
+    cites:
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "14"
+        volume: juengere-edda
+        pages: [150]
+        quotes:
+          - text: umfchreibt man Ull? — Man nennt ihn Sohn der Sif, Stieffohn Thors, Schneefchuh-Afen, Bogen=Afen, Jagd⸗Aſen
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bf9933a51ba698f8
+  - domain: war
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
+          - text: possesses every quality of a warrior. Men should invoke him in single combat.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:acae4d23333d9954
+symbols:
+  - id: bow
+    name:
+      en: bow
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor. He is so good an archer
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "14"
+        volume: juengere-edda
+        pages: [150]
+        quotes:
+          - text: umfchreibt man Ull? — Man nennt ihn Sohn der Sif, Stieffohn Thors, Schneefchuh-Afen, Bogen=Afen
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:429ad8e207062c0b
+  - id: skis
+    name:
+      en: skis
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
+          - text: so fast on his skees, that no one can contend with him.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:82a9dfe07b13479a
+  - id: shield
+    name:
+      en: shield
+    cites:
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "14"
+        volume: juengere-edda
+        pages: [150]
+        quotes:
+          - text: umfchreibt man Ull? — Man nennt ihn Sohn der Sif, Stieffohn Thors, Schneefchuh-Afen, Bogen=Afen, Jagd⸗Aſen, Schild-Afen.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:08fbd0aabb2d6076
+  - id: ring
+    name:
+      en: ring
+    cites:
+      - source: poetic-edda
+        work: atlakvitha-en-gronlenzka
+        passage: "32"
+        volume: poetic-edda
+        pages: [536]
+        quotes:
+          - text: and the ring of Ull.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:824483528654b0b6
+relatives:
+  - id: parent-sif
+    kind: parent
+    name:
+      en: Sif
+    ref: sif
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cf163a39d9c2624b
+summary:
+  - id: s1
+    text:
+      en: Ull is the archer among the Norse gods.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor. He is so good an archer
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 88
+        volume: poetic-edda
+        pages: [128]
+        quotes:
+          - text: the home of Ull, the archer among the gods
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d99498078fff0d50
+  - id: s2
+    text:
+      en: He is a son of Sif and a stepson of [[thor|Thor]].
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3a45ec62073c6fff
+  - id: s3
+    text:
+      en: No one can compete with him in archery or on skis.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
+          - text: He is so good an archer, and so fast on his skees, that no one can contend with him.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6df692a74d6defd5
+  - id: s4
+    text:
+      en: The *Prose Edda* says that people should call on him in single combat.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "31"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
+          - text: Men should invoke him in single combat.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1ff025b726bb08ed
+    flags:
+      - note: "That people should call on Ull in single combat stands in the summary alone; no myth block tells it. Recommended: add it to the block on the archer, after archer-2, with the same citation."
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "archer-5 tells it in the block on the archer, after archer-2 (standing rule of the owner, 2026-12-24)."
+  - id: s5
+    text:
+      en: In the *Poetic Edda* he has a hall at Ydalir.
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "5"
+        volume: poetic-edda
+        pages: [128]
+        quotes:
+          - text: Ydalir call they the place where Ull A hall for himself hath set ;
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f393018a59b23ff9
+    flags:
+      - note: "The sentence joins two statements, the hall and the ring, and speaks of one oath, while stanza 32 and ring-3 have oaths, often sworn. Recommended: split it in two, and write that oaths are sworn by his ring."
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The sentence is split: s5 has the hall, s6 the oaths sworn by the ring (standing rule of the owner, 2026-12-24)."
+  - id: s6
+    text:
+      en: In another poem of the same book, oaths are sworn by his ring.
+    cites:
+      - source: poetic-edda
+        work: atlakvitha-en-gronlenzka
+        passage: "32"
+        volume: poetic-edda
+        pages: [536]
+        quotes:
+          - text: The oaths ofttimes sworn, By the sun in the south,
+          - text: and the ring of Ull.
+myths:
+  - id: archer
+    title:
+      en: The archer on skis
+    claims:
+      - id: archer-1
+        text:
+          en: The *Prose Edda* says that Ull is such a good archer and so fast on skis that no one can compete with him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "31"
+            volume: prose-edda
+            pages: [97]
+            quotes:
+              - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor. He is so good an archer, and so fast on his skees, that no one can contend with him.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7379f7ee3cc4d7ef
+      - id: archer-2
+        text:
+          en: He has a handsome face and every quality of a warrior.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "31"
+            volume: prose-edda
+            pages: [97]
+            quotes:
+              - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
+              - text: He is fair of face, and possesses every quality of a warrior.
+                shown:
+                  en: {}
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 115
+            volume: edda-lelewel-1828
+            pages: [60]
+            quotes:
+              - text: Ullur syn Syffy czyli Sifii pasierb Thora, urody pięknéj, wszystkie rycerskie posiada zalety
+                fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e576d73c83d86c78
+      - id: archer-5
+        text:
+          en: In single combat, people should call on him.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "31"
+            volume: prose-edda
+            pages: [97]
+            quotes:
+              - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
+              - text: Men should invoke him in single combat.
+      - id: archer-3
+        text:
+          en: The same book, in its part on the language of poetry, calls him the god of the ski, the bow, the hunt and the shield.
+        cites:
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "14"
+            volume: juengere-edda
+            pages: [150]
+            quotes:
+              - text: umfchreibt man Ull? — Man nennt ihn Sohn der Sif, Stieffohn Thors, Schneefchuh-Afen, Bogen=Afen, Jagd⸗Aſen, Schild-Afen.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:77c8d95c0ac14d16
+      - id: archer-4
+        text:
+          en: It adds that a shield is also called the ship of Ull.
+        cites:
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "48"
+            volume: juengere-edda
+            pages: [219]
+            quotes:
+              - text: Auch heißt der Schild Ulls Schiff
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7f90974f7a0a1191
+  - id: family
+    title:
+      en: Among the gods
+    claims:
+      - id: family-1
+        text:
+          en: Ull's mother, the goddess Sif, is the wife of Thor.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages: [191, 192]
+            quotes:
+              - text: Thor came not, as he was on a journey in the East. Sif,
+                page: 191
+              - text: Thor’s wife, was there
+                page: 192
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "21"
+            volume: juengere-edda
+            pages: [168]
+            quotes:
+              - text: umfchreibt man Sif? — Man nennt fie Thors Srau, Uls Mutter, die haarfchöne Böttin
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:59b9ddc03c5687e4
+      - id: family-2
+        text:
+          en: According to Bellows, the translator of the *Poetic Edda*, Ull is her son by another marriage.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 88
+            volume: poetic-edda
+            pages: [128]
+            quotes:
+              - text: the home of Ull, the archer among the gods, a son of Thor’s wife, Sif, by another marriage
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:98a02ad984a51382
+      - id: family-3
+        text:
+          en: At a feast in [[glossary:asgard|Asgard]], he sits in a high seat among the gods who are appointed judges.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "1"
+            volume: prose-edda
+            pages: [161]
+            quotes:
+              - text: He made a journey to Asgard.
+              - text: "Then went the asas to their feast, and the twelve asas who were appointed judges seated themselves in their high- seats. These are their names : Thor, Njord, Frey, Tyr, Heimdal, Brage, Vidar, Vale, Uller"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5fb4cbd325f4efa9
+  - id: hall
+    title:
+      en: The hall at Ydalir
+    claims:
+      - id: hall-1
+        text:
+          en: In a poem of the *Poetic Edda*, [[odin|Odin]], who calls himself Grimnir, describes the homes of several gods.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: 4–6
+            volume: poetic-edda
+            pages: [128]
+            quotes:
+              - text: And Thor shall ever in Thruthheim dwell
+              - text: Ydalir call they the place where Ull A hall for himself hath set ;
+              - text: A third home is there, with silver thatched
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 84
+            volume: poetic-edda
+            pages: [124]
+            quotes:
+              - text: Othin, concealed under the name of Grimnir
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d333a573c74b6220
+      - id: hall-2
+        text:
+          en: Ydalir, he says, is the place where Ull has made a hall for himself.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "5"
+            volume: poetic-edda
+            pages: [128]
+            quotes:
+              - text: Ydalir call they the place where Ull A hall for himself hath set ;
+                shown:
+                  en:
+                    text: |-
+                      Ydalir call they the place where Ull
+                      A hall for himself hath set;
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 27
+            volume: edda-lelewel-1828
+            pages: [16]
+            quotes:
+              - text: Ydalir (deszczu dolina) zwie się, gdzie Uller zbudował mieszkanie.
+                fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9d39c7584ed694aa
+      - id: hall-3
+        text:
+          en: Bellows explains the name Ydalir as "Yew-Dales".
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 88
+            volume: poetic-edda
+            pages: [128]
+            quotes:
+              - text: "Ydalir (“Yew-Dales”) : the home of Ull"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:016ed6bd049f65dc
+      - id: hall-4
+        text:
+          en: He adds that people in the North used the wood of the yew tree for bows.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 88
+            volume: poetic-edda
+            pages: [128]
+            quotes:
+              - text: The wood of the yew-tree was used for bows in the North
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5ef047e53d3fa257
+  - id: favour
+    title:
+      en: The favour of Ull
+    claims:
+      - id: favour-1
+        text:
+          en: Odin says all this as a prisoner, for King Geirrod has set him between two fires.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [126, 127]
+            quotes:
+              - text: Then Geirröth was made king
+                page: 126
+              - text: He wore a dark-blue mantle and called himself Grimnir
+                page: 126
+              - text: The king had him tortured to make him speak, and set him between two fires
+                page: 127
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 84
+            volume: poetic-edda
+            pages: [124]
+            quotes:
+              - text: Othin, concealed under the name of Grimnir, is through an error tortured by King Geirröth. Bound between two blazing fires, he begins to display his wisdom
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:51e047d130a55c99
+      - id: favour-2
+        text:
+          en: He promises the favour of Ull and of all the gods to whoever first reaches into the flames.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "42"
+            volume: poetic-edda
+            pages: [141]
+            quotes:
+              - text: His the favor of Ull and of all the gods Who first in the flames will reach ;
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 101
+            volume: poetic-edda
+            pages: [141]
+            quotes:
+              - text: With this stanza Othin gets back to his immediate
+              - text: bound as he is between two fires.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2bff197d3b14e3d1
+        flags:
+          - note: "The quote from the note on p. 101 fails the quote check (quote-not-found): it is copied with the word situation divided at the end of a line. The words are right. Recommended: end the quote before that word, or start it at the words bound as he is between two fires."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The quote is now two quotes, without the divided word (standing rule of the owner, 2026-12-24)."
+      - id: favour-3
+        text:
+          en: If the kettle were moved aside, he says, the sons of the gods could see the house.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "42"
+            volume: poetic-edda
+            pages: [141]
+            quotes:
+              - text: For the house can be seen by the sons of the gods If the kettle aside were cast.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7fe030314a9dc34b
+      - id: favour-4
+        text:
+          en: Bellows explains that the kettle hung under the smoke hole in the roof and blocked the view from above.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 101
+            volume: poetic-edda
+            pages: [141]
+            quotes:
+              - text: kettle which, in Icelandic houses, hung directly under the smoke- vent in the roof, and thus kept any one above from looking down into the interior.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d7d3ec9a2ffe44d6
+      - id: favour-5
+        text:
+          en: He thinks that Ull is named here apparently only because his name fits the initial rhyme.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 101
+            volume: poetic-edda
+            pages: [141]
+            quotes:
+              - text: On Ull, the archer-god, cf. stanza 5 and note. He is specified here apparently for no better reason than that his name fits the initial-rhyme.
+        check:
+          verdict: partly
+          note: "Bellows writes that the name fits the initial-rhyme, which is the rhyme of first sounds. The sentence says only the rhyme, which a reader takes for a rhyme at the ends of the lines. The rest is carried."
+          date: 2026-12-28
+          fingerprint: sha256:c503ebfd5f22e7e2
+      - id: favour-6
+        text:
+          en: When Odin says who he is, the king stumbles, falls on his own sword and dies.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: 53–54
+            volume: poetic-edda
+            pages: [145, 146]
+            quotes:
+              - text: now Othin behold !
+                page: 145
+              - text: Now am I Othin, Ygg was I once
+                page: 145
+              - text: King Geirröth sat and had his sword on his knee
+                page: 146
+              - text: The king stumbled and fell forward, and the sword pierced him through, and slew him.
+                page: 146
+        check:
+          verdict: partly
+          note: "The king means to free Odin; the sword slips from his hand, and he stumbles and falls on it. The sentence leaves out that he stumbles, and to fall on his own sword then reads as a suicide, which the passage does not tell."
+          date: 2026-12-28
+          fingerprint: sha256:3bb532c61f61d7c9
+      - id: favour-7
+        text:
+          en: The whole story is told on the page of [[frigg|Frigg]].
+        exempt: Navigation. The story is cited there.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4bf8c220184e2e44
+  - id: ring-of-ull
+    title:
+      en: The ring of Ull
+    claims:
+      - id: ring-1
+        text:
+          en: The *Poetic Edda* tells how King Atli invites Gunnar, the brother of his wife Gudrun, to come to him.
+        cites:
+          - source: poetic-edda
+            work: drap-niflunga
+            passage: p. 448
+            volume: poetic-edda
+            pages: [490]
+            quotes:
+              - text: King Atli invited Gunnar and Hogni to come to him
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 482
+            volume: poetic-edda
+            pages: [524]
+            quotes:
+              - text: to Atli at the instigation of her brothers, Gunnar and Hogni
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5ea562322d42bd90
+      - id: ring-2
+        text:
+          en: Gunnar goes to Atli's hall, and there he is seized and put in chains.
+        cites:
+          - source: poetic-edda
+            work: atlakvitha-en-gronlenzka
+            passage: 14–16
+            volume: poetic-edda
+            pages: [529, 530]
+            quotes:
+              - text: Then they saw Atli’s halls
+                page: 529
+              - text: This their sister saw, as soon as her brothers Had entered the hall
+                page: 530
+              - text: Betrayed art thou, Gunnar!
+                page: 530
+          - source: poetic-edda
+            work: atlakvitha-en-gronlenzka
+            passage: "19"
+            volume: poetic-edda
+            pages: [531]
+            quotes:
+              - text: Then Gunnar they seized, and they set him in chains,
+        check:
+          verdict: partly
+          note: "Stanza 19 says that they seize Gunnar and set him in chains, but not where. That he has come to Atli stands only in stanzas 14 to 16 (scan page 530), which are not cited; ring-1 has the invitation alone."
+          date: 2026-12-28
+          fingerprint: sha256:8f9d830ab54fadc0
+      - id: ring-3
+        text:
+          en: Gudrun tells Atli that he shall fare as he has kept the oaths that he often swore to Gunnar.
+        cites:
+          - source: poetic-edda
+            work: atlakvitha-en-gronlenzka
+            passage: "32"
+            volume: poetic-edda
+            pages: [536]
+            quotes:
+              - text: "spake: 32. “It shall go with thee, Atli,"
+              - text: as with Gunnar thou
+              - text: The oaths ofttimes sworn,
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:587324c55df2ff51
+      - id: ring-4
+        text:
+          en: He swore them by the sun, by a mountain of Odin and by the ring of Ull, among other things.
+        cites:
+          - source: poetic-edda
+            work: atlakvitha-en-gronlenzka
+            passage: "32"
+            volume: poetic-edda
+            pages: [536]
+            quotes:
+              - text: The oaths ofttimes sworn, By the sun in the south, By the horse of the rest-bed,
+              - text: by Sigtyr’s mountain, and the ring of Ull.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 494
+            volume: poetic-edda
+            pages: [536]
+            quotes:
+              - text: "Sigtyr (“Victory-God”): Othin"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a61ecc4fd943b3a6
+      - id: ring-5
+        text:
+          en: Bellows notes that nothing is known of this ring.
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 494
+            volume: poetic-edda
+            pages: [536]
+            quotes:
+              - text: "Ull: the archer- god, cf. Grimnismol, 5 and note. Nothing is known of ,his ring."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d52cdceadefdb080
+      - id: ring-6
+        text:
+          en: Gunnar is thrown alive into a den of snakes.
+        cites:
+          - source: poetic-edda
+            work: atlakvitha-en-gronlenzka
+            passage: "34"
+            volume: poetic-edda
+            pages: [536]
+            quotes:
+              - text: By the warriors’ host was the living hero Cast in the den where crawling about Within were serpents, but soon did Gunnar
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7cee85ef952bd6e6
+      - id: ring-7
+        text:
+          en: Later Gudrun kills Atli to avenge her brothers.
+        cites:
+          - source: poetic-edda
+            work: atlakvitha-en-gronlenzka
+            passage: "1"
+            volume: poetic-edda
+            pages: [524]
+            quotes:
+              - text: Guthrun, Gjuki’s daughter, avenged her brothers
+              - text: She slew first Atli’s sons, and thereafter she slew Atli
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ce0b33a974f5625b
+notKnown:
+  - variants
+flags:
+  - note: 'Saxo tells of one Oller, whom the gods put in Odin''s place while Odin is in exile. Elton asks whether he is Wuldor and Powell calls him Wuldor; no listed book says that he is Ull. The page is silent about him, and "variants" stands in notKnown. Is that right? Recommended: yes.'
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes (standing rule of the owner, 2026-12-24)."
+  - note: "Domains. The Prose Edda also calls Ull fair of face. No Norse page has the domain beauty for a remark of this kind. Is archery, skiing, hunting and war enough? Recommended: yes."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes (standing rule of the owner, 2026-12-24)."
+  - note: 'The German Edda prints "Schneeschuh-Asen" (Dichtersprache 14), which archer-3 gives as "god of the ski", because the same book calls Ull a skier in Gylfis Betörung 31 and Anderson glosses his "skees" as snow-shoes (The Fooling of Gylfe 23). Is that right? Recommended: yes.'
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes (standing rule of the owner, 2026-12-24)."
+  - note: "The ids of the symbols. The guide (section 7) gives the same thing the same id on every page: Skadi has skis and bow, the Valkyries and Ares have shield, Prometheus has ring. Here they are symbol-skis, symbol-bow, symbol-shield and symbol-ring. Recommended: skis, bow, shield and ring; the last is also the id of a myth block here, so call that block ring-of-ull if the format check minds."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "The symbols are skis, bow, shield and ring, and the myth block is ring-of-ull (standing rule of the owner, 2026-12-24)."
