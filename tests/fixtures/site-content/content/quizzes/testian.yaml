@@ -1,0 +1,103 @@
+# Invented test quiz about the invented gods of the fixture.
+id: testian
+pantheon: testian
+questions:
+  - id: q-staff
+    about: [testian/testus]
+    level: easy
+    text:
+      en: What does Testus carry in his hand?
+      pl: Co Testus trzyma w dłoni?
+    options:
+      - id: jug
+        text: { en: A dented jug, pl: Pogięty dzban }
+      - id: staff
+        right: true
+        text: { en: A checkered staff, pl: Laskę w kratę }
+      - id: spark
+        text: { en: A green spark, pl: Zieloną iskrę }
+    explanation:
+      en: "[[testian/testus|Testus]] is known by his checkered staff."
+      pl: "[[testian/testus|Testusa]] poznaje się po lasce w kratę."
+    from:
+      - page: testian/testus
+        statement: staff
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:80f159c6770ddd2f
+
+  - id: q-keeper
+    about: [testian/testus]
+    level: hard
+    text:
+      en: Who keeps the lamp of trials in *The Trials* of Testor?
+      pl: Kto strzeże lampy prób w *Próbach* Testora?
+    options:
+      - id: testus
+        right: true
+        text: { en: Testus, pl: Testus }
+      - id: testia
+        text: { en: Testia, pl: Testia }
+      - id: protos
+        text: { en: Protos, pl: Protos }
+      - id: nulla
+        text: { en: Nulla, pl: Nulla }
+    explanation: # testian/testia is a draft: on the public site its name is plain text
+      en: Testor makes Testus the keeper of the lamp; a later handbook names [[testian/testia|Testia]] instead.
+      pl: U Testora lampy strzeże Testus; późniejsze opracowanie wymienia zamiast niego [[testian/testia|Testię]].
+    from:
+      - page: testian/testus
+        statement: s1
+    follows:
+      source: testament
+      work: trials
+      words: { en: in The Trials of Testor, pl: w Próbach Testora }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e546736a75430607
+
+  - id: q-mountain
+    about: [glossary:mock-mountain]
+    level: medium
+    text:
+      en: What stands on the Mock Mountain?
+      pl: Co stoi na Górze Atrap?
+    options:
+      - id: gong
+        text: { en: The gong of the Testians, pl: Gong Testyjczyków }
+      - id: staff
+        text: { en: The checkered staff, pl: Laska w kratę }
+      - id: lamp
+        right: true
+        text: { en: The lamp of trials, pl: Lampa prób }
+    explanation:
+      en: The mountain is the place of the lamp.
+      pl: Góra jest miejscem lampy.
+    from:
+      - page: glossary:mock-mountain
+        statement: g1
+      - page: testian/testus
+        statement: domain:lamps
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:03a58e84cb3b4c15
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:1f2a308bdfc7698e74ef3cf2c8d1f6a85229687433fcd75af7b4861117d68646
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:0a8f175804af43021b821de21b4cf54e34447e71789257378bbb059bbfdd479c
+    of: sha256:1f2a308bdfc7698e74ef3cf2c8d1f6a85229687433fcd75af7b4861117d68646
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:1f2a308bdfc7698e74ef3cf2c8d1f6a85229687433fcd75af7b4861117d68646
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:0a8f175804af43021b821de21b4cf54e34447e71789257378bbb059bbfdd479c

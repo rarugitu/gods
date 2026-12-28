@@ -544,7 +544,7 @@ test("the table of drafts has every file with its state in each language", () =>
   const rows = statusRows(model, "pl", allFiles(model), (doc) =>
     pathOf(doc, "pl"),
   );
-  assert.equal(rows.length, 17);
+  assert.equal(rows.length, 19);
   const row = (key: string) => {
     const found = rows.find((item) => item.key === key);
     assert.ok(found !== undefined, key);
@@ -585,6 +585,17 @@ test("the table of drafts has every file with its state in each language", () =>
     "Testus z laską",
     "en:approved pl:approved",
     true,
+  ]);
+  // A quiz has the name of its mythology, or its id.
+  assert.deepEqual(row("quiz:testian"), [
+    "Mitologia testyjska",
+    "en:approved pl:approved",
+    true,
+  ]);
+  assert.deepEqual(row("quiz:mixed"), [
+    "mixed",
+    "en:approved pl:unapproved",
+    false,
   ]);
 });
 

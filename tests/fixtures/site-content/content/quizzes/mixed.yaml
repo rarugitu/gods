@@ -1,0 +1,37 @@
+# Invented test quiz across the pantheons of the fixture, approved in English
+# only: the public site leaves it out in both languages.
+id: mixed
+questions:
+  - id: q-namesake
+    about: [testian/testus]
+    level: medium
+    text:
+      en: Which people call their own god by the name of the Testian Testus?
+      pl: Który lud nazywa swojego boga imieniem testyjskiego Testusa?
+    options:
+      - id: samplic
+        text: { en: The Samplic people, pl: Lud próbek }
+      - id: mockish
+        right: true
+        text: { en: The Mockish people, pl: Lud atrap }
+      - id: nobody
+        text: { en: No other people, pl: Żaden inny lud }
+    explanation:
+      en: The two peoples have one name for two gods.
+      pl: Dwa ludy mają jedno imię dla dwóch bogów.
+    from:
+      - page: testian/testus
+        statement: rel-mockish
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3908f6cd56f377fa
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:8b79357b07abf08d3888727af106c5fd1887765c0c8bc888bf74c1091c917a5e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:8b79357b07abf08d3888727af106c5fd1887765c0c8bc888bf74c1091c917a5e
