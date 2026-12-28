@@ -244,7 +244,7 @@ Decision 14 in section 12. Task P2.4 is left to an independent audit; nothing of
 | P3.1 | **The list.** A survey of the source library for each mythology: who has enough material for a page, who belongs on a group page, who is left out | 44 new pages are chosen, which makes 100 | M | done |
 | P3.2 | **Material.** The name map for the 44 pages in every source, and the harvest of every source into `evidence/` | `names.ts verify` and the evidence check pass; each page has its `index.md`; a page with too little material is replaced from the reserve | L | done |
 | P3.3 | **Quiz format.** Questions that rest on approved statements of the pages; checks, stamp and approval as for pages | Each check has one passing and one failing test; a fresh agent has reviewed the code | M | done |
-| P3.4 | **Quiz questions** from the 56 approved pages, in English and Polish | Every question is approved by the checks in both languages | L | doing |
+| P3.4 | **Quiz questions** from the 56 approved pages, in English and Polish | Every question is approved by the checks in both languages | L | done |
 | P3.5 | **Quiz page.** Runs in the browser, no account, nothing stored about the reader | The owner picks one of two designs, shown at phone and desktop width; browser and accessibility tests pass in both languages | L | todo |
 | P3.6 | **Pages.** The chain of section 7 for the 44 pages, images and glossary entries. One group page first, because the group format has not been used yet. One branch and one pull request for each mythology | Every file is approved by the checks in both languages | L | todo |
 | P3.7 | **Questions for the new pages, audit and release** | No open finding; the owner's final yes | M | todo |
