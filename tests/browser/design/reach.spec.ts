@@ -31,6 +31,9 @@ const PATHS = languages.flatMap(({ code }) =>
     "glossary/",
     "sources/",
     "search/",
+    // Every state of a round is tested in quiz.spec.ts.
+    "quiz/",
+    "quiz/greek/",
   ].map((path) => `${code}/${path}`),
 );
 const GOD_PATHS = languages.flatMap(({ code }) =>
@@ -105,7 +108,7 @@ for (const path of PATHS) {
       const small = await page.evaluate(() => {
         // Links in a sentence are free of the rule: their line sets the size.
         const targets = document.querySelectorAll(
-          ".god-pantheon a, .family-link a, .tree-name a, .compare-head-name a, .pairing-groups a, .fact-list a, .notes a, .uses a, figcaption a, nav a, .site-footer a, button, select, input",
+          ".god-pantheon a, .family-link a, .tree-name a, .compare-head-name a, .pairing-groups a, .fact-list a, .notes a, .uses a, .quiz-panel-name a, figcaption a, nav a, .site-footer a, button, select, input",
         );
         return [...targets]
           .filter((element) =>
