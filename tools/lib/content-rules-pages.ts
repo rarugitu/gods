@@ -12,7 +12,7 @@ import {
   stampWords,
 } from "./content-approvals.ts";
 import {
-  allDocs,
+  allFiles,
   bestRank,
   checkState,
   docByKey,
@@ -23,15 +23,16 @@ import {
   variantTargets,
 } from "./content-model.ts";
 import { fingerprint } from "./content-fingerprint.ts";
+import { judged } from "./content-quiz.ts";
 import { parseInline, parseTarget } from "./content-inline.ts";
 import type { RefTarget } from "./content-inline.ts";
 import type { ContentModel } from "./content-model.ts";
 import type {
   Approval,
-  Citable,
   Citation,
-  ContentDoc,
+  ContentFile,
   GlossaryApproval,
+  Judged,
   LoadedGodPage,
   LoadedImage,
 } from "./content-schema.ts";
@@ -52,7 +53,7 @@ import type { Finding, RuleInput } from "./content-rules-core.ts";
 export function languageRules(input: RuleInput): Finding[] {
   const { findings, add } = collector(input);
   const { model } = input;
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     const missing = missingLanguages(model, doc);
     if (missing.length === 0) continue;
     if (doc.fileType === "image") {
@@ -114,7 +115,7 @@ export function templateRules(input: RuleInput): Finding[] {
 // Sentences and their citations
 
 /** True for a file whose sentences are statements about mythology. */
-function aboutMythology(doc: ContentDoc): boolean {
+function aboutMythology(doc: ContentFile): boolean {
   return (
     doc.fileType === "god-page" ||
     doc.fileType === "glossary" ||
@@ -151,7 +152,7 @@ export function emptyReason(reason: string): boolean {
 export function claimRules(input: RuleInput): Finding[] {
   const { findings, add } = collector(input);
   const { model } = input;
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     if (aboutMythology(doc)) {
       for (const list of claimLists(doc)) {
         list.claims.forEach((claim, i) => {
@@ -257,7 +258,7 @@ export function rankRules(input: RuleInput): Finding[] {
       }
     });
   }
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     for (const list of citeLists(doc)) {
       list.cites.forEach((cite, i) => {
         const previous = list.cites[i - 1];
@@ -345,7 +346,7 @@ export function approvalRules(input: RuleInput): Finding[] {
   // An approval given late in the evening may carry the date of a time zone
   // ahead of UTC, so the day after today is not yet "the future".
   const limit = dayAfter(input.today);
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     const approvals: Record<string, Approval | GlossaryApproval> =
       doc.approvals ?? {};
     for (const [code, approval] of Object.entries(approvals)) {
@@ -443,11 +444,17 @@ export function approvalRules(input: RuleInput): Finding[] {
 // ---------------------------------------------------------------------------
 // Verdicts and flags
 
-/** The statements of a file that the pre-check gives a verdict on. */
-export function checkedStatements(doc: ContentDoc): Citable[] {
-  return citables(doc).filter(
-    (citable) => citable.kind !== "name" && citable.item.cites !== undefined,
+/** True for what the pre-check must judge: a statement with citations, or a question. */
+export function needsVerdict(item: Judged): boolean {
+  return (
+    item.kind === "question" ||
+    (item.kind !== "name" && item.item.cites !== undefined)
   );
+}
+
+/** The statements of a file, or the questions of a quiz, that the pre-check gives a verdict on. */
+export function checkedStatements(doc: ContentFile): Judged[] {
+  return judged(doc).filter(needsVerdict);
 }
 
 export interface VerdictCount {
@@ -463,7 +470,7 @@ export interface VerdictCount {
 
 export function verdictCount(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
 ): VerdictCount {
   const count: VerdictCount = {
     total: 0,
@@ -499,13 +506,13 @@ export function verdictCount(
 export function verdictRules(input: RuleInput): Finding[] {
   const { findings, add } = collector(input);
   const { model } = input;
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     const unchecked: string[] = [];
-    for (const citable of citables(doc)) {
+    for (const citable of judged(doc)) {
       if (citable.kind === "name") continue;
       const check = citable.item.check;
       if (check === undefined) {
-        if (citable.item.cites !== undefined) unchecked.push(citable.ref);
+        if (needsVerdict(citable)) unchecked.push(citable.ref);
         continue;
       }
       const path = [...citable.path, "check"];
@@ -515,7 +522,7 @@ export function verdictRules(input: RuleInput): Finding[] {
           "verdict-stale",
           doc,
           path,
-          `"${citable.ref}" changed after the pre-check of ${check.date} gave the verdict "${check.verdict}" ("${excerpt(words)}"): the statement, a citation or a quote is no longer what was checked; check it again`,
+          `"${citable.ref}" changed after the pre-check of ${check.date} gave the verdict "${check.verdict}" ("${excerpt(words)}"): ${citable.kind === "question" ? "the question, or a statement it rests on" : "the statement, a citation or a quote"} is no longer what was checked; check it again`,
         );
       }
       if (check.verdict === "not-supported") {
@@ -540,11 +547,13 @@ export function verdictRules(input: RuleInput): Finding[] {
     }
     if (unchecked.length > 0) {
       const approved = Object.keys(doc.approvals ?? {}).length > 0;
+      const quiz = doc.fileType === "quiz";
+      const what = quiz ? "question" : "statement that carries citations";
       add(
         "verdict-missing",
         doc,
         [],
-        `${unchecked.length} of ${checkedStatements(doc).length} statements have no verdict of the pre-check (${unchecked.slice(0, 8).join(", ")}${unchecked.length > 8 ? ", …" : ""}): ${approved ? "an approved file has a current verdict on every statement that carries citations; run the pre-check on them" : "a page is pre-checked before it is approved"}`,
+        `${unchecked.length} of ${checkedStatements(doc).length} ${quiz ? "questions" : "statements"} have no verdict of the pre-check (${unchecked.slice(0, 8).join(", ")}${unchecked.length > 8 ? ", …" : ""}): ${approved ? `an approved file has a current verdict on every ${what}; run the pre-check on them` : `a ${quiz ? "quiz" : "page"} is pre-checked before it is approved`}`,
       );
     }
   }
@@ -554,7 +563,7 @@ export function verdictRules(input: RuleInput): Finding[] {
 /** Open flags are listed: each is a question that is not settled yet. */
 export function flagRules(input: RuleInput): Finding[] {
   const { findings, add } = collector(input);
-  for (const doc of allDocs(input.model)) {
+  for (const doc of allFiles(input.model)) {
     (doc.flags ?? []).forEach((flag, i) => {
       if (flag.status === "open") {
         add(
@@ -565,7 +574,7 @@ export function flagRules(input: RuleInput): Finding[] {
         );
       }
     });
-    for (const citable of citables(doc)) {
+    for (const citable of judged(doc)) {
       if (citable.kind === "name") continue;
       (citable.item.flags ?? []).forEach((flag, i) => {
         if (flag.status === "open") {

@@ -34,7 +34,7 @@ import {
   approverWords,
   fingerprint,
 } from "../lib/content.ts";
-import type { ContentDoc, ContentModel } from "../lib/content.ts";
+import type { ContentFile, ContentModel } from "../lib/content.ts";
 import { RecordError } from "../lib/content-record.ts";
 import type { ChecksApproval } from "../lib/content-record.ts";
 import { refersTo, runContentRules } from "../lib/content-rules.ts";
@@ -53,7 +53,7 @@ const USAGE = `Usage:
   node tools/content/approve.ts <file key> <language> [--with <pantheon>/<id>] [--dry-run] [--root <dir>] [--today YYYY-MM-DD]`;
 
 /** The model with one file replaced: what the content check would then see. */
-function withDoc(model: ContentModel, doc: ContentDoc): ContentModel {
+function withDoc(model: ContentModel, doc: ContentFile): ContentModel {
   switch (doc.fileType) {
     case "god-page":
       return { ...model, gods: new Map(model.gods).set(doc.key, doc) };
@@ -70,13 +70,15 @@ function withDoc(model: ContentModel, doc: ContentDoc): ContentModel {
       return { ...model, sourcesPage: doc };
     case "people":
       return { ...model, people: doc };
+    case "quiz":
+      return { ...model, quizzes: new Map(model.quizzes).set(doc.id, doc) };
   }
 }
 
 /** The page a glossary entry is approved with, or why there is none. */
 function pageOfEntry(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   given: string | null,
 ): { page?: string; fault?: string } {
   const home = given ?? glossaryHomes(model).get(doc.id) ?? null;
@@ -111,6 +113,7 @@ const NOT_COUNTED: readonly RuleCode[] = [
   "image-alt",
   "image-approval",
   "language-missing",
+  "quiz-page-unapproved",
   "stamp-stale",
   "template-missing",
 ];
@@ -202,7 +205,7 @@ export async function main(
   const candidate = {
     ...doc,
     approvals: { ...doc.approvals, [lang]: approval },
-  } as ContentDoc;
+  } as ContentFile;
   const findings = runContentRules(withDoc(model, candidate), {
     ...content.options,
     mode: "release",

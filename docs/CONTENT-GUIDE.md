@@ -827,3 +827,56 @@ Each is a rule the draft assumed, or a place where the guide and the tools diffe
 45. The general-audience test: fit to read aloud in a museum gallery with a school group in the room? *Recommended: yes.*
 46. Images: only works that the holding museum or library itself names as the god, and art of the page's own pantheon where it exists? *Recommended: yes.*
 47. AI images: the label also opens the alt text, and the record lists each attribute shown with its citation? The Polish label: „Obraz wygenerowany przez AI”, as this guide proposed, or „Ilustracja wygenerowana przez AI”, as the site prints? *Recommended: yes to the rules; „Ilustracja…”, the site's word for every image.*
+
+## 18. Quiz questions
+
+The format is in [`CONTENT-FORMAT.md`](CONTENT-FORMAT.md), section 14. The rules of this guide hold for questions, options and explanations as for any sentence. These come on top:
+
+**The question**
+
+- **It is drawn from approved pages, not from the sources and not from memory.** Find the statement first, then ask for what it says. A reader who has read the pages in `about` can answer; nobody needs to have read anything else.
+- One question asks for one thing, in one sentence if possible.
+- **No trick questions.** No play on words, no detail that only looks important, no "which of these is *not*…" with a second negative in the options, no "all of the above" or "none of the above".
+- No double negative. Prefer a question without any negative.
+- The question does not give the answer away: not by a name in it, not by grammar (gender, number, "an"), and not by a right option that is longer or more careful than the others.
+- **Where versions differ, the question names the source it follows**, in words a reader understands: "According to Hesiod, …", "In Ovid's *Metamorphoses*, …". The same words go into `follows.words`. The explanation may add in half a sentence that others tell it differently, when the page says so.
+- Ask for what is worth knowing: who a god is, what they do, how a story goes. Not for line numbers, dates of editions or the spelling of names.
+
+**The options**
+
+- Three or four, and exactly one is right.
+- **Wrong options are plausible and of the same kind as the right one:** a god among gods, an animal among animals, in the same form and of about the same length.
+- **Every wrong option is demonstrably wrong according to the pages.** It is not enough that a page does not mention it: "not mentioned" is not "false". A question for *the* father, *the* weapon that killed him or *the* place where a story happens rules the others out by its own terms, because the page gives the one answer. A question such as "Which of these is a symbol of X?" does not, so its wrong options are things a page gives to somebody else, and no page or variant gives them to X.
+- An option that is right in another version is a wrong option only where the question names the source it follows.
+- No joke options, no names nobody could take for the answer.
+- Vary the place of the right option over the file.
+
+**The explanation**
+
+- One or two sentences, shown whether the answer was right or wrong. It says why the right answer is right, and says nothing that the statements in `from` or the linked pages do not say.
+- It does not praise, blame or address the reader.
+- It may link to the page where the reader can go on.
+
+**Level.** About a third of the questions of a file for each:
+
+| Level | The answer is |
+|---|---|
+| easy | in the summary, the domains or the best known symbols of a page |
+| medium | in a main myth, a relation or a less known symbol |
+| hard | in a detail of a myth, in a variant, or found by putting two statements together |
+
+**Sensitive content.** Section 6 holds without exception, and a question is stricter: violence and sexual acts are never the point of a question, never a wrong option for colour, and never the matter of a joke.
+
+**Polish is written as Polish**, not carried over word by word (section 13). The options fit the question in case, gender and number. When a Polish ending would give the answer away, turn the sentence round. The names are those of the pages in the form the sentence needs, and `follows.words` are the words as the Polish question has them („według Hezjoda”).
+
+**Checklist for the Checker of a quiz.** For each question, with the pages in `about` and the statements in `from` open:
+
+- [ ] The right option follows from the statements in `from`, and from nothing else.
+- [ ] Every other option is wrong by the pages: name for yourself the statement, or the terms of the question, that rule it out.
+- [ ] No variant, on these pages or on another page of the site, makes another option right, unless the question names its source; `follows` names that source, and a reader understands the words.
+- [ ] You have read the list of `node tools/content/validate.ts --quiz-variants quiz:<id>`: the variants that no script ties to the question. Each leaves the right option right and the others wrong. If one does not, the question needs a source, or another wording.
+- [ ] Where `node tools/content/check.ts` warns `quiz-source-shared`, the followed book tells both versions: the wording fits one of them alone.
+- [ ] The explanation is carried by the pages.
+- [ ] No trick, no double negative, no hint in the wording; the level is about right.
+- [ ] The line on sensitive content holds.
+- [ ] Then the verdicts, and last the stamp.

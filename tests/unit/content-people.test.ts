@@ -17,7 +17,7 @@ import { fileURLToPath } from "node:url";
 
 import {
   PEOPLE_KEY,
-  allDocs,
+  allFiles,
   checkFingerprint,
   citables,
   docByKey,
@@ -102,7 +102,7 @@ test("the list is a file like the others: checked and approved, with no address"
   assert.deepEqual(model.problems, []);
   const list = docByKey(model, PEOPLE_KEY);
   assert.ok(list !== undefined);
-  assert.ok(allDocs(model).includes(list));
+  assert.ok(allFiles(model).includes(list));
   assert.equal(pathOf(list, "en"), null);
   assert.deepEqual(
     citables(list).map((item) => [item.ref, item.where]),

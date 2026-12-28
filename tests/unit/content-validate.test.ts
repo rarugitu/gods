@@ -264,6 +264,7 @@ test("a wrong call prints the usage and exits with 2", () => {
     status: true,
     fingerprint: null,
     checkFingerprint: null,
+    quizVariants: null,
   });
 });
 

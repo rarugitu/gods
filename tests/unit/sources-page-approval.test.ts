@@ -36,7 +36,7 @@ import {
   loadContent,
   resolveRef,
 } from "../../tools/lib/content.ts";
-import type { ContentDoc, ContentModel } from "../../tools/lib/content.ts";
+import type { ContentFile, ContentModel } from "../../tools/lib/content.ts";
 
 const KEY = "data:sources-page";
 const DATA = "content/data/sources-page.yaml";
@@ -81,7 +81,7 @@ function unapproved(): string {
   return root;
 }
 
-function pageOf(model: ContentModel): ContentDoc {
+function pageOf(model: ContentModel): ContentFile {
   assert.deepEqual(model.problems.map(formatProblem), []);
   const doc = docByKey(model, KEY);
   assert.ok(doc !== undefined);

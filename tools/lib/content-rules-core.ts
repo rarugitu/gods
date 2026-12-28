@@ -18,7 +18,7 @@ import type { GodNames } from "./content-god-names.ts";
 import type { ContentModel } from "./content-model.ts";
 import { excludedCheckerFromRoot } from "./excluded-text.ts";
 import type { ExcludedChecker } from "./excluded-text.ts";
-import type { ContentDoc, PathSegment } from "./content-schema.ts";
+import type { ContentFile, PathSegment } from "./content-schema.ts";
 import { pathText } from "./content-walk.ts";
 import { readYaml } from "./content-yaml.ts";
 import type { YamlSource } from "./content-yaml.ts";
@@ -438,6 +438,31 @@ export const RULES = {
     release: "error",
     about: "a page refers to a glossary entry that does not list its pantheon",
   },
+  "quiz-page-unapproved": {
+    draft: "warning",
+    release: "error",
+    approved: "error",
+    about:
+      "a question leads to a page that is not approved, or not with its image; an error in an approved quiz",
+  },
+  "quiz-source": {
+    draft: "error",
+    release: "error",
+    about:
+      "versions differ on what a question rests on, and the question does not name the source it follows, or names one that the statement does not cite",
+  },
+  "quiz-source-shared": {
+    draft: "warning",
+    release: "warning",
+    about:
+      "the source that a question follows tells another version too, so naming it does not settle the answer: the checker sees that the wording is narrow enough",
+  },
+  "quiz-answer-position": {
+    draft: "warning",
+    release: "warning",
+    about:
+      "the right option stands at the same place in every question of a quiz",
+  },
   "names-unreadable": {
     draft: "error",
     release: "error",
@@ -641,7 +666,7 @@ export function ruleInput(
 export type AddFinding = (
   code: RuleCode,
   /** The content file the finding is about, or the path of another file. */
-  where: ContentDoc | string,
+  where: ContentFile | string,
   path: readonly PathSegment[],
   message: string,
   /** The volume, when the finding holds for all of it. */

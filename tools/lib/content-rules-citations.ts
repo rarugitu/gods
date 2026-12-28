@@ -19,7 +19,7 @@ import type { ContentModel } from "./content-model.ts";
 import { isOurTranslation } from "./content-model.ts";
 import type {
   Citation,
-  ContentDoc,
+  ContentFile,
   PathSegment,
   Quote,
 } from "./content-schema.ts";
@@ -27,7 +27,7 @@ import { citeLists, localise } from "./content-walk.ts";
 import { collector, excerpt, passageRule } from "./content-rules-core.ts";
 import type { AddFinding, Finding, RuleInput } from "./content-rules-core.ts";
 import type { LibraryAccess, VolumeInfo } from "./content-rules-library.ts";
-import { allDocs } from "./content-model.ts";
+import { allFiles } from "./content-model.ts";
 import { compareShownWords } from "./content-shown-words.ts";
 import type { WordDifference } from "./content-shown-words.ts";
 import type { ExcludedChecker } from "./excluded-text.ts";
@@ -377,7 +377,7 @@ function differenceMessage(found: WordDifference, pages: string): string {
  */
 function checkShownWords(
   add: AddFinding,
-  doc: ContentDoc,
+  doc: ContentFile,
   path: readonly PathSegment[],
   stored: string,
   shown: string,
@@ -409,7 +409,7 @@ function bracketedMessage(found: { stored: string; shown: string }): string {
 
 function checkShown(
   add: AddFinding,
-  doc: ContentDoc,
+  doc: ContentFile,
   path: readonly PathSegment[],
   cite: Citation,
   quote: Quote,
@@ -590,7 +590,7 @@ export function locateQuote(
 
 function checkQuote(
   add: AddFinding,
-  doc: ContentDoc,
+  doc: ContentFile,
   path: readonly PathSegment[],
   cite: Citation,
   quote: Quote,
@@ -615,7 +615,7 @@ function checkQuote(
 function checkCitation(
   input: RuleInput,
   add: AddFinding,
-  doc: ContentDoc,
+  doc: ContentFile,
   path: readonly PathSegment[],
   cite: Citation,
   unreadable: Set<string>,
@@ -764,7 +764,7 @@ function checkCitation(
 export function citationRules(input: RuleInput): Finding[] {
   const { findings, add } = collector(input);
   const unreadable = new Set<string>();
-  for (const doc of allDocs(input.model)) {
+  for (const doc of allFiles(input.model)) {
     for (const list of citeLists(doc)) {
       list.cites.forEach((cite, i) => {
         checkCitation(input, add, doc, [...list.path, i], cite, unreadable);

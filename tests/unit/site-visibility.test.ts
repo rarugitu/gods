@@ -42,6 +42,7 @@ const model = loadContent(FIXTURE);
 const doc = (key: string, from: ContentModel = model): ContentDoc => {
   const found = docByKey(from, key);
   assert.ok(found !== undefined, `the fixture has no ${key}`);
+  assert.ok(found.fileType !== "quiz", "the site has no page for a quiz");
   return found;
 };
 

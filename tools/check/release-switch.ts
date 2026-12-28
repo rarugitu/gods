@@ -41,7 +41,7 @@ import {
 import { join } from "node:path";
 
 import {
-  allDocs,
+  allFiles,
   fingerprint,
   loadContent,
   textFingerprint,
@@ -1015,7 +1015,7 @@ async function main(): Promise<number> {
       // `notKnown` is part of the text, so its records are made anew: only
       // the missing part itself is left to stop the build.
       let renewed = changed;
-      const doc = allDocs(loadContent(copy)).find(
+      const doc = allFiles(loadContent(copy)).find(
         (item) => item.sourceFile === file,
       );
       for (const lang of Object.keys(doc?.approvals ?? {})) {

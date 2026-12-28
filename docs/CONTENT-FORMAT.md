@@ -23,6 +23,7 @@ content/
   glossary/<id>.yaml          glossary entries (section 7)
   images/<id>.yaml            image records, each with its image file next to it (section 8)
   pages/<id>.yaml             plain pages (section 9)
+  quizzes/<id>.yaml           quizzes (section 14)
 ```
 
 An **id** is lower-case letters and digits in words joined by single hyphens, starting with a letter: `zeus`, `mock-mountain`, `s1`. Ids are the same in every language and are never translated.
@@ -38,6 +39,7 @@ Every file states its own `id`, and it must be the file's name. A god page also 
 | `content/pages/about.yaml` | `page:about` | by its `place` (section 9) |
 | `content/data/sources-page.yaml` | `data:sources-page` | `/<lang>/sources/` |
 | `content/data/people.yaml` | `data:people` | none |
+| `content/quizzes/testian.yaml` | `quiz:testian` | none yet (section 14) |
 
 The **key** names a file among all content. The pantheon is part of a god's key, so the two Apollos do not clash. Addresses start with the language code and are otherwise the same in every language, so the language switch stays on the same page. The site puts its address prefix (`/gods`) in front.
 
@@ -663,7 +665,7 @@ The sentences of a plain page are claims too, each with its id, so that they are
 
 ### The pre-check's verdict
 
-Every statement (a claim, a domain, a symbol, a relative) may carry the verdict of the pre-check:
+Every statement (a claim, a domain, a symbol, a relative) may carry the verdict of the pre-check. So may every question of a quiz, whose verdict covers more (section 14).
 
 ```yaml
 check:
@@ -766,6 +768,7 @@ By the owner's decision of 2026-12-24 files are approved by the checks (`PRD.md`
 5. No flag is open that names the language or names none.
 6. An image: the record has its origin, its institution, its licence, its alt text in the language, and the image file. An **AI-generated image** has no origin that a check could rely on, so only the owner can approve it.
 7. A god or group page: every part of the template is filled or listed in `notKnown`.
+8. A quiz: every file its questions are about or rest on is publishable in the language (section 14).
 
 The content check, the site and the tools ask the same question (`approvalState`) in every run. When one no longer holds, the approval does not count: the check fails (`approval-conditions`, in draft mode and in release mode), the file is not public, and a public build stops.
 
@@ -792,6 +795,7 @@ What a reader sees, in every language:
 | Image record | id, file name, **the sha256 of the image file**, title, creator, date, origin, licence, institution, credit and alt text in the language, `aiGenerated`, the AI tool and the citations of an AI image |
 | People without a page | of every person the key, the name in the language, `is`, the relations with their citations; in the default language `distinct` too |
 | Plain page | id, place, pantheon, subject, title, every block and claim in the language, and their citations |
+| Quiz | id, pantheon; of every question the id, `about`, the level, the question, the options (id, text, which is right) and the explanation in the language, `follows`, and the addresses in `from`, not the statements themselves |
 | Sources page | the title and the whole page as it is printed in the language: the texts before and after the list with their numbers filled in, the headings of the groups, and of every row the work, the people, the language, the year, the pantheons, the basis, the links and the printing |
 
 Of a citation it covers, in every language: source, work, the passage in the language, and the quotes that the language shows, in the words it shows them, with their `ours` mark.
@@ -821,7 +825,7 @@ The canonical JSON has its keys in code-point order and no white space; its stri
 | approved | An approval is recorded for the language and its fingerprint matches the text and, in the default language, the evidence. If the checks gave it, its conditions hold | `isApproved`, `approvalState` |
 | stale | An approval is recorded, but the text has changed since, or in the default language the evidence of a citation has | `approvalState`, `approvalSubject` |
 | unmet | The checks approved the text as it is, but a condition of such an approval does not hold | `approvalState`, `approvalConditions` |
-| publishable | The file is approved in the language, and so is the image a god or group page shows | `isPublishable` |
+| publishable | The file is approved in the language, and so is the image a god or group page shows, and so is every file a quiz leads to | `isPublishable` |
 | ready | The file is publishable in **every** language of the site | `isReady` in `src/lib/visibility.ts` |
 
 **The public site shows a file only when it is ready.** The PRD says that a page is ready when both languages are approved, so a page approved in one language stays off the public site in every language, and the language switch never leads to a text nobody approved. The loader answers per language (`isPublishable`, `publicVisibility`); the site asks it of every language (`isReady`, `visibility`), and a reference to a file that is not ready shows its plain words.
@@ -849,11 +853,11 @@ content/gods/testian/testus.yaml:113 summary[0].text: no text in "pl", though th
 
 The file, the line where it is known, the path inside the file, what is wrong and what was expected.
 
-**What it checks:** the YAML; the shape of every file and unknown keys; ids and file names; that every text has the languages of its file and no unknown language; inline marks; that pantheons, domains, kinds of relation, kinds of section, glossary kinds, licences, language tags, images and the page a glossary entry was approved with exist; that every source id is in `SOURCES.md` and has its entry in `data/sources.yaml`; that every volume is in the source library; that a claim has citations or a reason; the rules of sections 6 to 10 marked as enforced.
+**What it checks:** the YAML; the shape of every file and unknown keys; ids and file names; that every text has the languages of its file and no unknown language; inline marks; that pantheons, domains, kinds of relation, kinds of section, glossary kinds, licences, language tags, images and the page a glossary entry was approved with exist; that every source id is in `SOURCES.md` and has its entry in `data/sources.yaml`; that every volume is in the source library; that a claim has citations or a reason; the rules of sections 6 to 10 and 14 marked as enforced.
 
 When a data file has a problem, the content files are not checked until it is corrected: they would fail by the hundred for the same cause. A file that fails the shape check is reported once; references to it from other files are not reported again.
 
-**What it leaves to the content checks** (`PLAN.md`, section 8), which are built on the same loader: that quotes are found word for word in the library on the cited pages; that the volume serves the cited source; that the main version cites the highest-ranked source; that approvals and verdicts match the text, and that the conditions of an approval by the checks hold; that an approved file has a verdict on every statement that needs one; that every page is written and approved in every language; that every part of the template is filled or marked; that an image record is complete in every language.
+**What it leaves to the content checks** (`PLAN.md`, section 8), which are built on the same loader: that quotes are found word for word in the library on the cited pages; that the volume serves the cited source; that the main version cites the highest-ranked source; that approvals and verdicts match the text, and that the conditions of an approval by the checks hold; that an approved file has a verdict on every statement that needs one; that every page is written and approved in every language; that every part of the template is filled or marked; that a question of a quiz rests on approved pages and names the source it follows where versions differ; that an image record is complete in every language.
 
 Two lists are notes, not problems: files that are not written in every language yet, and references to pages that do not exist yet.
 
@@ -880,19 +884,116 @@ const model = loadContent(); // or loadContent(root), or loadContent({ root, vol
 assertNoProblems(model); // throws a ContentError that lists every problem
 ```
 
-`loadContent` never throws for a fault in the content: every fault is in `model.problems`. A file that fails the shape check is left out of the model and named in `model.unreadable`. The code is split by job: `content.ts` (the loader, and everything re-exported), `content-schema.ts` (shapes and types), `content-yaml.ts` (YAML, places, messages), `content-data.ts` (data files), `content-checks.ts` (the checks of one file), `content-approvals.ts` (stamps, and which approvals count), `content-model.ts` (the other questions below), `content-inline.ts` (inline marks), `content-walk.ts` (walking over a file), `content-fingerprint.ts` (fingerprints).
+`loadContent` never throws for a fault in the content: every fault is in `model.problems`. A file that fails the shape check is left out of the model and named in `model.unreadable`. The code is split by job: `content.ts` (the loader, and everything re-exported), `content-schema.ts` (shapes and types), `content-yaml.ts` (YAML, places, messages), `content-data.ts` (data files), `content-checks.ts` (the checks of one file), `content-approvals.ts` (stamps, and which approvals count), `content-model.ts` (the other questions below), `content-inline.ts` (inline marks), `content-walk.ts` (walking over a file), `content-fingerprint.ts` (fingerprints), `content-quiz.ts` (quizzes).
 
 | Need | Use |
 |---|---|
 | The lists | `model.languages`, `defaultLanguage`, `pantheons`, `domains`, `relations`, `glossaryKinds`, `foreignLanguages`, `licences`, `sectionKinds`, `sourceGroups`, `sourceLabels`, `sources` |
-| The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id), `sourcesPage`; `docByKey`, `allDocs`, `pagesOfPantheon`, `introductionOf` |
+| The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id), `sourcesPage`, `quizzes` (by id); `docByKey`, `allDocs` (what the site knows), `allFiles` (the quizzes too: what the tools check), `pagesOfPantheon`, `introductionOf` |
 | Languages of a file | `languagesOf`, `missingLanguages` |
 | Addresses and links | `pathOf`, `resolveInline`, `resolveRef`, `parseInline`, `inlineToPlain` |
 | Approvals | `fingerprint`, `coversEvidence`, `hasCoveredEvidence`, `approvalState`, `approvalSubject`, `isApproved`, `approvalConditions`, `stampState`, `stampConditions`, `textFingerprint`, `isPublishable`, `publicVisibility` |
 | Statements and citations | `citables`, `claimLists`, `citeLists`, `citableText`, `citationParts`, `formatCitation`, `shownQuotes`, `shownQuotesOf`, `restsOnOurTranslation` |
 | Ranks and variants | `rankOf`, `bestRank`, `variantTargets`, `variantStatements` |
-| Verdicts | `checkFingerprint`, `checkState` |
+| Verdicts | `judged` (the statements of a file, or the questions of a quiz), `checkFingerprint`, `checkState` |
+| Quizzes | `model.quizzes`; `statementsOf` (the statements a question rests on, with their citations), `versionsOf`, `untiedVariants`, `filesOfQuiz`, `unapprovedFiles` |
 | The page template | `templateStatus` |
 | Problems | `model.problems`, `formatProblem`, `model.pending` |
 
 The shapes are zod schemas with their TypeScript types in `tools/lib/content-schema.ts`.
+
+## 14. Quiz
+
+`content/quizzes/<id>.yaml`: questions with options to choose from, drawn from the pages. How they are written is in [`CONTENT-GUIDE.md`](CONTENT-GUIDE.md), section 18. The example can be read in full in `tests/unit/fixtures/content-rules/quiz/`.
+
+```yaml
+id: testian
+pantheon: testian # left out in a quiz across mythologies
+questions:
+  - id: q-keeper # unique in the file
+    about: [testian/testus] # the keys of the files where a reader finds the answer
+    level: hard # easy | medium | hard
+    text:
+      en: Who keeps the lamp of trials in *The Trials* of Testor?
+      pl: Kto strzeże lampy prób w *Próbach* Testora?
+    options: # 3 or 4, in the order the site may show them
+      - id: testus # unique in the question
+        right: true # on exactly one; no other value is allowed
+        text: { en: Testus, pl: Testus }
+      - id: testia
+        text: { en: Testia, pl: Testia }
+      - id: protos
+        text: { en: Protos, pl: Protos }
+    explanation: # shown after the answer
+      en: Testor makes Testus the keeper of the lamp; a later handbook names [[testian/testia|Testia]] instead.
+      pl: U Testora lampy strzeże Testus; późniejsze opracowanie wymienia zamiast niego [[testian/testia|Testię]].
+    from: # the statements the right answer rests on
+      - page: testian/testus # a file key
+        statement: s1 # a claim, a relative or a symbol by its id, or domain:<id>
+    follows: # needed where versions differ
+      source: testament
+      work: trials # where the citation names one
+      words: { en: in The Trials of Testor, pl: w Próbach Testora }
+    check: { … } # the verdict (below)
+    flags: [ … ] # as on a statement (section 10)
+flags: [ … ] # on the file as a whole
+checked: { … } # section 10
+approvals: { … } # section 10
+```
+
+**One quiz for each mythology**, whose `id` is that of its `pantheon`: every file in `about` then belongs to that pantheon (a glossary entry lists it in `pantheons`). A quiz without `pantheon` goes across mythologies, may be about any page, and may not have the id of a pantheon. A quiz has no title: the site has the names of the mythologies.
+
+**A question carries no citation.** The site takes the notes from the statements in `from`. A statement may come from a god or group page, a glossary entry or a plain page with `subject: mythology`; it needs citations, and a name form is not one. Every file in `about` has at least one statement in `from`; `from` may name others besides, and the reader of the question is not sent there.
+
+**Texts.** The question and the explanation may hold inline marks (section 5). A reference (`[[…]]`) is allowed in the explanation only, for a link in the question could lead to the answer; it always names the pantheon, as in a glossary entry. Options and `follows.words` are plain text.
+
+### Whose version
+
+The data of a page tells that versions differ on a statement (`versionsOf`) when the page has a variant that
+
+- holds the statement, or is the `variant` of the relative; or
+- names in `of` the statement, or the myth the statement stands in; or
+- gives the god another parent, and the statement is a parent of the main version. A variant with one parent, `of` one parent of the main version, replaces that one only and leaves the other alone. Any other variant with a parent counts against both, because nothing says which is meant. Relatives of other kinds are open lists: one more child or union takes nothing from the rest, so they count by the first two rules only.
+
+A question that rests on such a statement says whose version it asks for: in its own words, and under `follows`. The content check asks for it (`quiz-source`, an error in every mode): `source` and `work` must be those of a citation of **every** such statement in `from`. The format check asks that `words` stand in the question of the same language letter for letter, marks left out, so that the reader sees them too. Whether they name that source in good English or Polish is for the checker. Where no versions differ, `follows` may be left out; if it is there, one statement in `from` cites it.
+
+**Naming the source may not be enough.** One book can tell two versions: the main version and the variant then cite the same `source` and `work`. The content check warns of it (`quiz-source-shared`), and the checker sees that the wording fits one version alone, by naming the hymn, the chapter or the occasion.
+
+**What no script can tell.** `of` names one statement, but the same fact often stands on the page more than once. A variant `of` a parent does not reach the sentence of the summary that names the parents, and no variant can be `of` a domain. So a question may rest on a disputed statement without any finding of the check. The checker therefore gets the variants that the rules above do not tie to the question, of every page in `from`:
+
+```
+node tools/content/validate.ts --quiz-variants quiz:<id> [question id]
+```
+
+It prints for each question the page, the id of the variant, what it is `of`, and its title or first words, and marks one that cites the source the question follows. The review sheet shows the same list under each question. Whether one of them makes another option right is for the checker to read. The same goes for two pages that tell a thing differently where neither has a variant for it: that stands in no list.
+
+### The verdict
+
+A checker judges each question as a whole, and the verdict stands on it as on a statement (section 10): the right option is right by the statements in `from`, every other option is wrong by the pages, the explanation says nothing more than they do, and the source is named where it must be.
+
+```
+node tools/content/validate.ts --check-fingerprint quiz:<id> <question id>
+```
+
+prints its fingerprint. It covers, in the default language, `about`, the question, the options, the explanation and `follows`; and **of every statement in `from` what a verdict on that statement covers**, its text, citations and quoted passages, and the same of everything that the variants above say. So a page that changes there, or whose variant there is new or says something else, makes the verdict of the question stale, though no line of the quiz has changed: the approval by the checks no longer counts, and the content check fails until the question is judged again. The level is not covered; the stamp covers it. The translation is covered by the stamp and the approval of its language, as on a page.
+
+Not seen by any script: a page that changes in a statement which is not in `from`, or in a variant that is only in the checker's list, but which had made one of the other options wrong. Put a statement that rules out an option into `from` when the question hangs on it.
+
+### Stamp, approval, checks
+
+`stamp.ts`, `approve.ts`, `validate.ts`, `check.ts --status` and `review-sheet.ts` take `quiz:<id>` like any other key. The checker of the questions stamps the default language, the agent of the language check the others.
+
+| Found by | What |
+|---|---|
+| Format check | an unknown page or statement; a statement listed twice; a file in `about` without a statement in `from`, or of another pantheon; not exactly one right option; fewer than 3 or more than 4 options; two options with the same text in a language (letter case, spaces and a full stop at the end apart); a question id or option id used twice; a language that is there in part; a reference in a question; `words` that are not in the question |
+| `quiz-page-unapproved` | a question leads to a file that is not approved, or not with its image: a warning in a draft, an error in an approved quiz and for the release |
+| `quiz-source` | versions differ and `follows` is missing, or names what the statement does not cite: an error |
+| `quiz-source-shared` | the source and work in `follows` are cited for another version too: a warning, for the checker to look at the wording |
+| `quiz-answer-position` | the right option has the same place in every question of a file with three or more: a warning, since the site may show the options in the order of the file |
+| `verdict-missing`, `verdict-stale`, `verdict-not-supported`, `stamp-stale`, `approval-…`, `language-missing` | as for a page |
+
+### The site
+
+**The site has no page for a quiz yet.** `allDocs` does not list quizzes, `pathOf` gives none an address, and the draft preview does not show them. The check of the public build looks for them all the same (`tools/check/built-site.ts`): the question, the explanation and the notes of a quiz that is not approved in every language fail the build wherever they stand. Options are looked for only before the release: they are mostly names, which public pages print anyway. A public build also stops at an approval of a quiz that no longer holds, as for every other file (`staleApprovals`, `unmetApprovals` in `src/lib/visibility.ts`).
+
+When the page is built, `LoadedQuiz` joins `ContentDoc`, `allFiles` and `allDocs` become one, and `pathOf` gives the address.

@@ -26,6 +26,7 @@ import {
   formatCitation,
   formatProblem,
   hasCoveredEvidence,
+  judged,
   stampState,
   stampWords,
   languagesOf,
@@ -39,9 +40,10 @@ import type {
   Citable,
   Citation,
   CitationWords,
-  ContentDoc,
+  ContentFile,
   ContentModel,
   Flag,
+  Judged,
   LangMap,
   LoadedGlossaryEntry,
   LoadedImage,
@@ -234,7 +236,7 @@ export function languageName(model: ContentModel, lang: string): string {
 }
 
 /** The sheet of a file in a language, relative to the folder of the sheets. */
-export function sheetPath(doc: ContentDoc, lang: string): string {
+export function sheetPath(doc: ContentFile, lang: string): string {
   switch (doc.fileType) {
     case "god-page":
       return `gods/${doc.pantheon}/${doc.id}.${lang}.md`;
@@ -244,6 +246,8 @@ export function sheetPath(doc: ContentDoc, lang: string): string {
       return `images/${doc.id}.${lang}.md`;
     case "plain-page":
       return `pages/${doc.id}.${lang}.md`;
+    case "quiz":
+      return `quizzes/${doc.id}.${lang}.md`;
     case "sources-page":
     case "people":
       return `data/${doc.id}.${lang}.md`;
@@ -273,7 +277,7 @@ export function linkToSheet(
 // ---------------------------------------------------------------------------
 // Names of things
 
-export function docTitle(doc: ContentDoc, lang: string): string {
+export function docTitle(doc: ContentFile, lang: string): string {
   switch (doc.fileType) {
     case "god-page":
       return doc.name[lang] ?? doc.id;
@@ -286,6 +290,8 @@ export function docTitle(doc: ContentDoc, lang: string): string {
       return doc.title[lang] ?? doc.id;
     case "people":
       return "People without a page";
+    case "quiz":
+      return `Quiz ${doc.id}`;
   }
 }
 
@@ -330,7 +336,7 @@ export function tagLabel(model: ContentModel, tag: string): string {
 }
 
 /** The pantheon a short reference (`[[id|words]]`) is read in. */
-export function homePantheon(doc: ContentDoc): string | null {
+export function homePantheon(doc: ContentFile): string | null {
   if (doc.fileType === "god-page") return doc.pantheon;
   if (doc.fileType === "plain-page") return doc.pantheon ?? null;
   return null;
@@ -356,7 +362,7 @@ function targetKey(target: RefTarget, pantheon: string | null): string {
  */
 export function sentence(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
   text: string,
   lang: string,
 ): string {
@@ -405,7 +411,7 @@ export function marksOf(text: string, pantheon: string | null): string[] {
 
 export function approvalText(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): string {
   const approval = doc.approvals?.[lang];
@@ -424,7 +430,7 @@ export function approvalText(
  * who read everything a reader of the language sees, the parts without a
  * verdict included.
  */
-export function stampText(doc: ContentDoc, lang: string): string {
+export function stampText(doc: ContentFile, lang: string): string {
   const mark = stampState(doc, lang) === "current" ? ICON.ok : ICON.warn;
   return `${mark} ${escapeMarkdown(stampWords(doc, lang))}`;
 }
@@ -432,7 +438,7 @@ export function stampText(doc: ContentDoc, lang: string): string {
 /** The line under "Needs attention" for an approval that does not count; null when there is none. */
 export function approvalFault(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
   /** Which file, where a sheet shows several: ` (key)`, or nothing. */
   which: string,
@@ -451,7 +457,7 @@ export function approvalFault(
 }
 
 /** What happened to an approval that no longer matches: "the text has changed since". */
-export function staleWords(doc: ContentDoc, lang: string): string {
+export function staleWords(doc: ContentFile, lang: string): string {
   return `the ${approvalSubject(doc, lang)} has changed since`;
 }
 
@@ -465,14 +471,17 @@ export interface VerdictCounts {
   stale: number;
 }
 
-/** True for what the pre-check gives a verdict on: everything with citations but a name form. */
-export function takesVerdict(citable: Citable): boolean {
-  return citable.kind !== "name" && citable.item.cites !== undefined;
+/** True for what the pre-check gives a verdict on: a question, and everything with citations but a name form. */
+export function takesVerdict(citable: Judged): boolean {
+  return (
+    citable.kind === "question" ||
+    (citable.kind !== "name" && citable.item.cites !== undefined)
+  );
 }
 
 export function verdictCounts(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
 ): VerdictCounts {
   const counts: VerdictCounts = {
     total: 0,
@@ -482,7 +491,7 @@ export function verdictCounts(
     none: 0,
     stale: 0,
   };
-  for (const citable of citables(doc)) {
+  for (const citable of judged(doc)) {
     if (citable.kind === "name") continue;
     const check = citable.item.check;
     if (check === undefined) {
@@ -507,7 +516,7 @@ export function verdictCounts(
  */
 export function stateText(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): string {
   if (!languagesOf(model, doc).includes(lang)) return "not written yet";
@@ -526,7 +535,7 @@ export function stateText(
 }
 
 /** The state of a file in every language of the site, on one line. */
-export function statesLine(model: ContentModel, doc: ContentDoc): string {
+export function statesLine(model: ContentModel, doc: ContentFile): string {
   return model.languages
     .map(
       (language) =>
@@ -786,7 +795,7 @@ export interface Reason {
 }
 
 export interface StatementView {
-  doc: ContentDoc;
+  doc: ContentFile;
   citable: Citable;
   /** The id of its anchor on the sheet. */
   anchor: string;
@@ -805,7 +814,7 @@ export interface StatementView {
  * (`st--domain-trials`) do not meet, nor do the entry `mock` with the claim
  * `mountain-1` and the entry `mock-mountain` with the claim `1`.
  */
-export function statementAnchor(doc: ContentDoc, citable: Citable): string {
+export function statementAnchor(doc: ContentFile, citable: Citable): string {
   const named = citable.kind === "name" || citable.kind === "domain";
   const part = named ? `-${anchorId(citable.ref)}` : citable.ref;
   return doc.fileType === "glossary" ? `g-${doc.id}--${part}` : `st-${part}`;
@@ -813,7 +822,7 @@ export function statementAnchor(doc: ContentDoc, citable: Citable): string {
 
 export function whereWords(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   citable: Citable,
   lang: string,
 ): string {
@@ -871,7 +880,7 @@ export function whereWords(
 
 export function statementViews(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): StatementView[] {
   return citables(doc).map((citable) => ({
@@ -930,7 +939,7 @@ export function nameForm(
 /** Where the reference of a relative or a symbol leads, as a small note. */
 function refNote(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
   ref: string | undefined,
   lang: string,
 ): string {
@@ -1003,7 +1012,7 @@ export function lookupReasons(view: StatementView): Reason[] {
 // The glossary entries and the image of a page
 
 /** The glossary entries a file refers to, in the order of their first mention. */
-export function glossaryRefs(model: ContentModel, doc: ContentDoc): string[] {
+export function glossaryRefs(model: ContentModel, doc: ContentFile): string[] {
   const ids: string[] = [];
   const add = (target: RefTarget | string): void => {
     if (typeof target === "string" || target.kind !== "glossary") return;
@@ -1037,7 +1046,7 @@ export function glossaryHomes(model: ContentModel): Map<string, string | null> {
   const order = new Map(model.pantheons.map((item) => [item.id, item.order]));
   const byId = (a: { id: string }, b: { id: string }): number =>
     a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
-  const pages: ContentDoc[] = [
+  const pages: ContentFile[] = [
     ...[...model.gods.values()].sort(
       (a, b) =>
         (order.get(a.pantheon) ?? 0) - (order.get(b.pantheon) ?? 0) ||
@@ -1045,7 +1054,7 @@ export function glossaryHomes(model: ContentModel): Map<string, string | null> {
     ),
     ...[...model.plainPages.values()].sort(byId),
   ];
-  const users = new Map<string, ContentDoc[]>();
+  const users = new Map<string, ContentFile[]>();
   for (const page of pages) {
     for (const id of glossaryRefs(model, page)) {
       users.set(id, [...(users.get(id) ?? []), page]);
@@ -1069,7 +1078,7 @@ export function glossaryHomes(model: ContentModel): Map<string, string | null> {
 /** The glossary entries whose review belongs to the sheet of this file. */
 export function carriedEntries(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
 ): LoadedGlossaryEntry[] {
   return [...context.model.glossary.values()].filter(
     (entry) => context.glossaryHomes.get(entry.id) === doc.key,
@@ -1079,7 +1088,7 @@ export function carriedEntries(
 /** The image a page shows, when its record exists. */
 export function imageOf(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
 ): LoadedImage | undefined {
   if (doc.fileType === "image") return doc;
   if (doc.fileType !== "god-page" || doc.image === undefined) return undefined;
@@ -1106,7 +1115,10 @@ export function noticeBlock(context: ReviewContext): string[] {
 }
 
 /** The problems the format check reports for a file. */
-export function formatProblems(model: ContentModel, doc: ContentDoc): string[] {
+export function formatProblems(
+  model: ContentModel,
+  doc: ContentFile,
+): string[] {
   return model.problems
     .filter((problem) => problem.file === doc.sourceFile)
     .map(formatProblem);
@@ -1132,7 +1144,7 @@ export function localWords(
  */
 function coverageWords(
   model: ContentModel,
-  docs: readonly ContentDoc[],
+  docs: readonly ContentFile[],
   lang: string,
 ): string[] {
   const name = escapeMarkdown(languageName(model, lang));
@@ -1167,7 +1179,7 @@ function coverageWords(
  */
 export function approvalSection(
   context: ReviewContext,
-  docs: readonly ContentDoc[],
+  docs: readonly ContentFile[],
   lang: string,
   rootOption: string,
 ): string[] {

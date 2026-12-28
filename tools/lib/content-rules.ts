@@ -19,10 +19,11 @@
 // quotes, passage addresses), content-rules-pages.ts (languages, template,
 // exempt sentences, ranks, approvals, verdicts, flags, images),
 // content-rules-names.ts (names of another pantheon),
-// content-rules-relations.ts (do the pages agree on who is whose relative) and
+// content-rules-relations.ts (do the pages agree on who is whose relative),
+// content-rules-quiz.ts (the questions of the quizzes) and
 // content-rules-readiness.ts (is a file ready for the release).
 
-import { allDocs } from "./content-model.ts";
+import { allFiles } from "./content-model.ts";
 import type { ContentModel } from "./content-model.ts";
 import { citationRules } from "./content-rules-citations.ts";
 import { ruleInput } from "./content-rules-core.ts";
@@ -33,6 +34,7 @@ import type {
   Severity,
 } from "./content-rules-core.ts";
 import { nameRules } from "./content-rules-names.ts";
+import { quizRules } from "./content-rules-quiz.ts";
 import { relationRules } from "./content-rules-relations.ts";
 import {
   approvalRules,
@@ -51,6 +53,7 @@ export * from "./content-rules-core.ts";
 export * from "./content-rules-library.ts";
 export * from "./content-rules-names.ts";
 export * from "./content-rules-pages.ts";
+export * from "./content-rules-quiz.ts";
 export * from "./content-rules-readiness.ts";
 export * from "./content-rules-relations.ts";
 
@@ -67,6 +70,7 @@ export const CONTENT_RULES: readonly Rule[] = [
   imageRules,
   nameRules,
   relationRules,
+  quizRules,
   pendingRules,
 ];
 
@@ -127,7 +131,7 @@ export function runContentRules(
         severity: "note",
         file: model.contentDir,
         path: "",
-        message: `the content rules were not run on ${allDocs(model).length} files: correct the ${format.length === 1 ? "problem" : `${format.length} problems`} of the format check first`,
+        message: `the content rules were not run on ${allFiles(model).length} files: correct the ${format.length === 1 ? "problem" : `${format.length} problems`} of the format check first`,
       },
     ];
   }

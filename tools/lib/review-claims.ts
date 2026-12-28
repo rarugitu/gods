@@ -16,7 +16,7 @@ import {
   variantTargets,
 } from "./content.ts";
 import type {
-  ContentDoc,
+  ContentFile,
   LoadedGlossaryEntry,
   LoadedGodPage,
   LoadedImage,
@@ -79,6 +79,13 @@ import type {
   ReviewContext,
   StatementView,
 } from "./review-parts.ts";
+import {
+  questionAnchor,
+  questionsOf,
+  quizAttention,
+  quizCounts,
+  quizLines,
+} from "./review-quiz.ts";
 import type { SourcesPage } from "./sources-page.ts";
 import { plainPieces } from "./sources-view.ts";
 import type { TextBlock, TextPiece } from "./sources-view.ts";
@@ -96,7 +103,7 @@ function plural(count: number, one: string, many = `${one}s`): string {
 }
 
 /** True when the sentences of the file need a citation or a reason. */
-function needsCitations(doc: ContentDoc): boolean {
+function needsCitations(doc: ContentFile): boolean {
   return !(
     doc.fileType === "sources-page" ||
     (doc.fileType === "plain-page" && doc.subject === "site")
@@ -799,8 +806,8 @@ interface Attention {
 
 function attentionOf(
   context: ReviewContext,
-  docs: readonly ContentDoc[],
-  views: ReadonlyMap<ContentDoc, StatementView[]>,
+  docs: readonly ContentFile[],
+  views: ReadonlyMap<ContentFile, StatementView[]>,
   lang: string,
 ): Attention {
   const { model } = context;
@@ -832,12 +839,13 @@ function attentionOf(
     // to come.
     const approved = Object.keys(doc.approvals ?? {}).length > 0;
     const mark = approved ? ICON.fail : ICON.unknown;
+    const statement = doc.fileType === "quiz" ? "question" : "statement";
     const rule = approved
-      ? " An approved file carries a verdict on every statement with citations: the content check fails until the pre-check has given it."
+      ? ` An approved file carries a verdict on every ${statement}${doc.fileType === "quiz" ? "" : " with citations"}: the content check fails until the pre-check has given it.`
       : "";
     if (counts.total > 0 && counts.none === counts.total) {
       attention.notes.push(
-        `${mark} **The pre-check has not run**${name}: ${counts.total === 1 ? "its one statement has no verdict" : `none of its ${counts.total} statements has a verdict`}.${rule}`,
+        `${mark} **The pre-check has not run**${name}: ${counts.total === 1 ? `its one ${statement} has no verdict` : `none of its ${counts.total} ${statement}s has a verdict`}.${rule}`,
       );
     } else if (counts.none > 0) {
       const without = (views.get(doc) ?? [])
@@ -848,8 +856,15 @@ function attentionOf(
             view.citable.item.check === undefined,
         )
         .map((view) => link(code(view.citable.ref), `#${view.anchor}`));
+      if (doc.fileType === "quiz") {
+        without.push(
+          ...questionsOf(doc)
+            .filter(({ item }) => item.check === undefined)
+            .map(({ ref }) => link(code(ref), `#${questionAnchor(ref)}`)),
+        );
+      }
       attention.notes.push(
-        `${mark} **No verdict yet** for ${plural(counts.none, "statement")}${name}: ${without.join(", ")}.${rule}`,
+        `${mark} **No verdict yet** for ${plural(counts.none, statement)}${name}: ${without.join(", ")}.${rule}`,
       );
     }
     if (doc.fileType === "god-page") {
@@ -901,6 +916,9 @@ function attentionOf(
         }
       }
     }
+    if (doc.fileType === "quiz") {
+      attention.rows.push(...quizAttention(context, doc, lang));
+    }
     (views.get(doc) ?? []).forEach((view) => {
       const reasons = reasonsOf(context, view, lang);
       const first = reasons[0];
@@ -947,7 +965,7 @@ function attentionSection(attention: Attention): string[] {
 
 function kindWords(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): string {
   const { model } = context;
@@ -964,6 +982,8 @@ function kindWords(
       return "the page of the sources";
     case "people":
       return "the people without a page";
+    case "quiz":
+      return `quiz · ${doc.pantheon === undefined ? "across mythologies" : escapeMarkdown(model.pantheons.find((item) => item.id === doc.pantheon)?.name[lang] ?? doc.pantheon)}`;
   }
 }
 
@@ -997,7 +1017,7 @@ function peopleSections(
 
 function countsLines(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
   views: readonly StatementView[],
   lang: string,
 ): string[] {
@@ -1023,6 +1043,7 @@ function countsLines(
     (view) => view.citable.kind !== "name" || view.cites.length > 0,
   ).length;
   lines.push(
+    ...(doc.fileType === "quiz" ? quizCounts(doc) : []),
     `- **Statements:** ${total}${parts.length === 0 ? "" : ` (${parts.join(", ")})`}`,
   );
   const counts = verdictCounts(model, doc);
@@ -1072,7 +1093,7 @@ function countsLines(
  */
 export function renderClaimSheet(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
   commandRoot: string,
 ): string {
@@ -1081,9 +1102,9 @@ export function renderClaimSheet(
   const name = languageName(model, lang);
   const entries = carriedEntries(context, doc);
   const image = doc.fileType === "image" ? undefined : imageOf(model, doc);
-  const docs: ContentDoc[] = [doc, ...entries];
+  const docs: ContentFile[] = [doc, ...entries];
   if (image !== undefined) docs.push(image);
-  const views = new Map<ContentDoc, StatementView[]>();
+  const views = new Map<ContentFile, StatementView[]>();
   for (const item of docs) views.set(item, statementViews(context, item, lang));
   const own = views.get(doc) ?? [];
 
@@ -1100,6 +1121,13 @@ export function renderClaimSheet(
       break;
     case "people":
       sections.push(...peopleSections(context, doc, own, lang));
+      break;
+    case "quiz":
+      sections.push({
+        id: "sec-questions",
+        title: "Questions",
+        lines: quizLines(context, doc, sheet, lang),
+      });
       break;
     case "glossary":
       sections.push({

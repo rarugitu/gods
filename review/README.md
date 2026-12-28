@@ -67,6 +67,7 @@ The sheets mirror the content folder:
 |---|---|
 | `content/gods/<pantheon>/<id>.yaml` | `gods/<pantheon>/<id>.<lang>.md` |
 | `content/pages/<id>.yaml` | `pages/<id>.<lang>.md` |
+| `content/quizzes/<id>.yaml` | `quizzes/<id>.<lang>.md` |
 | `content/glossary/<id>.yaml` | `glossary/<id>.<lang>.md`, only when no page's sheet carries the entry |
 | `content/images/<id>.yaml` | `images/<id>.<lang>.md`, only when no page shows the image |
 

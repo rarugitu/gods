@@ -10,6 +10,7 @@ content/
   glossary/<id>.yaml        glossary entries
   images/<id>.yaml          image records, each with its image file next to it
   pages/<id>.yaml           plain pages: home, about, privacy, introductions, "not found"
+  quizzes/<id>.yaml         quizzes: one for each mythology, and any across several
 ```
 
 Check the format with `node tools/content/validate.ts` and the content with `node tools/content/check.ts`. The site and every tool read these files through `tools/lib/content.ts`.

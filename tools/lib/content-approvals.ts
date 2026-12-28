@@ -17,15 +17,17 @@ import {
   fingerprint,
   textFingerprint,
 } from "./content-fingerprint.ts";
-import { templateStatus } from "./content-model.ts";
+import { docByKey, templateStatus } from "./content-model.ts";
 import type { ContentModel } from "./content-model.ts";
+import { carriesQuizStatements, filesOfQuiz, judged } from "./content-quiz.ts";
 import type {
   Approver,
-  ContentDoc,
+  ContentFile,
   Flag,
   LoadedImage,
+  LoadedQuiz,
 } from "./content-schema.ts";
-import { citables, citeLists, textSites } from "./content-walk.ts";
+import { citeLists, textSites } from "./content-walk.ts";
 
 /**
  * `approved`: recorded, and what the approval was given for has not changed
@@ -39,7 +41,7 @@ export type ApprovalState = "approved" | "stale" | "unmet" | "none";
 
 export function approvalState(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): ApprovalState {
   const approval = doc.approvals?.[lang];
@@ -57,7 +59,7 @@ export function approvalState(
 /** True when an approval is recorded for this language and counts. */
 export function isApproved(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): boolean {
   return approvalState(model, doc, lang) === "approved";
@@ -65,11 +67,12 @@ export function isApproved(
 
 /**
  * True when a file may appear on the public site in a language: it is
- * approved, and so is the image a god or group page shows.
+ * approved, and so is the image a god or group page shows, and so is every
+ * file that a quiz leads to.
  */
 export function isPublishable(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): boolean {
   if (!isApproved(model, doc, lang)) return false;
@@ -77,13 +80,35 @@ export function isPublishable(
     const image = model.images.get(doc.image);
     if (image === undefined || !isApproved(model, image, lang)) return false;
   }
-  return true;
+  return (
+    doc.fileType !== "quiz" || unapprovedFiles(model, doc, lang).length === 0
+  );
+}
+
+/**
+ * The files a quiz leads to that may not appear on the public site in a
+ * language. A key that no question can rest on, such as that of a quiz, is one
+ * of them; the format check reports it.
+ */
+export function unapprovedFiles(
+  model: ContentModel,
+  quiz: LoadedQuiz,
+  lang: string,
+): string[] {
+  return filesOfQuiz(quiz).filter((key) => {
+    const doc = docByKey(model, key);
+    return (
+      doc === undefined ||
+      !carriesQuizStatements(doc) ||
+      !isPublishable(model, doc, lang)
+    );
+  });
 }
 
 /** The `isVisible` of the public build: only what is approved may be linked to. */
 export function publicVisibility(
   model: ContentModel,
-): (doc: ContentDoc, lang: string) => boolean {
+): (doc: ContentFile, lang: string) => boolean {
   return (doc, lang) => isPublishable(model, doc, lang);
 }
 
@@ -96,7 +121,7 @@ export function approverWords(by: Approver): string {
  * True when an approval of a file in a language is given for evidence too:
  * the language is the default one, and the file carries a citation.
  */
-export function hasCoveredEvidence(doc: ContentDoc, lang: string): boolean {
+export function hasCoveredEvidence(doc: ContentFile, lang: string): boolean {
   return (
     coversEvidence(doc, lang) &&
     citeLists(doc).some((list) => list.cites.length > 0)
@@ -110,7 +135,7 @@ export function hasCoveredEvidence(doc: ContentDoc, lang: string): boolean {
  * claim is checked against its passages, also the evidence of the citations
  * (the volume, the scan pages and the stored quotes).
  */
-export function approvalSubject(doc: ContentDoc, lang: string): string {
+export function approvalSubject(doc: ContentFile, lang: string): string {
   const evidence = hasCoveredEvidence(doc, lang);
   if (doc.fileType === "image") {
     return evidence
@@ -136,12 +161,12 @@ function named(refs: readonly string[]): string {
  * those before they are approved, so that no citation is no way past the
  * checker.
  */
-function verdictFaults(doc: ContentDoc): string[] {
+function verdictFaults(doc: ContentFile): string[] {
   const missing: string[] = [];
   const stale: string[] = [];
   const partly: string[] = [];
   const notSupported: string[] = [];
-  for (const citable of citables(doc)) {
+  for (const citable of judged(doc)) {
     if (citable.kind === "name") continue;
     const check = citable.item.check;
     if (check === undefined) missing.push(citable.ref);
@@ -170,7 +195,7 @@ function verdictFaults(doc: ContentDoc): string[] {
  * The open flags that stand against a language: those about its text, and
  * those that name no language, because they doubt the statement itself.
  */
-function flagFaults(doc: ContentDoc, lang: string): string[] {
+function flagFaults(doc: ContentFile, lang: string): string[] {
   const open = (flags: readonly Flag[] | undefined): boolean =>
     (flags ?? []).some(
       (flag) =>
@@ -179,7 +204,7 @@ function flagFaults(doc: ContentDoc, lang: string): string[] {
     );
   const refs: string[] = [];
   if (open(doc.flags)) refs.push("the file");
-  for (const citable of citables(doc)) {
+  for (const citable of judged(doc)) {
     if (citable.kind !== "name" && open(citable.item.flags)) {
       refs.push(citable.ref);
     }
@@ -204,7 +229,7 @@ function imageFaults(image: LoadedImage): string[] {
 }
 
 /** The texts a file lacks in a language. */
-function textFaults(doc: ContentDoc, lang: string): string[] {
+function textFaults(doc: ContentFile, lang: string): string[] {
   const gaps = textSites(doc).filter(
     (site) => typeof site.value !== "string" && site.value[lang] === undefined,
   ).length;
@@ -222,7 +247,7 @@ function textFaults(doc: ContentDoc, lang: string): string[] {
  */
 export type StampState = "current" | "stale" | "outdated" | "none";
 
-export function stampState(doc: ContentDoc, lang: string): StampState {
+export function stampState(doc: ContentFile, lang: string): StampState {
   const stamp = doc.checked?.[lang];
   if (stamp === undefined) return "none";
   if (stamp.fingerprint !== fingerprint(doc, lang)) return "stale";
@@ -233,7 +258,7 @@ export function stampState(doc: ContentDoc, lang: string): StampState {
 }
 
 /** The state of a stamp in words, without the file: for notices and sheets. */
-export function stampWords(doc: ContentDoc, lang: string): string {
+export function stampWords(doc: ContentFile, lang: string): string {
   const date = doc.checked?.[lang]?.date ?? "";
   switch (stampState(doc, lang)) {
     case "current":
@@ -252,7 +277,7 @@ export function stampWords(doc: ContentDoc, lang: string): string {
  * missing, a flag is open or, in the default language, a statement has no
  * current verdict "supported".
  */
-export function stampConditions(doc: ContentDoc, lang: string): string[] {
+export function stampConditions(doc: ContentFile, lang: string): string[] {
   return [
     ...textFaults(doc, lang),
     ...(lang === doc.defaultLanguage ? verdictFaults(doc) : []),
@@ -274,10 +299,12 @@ export function stampConditions(doc: ContentDoc, lang: string): string[] {
  * - An image: the record is complete.
  * - A god or group page: every part of the page template is filled or marked
  *   as not known.
+ * - A quiz: every file its questions are about or rest on is approved in the
+ *   language, with its image.
  */
 export function approvalConditions(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): string[] {
   const faults = stampConditions(doc, lang);
@@ -299,6 +326,14 @@ export function approvalConditions(
       .map((part) => part.field);
     if (missing.length > 0) {
       faults.push(`parts of the page template missing: ${missing.join(", ")}`);
+    }
+  }
+  if (doc.fileType === "quiz") {
+    const files = unapprovedFiles(model, doc, lang);
+    if (files.length > 0) {
+      faults.push(
+        `the questions lead to what is not approved in "${lang}": ${named(files)}`,
+      );
     }
   }
   return faults;

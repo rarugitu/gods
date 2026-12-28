@@ -79,6 +79,7 @@ const LAMP = "content/images/testia-lamp.yaml";
 const ABOUT = "content/pages/about.yaml";
 const HOME = "content/pages/home.yaml";
 const INTRO = "content/pages/intro-testian.yaml";
+const QUIZ = "content/quizzes/testian.yaml";
 
 /** The day the approvals of the sample are dated. */
 const TODAY = "2026-12-23";
@@ -242,6 +243,33 @@ function giveSistersVerdict(root: string, verdict: string): void {
 
 // ---------------------------------------------------------------------------
 // The table: one failing and one passing case per rule
+
+const FROM_S1 = "      - page: testian/testus\n        statement: s1\n";
+const FROM_S1_AND_PROTOS = `${FROM_S1}      - page: testian/testus\n        statement: rel-protos\n`;
+
+/** Lets the first question of the quiz overlay, on which no versions differ, name a source. */
+const followsOnStaff = (source: string): ((text: string) => string) =>
+  swap(
+    "        statement: staff\n",
+    `        statement: staff\n    follows: { ${source}, words: { en: Testus, pl: Testus } }\n`,
+  );
+
+/** Lets the variant "keeper-testia" cite the work that the main version cites. */
+function citeTrialsInVariant(root: string): void {
+  edit(root, TESTUS, (text) => {
+    const at = text.indexOf("  - id: keeper-testia\n");
+    assert.ok(at > 0);
+    return (
+      text.slice(0, at) +
+      text
+        .slice(at)
+        .replace(
+          /- source: handbook\n +passage: .*\n( +)volume: handbook-1\n/,
+          '- source: testament\n$1work: trials\n$1passage: "1"\n$1volume: testament-1\n',
+        )
+    );
+  });
+}
 
 interface Case {
   /** What the failing case shows. */
@@ -2603,6 +2631,222 @@ const CASES: Case[] = [
         root,
         MOUNTAIN,
         swap("pantheons: [testian]", "pantheons: [mockish]"),
+      );
+    },
+  },
+  {
+    name: "a question that rests on a page whose approval is gone",
+    code: "quiz-page-unapproved",
+    file: QUIZ,
+    severity: "warning",
+    message:
+      /^not approved in "en", or not with its image: "testian\/testus", which "q-staff", "q-keeper" and "q-mountain" rest on; a question rests on approved statements only$/,
+    path: "",
+    overlay: "quiz",
+    breakIt: (root) => {
+      edit(root, TESTUS, (text) => text.replace(/\napprovals:\n[^]*$/, "\n"));
+    },
+  },
+  {
+    name: "for the release, a question on a page that is not approved is an error",
+    code: "quiz-page-unapproved",
+    file: QUIZ,
+    severity: "error",
+    message: /^not approved in "en", or not with its image: "testian\/testus"/,
+    overlay: "quiz",
+    options: () => ({ mode: "release" }),
+    breakIt: (root) => {
+      edit(root, TESTUS, (text) => text.replace(/\napprovals:\n[^]*$/, "\n"));
+    },
+  },
+  {
+    name: "versions differ, and the question names no source",
+    code: "quiz-source",
+    file: QUIZ,
+    severity: "error",
+    message:
+      /^versions differ on "testian\/testus" "s1" \(variants: "keeper-testia"\): the question "q-keeper" names the source it follows, in its own words and under "follows" \(the statement cites source: testament, work: trials; source: ballad\)$/,
+    path: "questions[1]",
+    at: "  - id: q-keeper",
+    overlay: "quiz",
+    breakIt: (root) => {
+      edit(root, QUIZ, (text) =>
+        text.replace(/ {4}follows:\n(?: {6}.*\n)+/, ""),
+      );
+    },
+  },
+  {
+    name: "a question follows a source that the statement does not cite",
+    code: "quiz-source",
+    file: QUIZ,
+    severity: "error",
+    message:
+      /^the question "q-keeper" follows "handbook", which "testian\/testus" "s1" does not cite/,
+    path: "questions[1].follows",
+    overlay: "quiz",
+    breakIt: (root) => {
+      edit(
+        root,
+        QUIZ,
+        swap(
+          "      source: testament\n      work: trials\n",
+          "      source: handbook\n",
+        ),
+      );
+    },
+  },
+  {
+    name: "a question follows the wrong work of the right source",
+    code: "quiz-source",
+    file: QUIZ,
+    severity: "error",
+    message: /^the question "q-keeper" follows "testament", "lamps", which/,
+    overlay: "quiz",
+    breakIt: (root) => {
+      edit(root, QUIZ, swap("      work: trials\n", "      work: lamps\n"));
+    },
+  },
+  {
+    name: "the source a question follows is cited for the variant too",
+    code: "quiz-source-shared",
+    file: QUIZ,
+    severity: "warning",
+    message:
+      /^the question "q-keeper" follows "testament", "trials", which is cited for more than one version \(the variant "keeper-testia" against "testian\/testus" "s1"\)/,
+    path: "questions[1].follows",
+    overlay: "quiz",
+    breakIt: (root) => {
+      citeTrialsInVariant(root);
+    },
+  },
+  {
+    name: "a question on a variant whose source tells the main version too",
+    code: "quiz-source-shared",
+    file: QUIZ,
+    severity: "warning",
+    message:
+      /^the question "q-keeper" .*\(the main version against "testian\/testus" "v1"\)/,
+    overlay: "quiz",
+    breakIt: (root) => {
+      citeTrialsInVariant(root);
+      edit(
+        root,
+        QUIZ,
+        swap("        statement: s1\n", "        statement: v1\n"),
+      );
+    },
+  },
+  {
+    name: "several differing statements, and one of them is not told by the source",
+    code: "quiz-source",
+    file: QUIZ,
+    severity: "error",
+    message:
+      /^the question "q-keeper" follows "ballad", which "testian\/testus" "rel-protos" does not cite/,
+    path: "questions[1].follows",
+    overlay: "quiz",
+    breakIt: (root) => {
+      edit(root, QUIZ, swap(FROM_S1, FROM_S1_AND_PROTOS));
+      edit(
+        root,
+        QUIZ,
+        swap(
+          "      source: testament\n      work: trials\n",
+          "      source: ballad\n",
+        ),
+      );
+    },
+    pass: {
+      // The followed source tells both.
+      change: (root) => {
+        edit(root, QUIZ, swap(FROM_S1, FROM_S1_AND_PROTOS));
+      },
+    },
+  },
+  {
+    name: "where no versions differ, a question follows a source that nothing cites",
+    code: "quiz-source",
+    file: QUIZ,
+    severity: "error",
+    message:
+      /^the question "q-staff" follows "handbook", which "testian\/testus" "staff" does not cite/,
+    path: "questions[0].follows",
+    overlay: "quiz",
+    breakIt: (root) => {
+      edit(root, QUIZ, followsOnStaff("source: handbook"));
+    },
+    pass: {
+      change: (root) => {
+        edit(root, QUIZ, followsOnStaff("source: testament, work: trials"));
+      },
+    },
+  },
+  {
+    name: "a name of another pantheon in a question",
+    code: "name-other-pantheon",
+    file: QUIZ,
+    severity: "warning",
+    message:
+      /^"Moccus" is a name of "mockish\/mockus", a god of another pantheon than this quiz \("testian"\)/,
+    path: "questions[0].text.en",
+    overlay: "names",
+    breakIt: (root) => {
+      cpSync(join(OVERLAYS, "quiz"), root, { recursive: true });
+      edit(
+        root,
+        QUIZ,
+        swap("What does Testus carry", "What does Moccus carry"),
+      );
+    },
+    pass: {
+      // An option may name whom it likes: it is there to be wrong.
+      change: (root) => {
+        cpSync(join(OVERLAYS, "quiz"), root, { recursive: true });
+        edit(root, QUIZ, swap("en: A green spark", "en: Moccus"));
+      },
+    },
+  },
+  {
+    name: "an open flag on a question is listed",
+    code: "flag-open",
+    file: QUIZ,
+    severity: "note",
+    message: /^open flag on "q-staff": Is a staff carried\?$/,
+    path: "questions[0].flags[0]",
+    overlay: "quiz",
+    breakIt: (root) => {
+      edit(
+        root,
+        QUIZ,
+        swap(
+          "  - id: q-staff\n",
+          "  - id: q-staff\n    flags:\n      - { note: Is a staff carried?, date: 2026-12-23, status: open }\n",
+        ),
+      );
+    },
+  },
+  {
+    name: "the right option stands at the same place in every question",
+    code: "quiz-answer-position",
+    file: QUIZ,
+    severity: "warning",
+    message: /^the right option is number 1 in all 3 questions/,
+    path: "questions",
+    overlay: "quiz",
+    breakIt: (root) => {
+      edit(root, QUIZ, (text) =>
+        text
+          .replace(
+            "- id: lamp\n        text: { en: A silver",
+            () =>
+              "- id: lamp\n        right: true\n        text: { en: A silver",
+          )
+          .replace("- id: staff\n        right: true\n", "- id: staff\n")
+          .replace("- id: trials\n", "- id: trials\n        right: true\n")
+          .replace(
+            "- id: lamp\n        right: true\n        text: { en: The lamp",
+            "- id: lamp\n        text: { en: The lamp",
+          ),
       );
     },
   },

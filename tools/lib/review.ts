@@ -14,8 +14,8 @@
 import { existsSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 
-import { allDocs, docByKey, languagesOf, loadContent } from "./content.ts";
-import type { ContentDoc, ContentModel, Problem } from "./content.ts";
+import { allFiles, docByKey, languagesOf, loadContent } from "./content.ts";
+import type { ContentFile, ContentModel, Problem } from "./content.ts";
 import { libraryFromRoot } from "./content-rules-library.ts";
 import { PlanError } from "./plan.ts";
 import { LibraryError, listVolumes } from "./library.ts";
@@ -38,7 +38,13 @@ export interface ReviewOptions {
 }
 
 /** The folders of a sheet folder that this tool writes; others are left alone. */
-export const SHEET_FOLDERS = ["gods", "glossary", "images", "pages"] as const;
+export const SHEET_FOLDERS = [
+  "gods",
+  "glossary",
+  "images",
+  "pages",
+  "quizzes",
+] as const;
 
 function knownVolumes(
   root: string,
@@ -83,7 +89,7 @@ export function createContext(options: ReviewOptions): ReviewContext {
 }
 
 export interface PlannedSheet {
-  doc: ContentDoc;
+  doc: ContentFile;
   lang: string;
   /** The file of the sheet, relative to the folder of the sheets. */
   path: string;
@@ -99,16 +105,16 @@ export interface SheetPlan {
 
 /**
  * The files `--all` makes sheets for: every god and group page, every plain
- * page, the Sources page, and the glossary entries and images that no page's sheet carries.
+ * page, the Sources page, every quiz, and the glossary entries and images that no page's sheet carries.
  */
-export function standaloneDocs(context: ReviewContext): ContentDoc[] {
+export function standaloneDocs(context: ReviewContext): ContentFile[] {
   const { model } = context;
   const shown = new Set(
     [...model.gods.values()]
       .map((page) => page.image)
       .filter((id) => id !== undefined),
   );
-  return allDocs(model).filter((doc) => {
+  return allFiles(model).filter((doc) => {
     if (doc.fileType === "glossary") {
       return (context.glossaryHomes.get(doc.id) ?? null) === null;
     }
@@ -119,7 +125,7 @@ export function standaloneDocs(context: ReviewContext): ContentDoc[] {
 
 /**
  * Decides which sheets a run makes. `keys` are file keys (`<pantheon>/<id>`,
- * `glossary:<id>`, `image:<id>`, `page:<id>`), or "all". Without `langs`,
+ * `glossary:<id>`, `image:<id>`, `page:<id>`, `quiz:<id>`), or "all". Without `langs`,
  * every language of the site. A file gets no sheet in a language it is not
  * written in, unless `withMissing` is set: then the sheet shows the gaps.
  */
@@ -139,7 +145,7 @@ export function planSheets(
       );
     }
   }
-  const docs: ContentDoc[] = [];
+  const docs: ContentFile[] = [];
   if (keys === "all") {
     docs.push(...standaloneDocs(context));
   } else {
@@ -175,7 +181,7 @@ export function planSheets(
  */
 export function renderSheet(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
   commandRoot = "",
 ): string {
@@ -193,7 +199,7 @@ export function readable(model: ContentModel): boolean {
   if (model.languages.length === 0 || model.defaultLanguage === "") {
     return false;
   }
-  return model.problems.length === 0 || allDocs(model).length > 0;
+  return model.problems.length === 0 || allFiles(model).length > 0;
 }
 
 /**
@@ -201,6 +207,6 @@ export function readable(model: ContentModel): boolean {
  * that could not be read at all, and of files that are not content files.
  */
 export function problemsOnNoSheet(model: ContentModel): Problem[] {
-  const files = new Set(allDocs(model).map((doc) => doc.sourceFile));
+  const files = new Set(allFiles(model).map((doc) => doc.sourceFile));
   return model.problems.filter((problem) => !files.has(problem.file));
 }

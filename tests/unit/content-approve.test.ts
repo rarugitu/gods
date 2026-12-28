@@ -38,7 +38,7 @@ import {
   stampState,
   textFingerprint,
 } from "../../tools/lib/content.ts";
-import type { Citation, ContentDoc } from "../../tools/lib/content.ts";
+import type { Citation, ContentFile } from "../../tools/lib/content.ts";
 import {
   RecordError,
   replaceFile,
@@ -82,7 +82,7 @@ function edit(root: string, file: string, change: (text: string) => string) {
   writeFileSync(join(root, file), text);
 }
 
-function doc(root: string, key: string): ContentDoc {
+function doc(root: string, key: string): ContentFile {
   const model = loadContent(root);
   assert.deepEqual(model.problems, []);
   const found = docByKey(model, key);
@@ -906,7 +906,7 @@ test("a changed English text takes the approved translation with it, a corrected
 });
 
 test("every part of a file without a verdict makes its stamp stale: titles, headings, quotes, terms, alt texts", () => {
-  const stampAll = (item: ContentDoc): ContentDoc => ({
+  const stampAll = (item: ContentFile): ContentFile => ({
     ...item,
     checked: {
       en: { date: TODAY, fingerprint: fingerprint(item, "en") },
@@ -1038,7 +1038,7 @@ test("every part of a file without a verdict makes its stamp stale: titles, head
     const root = copyOfSample();
     const stamps = stampAll(doc(root, item.key)).checked;
     edit(root, item.file, item.change);
-    const changed = { ...doc(root, item.key), checked: stamps } as ContentDoc;
+    const changed = { ...doc(root, item.key), checked: stamps } as ContentFile;
     assert.equal(stampState(changed, "en"), item.en, `${item.what}, en`);
     assert.equal(stampState(changed, "pl"), item.pl, `${item.what}, pl`);
   }
@@ -1081,7 +1081,7 @@ test("a new required section takes a page off the site that the checks approved"
         },
       ]),
     ),
-  } as ContentDoc;
+  } as ContentFile;
   const model = loadContent(root);
   assert.equal(approvalState(model, renewed, "en"), "unmet");
   assert.equal(isPublishable(model, renewed, "en"), false);

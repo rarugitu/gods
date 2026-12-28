@@ -20,6 +20,7 @@
 
 import {
   allDocs,
+  allFiles,
   approvalState,
   languagesOf,
   approvalConditions,
@@ -131,10 +132,10 @@ export interface StaleApproval {
   readonly lang: string;
 }
 
-/** Every approval that no longer matches its text, in file order. */
+/** Every approval that no longer matches its text, in file order, those of the quizzes too. */
 export function staleApprovals(model: ContentModel): StaleApproval[] {
   const out: StaleApproval[] = [];
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     for (const lang of Object.keys(doc.approvals ?? {})) {
       if (approvalState(model, doc, lang) === "stale") {
         out.push({ key: doc.key, sourceFile: doc.sourceFile, lang });
@@ -150,10 +151,10 @@ export interface UnmetApproval extends StaleApproval {
   readonly reasons: readonly string[];
 }
 
-/** Every approval by the checks that does not hold, in file order. */
+/** Every approval by the checks that does not hold, in file order, those of the quizzes too. */
 export function unmetApprovals(model: ContentModel): UnmetApproval[] {
   const out: UnmetApproval[] = [];
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     for (const lang of Object.keys(doc.approvals ?? {})) {
       if (approvalState(model, doc, lang) === "unmet") {
         out.push({

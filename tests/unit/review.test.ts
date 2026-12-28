@@ -21,7 +21,7 @@ import { fileURLToPath } from "node:url";
 
 import { main, parseArguments } from "../../tools/content/review-sheet.ts";
 import { docByKey } from "../../tools/lib/content.ts";
-import type { ContentDoc } from "../../tools/lib/content.ts";
+import type { ContentFile } from "../../tools/lib/content.ts";
 import {
   createContext,
   planSheets,
@@ -77,7 +77,7 @@ function contextOf(root: string, notice?: string): ReviewContext {
   });
 }
 
-function docOf(context: ReviewContext, key: string): ContentDoc {
+function docOf(context: ReviewContext, key: string): ContentFile {
   const doc = docByKey(context.model, key);
   assert.ok(doc, `no file ${key}`);
   return doc;
