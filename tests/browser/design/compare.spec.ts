@@ -2,10 +2,11 @@
 // pages of the gods say, with their notes; the address, the keyboard, every
 // width, and what the page says when it cannot work.
 import { expect, test } from "@playwright/test";
-import type { Page } from "@playwright/test";
+import type { Locator, Page } from "@playwright/test";
 
 import { refKey } from "../../../tools/lib/content-rules-relations.ts";
 import { loadContent } from "../../../tools/lib/content.ts";
+import { loadInterfaceTexts } from "../../../src/lib/i18n.ts";
 import { expectNoViolations, expectPageFrame } from "../a11y.ts";
 import { languages } from "../site.ts";
 
@@ -125,6 +126,27 @@ for (const { code } of languages) {
   });
 }
 
+for (const { code } of languages) {
+  test(`${code}: what the page of a god does not know, Compare does not know`, async ({
+    page,
+  }) => {
+    const { page: words } = loadInterfaceTexts(code);
+    // Of the relations of Honir his page says that none is known.
+    await page.goto(`${code}/norse/honir/`);
+    await expect(page.locator(".god-relatives .not-known")).toHaveText(
+      words.notKnown,
+    );
+    await compare(page, code, "norse/honir", "norse/odin");
+    const rows = page.locator('[data-row^="relation-"]:visible');
+    expect(await rows.count()).toBeGreaterThan(2);
+    for (const row of await rows.all()) {
+      const cell = row.locator(".compare-cell").first();
+      await expect(cell.locator(".not-known")).toHaveText(words.notKnown);
+      await expect(cell.locator(".compare-none")).toHaveCount(0);
+    }
+  });
+}
+
 test("domains are matched, symbols are not, and an empty field says so", async ({
   page,
 }) => {
@@ -229,6 +251,175 @@ test("a note is followed and left without losing the comparison", async ({
   await page.locator("#note_1 .note-back").click();
   await expect(page.locator("#note_mark_1")).toBeInViewport();
   await expect(comparison(page)).toBeVisible();
+});
+
+test("Back after a source note keeps the comparison and the focus", async ({
+  page,
+}) => {
+  await compare(page, "en", "greek/zeus", "roman/jupiter");
+  const mark = page.locator("#note_mark_1");
+  await mark.evaluate((element) => {
+    element.dataset["same"] = "";
+  });
+  await mark.focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#note_1")).toBeInViewport();
+  // The reader is in the note now: the Tab key goes on from there.
+  await page.keyboard.press("Tab");
+  const arrow = page.locator("#note_1 .note-back");
+  await expect(arrow).toBeFocused();
+  const back = page.evaluate(
+    () =>
+      new Promise<void>((resolve) => {
+        window.addEventListener("popstate", () => setTimeout(resolve, 100), {
+          once: true,
+        });
+      }),
+  );
+  await page.goBack();
+  await back;
+  await expect(mark).toHaveAttribute("data-same", "");
+  await expect(arrow).toBeFocused();
+  await expect(page.getByLabel("Second god")).toHaveValue("roman/jupiter");
+});
+
+test("Compare is used with the keyboard alone", async ({ page }) => {
+  await page.goto("en/compare/");
+  const status = page.locator("[data-status]");
+  await expect(status).toHaveText("Choose two or three gods.");
+  const tabTo = async (target: Locator, key = "Tab") => {
+    for (let steps = 0; steps < 60; steps += 1) {
+      await page.keyboard.press(key);
+      if (await target.evaluate((own) => own === document.activeElement)) break;
+    }
+    await expect(target).toBeFocused();
+  };
+  // From the last link before the choices, each god by the letters typed.
+  await page.locator(".language-switch a").last().focus();
+  const title = page.locator("[data-title]");
+  await tabTo(page.getByLabel("First god"));
+  await page.keyboard.type("Zeus");
+  await tabTo(page.getByLabel("Second god"));
+  await page.keyboard.type("Jupiter");
+  await expect(title).toHaveText("Zeus and Jupiter");
+  // The choice keeps the focus; the change is said.
+  await expect(page.getByLabel("Second god")).toBeFocused();
+  await expect(status).toHaveText("Side by side: Zeus and Jupiter");
+  await tabTo(page.getByLabel("Third god"));
+
+  const mark = page.locator("#note_mark_1");
+  await tabTo(mark);
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#note_1")).toBeInViewport();
+  await page.keyboard.press("Tab");
+  const back = page.locator("#note_1 .note-back");
+  await expect(back).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(mark).toBeInViewport();
+
+  const clear = page.getByRole("button", { name: "Clear the choice" });
+  await tabTo(clear, "Shift+Tab");
+  await page.keyboard.press("Enter");
+  await expect(comparison(page)).toBeHidden();
+  await expect(page.getByLabel("First god")).toBeFocused();
+
+  await tabTo(page.getByRole("link", { name: "Ares and Mars" }));
+  await page.keyboard.press("Enter");
+  await expect(title).toHaveText("Ares and Mars");
+  await expect(title).toBeFocused();
+});
+
+test("a second failure is said again, and the button keeps the focus", async ({
+  page,
+}) => {
+  await page.route("**/en/roman/jupiter/", (route) => route.abort());
+  await page.goto(`en/compare/${state("greek/zeus", "roman/jupiter")}`);
+  const status = page.locator("[data-status]");
+  const failure = "The pages could not be loaded. Check the connection.";
+  const loading = "Loading the pages of the gods…";
+  await expect(status).toHaveText(failure);
+  // What a screen reader is told of: every change, and how long it stood.
+  await status.evaluate((element) => {
+    const said: { text: string; time: number }[] = [];
+    Object.assign(window, { said });
+    new MutationObserver(() =>
+      said.push({
+        text: element.textContent ?? "",
+        time: performance.now(),
+      }),
+    ).observe(element, { childList: true, characterData: true, subtree: true });
+  });
+  const said = () =>
+    page.evaluate(
+      () =>
+        (window as unknown as { said: { text: string; time: number }[] }).said,
+    );
+  const retry = page.getByRole("button", { name: "Try again" });
+  await retry.focus();
+  for (const times of [1, 2]) {
+    await page.keyboard.press("Enter");
+    await expect.poll(async () => (await said()).length).toBe(times * 2);
+    await expect(retry).toBeFocused();
+  }
+  const words = await said();
+  expect(words.map(({ text }) => text)).toEqual([
+    loading,
+    failure,
+    loading,
+    failure,
+  ]);
+  expect((words[1]?.time ?? 0) - (words[0]?.time ?? 0)).toBeGreaterThan(300);
+
+  await page.unroute("**/en/roman/jupiter/");
+  await page.keyboard.press("Enter");
+  await expect(page.locator("[data-title]")).toBeFocused();
+  await expect(retry).toBeHidden();
+});
+
+test("Back from a failure does not lose the focus with the button", async ({
+  page,
+}) => {
+  await page.route("**/en/roman/jupiter/", (route) => route.abort());
+  await page.goto("en/compare/");
+  await page.getByRole("link", { name: "Zeus and Jupiter" }).click();
+  const retry = page.getByRole("button", { name: "Try again" });
+  await retry.focus();
+  await page.goBack();
+  await expect(retry).toBeHidden();
+  await expect(page.getByLabel("First god")).toBeFocused();
+});
+
+test("Compare is printed without grids that lose what a page cuts", async ({
+  page,
+}) => {
+  await compare(page, "en", "greek/zeus", "roman/jupiter", "norse/thor");
+  await page.emulateMedia({ media: "print" });
+  const grids = await page
+    .locator(".comparison, .comparison *, .pairings, .pairings *")
+    .evaluateAll((all) => [
+      ...new Set(
+        all
+          .filter(
+            (element) =>
+              /grid|flex/.test(getComputedStyle(element).display) &&
+              element.textContent?.trim() !== "",
+          )
+          .map((element) => element.className),
+      ),
+    ]);
+  // The heads are short, and never cut.
+  expect(grids).toEqual(["compare-heads"]);
+  const row = page.locator(".compare-heads, .compare-row");
+  for (const value of await row.evaluateAll((all) =>
+    all.map((element) => getComputedStyle(element).breakInside),
+  )) {
+    expect(value).toBe("avoid");
+  }
+  // The gods still stand side by side.
+  const tops = await cells(page, "summary").evaluateAll((all) =>
+    all.map((cell) => Math.round(cell.getBoundingClientRect().top)),
+  );
+  expect(new Set(tops).size).toBe(1);
 });
 
 test("nobody is compared with themselves, and an unknown name is no choice", async ({
@@ -349,6 +540,14 @@ test.describe("without scripts", () => {
   test("the page says so and shows the pairs with their sources", async ({
     page,
   }) => {
+    for (const { code } of languages) {
+      const { browse, compare: words } = loadInterfaceTexts(code);
+      await page.goto(`${code}/compare/`);
+      const line = page.locator("[data-without]");
+      expect((await line.innerText()).replace(/\s+/g, " ")).toBe(
+        `${words.without} ${browse.title}`,
+      );
+    }
     await page.goto("en/compare/");
     await expect(page.locator("[data-without]")).toBeVisible();
     await expect(page.locator("form[data-compare]")).toBeHidden();

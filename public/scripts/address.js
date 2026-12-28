@@ -67,7 +67,11 @@ export function followAddress(show) {
     carryOver();
     show();
   };
-  window.addEventListener("popstate", follow);
+  window.addEventListener("popstate", () => {
+    // Back from a place in the page, such as a source note: what is shown is
+    // right already, and showing it anew would take the focus away.
+    if (location.hash !== current) follow();
+  });
   if (values() === null) show();
   else follow();
 }

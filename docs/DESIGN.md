@@ -77,7 +77,7 @@ In the order of reading: pantheon, name and original form; artwork; summary; the
 | Other versions | `GodPage.astro` | A version without a title of its own gets no heading |
 | Not known | `Part.astro` | "Not known from the sources." in the place of the part |
 
-Under the relations a link leads to the place of the god in the family tree. A god who is named there beside someone else only (Idun) has no place and no link.
+Under the relations a link leads to the place of the god in the family tree. A god who is named there beside someone else only (Idun) has no place and no link; one of whom the tree has no relation (Honir) stands there as a name alone and has no link either.
 
 ### Lists and search
 
@@ -127,13 +127,15 @@ Styles: `src/styles/compare.css`. Script: `public/scripts/compare.js`. The owner
 | Page | `ComparePage.astro` | `/<lang>/compare/`, in the main menu; the page of every god links to it with the god chosen. Three lists of all gods, the comparison, the pairs that the sources make |
 | The gods | `compare.js` | The artwork on the wall of the pantheon, the name, the mythology, the original form |
 | A row | `ComparePage.astro` | In short, domains, symbols, other names, then every kind of relation. A row that no page fills is left out. Each cell says whose it is, so the cells can stand side by side or under each other: two short lists do so from 20 rem, everything from 40 rem |
-| Empty field | `compare.js` | "Not known from the sources." where the page of the god says so, else "Nothing on the page."; where only the page of the other god records the pair, it says that; behind a grey line, so that it is seen to be meant |
+| Empty field | `compare.js` | "Not known from the sources." where the page of the god says so, of one list or of all relations together, else "Nothing on the page."; where only the page of the other god records the pair, it says that; behind a grey line, so that it is seen to be meant |
 | Pairs | `src/lib/compare-view.ts` | Every pairing with its sources, by the two mythologies |
 
 - **The facts are those of the pages of the gods.** The script loads these pages and copies the parts marked with `data-part`, with their source notes, which it numbers anew. So nothing is written twice, and what is not public cannot stand here.
 - **Only domains are matched**, by their id: those in common stand in bold and in words over the row. Symbols stand beside each other and are not matched: one name can mean two things.
 - **A pair is suggested only where a listed source makes it**, on the page of either god (`tools/lib/compare.ts`). Of two other gods of two mythologies the page says that the pages do not record them as counterparts, and not that no book does; of gods of one mythology it says nothing.
-- **The choice is in the address**, behind the "#": it can be linked to, Back returns, and the other language opens with it.
+- **The choice is in the address**, behind the "#": it can be linked to, Back returns, and the other language opens with it. Back from a source note changes nothing but the place.
+- **When a page does not load**, a button tries again. It stays until the pages come, so the focus stays on it, and a second failure is said again: "loading" stands for half a second in between, because words that do not change are not read out.
+- **In the draft preview** a god who is not ready is marked in the choices and in the pairs, as in the lists.
 - **Without scripts** the page says so, leads to the list of all gods, and shows the pairs with their sources.
 
 ### Quizzes
@@ -151,6 +153,8 @@ Styles: `src/styles/quiz.css`. Scripts: `public/scripts/quiz.js`, and `quiz-roun
 - **A round** is ten questions: four easy, three medium, three hard, in that order, drawn at random; the options stand in a random order too. Another round takes first the questions that were asked least often since the page was opened. A level with too few questions is made up for by the others.
 - **Right and wrong are said in words** and marked with a tick or a cross; colour and lines only repeat it.
 - **The focus goes where the news is:** after an answer to the verdict, whose hidden words name the right answer when another was given; then to the next question, which is described by its number and level; at the end to the score. An option that was answered keeps its place in the order of the Tab key and does nothing more.
+- **A double click or double tap counts once.** What stands under the finger changes with every answer, so a tap within half a second of a change does nothing.
+- **In forced colours** the lines of the round differ in shape: thin for an open question, double for the one that is asked, thick for right, dotted for wrong.
 - **Nothing is stored and nothing is sent.** A round ends with the page. The script loads the picture of the open question ahead, and no other.
 - **Without scripts**, or when the script does not load, the page is the list of all its questions with their options; each answer opens by itself (`<details>`). A script that comes after the reader has opened an answer leaves the list alone.
 
@@ -175,7 +179,7 @@ Styles: `src/styles/sources.css`.
 5. **Nothing scrolls sideways** from 320 px up, except a wide table inside its own frame.
 6. **Foreign words carry their language** (`lang`), the titles of books in the notes too, and every letter is drawn by the site's fonts.
 7. **Movement:** one, the skip link sliding in, and none when the reader asks for reduced motion.
-8. **Print:** no navigation, draft notice or wall; smaller sizes; sources in two columns. No grid around text that can run over a page break: Chromium loses its end.
+8. **Print:** no navigation, draft notice or wall; smaller sizes; sources in two columns. No grid around text that can run over a page break: Chromium loses its end. The gods of Compare stand side by side as the cells of a table.
 9. **The display serif** is for headings and quotes, not below 21 px.
 10. **No inline styles, no outside requests.**
 11. **Large text finds room:** at 200 % a row of controls wraps, and nothing leaves the window.
@@ -209,15 +213,16 @@ The display serif holds the weights 400 to 600 only. The letters of Polish, of L
 | Every character of the name map, the guide's name tables, the content files and the interface texts, and all of polytonic Greek, Old Norse, macrons and Polish, has a glyph in the headings and in both styles of the text; none of them needs a large file | `tests/unit/fonts.test.ts` |
 | Contrast of every pair of colours for every accent; every pantheon has an accent | `tests/unit/design-values.test.ts` |
 | On the page of Zeus: axe (WCAG 2.2 A and AA) at 390 and 1280 px, no sideways scrolling at 320, 390, 768 and 1280 px, a visible focus on every link, no letter drawn by a font of the system. With other content put into that page: room for the name of each of the 42 gods in both languages, Latin set with its own letters, a tall artwork, the grey field of a missing one, a section, words longer than a column | `tests/browser/design/` |
+| Two pages of groups, the Muses and Aegir and Ran: axe at 390 and 1280 px, in both languages | `tests/browser/design/god-page.spec.ts` |
 | `sizes` is the width the artwork has, from 320 to 1280 px; nothing moves while it loads; a phone loads one file, under 250 kB and sharp | `tests/browser/design/` |
 | Lists, filters and search: with scripts and without, by keyboard, through the address, in both languages; nothing is stored, and no request carries the reader's words | `tests/browser/preview/browse.spec.ts`, `search.spec.ts` |
 | The fixed list of test searches on the site's own pages | `tests/browser/design/search.spec.ts` |
 | The index of the public build holds public texts only | `tools/check/built-site.ts` |
 | The Sources page and the glossary: axe at 390 and 1280 px, no sideways scrolling from 320 px, in both languages | `tests/browser/design/` |
-| The family trees: axe at 390 and 1280 px, no sideways scrolling from 320 px, everyone in one place, dashed lines with their source, in both languages | `tests/browser/design/family.spec.ts` |
-| Compare: every fact and note as on the pages of the gods, axe at 320, 390 and 1280 px, no sideways scrolling, the address, the keyboard, a page that does not load, no scripts | `tests/browser/design/compare.spec.ts` |
+| The family trees: axe at 390 and 1280 px, no sideways scrolling from 320 px, everyone in one place, dashed lines with their source, a link from every god with a relation there and from no other, in both languages | `tests/browser/design/family.spec.ts` |
+| Compare: every fact and note as on the pages of the gods, axe at 320, 390 and 1280 px, no sideways scrolling, the address, the keyboard alone, a page that does not load, once and again, print, no scripts; what is not known, and drafts | `tests/browser/design/compare.spec.ts`, `tests/browser/preview/compare.spec.ts` |
 | The pairs are those the pages record, each with its sources | `tests/unit/compare.test.ts` |
-| The quizzes: right, wrong, the end of a round, another round, the keyboard alone, axe and targets of 24 px at 320, 390 and 1280 px in every state, large text and wide spacing, nothing stored or sent, no scripts, in both languages | `tests/browser/design/quiz.spec.ts`, `tests/browser/preview/quiz.spec.ts` |
+| The quizzes: right, wrong, the end of a round, another round, the keyboard alone, axe and targets of 24 px at 320, 390 and 1280 px in every state, large text and wide spacing, double taps, forced colours, print, nothing stored or sent, no scripts, in both languages | `tests/browser/design/quiz.spec.ts`, `tests/browser/preview/quiz.spec.ts` |
 | A round is ten questions from easy to hard, none twice, and a new one takes others first | `tests/unit/quiz-round.test.ts` |
 | Births, unions, versions and circles from the relations of the pages | `tests/unit/family.test.ts` |
 | The Sources page agrees with `docs/SOURCES.md`; every page has its own report link | `tools/check/sources-page.ts`, `tools/check/report-links.ts` |

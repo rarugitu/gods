@@ -69,6 +69,7 @@ const plain = (child: ChildView): boolean =>
                   ) : (
                     <p class="tree-name">
                       <FamilyPerson person={child.person} at={child.at} />
+                      {(child.version !== null || child.cut) && " "}
                       {child.version !== null && (
                         <span class="tree-source">
                           <span class="visually-hidden">{texts.inOther} </span>

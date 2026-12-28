@@ -58,7 +58,7 @@
 }
 
 /* A quiz: the wall runs the whole width of the window, as on a god's page. */
-.page.quiz {
+.page.quiz:not(.god) {
   gap: var(--space-3);
   align-content: start;
   max-width: none;
@@ -178,7 +178,7 @@
   margin: 0;
 }
 
-.quiz-questions h2 {
+.page .quiz-questions h2 {
   font-size: var(--text-story);
 }
 
@@ -226,6 +226,17 @@
 
 .quiz-progress [data-state="wrong"] {
   border-bottom: 4px dotted var(--accent);
+}
+
+/* Forced colours leave one colour for all: the lines differ in shape. */
+@media (forced-colors: active) {
+  .quiz-progress [data-state="open"] {
+    border-bottom-width: 1px;
+  }
+
+  .quiz-progress [data-state="now"] {
+    border-bottom: 7px double;
+  }
 }
 
 .quiz-room > .quiz-question h2 {
@@ -562,7 +573,7 @@
 }
 
 @media print {
-  .page.quiz {
+  .page.quiz:not(.god) {
     background: none;
     box-shadow: none;
     clip-path: none;
@@ -570,8 +581,25 @@
 
   .page .quiz-questions,
   .quiz-room,
-  .quiz-result {
+  .quiz-room > .quiz-question,
+  .quiz-answer,
+  .quiz-result,
+  .page .quiz-missed,
+  .page .quiz-missed > li {
     display: block;
+  }
+
+  /* The pictures of a round stand beside each other without a grid. */
+  .page .quiz-hall {
+    display: block;
+    margin-right: calc(0px - var(--space-3));
+  }
+
+  .page .quiz-hall > li {
+    display: inline-block;
+    width: 25%;
+    padding-right: var(--space-3);
+    vertical-align: top;
   }
 
   .quiz-questions > li,
@@ -581,6 +609,10 @@
   }
 
   .page .quiz-questions > li + li,
+  .page .quiz-missed > li + li,
+  .page .quiz-hall > li,
+  .quiz-room > .quiz-question > * + *,
+  .quiz-answer > * + *,
   .quiz-result > * + * {
     margin-top: var(--space-3);
   }

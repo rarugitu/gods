@@ -396,6 +396,13 @@ for (const { code } of languages) {
     test("every question is there, and its answer opens", async ({ page }) => {
       await page.goto(path);
       await expect(page.locator("[data-without]")).toBeVisible();
+      // No question is set larger than the title of the page.
+      const sizes = await page
+        .locator("h1, [data-question] h2")
+        .evaluateAll((titles) =>
+          titles.map((title) => parseFloat(getComputedStyle(title).fontSize)),
+        );
+      expect(Math.max(...sizes)).toBe(sizes[0]);
       const all = page.locator("[data-question]");
       expect(await all.count()).toBeGreaterThan(ROUND);
       const first = all.first();
@@ -480,6 +487,133 @@ test("the second click of a double click does nothing", async ({ page }) => {
     .getByRole("button", { name: "Another round" })
     .dispatchEvent("click", { detail: 2 });
   await expect(page.locator(".quiz-score")).toBeVisible();
+});
+
+test("the second of two quick taps does nothing, though the browser gives two single ones", async ({
+  page,
+}) => {
+  await page.goto("en/quiz/greek/");
+  const place = page.locator(".quiz-level");
+  // As Safari on a phone does it: every click is the first (`detail`).
+  const tap = (selector: string, times = 1) =>
+    page.evaluate(
+      ([wanted, count]) => {
+        for (let i = 0; i < count; i += 1) {
+          // Whatever stands there now.
+          const target = document.querySelector(wanted);
+          target?.dispatchEvent(
+            new PointerEvent("pointerdown", {
+              bubbles: true,
+              pointerType: "touch",
+            }),
+          );
+          target?.dispatchEvent(
+            new MouseEvent("click", {
+              bubbles: true,
+              cancelable: true,
+              detail: 1,
+            }),
+          );
+        }
+      },
+      [selector, times] as const,
+    );
+  const button = ".quiz-next button, .quiz-option:not([aria-disabled])";
+  await page.waitForTimeout(600);
+  await tap(button, 2);
+  await expect(verdict(page)).toBeVisible();
+  await expect(place).toContainText("Question 1 of 10");
+  await page.waitForTimeout(600);
+  await tap(button, 2);
+  await expect(place).toContainText("Question 2 of 10");
+  await expect(verdict(page)).toHaveCount(0);
+  // A tap after the reader has had a look counts.
+  await page.waitForTimeout(600);
+  await tap(button);
+  await expect(verdict(page)).toBeVisible();
+});
+
+test("the room above the quiz is the one the design gives it", async ({
+  page,
+}) => {
+  await page.goto("en/quiz/greek/");
+  const [given, wanted] = await page.locator(".page.quiz").evaluate((quiz) => {
+    const probe = document.createElement("div");
+    probe.style.paddingTop = "var(--space-4)";
+    quiz.append(probe);
+    return [quiz, probe].map((item) => getComputedStyle(item).paddingTop);
+  });
+  expect(given).toBe(wanted);
+});
+
+test("in forced colours the marks of the round differ in shape", async ({
+  page,
+}) => {
+  await page.emulateMedia({ forcedColors: "active" });
+  await page.goto("en/quiz/greek/");
+  const entries = await answersOf(page, "en/quiz/greek/");
+  for (const right of [true, false]) {
+    const { entry } = await current(page, entries);
+    await (await option(page, entry.right, right)).button.click();
+    await next(page).click();
+  }
+  const marks = await page
+    .locator(".quiz-progress [data-state]")
+    .evaluateAll((all) =>
+      all.map((mark) => {
+        const { borderBottomStyle, borderBottomWidth } = getComputedStyle(mark);
+        return [
+          mark.getAttribute("data-state") ?? "",
+          `${borderBottomStyle} ${borderBottomWidth}`,
+        ] as const;
+      }),
+    );
+  const shapes = new Map(marks);
+  expect([...shapes.keys()]).toEqual(["right", "wrong", "now", "open"]);
+  expect(new Set(shapes.values()).size).toBe(4);
+});
+
+test("an answer and the result are printed without grids that lose what a page cuts", async ({
+  page,
+}) => {
+  /** Grids and flexible boxes around text; the row of the levels is one line. */
+  const grids = () =>
+    page
+      .locator(".quiz-room, .quiz-room *")
+      .evaluateAll((all) =>
+        [
+          ...new Set(
+            all
+              .filter(
+                (element) =>
+                  /^(grid|flex)$/.test(getComputedStyle(element).display) &&
+                  element.textContent?.trim() !== "",
+              )
+              .map((element) => element.className),
+          ),
+        ].sort(),
+      );
+  await page.goto("en/quiz/greek/");
+  const entries = await answersOf(page, "en/quiz/greek/");
+  await options(page).first().click();
+  await page.emulateMedia({ media: "print" });
+  expect(
+    (await grids()).filter((name) => /question|answer/.test(name)),
+  ).toEqual([]);
+  await page.emulateMedia({ media: "screen" });
+  await page.goto("en/quiz/greek/");
+  await play(page, entries, [0, 1, 2]);
+  await page.emulateMedia({ media: "print" });
+  expect(await grids()).toEqual(["quiz-levels"]);
+  for (const list of [".quiz-missed > li", ".quiz-hall > li"]) {
+    for (const value of await page
+      .locator(list)
+      .evaluateAll((all) =>
+        all.map((item) => getComputedStyle(item).breakInside),
+      )) {
+      expect(value, list).toBe("avoid");
+    }
+  }
 });
 
 test("nothing is stored, nothing is sent, and only the pictures of the round are fetched", async ({

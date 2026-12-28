@@ -10,16 +10,20 @@ import type { Language } from "../lib/site.ts";
 interface Props {
   state: "filled" | "not-known" | "missing";
   language: Language;
+  /** The name of the part, when Compare reads there that it is not known. */
+  part?: string;
 }
 
-const { state, language } = Astro.props;
+const { state, language, part } = Astro.props;
 const texts = textsFor(language);
 ---
 
 {state === "filled" ? (
   <slot />
 ) : state === "not-known" ? (
-  <p class="not-known">{texts.page.notKnown}</p>
+  <p class="not-known" data-part={part}>
+    {texts.page.notKnown}
+  </p>
 ) : (
   build.state === "draft" && (
     <p class="draft-mark" data-missing-part>

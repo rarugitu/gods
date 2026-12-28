@@ -16,6 +16,7 @@ import {
 } from "../../site-characters.ts";
 import { expectNoViolations, expectPageFrame } from "../a11y.ts";
 import { fontsUsed } from "../fonts.ts";
+import { languages } from "../site.ts";
 
 const PAGE = "en/greek/zeus/";
 const WIDTHS = [
@@ -84,6 +85,24 @@ for (const { name, width, height } of WIDTHS) {
     await expectPageFrame(page);
     await expectNoViolations(page);
   });
+}
+
+// A group of gods with its members, and one of two gods.
+for (const { code } of languages) {
+  for (const group of ["greek/muses", "norse/aegir-and-ran"]) {
+    for (const { name, width, height } of WIDTHS) {
+      test(`${code}/${group}/ has no WCAG A or AA violation at ${name} width`, async ({
+        page,
+      }) => {
+        await page.setViewportSize({ width, height });
+        const response = await page.goto(`${code}/${group}/`);
+        expect(response?.status()).toBe(200);
+        await expect(page.locator(".god-pantheon .muted")).toBeVisible();
+        await expectPageFrame(page);
+        await expectNoViolations(page);
+      });
+    }
+  }
 }
 
 for (const width of [320, 390, 768, 1280]) {
