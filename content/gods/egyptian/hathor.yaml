@@ -304,6 +304,31 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:3c6af09ab36177c8
+  - id: sobek-consort
+    kind: consort
+    name:
+      en: Sobek
+      pl: Sobek
+    ref: sobek
+    variant: v-ombos
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 366"
+        volume: mythology-of-all-races-12
+        pages: [474]
+        quotes:
+          - text: "Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky"
+      - source: mueller
+        passage: "p. 148"
+        volume: mythology-of-all-races-12
+        pages: [178]
+        quotes:
+          - text: "Ombos (where he was associated with Hat-hor)"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ba95cba0495d4fe2
   - id: shu
     kind: child
     name:
@@ -344,6 +369,26 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:a253f15a2f32f8ee
+  - id: khonsu
+    kind: child
+    name:
+      en: Khonsu
+      pl: Chonsu
+    ref: khonsu
+    variant: v-ombos
+    otherParent: sobek-consort
+    cites:
+      - source: edition-notes
+        work: mythology-of-all-races-12
+        passage: "p. 366"
+        volume: mythology-of-all-races-12
+        pages: [474]
+        quotes:
+          - text: "Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:43894ef9f4e21fcd
   - id: aphrodite
     kind: counterpart
     name:
@@ -735,8 +780,8 @@ myths:
           fingerprint: sha256:b7dd7242b7cef2f6
       - id: nubia-3
         text:
-          en: "The sun god sends out two gods to bring her back: Shu, the brother of Tefnut, and [[egyptian/thoth|Thoth]]."
-          pl: "Bóg słońca wysyła dwóch bogów, by ją sprowadzili z powrotem: Szu, brata Tefnut, i [[egyptian/thoth|Thota]]."
+          en: "The sun god sends out two gods to bring her back: [[egyptian/shu|Shu]], the brother of Tefnut, and [[egyptian/thoth|Thoth]]."
+          pl: "Bóg słońca wysyła dwóch bogów, by ją sprowadzili z powrotem: [[egyptian/shu|Szu]], brata Tefnut, i [[egyptian/thoth|Thota]]."
         cites:
           - source: mueller
             passage: p. 86
@@ -749,8 +794,8 @@ myths:
               - text: baboon or ibis Thout
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:c804d66f29987f1a
+          date: 2026-12-28
+          fingerprint: sha256:675e41acb74231cc
       - id: nubia-4
         text:
           en: They wander through all Nubia and find her at last in the mountain of sunrise, in the east.
@@ -942,8 +987,8 @@ myths:
           fingerprint: sha256:e30a3416dc251497
       - id: seven-2
         text:
-          en: They come to look at the wife whom the god Khnum has made for the younger brother, Bata.
-          pl: Przychodzą obejrzeć żonę, którą bóg Chnum stworzył dla młodszego brata, Baty.
+          en: They come to look at the wife whom the god [[egyptian/khnum|Khnum]] has made for the younger brother, Bata.
+          pl: Przychodzą obejrzeć żonę, którą bóg [[egyptian/khnum|Chnum]] stworzył dla młodszego brata, Baty.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -963,8 +1008,8 @@ myths:
               - text: they are made to come and look upon the wife whom Khnemu had fashioned for the younger brother Bata
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:bab6507798a7e580
+          date: 2026-12-28
+          fingerprint: sha256:043a3f33e2406caa
       - id: seven-3
         text:
           en: She is more beautiful than any other woman on earth.
@@ -1091,6 +1136,28 @@ variants:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:e0bddc39adc90374
+  - id: v-ombos
+    of: ra-consort
+    title:
+      en: A family at Ombos
+      pl: Rodzina w Ombos
+    claims:
+      - id: v-ombos-1
+        text:
+          en: "At Ombos, Müller writes in a note, [[egyptian/khonsu|Khonsu]] appears as the son of Hathor and of [[egyptian/sobek|Sobek]], now a sun god."
+          pl: "W Ombos, pisze Müller w przypisie, [[egyptian/khonsu|Chonsu]] występuje jako syn Hathor i [[egyptian/sobek|Sobka]], teraz już boga słońca."
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: "p. 366"
+            volume: mythology-of-all-races-12
+            pages: [474]
+            quotes:
+              - text: "Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4870369a249a4a39
 sections:
   - kind: worship
     claims:
@@ -1278,18 +1345,18 @@ sections:
           fingerprint: sha256:494109d7ad621f5f
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:e205f3f7d33d6ac2ee1d208b5f3de5ccfb7b2906f648ea52607d3a814579206f
+    date: 2026-12-28
+    fingerprint: sha256:32c238ed1ae66a7409204b9128bea850005acca01012b9c3fe13af81b1217d6f
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:143350084f2df18d0b842bac6d755a7fe08dee955df31cfd606dd2c3ae5b7e55
-    of: sha256:a954430d803fcc06ba68afbb092980e3fa3107cebc03b85742468b3af2505f65
+    date: 2026-12-28
+    fingerprint: sha256:67d008d4912e3de8289510d5335fe3a4117e18dd1b410e81eafc589c3168ad8e
+    of: sha256:44df4b9209ae4cf9605e431fb52f0fddbeba880446a14ba54fa3d8a742c6975e
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:e205f3f7d33d6ac2ee1d208b5f3de5ccfb7b2906f648ea52607d3a814579206f
+    date: 2026-12-28
+    fingerprint: sha256:32c238ed1ae66a7409204b9128bea850005acca01012b9c3fe13af81b1217d6f
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:143350084f2df18d0b842bac6d755a7fe08dee955df31cfd606dd2c3ae5b7e55
+    date: 2026-12-28
+    fingerprint: sha256:67d008d4912e3de8289510d5335fe3a4117e18dd1b410e81eafc589c3168ad8e

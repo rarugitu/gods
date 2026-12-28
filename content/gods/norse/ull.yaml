@@ -123,22 +123,6 @@ symbols:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:08fbd0aabb2d6076
-  - id: ring
-    name:
-      en: ring
-      pl: pierścień
-    cites:
-      - source: poetic-edda
-        work: atlakvitha-en-gronlenzka
-        passage: "32"
-        volume: poetic-edda
-        pages: [536]
-        quotes:
-          - text: and the ring of Ull.
-    check:
-      verdict: supported
-      date: 2026-12-28
-      fingerprint: sha256:824483528654b0b6
 relatives:
   - id: parent-sif
     kind: parent
@@ -851,20 +835,25 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "The symbols are skis, bow, shield and ring, and the myth block is ring-of-ull (standing rule of the owner, 2026-12-24)."
+  - note: "The ring as a symbol (audit P2.4). It rests on one line of one poem, and Honir’s wand was taken out for that reason. Recommended: take the symbol out; the sentences about the ring stay."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "The symbol ring is taken out; s6 and the block ring-of-ull stay (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:7ca54db1a45be0c021fdfed8b868b4130719ecd3843bee3fbe48f06beb65d9de
+    fingerprint: sha256:79e3295ce7c4621eb55e79fe163e450747de98f18a65b5c0bf295d05f3f6c58a
   pl:
     date: 2026-12-28
-    fingerprint: sha256:9c190fdecfbeb7a927659e99b50c367b29045e9c353f792cea8c1112100a97ea
-    of: sha256:6877be1359e5ebe236b993690c1bb4d4b7e3a135f083adc9e1b220e14c92202b
+    fingerprint: sha256:b5388d1fea50d18941163ecd83f15b98f9da34142a929b76fd45d0a48b103154
+    of: sha256:1730340657b35f8e22dad74f1ba3d212065f63d3959a4c0e1715ad7a7f605d9f
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:7ca54db1a45be0c021fdfed8b868b4130719ecd3843bee3fbe48f06beb65d9de
+    fingerprint: sha256:79e3295ce7c4621eb55e79fe163e450747de98f18a65b5c0bf295d05f3f6c58a
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:9c190fdecfbeb7a927659e99b50c367b29045e9c353f792cea8c1112100a97ea
+    fingerprint: sha256:b5388d1fea50d18941163ecd83f15b98f9da34142a929b76fd45d0a48b103154

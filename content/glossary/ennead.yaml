@@ -34,8 +34,8 @@ claims:
       fingerprint: sha256:e2c5134e6d798f48
   - id: g2
     text:
-      en: One old list names Atum, Shu, Tefnut, Geb, Nut, [[egyptian/osiris|Osiris]], [[egyptian/isis|Isis]], [[egyptian/set|Set]] and [[egyptian/nephthys|Nephthys]].
-      pl: Pewien stary spis wymienia Atuma, Szu, Tefnut, Geba, Nut, [[egyptian/osiris|Ozyrysa]], [[egyptian/isis|Izydę]], [[egyptian/set|Seta]] i [[egyptian/nephthys|Neftydę]].
+      en: One old list names [[egyptian/atum|Atum]], [[egyptian/shu|Shu]], Tefnut, [[egyptian/geb|Geb]], [[egyptian/nut|Nut]], [[egyptian/osiris|Osiris]], [[egyptian/isis|Isis]], [[egyptian/set|Set]] and [[egyptian/nephthys|Nephthys]].
+      pl: Pewien stary spis wymienia [[egyptian/atum|Atuma]], [[egyptian/shu|Szu]], Tefnut, [[egyptian/geb|Geba]], [[egyptian/nut|Nut]], [[egyptian/osiris|Ozyrysa]], [[egyptian/isis|Izydę]], [[egyptian/set|Seta]] i [[egyptian/nephthys|Neftydę]].
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -55,8 +55,8 @@ claims:
             page: 136
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:3a19254491553c10
+      date: 2026-12-28
+      fingerprint: sha256:b338621d0f9862b6
 flags:
   - note: "The first sentence has 27 words, over the ceiling of 25. Recommended, which also mends its verdict: “An ennead is a group of nine gods; the priests of Heliopolis, Budge writes, believed in three such companies of gods.” (gods-of-the-egyptians vol-1 p. 114, “the group of nine gods”, “the three enneads of Heliopolis”, and vol-2 p. 85.)"
     by: checker
@@ -65,20 +65,20 @@ flags:
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:0ebd7b6eb20ba20b79d3338dc9e809cb12501a7b183da1a006046e8a97955697
+    date: 2026-12-28
+    fingerprint: sha256:d2b3380eaf1cbb85ecfdd63cedbf4ccf31fa8d3a2e40d5427efa67cf376b54b2
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:047ccaf22056e12381ac6cd87a9b066ea274b62cc7cb2c16569e4c35b918b1f9
-    of: sha256:547a0600e383d4cb1066a603f37e59e4c5e01222b9cf7b27ea161d0d2ae524a3
+    date: 2026-12-28
+    fingerprint: sha256:cba53c0bd7cccf39b047c8b05b01af5e516d2775e2db62fe11b2bca06a2d93c7
+    of: sha256:5522443bab6e1f27bccab6df62b5d8eb78a45786e85e80295a984b69195bdbb2
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:0ebd7b6eb20ba20b79d3338dc9e809cb12501a7b183da1a006046e8a97955697
+    date: 2026-12-28
+    fingerprint: sha256:d2b3380eaf1cbb85ecfdd63cedbf4ccf31fa8d3a2e40d5427efa67cf376b54b2
     with: egyptian/osiris
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:047ccaf22056e12381ac6cd87a9b066ea274b62cc7cb2c16569e4c35b918b1f9
+    date: 2026-12-28
+    fingerprint: sha256:cba53c0bd7cccf39b047c8b05b01af5e516d2775e2db62fe11b2bca06a2d93c7
     with: egyptian/osiris

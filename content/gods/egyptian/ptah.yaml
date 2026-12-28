@@ -336,6 +336,33 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:85f36a490f41e51a
+  - id: atum
+    kind: child
+    name:
+      en: Atum
+      pl: Atum
+    ref: atum
+    variant: v-atum
+    otherParent: none
+    cites:
+      - source: breasted
+        passage: p. 45
+        volume: breasted
+        pages:
+          - 69
+        quotes:
+          - text: fashioned all gods, even Atum and his ennead
+      - source: mueller
+        passage: p. 220
+        volume: mythology-of-all-races-12
+        pages:
+          - 254
+        quotes:
+          - text: Ptah-Nuu as the father and Ptah-Nekhbet as the mother (!) of Atum
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:57d2acdd956185f7
 image: ptah-statuette-met
 summary:
   - id: summary-1
@@ -554,8 +581,8 @@ myths:
           fingerprint: sha256:91911674e3d783df
       - id: heart-4
         text:
-          en: Even the creator god Atum says that Ptah shaped the gods and that all things came from him.
-          pl: Nawet bóg stwórca Atum mówi, że Ptah ukształtował bogów i że wszystko pochodzi od niego.
+          en: Even the creator god [[egyptian/atum|Atum]] says that Ptah shaped the gods and that all things came from him.
+          pl: Nawet bóg stwórca [[egyptian/atum|Atum]] mówi, że Ptah ukształtował bogów i że wszystko pochodzi od niego.
         cites:
           - source: breasted
             passage: p. 45
@@ -574,8 +601,8 @@ myths:
               - text: Tatunen
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:97d4d77e687b2ac3
+          date: 2026-12-28
+          fingerprint: sha256:5322ccd09ccae413
       - id: heart-5
         text:
           en: The god founds the cities and puts the gods into their holy places.
@@ -903,6 +930,53 @@ variants:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:d991dfcce3a459f6
+  - id: v-atum
+    of: nefertem
+    title:
+      en: Maker of Atum
+      pl: Stwórca Atuma
+    claims:
+      - id: v-atum-1
+        text:
+          en: "The priests of Memphis, Breasted writes, taught that all gods, even Atum, were made by Ptah, their own god."
+          pl: "Kapłani z Memfis, pisze Breasted, nauczali, że ich własny bóg Ptah stworzył wszystkich bogów, nawet Atuma."
+        cites:
+          - source: breasted
+            passage: p. 43
+            volume: breasted
+            pages:
+              - 67
+            quotes:
+              - text: It was the priests of Ptah, the master craftsman of the gods, whose temple was at Memphis
+          - source: breasted
+            passage: p. 45
+            volume: breasted
+            pages:
+              - 69
+            quotes:
+              - text: fashioned all gods, even Atum and his ennead
+              - text: Then Ptah was satisfied, after he had made all things and every divine word
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:26a8b7d304d05039
+      - id: v-atum-2
+        text:
+          en: "In their text, Müller writes, one form of Ptah is the father of Atum and another is his mother."
+          pl: "W ich tekście, pisze Müller, jedna postać Ptaha jest ojcem Atuma, a inna jego matką."
+        cites:
+          - source: mueller
+            passage: p. 220
+            volume: mythology-of-all-races-12
+            pages:
+              - 254
+            quotes:
+              - text: Ptah, the local deity of Memphis
+              - text: Ptah-Nuu as the father and Ptah-Nekhbet as the mother (!) of Atum
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:be4c213edbd9885e
 sections:
   - kind: worship
     claims:
@@ -1132,18 +1206,18 @@ notKnown:
   - otherNames
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:506962c173ba3230edc89af3de3e76c4c8e1dea8c33ea5859f9dafcc1dc495ac
+    date: 2026-12-28
+    fingerprint: sha256:2ce8c02ecf5cf4e8cd7f3f5b1e098ddb736854997cd67a093ac6793f60bc7b32
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:6ebe364dfbc4bede5eee3bc925fd524253546db0c92f3238f419fd41ede89721
-    of: sha256:a454c2c76853fe670e33f5c32a765d07a0115285412025655eb920a67f71dc04
+    date: 2026-12-28
+    fingerprint: sha256:eea74fee649ec00949e1b6bb67119327136c5e00764668d50bb3dbb891fc5365
+    of: sha256:184f755e8cc14fd599c64690fbf266ec271cb9b009e357f1ba63a276ee1d8052
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:506962c173ba3230edc89af3de3e76c4c8e1dea8c33ea5859f9dafcc1dc495ac
+    date: 2026-12-28
+    fingerprint: sha256:2ce8c02ecf5cf4e8cd7f3f5b1e098ddb736854997cd67a093ac6793f60bc7b32
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:6ebe364dfbc4bede5eee3bc925fd524253546db0c92f3238f419fd41ede89721
+    date: 2026-12-28
+    fingerprint: sha256:eea74fee649ec00949e1b6bb67119327136c5e00764668d50bb3dbb891fc5365

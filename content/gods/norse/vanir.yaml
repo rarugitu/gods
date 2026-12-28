@@ -56,7 +56,6 @@ relatives:
       en: Njord
       pl: "Njord"
     ref: njord
-    oneSided: The page of Njord was approved before this page was written.
     cites:
       - source: poetic-edda
         work: vafthruthnismol
@@ -76,14 +75,13 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:c7058357ec891773
+      fingerprint: sha256:9b588f8c355b4ff4
   - id: member-freyr
     kind: member
     name:
       en: Freyr
       pl: "Frejr"
     ref: freyr
-    oneSided: The page of Freyr was approved before this page was written.
     cites:
       - source: poetic-edda
         work: skirnismol
@@ -110,14 +108,13 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:d5ed873460b0cad8
+      fingerprint: sha256:778948a080f88971
   - id: member-freyja
     kind: member
     name:
       en: Freyja
       pl: "Freja"
     ref: freyja
-    oneSided: The page of Freyja was approved before this page was written.
     cites:
       - source: edition-notes
         work: poetic-edda
@@ -137,7 +134,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:31d26c75d517370a
+      fingerprint: sha256:5a18bf8f2a374698
   - id: member-kvasir
     kind: member
     name:
@@ -238,8 +235,8 @@ summary:
       fingerprint: sha256:f1f5a437e31f34c3
   - id: s4
     text:
-      en: "In the poems of that book the Vanir are called wise, and they know the future well."
-      pl: "W pieśniach tej księgi Wanowie nazywani są mądrymi i dobrze znają przyszłość."
+      en: "In the poems of that book the Vanir are called wise, and one poem says that they know the future well."
+      pl: "W pieśniach tej księgi Wanowie nazywani są mądrymi, a jedna z pieśni mówi, że dobrze znają przyszłość."
     cites:
       - source: poetic-edda
         work: skirnismol
@@ -248,6 +245,13 @@ summary:
         pages: [153]
         quotes:
           - text: "Art thou of the elves or the offspring of gods, Or of the wise Wanes?"
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: "39"
+        volume: poetic-edda
+        pages: [119]
+        quotes:
+          - text: "Home to the Wanes so wise."
       - source: poetic-edda
         work: thrymskvitha
         passage: "14"
@@ -258,7 +262,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:04f691be00cf6c1d
+      fingerprint: sha256:c1c5b2524f1b2f27
   - id: s5
     text:
       en: "The *Heimskringla*, a chronicle of kings, tells of their country on a river, their war with [[odin|Odin]] and their magic."
@@ -1032,17 +1036,17 @@ notKnown:
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:47dd5ab6af472f20f8458f6539bd5aee9e6c0e1a431ca60d23c0ca0c660a0f45
+    fingerprint: sha256:9831dcf744e621e12d2cb286e31b781d2e7cdca43fc8187e9dcadcbdbefde61a
   pl:
     date: 2026-12-28
-    fingerprint: sha256:b0e63f665c93a8a075f49d76e3c065d25df4d14938e47c4fce2cf7ebb9707e86
-    of: sha256:1181417c862204f0daa54e8d73607f9ac6aade6def96d54ed643904b43fdc458
+    fingerprint: sha256:28ab0003d74e94ea077cf04f14fb67541771db35b181786cbf42a88ac6a9cd0f
+    of: sha256:de8694451b492eaf282084fe7eeb958303abd686df7885be484b53d02e77ead8
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:47dd5ab6af472f20f8458f6539bd5aee9e6c0e1a431ca60d23c0ca0c660a0f45
+    fingerprint: sha256:9831dcf744e621e12d2cb286e31b781d2e7cdca43fc8187e9dcadcbdbefde61a
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:b0e63f665c93a8a075f49d76e3c065d25df4d14938e47c4fce2cf7ebb9707e86
+    fingerprint: sha256:28ab0003d74e94ea077cf04f14fb67541771db35b181786cbf42a88ac6a9cd0f

@@ -99,6 +99,25 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:efa7e9dd1e41e59f
+  - id: group-asynjur
+    kind: member-of
+    name:
+      en: Asynjur
+      pl: Asynie
+    ref: asynjur
+    cites:
+      - source: prose-edda
+        work: brage
+        passage: "1"
+        volume: prose-edda
+        pages:
+          - 161
+        quotes:
+          - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:91e9bf7e0cd094db
 image: idun-illustration-california
 summary:
   - id: s1
@@ -345,8 +364,8 @@ myths:
     claims:
       - id: eagle-1
         text:
-          en: On a journey, the gods [[odin|Odin]], [[loki|Loki]] and Honir want to cook an ox, but the meat will not get done.
-          pl: Podczas podróży bogowie [[odin|Odyn]], [[loki|Loki]] i Honir chcą przyrządzić wołu, ale mięso nie daje się ugotować.
+          en: On a journey, the gods [[odin|Odin]], [[loki|Loki]] and [[honir|Honir]] want to cook an ox, but the meat will not get done.
+          pl: Podczas podróży bogowie [[odin|Odyn]], [[loki|Loki]] i [[honir|Honir]] chcą przyrządzić wołu, ale mięso nie daje się ugotować.
         cites:
           - source: prose-edda
             work: brage
@@ -360,8 +379,8 @@ myths:
               - text: but it was not yet boiled.
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:e83092339ea1986e
+          date: 2026-12-28
+          fingerprint: sha256:68164a0aca0a8131
       - id: eagle-2
         text:
           en: An eagle in the oak above them says that this is his doing, and that the meat will be done if he gets his fill.
@@ -767,8 +786,8 @@ myths:
     claims:
       - id: quarrel-1
         text:
-          en: Idun and Bragi are among the guests at the feast of the sea god Aegir, where Loki insults the gods.
-          pl: Idun i Bragi są wśród gości na uczcie Aegira, boga morza, na której Loki obraża bogów.
+          en: Idun and Bragi are among the guests at the feast of the sea god [[aegir-and-ran|Aegir]], where Loki insults the gods.
+          pl: Idun i Bragi są wśród gości na uczcie [[aegir-and-ran|Aegira]], boga morza, na której Loki obraża bogów.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -793,8 +812,8 @@ myths:
                 page: 192
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:efba1446b42a1324
+          date: 2026-12-28
+          fingerprint: sha256:285e7c8b49d0f599
       - id: quarrel-2
         text:
           en: When Bragi threatens Loki, Idun asks him not to speak words of spite to Loki in Aegir's hall.
@@ -964,18 +983,18 @@ flags:
     answer: "„[Bragiego]”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:a784b6f01f63c83553a78d2599ab5aa9880778016cc5ef792d8b6427898ab444
+    date: 2026-12-28
+    fingerprint: sha256:4f0372bb6d067f97ce71cc46c01312335ae2b07ac3d391f50c3c7a17e2783323
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:02ef0721f08b81efa67c47847b366906df6d57074bf80cda306e20c2c636f807
-    of: sha256:6ed9c650bdfe23a26d500969b8f1ca97197d80558b589f089e888c5d9163b86b
+    date: 2026-12-28
+    fingerprint: sha256:349f66ed1c3b191635dde6fe7b6fb1680ca4601e6048876b831b22c928a074ac
+    of: sha256:f47c8403eb9d6042a81eb6cbe89334dd486c4d07181adf92ab2939dc940eded9
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:a784b6f01f63c83553a78d2599ab5aa9880778016cc5ef792d8b6427898ab444
+    date: 2026-12-28
+    fingerprint: sha256:4f0372bb6d067f97ce71cc46c01312335ae2b07ac3d391f50c3c7a17e2783323
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:02ef0721f08b81efa67c47847b366906df6d57074bf80cda306e20c2c636f807
+    date: 2026-12-28
+    fingerprint: sha256:349f66ed1c3b191635dde6fe7b6fb1680ca4601e6048876b831b22c928a074ac

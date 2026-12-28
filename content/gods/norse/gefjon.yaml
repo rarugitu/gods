@@ -107,6 +107,26 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:c904dc723ee76fad
+  - id: group-asynjur
+    kind: member-of
+    name:
+      en: Asynjur
+      pl: Asynie
+    ref: asynjur
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: The fourth is Gefjun
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5f7a3fe94181d836
 image: gefjon-illustration-toronto
 
 summary:
@@ -996,17 +1016,17 @@ flags:
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:459177eb15307b63317ae70ef5e87db648496695cbea35a87fa49722e5a8c63c
+    fingerprint: sha256:c217d036369daab0c160b82418ed24233693036e5f1312b263e8338e8e7a5c17
   pl:
     date: 2026-12-28
-    fingerprint: sha256:60a53d0222a0280d89612dfba7484029bf562b94a4e0abac38a487bbb7872706
-    of: sha256:ca024413897cfae62df04a32a9c18a029773394810948ca543632ac3e37a52ec
+    fingerprint: sha256:d6de78ff2a78ad7dd1cdc085d020d9cd582ded5bd0e536587933df655e97db74
+    of: sha256:66a11596e3d5b0437844b3f6ba043ca6666d39cf0eefe803f56de5b5a9537a2f
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:459177eb15307b63317ae70ef5e87db648496695cbea35a87fa49722e5a8c63c
+    fingerprint: sha256:c217d036369daab0c160b82418ed24233693036e5f1312b263e8338e8e7a5c17
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:60a53d0222a0280d89612dfba7484029bf562b94a4e0abac38a487bbb7872706
+    fingerprint: sha256:d6de78ff2a78ad7dd1cdc085d020d9cd582ded5bd0e536587933df655e97db74

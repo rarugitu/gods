@@ -580,6 +580,30 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:4a8ab521f0aef10e
+  - id: two-ladies
+    kind: child
+    name:
+      en: Two Ladies
+      pl: Dwie Panie
+    ref: two-ladies
+    otherParent: unknown
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 443–444"
+        volume: gods-of-the-egyptians-1
+        pages: [514, 515]
+        quotes:
+          - text: "The goddess Uatchet cometh unto thee in the form of the"
+            page: 514
+          - text: "as they do for their father Ra"
+            page: 515
+          - text: "Uatchet and Nekhebet rise up on thy head"
+            page: 515
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2b2f21843a3e43b6
   - id: nut-daughter
     kind: child
     name:
@@ -738,8 +762,8 @@ summary:
       fingerprint: sha256:1b8835f34f51b4ee
   - id: summary-2
     text:
-      en: A hymn in the *Book of the Dead* calls Nun, the first waters, his father and the sky goddess Nut his mother.
-      pl: Hymn w *Księdze Umarłych* nazywa Nuna, czyli pierwotne wody, jego ojcem, a boginię nieba Nut jego matką.
+      en: A hymn in the *Book of the Dead* calls Nun, the first waters, his father and the sky goddess [[nut|Nut]] his mother.
+      pl: Hymn w *Księdze Umarłych* nazywa Nuna, czyli pierwotne wody, jego ojcem, a boginię nieba [[nut|Nut]] jego matką.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -762,8 +786,8 @@ summary:
           - text: which all the gods were evolved; she is the goddess of the sky,
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:0cc12933f36546a2
+      date: 2026-12-28
+      fingerprint: sha256:5ae9beb24b18ff69
   - id: summary-3
     text:
       en: Another says that he gave birth to himself.
@@ -898,8 +922,8 @@ myths:
           fingerprint: sha256:8ac42cc2e7508eaa
       - id: creation-3
         text:
-          en: In another legend Ra says that he is Khepri in the morning, Ra at noon and Atum in the evening.
-          pl: W innej legendzie Ra mówi, że rano jest Cheprim, w południe Ra, a wieczorem Atumem.
+          en: In another legend Ra says that he is Khepri in the morning, Ra at noon and [[atum|Atum]] in the evening.
+          pl: W innej legendzie Ra mówi, że rano jest Cheprim, w południe Ra, a wieczorem [[atum|Atumem]].
         cites:
           - source: legends-of-the-gods
             passage: p. 53
@@ -920,8 +944,8 @@ myths:
               - text: said], “I am the maker of the heavens and the earth,
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:7dfdf57a5c6353ef
+          date: 2026-12-28
+          fingerprint: sha256:9c07479d1a4b3d79
       - id: creation-4
         text:
           en: Before sky and earth exist, Neb-er-tcher raises things up out of Nun and finds no place to stand.
@@ -957,8 +981,8 @@ myths:
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: creation-5
         text:
-          en: Alone he brings forth the god Shu and the goddess Tefnut.
-          pl: Sam jeden wydaje na świat boga Szu i boginię Tefnut.
+          en: Alone he brings forth the god [[shu|Shu]] and the goddess Tefnut.
+          pl: Sam jeden wydaje na świat boga [[shu|Szu]] i boginię Tefnut.
         cites:
           - source: legends-of-the-gods
             passage: p. 3
@@ -978,8 +1002,8 @@ myths:
               - text: “issue in the form of the gods Shu and Tefnut.
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:28e99f0a59f81537
+          date: 2026-12-28
+          fingerprint: sha256:67a8e9d90755574c
       - id: creation-6
         text:
           en: They bring him his Eye, the sun; he weeps, and men and women spring from the tears.
@@ -1008,8 +1032,8 @@ myths:
           fingerprint: sha256:84cf5aeff2c40f46
       - id: creation-7
         text:
-          en: Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include [[osiris|Osiris]], [[set|Set]], [[isis|Isis]] and [[nephthys|Nephthys]].
-          pl: Dziećmi Szu i Tefnut są bóg ziemi Geb i bogini nieba Nut, a wśród dzieci Geba i Nut są [[osiris|Ozyrys]], [[set|Set]], [[isis|Izyda]] i [[nephthys|Neftyda]].
+          en: Shu and Tefnut have the earth god [[geb|Geb]] and the sky goddess Nut, whose children include [[osiris|Osiris]], [[set|Set]], [[isis|Isis]] and [[nephthys|Nephthys]].
+          pl: Dziećmi Szu i Tefnut są bóg ziemi [[geb|Geb]] i bogini nieba Nut, a wśród dzieci Geba i Nut są [[osiris|Ozyrys]], [[set|Set]], [[isis|Izyda]] i [[nephthys|Neftyda]].
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1039,8 +1063,8 @@ myths:
               - text: Nut, the Sky-goddess, and Keb, the Earth- god
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:4723f36b4e16c9f5
+          date: 2026-12-28
+          fingerprint: sha256:3681450f9a3b7d30
   - id: mankind
     title:
       en: The destruction of mankind
@@ -1970,8 +1994,8 @@ sections:
           fingerprint: sha256:4892e29778b3fdca
       - id: worship-5
         text:
-          en: Plutarch calls him by the Greek name Helios, as Budge notes.
-          pl: Plutarch, jak zauważa Budge, nazywa Ra greckim imieniem Helios.
+          en: Plutarch calls him by the Greek name [[greek/helios|Helios]], as Budge notes.
+          pl: Plutarch, jak zauważa Budge, nazywa Ra greckim imieniem [[greek/helios|Helios]].
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1991,8 +2015,8 @@ sections:
               - text: Le, Ra, o7 Rie
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:a6c8dedaeb2abe14
+          date: 2026-12-28
+          fingerprint: sha256:43df0e509fc5d761
   - kind: festivals
     claims:
       - id: festivals-1
@@ -2058,18 +2082,18 @@ flags:
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:25b6efdda3742ac082477febd0cc84959ce1a3fb664866484593cb5f9f1c2243
+    date: 2026-12-28
+    fingerprint: sha256:4e595f729d646e496f94b1ca669452533bd5c4eceecf971a5923d952b72014dd
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:16c54b3a0c27d54159f1e0a11399e4c8a334baac7db9764aae0cb820e40502b3
-    of: sha256:f515cecbd77b3f5795ae908b3f1f6009c2a8aa50bcd2050cc68e5b4af9ec1b78
+    date: 2026-12-28
+    fingerprint: sha256:32d1f9dff98f3a9eb01583b98cc53c6dda7a22e66875da1360e0b99dc181811b
+    of: sha256:d0eaaece7d37535492c090e99a71eb8e9267da383677b67e8151e74e72f6f8c0
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:25b6efdda3742ac082477febd0cc84959ce1a3fb664866484593cb5f9f1c2243
+    date: 2026-12-28
+    fingerprint: sha256:4e595f729d646e496f94b1ca669452533bd5c4eceecf971a5923d952b72014dd
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:16c54b3a0c27d54159f1e0a11399e4c8a334baac7db9764aae0cb820e40502b3
+    date: 2026-12-28
+    fingerprint: sha256:32d1f9dff98f3a9eb01583b98cc53c6dda7a22e66875da1360e0b99dc181811b

@@ -537,6 +537,25 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:85cd06ece3a20441
+  - id: min
+    kind: child
+    name:
+      en: Min
+      pl: Min
+    ref: min
+    otherParent: osiris-consort
+    cites:
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "regards him as son of the sun (or of Osiris and Isis"
+          - text: 'whence "Min, fair of face,"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3fa374c107c0608c
   - id: four-sons
     kind: child
     name:
@@ -626,8 +645,8 @@ summary:
       fingerprint: sha256:7fdac0380b238e76
   - id: summary-2
     text:
-      en: She is the daughter of the earth god Geb and the sky goddess Nut.
-      pl: Jest córką boga ziemi Geba i bogini nieba Nut.
+      en: She is the daughter of the earth god [[egyptian/geb|Geb]] and the sky goddess [[egyptian/nut|Nut]].
+      pl: Jest córką boga ziemi [[egyptian/geb|Geba]] i bogini nieba [[egyptian/nut|Nut]].
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -648,8 +667,8 @@ summary:
           - text: daughter of Keb, the Karth-god, and Nut, the Sky-goddess
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:c0b5c266890faefe
+      date: 2026-12-28
+      fingerprint: sha256:9ac068483d9cd540
   - id: summary-3
     text:
       en: "[[egyptian/osiris|Osiris]] is both her brother and her husband, and [[egyptian/horus|Horus]] is their son."
@@ -1605,8 +1624,8 @@ variants:
     claims:
       - id: v-shu-1
         text:
-          en: Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.
-          pl: Z dwóch wersji egipskiej opowieści o stworzeniu świata jedna czyni jej rodzicami Geba i Nut, a druga Szu i Tefnut.
+          en: Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other [[egyptian/shu|Shu]] and Tefnut.
+          pl: Z dwóch wersji egipskiej opowieści o stworzeniu świata jedna czyni jej rodzicami Geba i Nut, a druga [[egyptian/shu|Szu]] i Tefnut.
         cites:
           - source: legends-of-the-gods
             passage: p. 7
@@ -1628,8 +1647,8 @@ variants:
               - text: and Isis
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:04149a8e173818f0
+          date: 2026-12-28
+          fingerprint: sha256:d1dd42bf6c93f1c7
         flags:
           - note: "“The same creation story” points to nothing: the page has not spoken of a creation story, and a variant names its source (guide, section 7). Recommended: “Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.” The two passages cited carry it."
             by: checker
@@ -1699,8 +1718,8 @@ variants:
     claims:
       - id: v-titans-1
         text:
-          en: Diodorus, a Greek writer, says that the [[glossary:titans|Titans]] kill Horus and that Isis raises him with a medicine she has found.
-          pl: Grecki pisarz Diodor mówi, że [[glossary:titans|Tytani]] zabijają Horusa, a Izyda wskrzesza go lekiem, który odkryła.
+          en: Diodorus, a Greek writer, says that the [[greek/titans|Titans]] kill Horus and that Isis raises him with a medicine she has found.
+          pl: Grecki pisarz Diodor mówi, że [[greek/titans|Tytani]] zabijają Horusa, a Izyda wskrzesza go lekiem, który odkryła.
         cites:
           - source: diodorus
             passage: 1 p. 31
@@ -1711,8 +1730,8 @@ variants:
               - text: she found out a medicine that would raise the dead to life, with which she not only raised her son Orus, that was killed by the Titans
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:2f81fe3abf593fb2
+          date: 2026-12-28
+          fingerprint: sha256:2d520ec18d02ad74
         flags:
           - note: "The variant stands against stung-8 (Horus lives), and in that Diodorus agrees. What he tells differently is the cure: a medicine of Isis, not the spells of Thoth. Recommended: `of: stung-7`."
             by: checker
@@ -1989,18 +2008,18 @@ flags:
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:a81a37a3b9796bee7c5425eb2593e875f76fb16fad72ca6a3e1b9a99b62a0eb2
+    date: 2026-12-28
+    fingerprint: sha256:8b63178472c9c93498b92a0ceb22ebf50ae8cc6832101066f74c52837cfdd62a
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:11108f90e5911a39898de7000f167a4ee58f8e9a204bbb15ef47659425986608
-    of: sha256:794f593db323aa1c6c9efbc04c4455c2ad8a4ec68bfa2c12572c084bf2b5be43
+    date: 2026-12-28
+    fingerprint: sha256:a312fe84e7f477fd5d0ab5237b97e918c5a544b93ea6d3d218743d06e5cdb020
+    of: sha256:9f30d416c514f95c6d9682b199bcd673cc843bd9a1da8c88290fbb05c2d40f2a
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:a81a37a3b9796bee7c5425eb2593e875f76fb16fad72ca6a3e1b9a99b62a0eb2
+    date: 2026-12-28
+    fingerprint: sha256:8b63178472c9c93498b92a0ceb22ebf50ae8cc6832101066f74c52837cfdd62a
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:11108f90e5911a39898de7000f167a4ee58f8e9a204bbb15ef47659425986608
+    date: 2026-12-28
+    fingerprint: sha256:a312fe84e7f477fd5d0ab5237b97e918c5a544b93ea6d3d218743d06e5cdb020

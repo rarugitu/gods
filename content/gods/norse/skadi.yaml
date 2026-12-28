@@ -179,6 +179,25 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:e49dc68a16a2c817
+  - id: group-asynjur
+    kind: member-of
+    name:
+      en: Asynjur
+      pl: Asynie
+    ref: asynjur
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 187
+        volume: prose-edda
+        pages:
+          - 195
+        quotes:
+          - text: also the asynjes, Frigg, Freyja, Ge^un, Skade, Idun, Sif.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:426097eb483c0a27
 image: skadi-illustration-california
 summary:
   - id: s1
@@ -649,8 +668,8 @@ myths:
     claims:
       - id: loki-1
         text:
-          en: Skadi and Njord are among the guests at the feast of the sea god Aegir, where [[loki|Loki]] insults the gods.
-          pl: "Skadi i Njord są wśród gości na uczcie Aegira, boga morza, na której [[loki|Loki]] obraża bogów."
+          en: Skadi and Njord are among the guests at the feast of the sea god [[aegir-and-ran|Aegir]], where [[loki|Loki]] insults the gods.
+          pl: "Skadi i Njord są wśród gości na uczcie [[aegir-and-ran|Aegira]], boga morza, na której [[loki|Loki]] obraża bogów."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -675,8 +694,8 @@ myths:
                 page: 192
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:d2368a77f942ae21
+          date: 2026-12-28
+          fingerprint: sha256:89fc424959dcc7f9
       - id: loki-2
         text:
           en: Skadi tells him that he will not be free for long, for the gods will bind him on the rocks.
@@ -856,18 +875,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:bbe03a00c9e8d7196a4274b6297688c11c8f3d4fe99c2fb45b64ead4d64217cb
+    date: 2026-12-28
+    fingerprint: sha256:596d6b2f27addbf94cd8fb5c8f63bdd1ffd592af6bb6da4208393f5f8f85c021
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:82b870d9b497f677d18eb88c36349b7f9a63016173f89712d6debea53f8b734f
-    of: sha256:147488033a428c02718dc6da4718add8c0c491fe14306dd1330a300c75f19f02
+    date: 2026-12-28
+    fingerprint: sha256:6e18e816e29e4d965513dbc63d7e1fedfbfda0fc48cc2c24a6c5e8e90c067776
+    of: sha256:179d7c7ce10661b1e82f8765c83370f7af2c14ff3438f713a5e836a5b2ee8c04
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:bbe03a00c9e8d7196a4274b6297688c11c8f3d4fe99c2fb45b64ead4d64217cb
+    date: 2026-12-28
+    fingerprint: sha256:596d6b2f27addbf94cd8fb5c8f63bdd1ffd592af6bb6da4208393f5f8f85c021
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:82b870d9b497f677d18eb88c36349b7f9a63016173f89712d6debea53f8b734f
+    date: 2026-12-28
+    fingerprint: sha256:6e18e816e29e4d965513dbc63d7e1fedfbfda0fc48cc2c24a6c5e8e90c067776

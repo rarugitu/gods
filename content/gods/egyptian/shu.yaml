@@ -88,7 +88,7 @@ domains:
       date: 2026-12-28
       fingerprint: sha256:89c65b7add14a190
 symbols:
-  - id: feather
+  - id: head-feather
     name:
       en: Feather on the head
       pl: pióro na głowie
@@ -453,6 +453,26 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:1ab48fdd16e0d045
+  - id: min
+    kind: child
+    name:
+      en: Min
+      pl: Min
+    ref: min
+    variant: v-min
+    otherParent: unknown
+    cites:
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "regards him as son of the sun (or of Osiris and Isis, or of Shu)"
+          - text: 'whence "Min, fair of face,"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7c9c2cee207140eb
 image: shu-amulet-met
 
 summary:
@@ -1256,8 +1276,8 @@ variants:
     claims:
       - id: v-atum-1
         text:
-          en: "In the Pyramid Texts, as Breasted translates them, Shu comes forth from the god Atum."
-          pl: "W Tekstach Piramid, w przekładzie Breasteda, Szu wychodzi z boga Atuma."
+          en: "In the Pyramid Texts, as Breasted translates them, Shu comes forth from the god [[atum|Atum]]."
+          pl: "W Tekstach Piramid, w przekładzie Breasteda, Szu wychodzi z boga [[atum|Atuma]]."
         cites:
           - source: breasted
             passage: "p. 114"
@@ -1270,7 +1290,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:10ce31463ebbf5d7
+          fingerprint: sha256:f9a18f1696497ba9
       - id: v-atum-2
         text:
           en: "A spell there says that Atum spewed out Shu and spat out Tefnut."
@@ -1373,6 +1393,28 @@ variants:
           verdict: supported
           date: 2026-12-28
           fingerprint: sha256:63fc2992632e39a6
+  - id: v-min
+    of: geb
+    title:
+      en: Father of Min
+      pl: Ojciec Mina
+    claims:
+      - id: v-min-1
+        text:
+          en: "One version that Müller gives makes the god [[min|Min]] a son of Shu."
+          pl: "Jedna z wersji, które podaje Müller, czyni boga [[min|Mina]] synem Szu."
+        cites:
+          - source: mueller
+            passage: "p. 139"
+            volume: mythology-of-all-races-12
+            pages: [169]
+            quotes:
+              - text: "regards him as son of the sun (or of Osiris and Isis, or of Shu)"
+              - text: 'whence "Min, fair of face,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d5b9d7f3cdef5b42
 sections:
   - kind: worship
     claims:
@@ -1490,17 +1532,17 @@ sections:
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:6a4bbf5019d06b92f198a19d66c59407d55274d0c475b4f326d0d805dd6b360b
+    fingerprint: sha256:6f736210be0b3a050687af624bf12d3a555902cc6443b17229ebefa6e90c165c
   pl:
     date: 2026-12-28
-    fingerprint: sha256:7979cf7ddc755656da8c91ded88eb57a4d986d7c9e2622a08b556448359e0bd9
-    of: sha256:516d0bccb5901ad4ec17cc46be3bfa475b558a6632a9faca5ed71a056343e2a6
+    fingerprint: sha256:c403d7b74a5614b24912326500bcba30d499583fa4c9b9a8572b2006e11feeb6
+    of: sha256:e5d657fe8a14300ed74d886119e62dd805101262347d41a669f7a3ffbe5f4d0c
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:6a4bbf5019d06b92f198a19d66c59407d55274d0c475b4f326d0d805dd6b360b
+    fingerprint: sha256:6f736210be0b3a050687af624bf12d3a555902cc6443b17229ebefa6e90c165c
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:7979cf7ddc755656da8c91ded88eb57a4d986d7c9e2622a08b556448359e0bd9
+    fingerprint: sha256:c403d7b74a5614b24912326500bcba30d499583fa4c9b9a8572b2006e11feeb6

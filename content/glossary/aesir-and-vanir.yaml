@@ -27,8 +27,8 @@ claims:
       fingerprint: sha256:6c19145794ee4de3
   - id: g2
     text:
-      en: The Vanir are another people; [[norse/njord|Njord]], the father of [[norse/freyr|Freyr]] and [[norse/freyja|Freyja]], comes from them.
-      pl: Wanowie to inny lud; wywodzi się z niego [[norse/njord|Njord]], ojciec [[norse/freyr|Frejra]] i [[norse/freyja|Frei]].
+      en: The [[norse/vanir|Vanir]] are another people; [[norse/njord|Njord]], the father of [[norse/freyr|Freyr]] and [[norse/freyja|Freyja]], comes from them.
+      pl: "[[norse/vanir|Wanowie]] to inny lud; wywodzi się z niego [[norse/njord|Njord]], ojciec [[norse/freyr|Frejra]] i [[norse/freyja|Frei]]."
     cites:
       - source: poetic-edda
         work: vafthruthnismol
@@ -55,8 +55,8 @@ claims:
             page: 93
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:bac3eb818fe961ee
+      date: 2026-12-28
+      fingerprint: sha256:16547b9e62bb967c
   - id: g3
     text:
       en: The two fight a war, make peace and exchange hostages.
@@ -106,20 +106,20 @@ flags:
     answer: "Asowie (Asów) and Wanowie (Wanów); replaces the earlier answer (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:dee5256ace384878491fdc8b4919f3c0557fcf4341ee7c79aab0f20401755f49
+    date: 2026-12-28
+    fingerprint: sha256:3966bb312bf1e5d8fd010eb41fb4d5f7489fe444e082672a39f95d32fc3a55ee
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:a40d0d8372dcb748508d797e8e1bba9e8a46dc806c361c8201608c88307b7d02
-    of: sha256:ac2e1920a5d6dbbf05409d770755c90e29c4b8530cf2227d79d57fe0beb4fad1
+    date: 2026-12-28
+    fingerprint: sha256:cbe3d2edee81d5acae2697ca2d2fcabf1f24562a5b98e98dfbba458bae37d9ee
+    of: sha256:5567c81aede7093e6558dd9913edafbb7038b9ff753ebea8c7e691c4286a66bd
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:dee5256ace384878491fdc8b4919f3c0557fcf4341ee7c79aab0f20401755f49
-    with: norse/freyja
+    date: 2026-12-28
+    fingerprint: sha256:3966bb312bf1e5d8fd010eb41fb4d5f7489fe444e082672a39f95d32fc3a55ee
+    with: norse/vanir
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:a40d0d8372dcb748508d797e8e1bba9e8a46dc806c361c8201608c88307b7d02
-    with: norse/freyja
+    date: 2026-12-28
+    fingerprint: sha256:cbe3d2edee81d5acae2697ca2d2fcabf1f24562a5b98e98dfbba458bae37d9ee
+    with: norse/vanir

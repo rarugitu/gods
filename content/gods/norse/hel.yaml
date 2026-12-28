@@ -772,8 +772,8 @@ myths:
           fingerprint: sha256:63d00d66530d3935
       - id: end-3
         text:
-          en: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him."
-          pl: Później ziemia znów wynurza się z morza, a Baldur wraca z krainy Hel razem z Hodem, niewidomym bogiem, który go zabił.
+          en: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with [[hod|Hod]], the blind god who killed him."
+          pl: Później ziemia znów wynurza się z morza, a Baldur wraca z krainy Hel razem z [[hod|Hodem]], niewidomym bogiem, który go zabił.
         cites:
           - source: prose-edda
             work: gylfe
@@ -793,8 +793,8 @@ myths:
               - text: Then come Balder and Hoder from Hel.
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:aee21dd90df23fda
+          date: 2026-12-28
+          fingerprint: sha256:c0fd1337b6552e5e
         flags:
           - note: '"from Hel" can be the goddess or the place. Recommended, in the words of the page of Odin: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him."'
             by: checker
@@ -902,8 +902,8 @@ myths:
           fingerprint: sha256:c3d3ae818648b213
       - id: kings-6
         text:
-          en: Three days later Baldr dies of his wound.
-          pl: Trzy dni później Baldur umiera od rany.
+          en: Baldr dies of his wound.
+          pl: Baldur umiera od rany.
         cites:
           - source: saxo
             passage: 3 p. 93
@@ -913,8 +913,8 @@ myths:
               - text: The boding of the dream was not idle ; for when three days had passed, Balder perished from the excessive torture of his wound
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:3b040cdf2bd80f1c
+          date: 2026-12-28
+          fingerprint: sha256:9461b076d58ee600
 variants:
   - id: v-dead
     of: origin-6
@@ -983,18 +983,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:2ede1883fccbc4e74e1d7b3456e74f65ef7d220cf26d47821144e177dbc7bf81
+    date: 2026-12-28
+    fingerprint: sha256:84d21288d64a0349ddbd48e4322d70046ca8f718156274a7629861264e9a2983
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:0f75e94fe5136546166631a520f8a24a9b7bd379568bdb83ce7ca05716847b95
-    of: sha256:12c515bacc6bc5f0d0900b813e2ebbb335cbe7cc79c5bf1e6f74917c996cdbbb
+    date: 2026-12-28
+    fingerprint: sha256:38cc7dcb4481c59fc45a502e3170d86f7a2cb73165a4f5197d1b703a507e9ec5
+    of: sha256:99c6e8a41bcf7398783b01234afa2c98a260ce1c987ed98fa566cfa84cc75be5
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:2ede1883fccbc4e74e1d7b3456e74f65ef7d220cf26d47821144e177dbc7bf81
+    date: 2026-12-28
+    fingerprint: sha256:84d21288d64a0349ddbd48e4322d70046ca8f718156274a7629861264e9a2983
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:0f75e94fe5136546166631a520f8a24a9b7bd379568bdb83ce7ca05716847b95
+    date: 2026-12-28
+    fingerprint: sha256:38cc7dcb4481c59fc45a502e3170d86f7a2cb73165a4f5197d1b703a507e9ec5

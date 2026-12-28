@@ -436,8 +436,8 @@ body:
     claims:
       - id: vanir-1
         text:
-          en: The first war in the world is between the gods and another people, the Vanir.
-          pl: "Pierwszą wojnę na świecie toczą bogowie z innym ludem, Wanami."
+          en: The first war in the world is between the gods and another people, the [[vanir|Vanir]].
+          pl: "Pierwszą wojnę na świecie toczą bogowie z innym ludem, [[vanir|Wanami]]."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -460,8 +460,8 @@ body:
               - text: "the gods had a war with the people that are called vans."
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:b6f0f52c88008c0a
+          date: 2026-12-28
+          fingerprint: sha256:618948b90fdd4ade
       - id: vanir-2
         text:
           en: The Vanir give the gods [[njord|Njord]], who calms the sea, as a hostage.
@@ -722,8 +722,8 @@ body:
           fingerprint: sha256:19bf6e787ea317a8
       - id: dead-3
         text:
-          en: The [[glossary:valkyries|Valkyries]], whom he sends to every battle, choose who is to die.
-          pl: "[[glossary:valkyries|Walkirie]], które Odyn posyła na każdą bitwę, wybierają, kto ma zginąć."
+          en: The [[valkyries|Valkyries]], whom he sends to every battle, choose who is to die.
+          pl: "[[valkyries|Walkirie]], które Odyn posyła na każdą bitwę, wybierają, kto ma zginąć."
         cites:
           - source: prose-edda
             work: gylfe
@@ -734,8 +734,8 @@ body:
               - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:74f16365a28d0b85
+          date: 2026-12-28
+          fingerprint: sha256:c3068627703e1239
   - type: heading
     text:
       en: Ragnarok and the new earth
@@ -783,8 +783,8 @@ body:
           fingerprint: sha256:d021ea68fb244677
       - id: end-3
         text:
-          en: The wolf swallows Odin, but Odin's son Vidar kills it.
-          pl: "Wilk połyka Odyna, ale Widar, syn Odyna, zabija wilka."
+          en: The wolf swallows Odin, but Odin's son [[vidar|Vidar]] kills it.
+          pl: "Wilk połyka Odyna, ale [[vidar|Widar]], syn Odyna, zabija wilka."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -807,8 +807,8 @@ body:
                 page: 151
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:ff6b2f2a49c6db35
+          date: 2026-12-28
+          fingerprint: sha256:fb4acb3482f8c0fb
       - id: end-4
         text:
           en: Thor kills the Midgard serpent, walks nine steps and falls dead from its venom.
@@ -1088,18 +1088,18 @@ body:
           fingerprint: sha256:d42d9961fc4ccacf
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d
+    date: 2026-12-28
+    fingerprint: sha256:6ad668cbd4e66a21ff4a70bbf55276b975182ff78efcb03aefb3ba14dcffa6de
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:a8537e674da3be308f0f35d3cb20cc60149b5e0b5278ce31afbfce67d8a4dc32
-    of: sha256:1f849d6e1d2deb1fe19b4e7565aee529c25dd07b6fd6835ed7b8548ea650dbad
+    date: 2026-12-28
+    fingerprint: sha256:86bb5d2c986b7d8b5ab45e365fb340cc1902d96106a7c3d20335159a0d234892
+    of: sha256:4ba98b0037753746fd00ba7e1e3af6342402f0bf8fe718f6abb2d52a6891caf7
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d
+    date: 2026-12-28
+    fingerprint: sha256:6ad668cbd4e66a21ff4a70bbf55276b975182ff78efcb03aefb3ba14dcffa6de
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:a8537e674da3be308f0f35d3cb20cc60149b5e0b5278ce31afbfce67d8a4dc32
+    date: 2026-12-28
+    fingerprint: sha256:86bb5d2c986b7d8b5ab45e365fb340cc1902d96106a7c3d20335159a0d234892

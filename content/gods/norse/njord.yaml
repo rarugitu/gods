@@ -195,6 +195,32 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:6b966257a2dcf27e
+  - id: group-vanir
+    kind: member-of
+    name:
+      en: Vanir
+      pl: Wanowie
+    ref: vanir
+    cites:
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: "38–39"
+        volume: poetic-edda
+        pages: [119]
+        quotes:
+          - text: "Whence came up Njorth to the kin of the gods"
+          - text: "In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods"
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 10"
+        volume: poetic-edda
+        pages: [50]
+        quotes:
+          - text: "Chief among the Wanes were Njorth and his children, Freyr and Freyja"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bfc2169ec8c0b195
 image: njord-illustration-california
 summary:
   - id: s1
@@ -217,8 +243,8 @@ summary:
       fingerprint: sha256:167096e3da33f94a
   - id: s2
     text:
-      en: He comes from the [[glossary:aesir-and-vanir|Vanir]], who give him to the other gods as a hostage.
-      pl: "Wywodzi się z [[glossary:aesir-and-vanir|Wanów]], którzy oddają go innym bogom jako zakładnika."
+      en: He comes from the [[vanir|Vanir]], who give him to the other gods as a hostage.
+      pl: "Wywodzi się z [[vanir|Wanów]], którzy oddają go innym bogom jako zakładnika."
     cites:
       - source: poetic-edda
         work: vafthruthnismol
@@ -241,8 +267,8 @@ summary:
           - text: gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9ff306e67c1cc70f
+      date: 2026-12-28
+      fingerprint: sha256:9b260fb11cf21532
   - id: s3
     text:
       en: He is the father of [[freyr|Freyr]] and [[freyja|Freyja]].
@@ -431,8 +457,8 @@ myths:
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: war-6
         text:
-          en: In return the Vanir receive the god Honir.
-          pl: "W zamian Wanowie otrzymują boga Honira."
+          en: In return the Vanir receive the god [[honir|Honir]].
+          pl: "W zamian Wanowie otrzymują boga [[honir|Honira]]."
         cites:
           - source: prose-edda
             work: gylfe
@@ -446,8 +472,8 @@ myths:
               - text: gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer.
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:3a3cb230d1201f7b
+          date: 2026-12-28
+          fingerprint: sha256:881a925512655f40
       - id: war-7
         text:
           en: In the *Poetic Edda*, the giant Vafthrudnir says that Njord will go home to the Vanir when the world ends.
@@ -656,8 +682,8 @@ myths:
     claims:
       - id: kin-1
         text:
-          en: When [[loki|Loki]] insults [[freyja|Freyja]] in the hall of the sea god Aegir, her father Njord defends her.
-          pl: "Gdy [[loki|Loki]] obraża [[freyja|Freję]] we dworze Aegira, boga morza, w jej obronie staje ojciec, Njord."
+          en: When [[loki|Loki]] insults [[freyja|Freyja]] in the hall of the sea god [[aegir-and-ran|Aegir]], her father Njord defends her.
+          pl: "Gdy [[loki|Loki]] obraża [[freyja|Freję]] we dworze [[aegir-and-ran|Aegira]], boga morza, w jej obronie staje ojciec, Njord."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -684,8 +710,8 @@ myths:
               - text: "Njorth: the chief of the Wanes, and father of Freyr and Freyja"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:2d4af258252ec59c
+          date: 2026-12-28
+          fingerprint: sha256:bb9f6f7b62562f7f
       - id: kin-2
         text:
           en: He says that he has a son whom no one hates and who is the foremost of the gods.
@@ -958,18 +984,18 @@ flags:
     answer: "„Pan na Noatun”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:8c7158b92aa85824e3d137f834f8620a0ffa0218f73f63125d401070ca906605
+    date: 2026-12-28
+    fingerprint: sha256:bec8ff9c34ed788c389ca7ecd67c680f9805b6029baa98473f6aea071a0b6ddf
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:3e372545f62906acdf1ca4eb7550832c2a5f7ab8f76f15a7b109239ebecbbcef
-    of: sha256:6d273411a58b7c1131dc321a5ce28651852a74daed2ce337cceba15b1d5c4aa4
+    date: 2026-12-28
+    fingerprint: sha256:e81c94fbe72598f1067c5a99718e91828d3cba0a1ad26e6e0e0f2c081bd6c763
+    of: sha256:d8dcead06dfecbcd5f202eefb0f78a67f33de14fe3e22f0f51d09daa19eecea7
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:8c7158b92aa85824e3d137f834f8620a0ffa0218f73f63125d401070ca906605
+    date: 2026-12-28
+    fingerprint: sha256:bec8ff9c34ed788c389ca7ecd67c680f9805b6029baa98473f6aea071a0b6ddf
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:3e372545f62906acdf1ca4eb7550832c2a5f7ab8f76f15a7b109239ebecbbcef
+    date: 2026-12-28
+    fingerprint: sha256:e81c94fbe72598f1067c5a99718e91828d3cba0a1ad26e6e0e0f2c081bd6c763

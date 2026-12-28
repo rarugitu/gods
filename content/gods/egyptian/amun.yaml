@@ -367,6 +367,27 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:ec3feee4262c26cc
+  - id: neith
+    kind: parent
+    name:
+      en: Neith
+      pl: Neit
+    ref: neith
+    variant: v-neith
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 464"
+        volume: gods-of-the-egyptians-1
+        pages: [543]
+        quotes:
+          - text: "NET OR NEITH"
+          - text: "From certain passages in the texts quoted by Dr. Brugsch"
+          - text: 'is clear that Amen-Ra, the " king of the gods," was the son of Net'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:073aa4e56e63e697
 image: amun-statuette-met
 summary:
   - id: summary-1
@@ -489,8 +510,8 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-5
     text:
-      en: The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.
-      pl: Jego żoną, pisze uczony Budge, jest bogini Mut, a ich synem Chonsu, którego Tebańczycy uważali za boga księżyca.
+      en: The goddess Mut is his wife, the scholar Budge writes, and their son is [[egyptian/khonsu|Khonsu]], whom the Thebans took for the moon god.
+      pl: Jego żoną, pisze uczony Budge, jest bogini Mut, a ich synem [[egyptian/khonsu|Chonsu]], którego Tebańczycy uważali za boga księżyca.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -526,8 +547,8 @@ summary:
           - text: the later wife of Amon
     check:
       verdict: supported
-      date: 2026-12-26
-      fingerprint: sha256:f5509208a170de2d
+      date: 2026-12-28
+      fingerprint: sha256:7bb682d9640d4ac2
     flags:
       - note: "Rests only on Budge and Müller, the son on Budge alone, and names neither (guide, sections 4.6 and 5). Recommended: “The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.”"
         by: checker
@@ -1105,6 +1126,30 @@ variants:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:9089cfc13179ee43
+  - id: v-neith
+    of: word-2
+    title:
+      en: Son of Neith
+      pl: Syn Neit
+    claims:
+      - id: v-neith-1
+        text:
+          en: "In texts quoted by the scholar Brugsch, Budge writes, Amun-Ra, the king of the gods, is the son of the goddess [[egyptian/neith|Neith]]."
+          pl: "W tekstach, które przytacza uczony Brugsch, pisze Budge, Amon-Ra, król bogów, jest synem bogini [[egyptian/neith|Neit]]."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 464"
+            volume: gods-of-the-egyptians-1
+            pages: [543]
+            quotes:
+              - text: "NET OR NEITH"
+              - text: "From certain passages in the texts quoted by Dr. Brugsch"
+              - text: 'is clear that Amen-Ra, the " king of the gods," was the son of Net'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8a02400ca0379322
 sections:
   - kind: worship
     claims:
@@ -1297,18 +1342,18 @@ sections:
           fingerprint: sha256:ca9ad494c6b92ddb
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:8c406f4b6239fdc64dfebaec017333f985891cd7ca15a9ccbe1c3b5228803e30
+    date: 2026-12-28
+    fingerprint: sha256:46ef03bfa9bc11f9206bb9e83d2619c087558cdebc4daed55768fb513e92ac67
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:a25a1fa19fa1e0e74f87b2767cf82e306bfaf3ade704566db63b86e9b4e0ec94
-    of: sha256:5d5c82f8dfdca1851ad92febd5beea3662feed2f8ed7a63ba10ad4d50a13d538
+    date: 2026-12-28
+    fingerprint: sha256:86fd05659d0a60bc9f96d20faa9d602c5a69a3ac9a5ddfa8a0ac14a6aecd3bf4
+    of: sha256:90df4d5a5cf0d547b27fc0b59f5f2f1fc5fdab37269a1407aba62bb516152076
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:8c406f4b6239fdc64dfebaec017333f985891cd7ca15a9ccbe1c3b5228803e30
+    date: 2026-12-28
+    fingerprint: sha256:46ef03bfa9bc11f9206bb9e83d2619c087558cdebc4daed55768fb513e92ac67
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:a25a1fa19fa1e0e74f87b2767cf82e306bfaf3ade704566db63b86e9b4e0ec94
+    date: 2026-12-28
+    fingerprint: sha256:86fd05659d0a60bc9f96d20faa9d602c5a69a3ac9a5ddfa8a0ac14a6aecd3bf4

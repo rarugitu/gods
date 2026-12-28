@@ -190,6 +190,26 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:1460582be063b517
+  - id: group-asynjur
+    kind: member-of
+    name:
+      en: Asynjur
+      pl: Asynie
+    ref: asynjur
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: Frigg is the first
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1cb3a4964137a097
 
 image: frigg-engraving-smk
 
@@ -532,8 +552,8 @@ myths:
           fingerprint: sha256:e5a88602acf88096
       - id: mother-4
         text:
-          en: Loki gives it to the blind god Hod and guides him, and Hod kills Baldr with it.
-          pl: Loki daje jemiołę niewidomemu bogu Hodowi i kieruje nim, a Hod zabija nią Baldura.
+          en: Loki gives it to the blind god [[hod|Hod]] and guides him, and Hod kills Baldr with it.
+          pl: Loki daje jemiołę niewidomemu bogu [[hod|Hodowi]] i kieruje nim, a Hod zabija nią Baldura.
         cites:
           - source: prose-edda
             work: gylfe
@@ -552,8 +572,8 @@ myths:
               - text: Hoder higlit one of the asas, who is blind
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:cac521847e22a247
+          date: 2026-12-28
+          fingerprint: sha256:e86f8650ab581e87
       - id: mother-5
         text:
           en: At her request Hermod, Baldr's brother, rides to [[hel|Hel]], the goddess of the dead, but he cannot bring Baldr back.
@@ -1063,18 +1083,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:efde86f900ddd4fd23c776bc57b00f6b216951b3d40137a191a2c93eff4ac805
+    date: 2026-12-28
+    fingerprint: sha256:e7720b60da20ba32ed484c1fee934b3f222cb3d17bc0c6caa6a516d605da4b6c
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:b7b5e959e503c242f3216735415a772e32bead0fedd18e9078c3cf66a6414303
-    of: sha256:9330e1919a7917b37a4365c6defaac0769a39dd2f1104d61d431bfe7130dd218
+    date: 2026-12-28
+    fingerprint: sha256:849077f657fa5c05a7b1025ff0e036cfc46d38c1e3a99d004249905c5ac2e183
+    of: sha256:e8e4165a49ec094ec4c4cc743b340499939cd2b8f484eef1fbc044298c746eb1
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:efde86f900ddd4fd23c776bc57b00f6b216951b3d40137a191a2c93eff4ac805
+    date: 2026-12-28
+    fingerprint: sha256:e7720b60da20ba32ed484c1fee934b3f222cb3d17bc0c6caa6a516d605da4b6c
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:b7b5e959e503c242f3216735415a772e32bead0fedd18e9078c3cf66a6414303
+    date: 2026-12-28
+    fingerprint: sha256:849077f657fa5c05a7b1025ff0e036cfc46d38c1e3a99d004249905c5ac2e183
