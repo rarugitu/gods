@@ -78,7 +78,7 @@ function start(root) {
     }
   };
 
-  /** One mark for each question. The words beside it say the same. */
+  /** One mark for each question; the words are in the verdict and the result. */
   const progress = (round, answers, now) =>
     element(
       "div",
@@ -136,11 +136,7 @@ function start(root) {
           " ",
           element("span", "", text),
         ],
-        (event) => {
-          // The second click of a double click on the button that was here.
-          if (event.detail > 1) return;
-          choose(made);
-        },
+        () => choose(made),
         "quiz-option",
       );
       return { button: made, right, text };
@@ -334,5 +330,23 @@ function start(root) {
     show(section, heading, true);
   };
 
+  // The script came late, and the reader is at the list already.
+  if (
+    root.querySelector("details[open]") !== null ||
+    root.contains(document.activeElement)
+  ) {
+    return;
+  }
+  // Every click changes what is under the pointer, so the second click of a
+  // double click would hit something the reader has not seen.
+  root.addEventListener(
+    "click",
+    (event) => {
+      if (event.detail < 2) return;
+      event.preventDefault();
+      event.stopPropagation();
+    },
+    { capture: true },
+  );
   play(false);
 }

@@ -994,7 +994,7 @@ Not seen by any script: a page that changes in a statement which is not in `from
 
 ### The site
 
-A quiz has a page of its own, `/<lang>/quiz/<id>/`, and `/<lang>/quiz/` leads to them all, in the order of the pantheons and the quiz across mythologies last ([`DESIGN.md`](DESIGN.md), section 4). A quiz has the name of its mythology (`mythology` in `pantheons.yaml`); one without `pantheon` has the name that the interface texts give (`quiz.mixed`), so there is one of that kind at most.
+A quiz has a page of its own, `/<lang>/quiz/<id>/`, and `/<lang>/quiz/` leads to them all, in the order of the pantheons and the quiz across mythologies last ([`DESIGN.md`](DESIGN.md), section 4). A quiz has the name of its mythology (`mythology` in `pantheons.yaml`); one without `pantheon` has the name that the interface texts give (`quiz.mixed`). The site has one such quiz; no check stops a second, which would have the same name.
 
 **What is public.** A quiz is ready when it is approved in every language and every file in `about` and `from` is ready too, with its image (`isReady` in `src/lib/visibility.ts`). The start page of the quizzes is there while one of them is public. The draft preview shows every quiz in the languages it is written in; its banner names what is missing, that of a page it leads to included.
 

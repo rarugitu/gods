@@ -150,7 +150,7 @@ Styles: `src/styles/quiz.css`. Scripts: `public/scripts/quiz.js`, and `quiz-roun
 - **Right and wrong are said in words** and marked with a tick or a cross; colour and lines only repeat it.
 - **The focus goes where the news is:** after an answer to the verdict, whose hidden words name the right answer when another was given; then to the next question, which is described by its number and level; at the end to the score. An option that was answered keeps its place in the order of the Tab key and does nothing more.
 - **Nothing is stored and nothing is sent.** A round ends with the page. The script loads the picture of the open question ahead, and no other.
-- **Without scripts**, or when the script does not load, the page is the list of all its questions with their options; each answer opens by itself (`<details>`).
+- **Without scripts**, or when the script does not load, the page is the list of all its questions with their options; each answer opens by itself (`<details>`). A script that comes after the reader has opened an answer leaves the list alone.
 
 ### Sources, glossary and footer
 
@@ -215,7 +215,7 @@ The display serif holds the weights 400 to 600 only. The letters of Polish, of L
 | The family trees: axe at 390 and 1280 px, no sideways scrolling from 320 px, everyone in one place, dashed lines with their source, in both languages | `tests/browser/design/family.spec.ts` |
 | Compare: every fact and note as on the pages of the gods, axe at 320, 390 and 1280 px, no sideways scrolling, the address, the keyboard, a page that does not load, no scripts | `tests/browser/design/compare.spec.ts` |
 | The pairs are those the pages record, each with its sources | `tests/unit/compare.test.ts` |
-| The quizzes: right, wrong, the end of a round, another round, the keyboard alone, axe and targets of 24 px at 320, 390 and 1280 px in every state, large text and wide spacing, nothing stored or sent, no scripts, in both languages | `tests/browser/design/quiz.spec.ts` |
+| The quizzes: right, wrong, the end of a round, another round, the keyboard alone, axe and targets of 24 px at 320, 390 and 1280 px in every state, large text and wide spacing, nothing stored or sent, no scripts, in both languages | `tests/browser/design/quiz.spec.ts`, `tests/browser/preview/quiz.spec.ts` |
 | A round is ten questions from easy to hard, none twice, and a new one takes others first | `tests/unit/quiz-round.test.ts` |
 | Births, unions, versions and circles from the relations of the pages | `tests/unit/family.test.ts` |
 | The Sources page agrees with `docs/SOURCES.md`; every page has its own report link | `tools/check/sources-page.ts`, `tools/check/report-links.ts` |

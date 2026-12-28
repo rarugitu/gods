@@ -121,7 +121,7 @@ test("the source of a question is that of the statements it rests on, each passa
   const mountain = source(question("q-mountain", given));
   assert.match(mountain, /The Trials/);
   assert.doesNotMatch(mountain, /;|,.*1.*1/);
-  // Three books say it: they stand one after the other.
+  // Two books say it: they stand one after the other.
   assert.equal(source(question("q-keeper", given)).split("; ").length, 2);
   assert.notEqual(
     source(question("q-mountain", options("released", "pl"))),

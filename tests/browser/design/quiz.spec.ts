@@ -18,6 +18,7 @@ interface Entry {
   readonly level: string;
   readonly source: string;
   readonly explanation: string;
+  readonly picture: boolean;
 }
 
 /** What the page holds about each question, read as the server sends it. */
@@ -38,6 +39,7 @@ async function answersOf(
           level: question.getAttribute("data-level") ?? "",
           source: text(question.querySelector(".quiz-source")),
           explanation: text(question.querySelector("[data-answer] > p")),
+          picture: question.querySelector("[data-art]") !== null,
         },
       ],
     );
@@ -184,6 +186,9 @@ for (const { code } of languages) {
     ).toBe(entry.source);
     expect(entry.source.length).toBeGreaterThan(`${texts.source}: `.length);
 
+    // The Greek questions are about gods, who all have a picture; a question
+    // without one is played in tests/browser/preview/quiz.spec.ts.
+    expect(entry.picture).toBe(true);
     const picture = question(page).locator(".quiz-art img");
     await expect(picture).toBeVisible();
     expect(
@@ -260,7 +265,9 @@ for (const { code } of languages) {
         new RegExp(`/${code}/`),
       );
     }
-    await expect(result.locator(".quiz-hall > li")).toHaveCount(ROUND);
+    await expect(result.locator(".quiz-hall > li")).toHaveCount(
+      asked.filter((id) => entries.get(id)?.picture).length,
+    );
 
     // Another round takes other questions first.
     await page.getByRole("button", { name: texts.again }).click();
@@ -446,12 +453,33 @@ test("the questions go from easy to hard, and say so", async ({ page }) => {
   );
 });
 
-test("a double click answers one question, not two", async ({ page }) => {
+test("the second click of a double click does nothing", async ({ page }) => {
   await page.goto("en/quiz/greek/");
-  await options(page).first().click();
-  await next(page).dblclick();
-  await expect(page.locator(".quiz-level")).toContainText("Question 2 of 10");
+  const place = page.locator(".quiz-level");
+  // Sent straight to a button, wherever the page has scrolled to.
+  await options(page).first().dispatchEvent("click", { detail: 2 });
   await expect(verdict(page)).toHaveCount(0);
+
+  await options(page).last().dblclick();
+  await expect(verdict(page)).toBeVisible();
+  await expect(place).toContainText("Question 1 of 10");
+  await next(page).dispatchEvent("click", { detail: 2 });
+  await expect(place).toContainText("Question 1 of 10");
+
+  await next(page).dblclick();
+  await expect(place).toContainText("Question 2 of 10");
+  await expect(verdict(page)).toHaveCount(0);
+
+  for (let i = 1; i < ROUND; i += 1) {
+    await options(page).first().click();
+    if (i < ROUND - 1) await next(page).click();
+  }
+  await next(page).dblclick();
+  await expect(page.locator(".quiz-score")).toBeVisible();
+  await page
+    .getByRole("button", { name: "Another round" })
+    .dispatchEvent("click", { detail: 2 });
+  await expect(page.locator(".quiz-score")).toBeVisible();
 });
 
 test("nothing is stored, nothing is sent, and only the pictures of the round are fetched", async ({
@@ -512,6 +540,27 @@ test("a script that does not come leaves the whole list", async ({ page }) => {
   await page.locator("[data-question] summary").first().click();
   await pictures(page);
   await expectNoViolations(page);
+});
+
+test("a script that comes late leaves the list to a reader who has begun", async ({
+  page,
+}) => {
+  let release = (): void => undefined;
+  const held = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route("**/scripts/quiz-round.js", async (route) => {
+    await held;
+    await route.continue();
+  });
+  await page.goto("en/quiz/greek/", { waitUntil: "commit" });
+  await page.locator("[data-question] summary").first().click();
+  const late = page.waitForResponse("**/scripts/quiz-round.js");
+  release();
+  await (await late).finished();
+  await page.waitForLoadState("load");
+  await expect(page.locator(".quiz-solution").first()).toBeVisible();
+  await expect(page.locator("[data-ready]")).toHaveCount(0);
 });
 
 test("the page of a mythology leads to its quiz", async ({ page }) => {
