@@ -25,6 +25,11 @@ export const PAGE_TYPES: readonly PreviewPage[] = [
     name: "list, nothing fits",
     path: "en/gods/#pantheon=mockish&domain=trials",
   },
+  { name: "compare", path: "en/compare/" },
+  {
+    name: "compare, two gods of whom little is known (pl)",
+    path: "pl/compare/#first=mockish%2Ftestus&second=mockish%2Fumbra",
+  },
   { name: "quizzes", path: "en/quiz/" },
   { name: "quizzes (pl)", path: "pl/quiz/" },
   { name: "quiz", path: "en/quiz/testian/" },

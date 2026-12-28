@@ -134,6 +134,33 @@ export function placeIds(places: readonly PlaceView[]): string[] {
   ]);
 }
 
+/**
+ * The ids of everyone of whom a tree draws or tells a relation: all who have a
+ * place, but not those who stand in it alone because they have a page.
+ */
+export function relatedIds(roots: readonly PlaceView[]): string[] {
+  const pointedAt = (place: PlaceView): (string | null)[] =>
+    place.branches
+      .flatMap((branch) => branch.children)
+      .flatMap((child) => [
+        child.at,
+        ...(child.place === null ? [] : pointedAt(child.place)),
+      ]);
+  const elsewhere = new Set(roots.flatMap(pointedAt));
+  return placeIds(
+    roots.filter(
+      (root) =>
+        elsewhere.has(root.id) ||
+        root.branches.length +
+          root.elsewhere.length +
+          root.unions.length +
+          root.siblings.length +
+          root.otherParents.length >
+          0,
+    ),
+  );
+}
+
 export function familyView(
   pantheon: string,
   pages: readonly LoadedGodPage[],
