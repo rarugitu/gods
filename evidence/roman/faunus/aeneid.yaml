@@ -7,6 +7,10 @@ search:
   - how: "Read and left out as bare mentions: 7.213 (Latinus is the seed of Faunus), 7.368 (Amata on the commands of Faunus), 6.775 (the Fort of Inuus, a town)"
   - how: "The oracle (scan page 21) and the wild olive (scan pages 363 and 365) were read whole with the pages around them; the facing Latin was searched for Faunus in all its cases and has no place that is not named in this file"
   - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b7-37, b7-249, b12-784).
 coverage: full
 unread: ""
 
@@ -174,6 +178,73 @@ passages:
     names: [Faunus]
     note: >-
       Venus then plucks the spear from the root (12.786–787, same page).
+
+  - id: b7-37
+    passage: "7.37–45"
+    volume: aeneid-2
+    pages: [17]
+    topics: [other]
+    says: >-
+      The poet calls on Erato to help him tell who the kings were and how
+      ancient Latium stood when the foreign host first landed on Ausonia's
+      shore. King Latinus, now old, ruled over lands and towns in a long
+      peace.
+    quotes:
+      - text: "how stood ancient Latium"
+        page: 17
+      - text: "King Latinus, now old, ruled over lands and towns in the calm of a long peace"
+        page: 17
+    names: ["Erato", "Latium", "Ausonia", "Latinus"]
+    note: >-
+      The poet speaks. Faunus is named in the next lines as the father of
+      Latinus (b7-45).
+
+  - id: b7-249
+    passage: "7.249–273"
+    volume: aeneid-2
+    pages: [33]
+    topics: [myth]
+    story: oracle-of-faunus
+    says: >-
+      Latinus thinks of his daughter's marriage and of the oracle of ancient
+      Faunus: Aeneas must be the stranger whom the fates have marked out as
+      his son-in-law. He grants the Trojans' wish and asks that Aeneas come in
+      person. Oracles from his father's shrine, he says, do not let him marry
+      his daughter to a man of their own race; sons will come from foreign
+      shores and raise their name to the stars. He believes that Aeneas is the
+      man.
+    quotes:
+      - text: "revolves in his breast the oracle of ancient Faunus"
+        page: 33
+      - text: "Only let Aeneas, if so he longs for us"
+        page: 33
+      - text: "I have a daughter whom oracles from my father’s shrine and countless prodigies from heaven suffer me not to unite to a bridegroom of our race"
+        page: 33
+      - text: "That this is he on whom fate calls, I both think"
+        page: 33
+    names: ["Latinus", "Faunus", "Aeneas", "Ilioneus"]
+    note: >-
+      Latinus speaks to the Trojan envoys from "May the gods prosper our
+      intent" on. The father whose shrine he means is Faunus (7.45–49, b7-45).
+      The narrower entry b7-254 holds his thought alone.
+
+  - id: b12-784
+    passage: "12.784–787"
+    volume: aeneid-2
+    pages: [365]
+    topics: [myth]
+    story: war-in-latium
+    says: >-
+      A goddess, changed again into the charioteer Metiscus, gives Turnus his
+      sword back. Venus, angry that the bold nymph was allowed this, comes
+      near and plucks the spear of Aeneas out of the deep root.
+    quotes:
+      - text: "Venus, wroth that such license is granted the bold nymph, drew nigh, and plucked the weapon from the deep root"
+        page: 365
+    names: ["Venus", "Metiscus"]
+    note: >-
+      This ends the hold of Faunus on the spear (b12-772). "The Daunian
+      goddess", the nymph, is Juturna by the editor's footnote on the page.
 
 silent:
   - topic: siblings

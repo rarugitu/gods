@@ -8,14 +8,14 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 7 | 12 | `siblings`, `consorts`, `children`, `myth`, `festivals`, `appearance` |
+| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 10 | 19 | `siblings`, `consorts`, `children`, `myth`, `festivals`, `appearance` |
 | 20 | `book-of-the-dead-renouf` | [book-of-the-dead-renouf.yaml](book-of-the-dead-renouf.yaml) | 2026-12-28 | full | 3 | 6 | `domains`, `siblings`, `consorts`, `children`, `birth`, `myth`, `festivals`, `appearance` |
 | 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 2 | 3 | `domains`, `consorts`, `festivals`, `appearance` |
 | 23 | `isis-and-osiris` | [isis-and-osiris.yaml](isis-and-osiris.yaml) | 2026-12-28 | full | 1 | 1 | `domains`, `parents`, `consorts`, `worship`, `festivals`, `appearance` |
-| 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-28 | full | 2 | 3 | `parents`, `consorts`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 12 | 16 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 13 | 15 | – |
-| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-28 | full | 16 | 20 | `siblings`, `children`, `myth` |
+| 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-28 | full | 3 | 5 | `parents`, `consorts`, `festivals`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 13 | 17 | – |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 14 | 17 | – |
+| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-28 | full | 18 | 23 | `siblings`, `children`, `myth` |
 
 Not read, where the coverage is partial:
 
@@ -80,6 +80,7 @@ Silent:
 ### `symbols`
 
 - `book-of-the-dead#c17` `chapters 17 p. 95`: The speaker is the god Amsu in his coming forth, with two plumes on his head. The gloss says that Amsu is Horus, the avenger of his father, and that…
+- `book-of-the-dead#c17-96` `chapters 17 p. 96`: Others say that the two plumes are the two very great uraei on the head of their father Tem, or that his two eyes are the two plumes on his head. The…
 - `book-of-the-dead-renouf#r17` `17 p. 35`: The speaker is Amsu in his manifestations, with two feathers on his head; the gloss says that he is Horus, the avenger of his father, and that the…
 - `edition-notes#re-46` `book-of-the-dead-renouf p. 46`: The favourite explanation of the two feathers on the god's head in chapter 17 is that they are Isis and Nephthys, who have risen up as two kites.…
 - `edition-notes#me-337` `thrice-greatest-hermes-1 p. 337`: To Plutarch's words that Horus is also called Min the Book of the Dead is quoted: 'I am the God Amsu (or Min) in his coming forth', and 'Amsu is…
@@ -90,6 +91,7 @@ Silent:
 - `mueller#m138f` `p. 138`: Behind Min stands his chapel or a grove of tall trees, generally three.
 - `mueller#m139d` `p. 139`: The holy animal of Min was a bull, perhaps a white one.
 - `mueller#m219` `p. 219`: The Book of the Dead says: 'I am Min at his appearance, my two feathers are given me on my head.' The commentary explains: Min is Horus, who avenged…
+- `mueller#m163` `p. 163`: Little is known about the bull of Min, which was perhaps white.
 
 ### `parents`
 
@@ -149,7 +151,7 @@ Silent:
 
 ### `myth`
 
-1 passage in 1 story: under "By story" below.
+2 passages in 1 story: under "By story" below.
 
 Silent:
 
@@ -178,6 +180,7 @@ Silent:
 - `mueller#m138f` `p. 138`: Behind Min stands his chapel or a grove of tall trees, generally three.
 - `mueller#m139d` `p. 139`: The holy animal of Min was a bull, perhaps a white one.
 - `mueller#m236` `p. 236–237`: A hymn greets 'Min-Amon' with high feathers, a ribbon on his head, a crown and a whip. Müller says that these lines describe the very old statue of…
+- `mueller#m163` `p. 163`: Little is known about the bull of Min, which was perhaps white.
 
 Silent:
 
@@ -187,6 +190,7 @@ Silent:
 
 - `edition-notes#mu-406b` `mythology-of-all-races-12 p. 406`: The climbing of poles before Min was later understood partly as a pilgrimage to the god's chapel on a high rock and partly as a striving for wealth…
 - `gods-of-the-egyptians#m13` `vol-2 p. 293`: Amsu, or Min, is one of the gods to whom the months of the Egyptian year belonged.
+- `gods-of-the-egyptians#m14` `vol-2 p. 292–293`: In the list of the gods and goddesses of the months of the year, Amsu, or Min, is the deity of the fifth month.
 - `mueller#m138c` `p. 138`: People from the desert came to the festivals of Min and climbed poles in a contest.
 
 Silent:
@@ -218,19 +222,25 @@ Silent:
 
 ### `variant`
 
+- `book-of-the-dead#c17-96` `chapters 17 p. 96`: Others say that the two plumes are the two very great uraei on the head of their father Tem, or that his two eyes are the two plumes on his head. The… Note: The answers go on from p. 95 (c17), where the plumes of Amsu are Isis and Nephthys: this page gives two other explanations. Amsu is not named on it.
 - `edition-notes#re-240` `book-of-the-dead-renouf p. 240`: The god who holds up his arm is the ithyphallic Amon, who in chapter 17 is made one with Horus and also with Osiris. Note: Renouf's note 30 to chapter 125, on the same god whom Budge calls Amsu (p. 104). In a footnote Renouf denies that there was a god Min apart from Amon…
 
 ### `other`
 
 - `book-of-the-dead#c124` `chapters 124 p. 353`: The dead man's palm tree is like Amsu, because he ploughs his field.
+- `book-of-the-dead#c125a` `chapters 125 p. 360`: The dead Nu greets the lord of the hall of double Maati. He knows his name and the names of the two and forty gods who are with him there, on the day…
+- `book-of-the-dead#c145a` `chapters 145 p. 460`: The Osiris Auf-ankh, triumphant, speaks at the twenty-first pylon of the Still-Heart.
 - `legends-of-the-gods#h1` `p. 169`: Menu, lord of Coptos, is the child of the White Shat in Heliopolis, which was bitten by a reptile. He is asked to give air to the one who is under the…
+- `edition-notes#bu-168` `legends-of-the-gods p. 168`: The Shat is perhaps an animal of the lynx class.
 - `gods-of-the-egyptians#m12` `vol-2 p. 280`: A stele in the British Museum shows the goddess Qetesh, here called Kent, standing on a lion between Amsu, or Min, and Reshpu; with these gods she…
 - `mueller#m129` `p. 129`: The oldest statues of Amon at Thebes copied those of Min exactly: blue-black, with a raised arm and an erect phallus, and with the same chapel and…
 - `mueller#m156` `p. 156`: In pictures of Qedesh, a goddess from Asia who stands on a lion, Min is one of the two lovers beside her.
 - `mueller#m219` `p. 219`: The Book of the Dead says: 'I am Min at his appearance, my two feathers are given me on my head.' The commentary explains: Min is Horus, who avenged…
+- `mueller#m100` `p. 100`: The goddess of justice is called the daughter of the sun-god Re'.
 
 ## By story
 
 ### `reign-of-osiris`
 
 - `diodorus#a2` `1 p. 24`: Pan went with Osiris on his journey through the world. The Egyptians honour him greatly: his statues stand in every temple, and a city in the Thebaid…
+- `diodorus#a1b` `1 p. 23–24`: Osiris, a prince of public spirit who longed for glory, raises a great army to go through all the inhabited world and teach men to plant vines and to…

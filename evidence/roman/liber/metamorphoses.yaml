@@ -7,8 +7,12 @@ search:
   - how: "The Latin side of every opening was searched for Liber. The translation prints \"Liber\" in the text only three times (3.520, 3.636, 4.17) and Bacchus or another name elsewhere; the Latin has Liber also at 3.528, 6.125, 7.295, 7.360, 8.177, 11.105 and 13.650"
   - how: "The Greek myths of the god in books 3 and 4 (Semele, Pentheus, the Tyrrhenian sailors, the daughters of Minyas) are not harvested in this file: they belong to greek/dionysus. No hit tells of a cult at Rome or in Italy, and neither the Liberalia nor Libera is named; the feast at 4.4 is a Greek one. Kept are the names, the looks and the places where the Latin says Liber"
   - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b3-260, b3-310, b3-513).
 coverage: partial
-unread: "The passages on Semele, Pentheus, the sailors and the daughters of Minyas (3.259–315, 3.528–733, 4.31–415) were seen in the search, but not harvested: they are Greek matter without a word on the Italian god."
+unread: "The passages on Semele, Pentheus, the sailors and the daughters of Minyas (3.262–309, 3.528–733, 4.31–415) were seen in the search, but not harvested: they are Greek matter without a word on the Italian god."
 
 passages:
   - id: b3-519
@@ -214,6 +218,70 @@ passages:
     note: >-
       Pythagoras speaks at Croton.
 
-silent:
-  - topic: birth
-    how: "The birth from Semele and the thigh of Jove (3.259–315) is Greek matter and was not harvested here."
+  - id: b3-260
+    passage: "3.260–261"
+    volume: metamorphoses-1
+    pages: [163]
+    topics: [parents, myth]
+    story: birth-of-dionysus
+    says: >-
+      Juno is stung to know that Semele is pregnant with the seed of mighty
+      Jove.
+    quotes:
+      - text: "Semele was pregnant with the seed of mighty Jove"
+        page: 163
+    names: ["Semele", "Jove"]
+    note: >-
+      The poet speaks of Juno, "Jove's wife". The child is not named here; he
+      is Bacchus (3.317, b3-310) and Liber, son of Semele (3.520, b3-519).
+
+  - id: b3-310
+    passage: "3.310–317"
+    volume: metamorphoses-1
+    pages: [167]
+    topics: [parents, birth, myth]
+    story: birth-of-dionysus
+    says: >-
+      Semele is consumed by the bolts of Jove. The babe, not yet fully formed,
+      is taken from her womb and, if the report may be believed, sewn into his
+      father's thigh until the time of his birth. Ino, his mother's sister,
+      watches over him in secret; then the nymphs of Nysa hide him in their
+      cave and feed him with milk. The poet calls him Bacchus, twice born.
+    quotes:
+      - text: "The babe still not wholly fashioned is snatched from the mother's womb and (if report may be believed) sewed up in his father's thigh, there to await its full time of birth"
+        page: 167
+      - text: "In secret his mother's sister, Ino, watched over his infancy"
+        page: 167
+      - text: "the cradle of Bacchus, twice born"
+        page: 167
+    names: ["Semele", "Ino", "nymphs of Nysa", "Bacchus", "Jove"]
+    note: >-
+      Set at Greek Thebes: it is the birth of the Greek Dionysus. The Fasti
+      tell the same of the Roman god (fasti#b3-715).
+
+  - id: b3-513
+    passage: "3.513–527"
+    volume: metamorphoses-1
+    pages: [181]
+    topics: [myth, names]
+    story: pentheus
+    says: >-
+      Pentheus, son of Echion, who scoffs at the gods, mocks the seer
+      Tiresias. Tiresias warns him that the new god Liber, son of Semele, will
+      come, and that Pentheus will be torn into a thousand pieces if he does
+      not worship him; and he will refuse. The prophecy comes true.
+    quotes:
+      - text: "Echion’s son, Pentheus, the scoffer at gods"
+        page: 181
+      - text: "Liber, son of Semele. Unless thou worship him as is his due, thou shalt be torn into a thousand pieces"
+        page: 181
+      - text: "thou shalt refuse to honour the god"
+        page: 181
+      - text: "his prophecies were accomplished"
+        page: 181
+    names: ["Echion", "Pentheus", "Tiresias", "Bacchus", "Liber", "Semele"]
+    note: >-
+      The wider frame of b3-519. The story itself, set at Greek Thebes,
+      follows at 3.528–733 and belongs to the Greek Dionysus.
+
+silent: []

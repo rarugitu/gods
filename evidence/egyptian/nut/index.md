@@ -10,20 +10,24 @@ An overview in three parts: the sources that were harvested; what they have on e
 |---|---|---|---|---|---|---|---|
 | 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 31 | 66 | `parents`, `siblings`, `festivals` |
 | 20 | `book-of-the-dead-renouf` | [book-of-the-dead-renouf.yaml](book-of-the-dead-renouf.yaml) | 2026-12-28 | full | 9 | 19 | `parents`, `siblings`, `worship`, `festivals`, `appearance` |
-| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 12 | 24 | `birth`, `festivals` |
-| 23 | `isis-and-osiris` | [isis-and-osiris.yaml](isis-and-osiris.yaml) | 2026-12-28 | full | 5 | 10 | `domains`, `parents`, `worship`, `appearance` |
+| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 13 | 27 | `birth`, `festivals` |
+| 22 | `egipt-starozytny` | [egipt-starozytny.yaml](egipt-starozytny.yaml) | 2026-12-28 | partial | 2 | 4 | – |
+| 23 | `isis-and-osiris` | [isis-and-osiris.yaml](isis-and-osiris.yaml) | 2026-12-28 | full | 6 | 11 | `domains`, `parents`, `worship`, `appearance` |
 | 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-28 | full | 2 | 2 | `domains`, `worship`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 11 | 16 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 23 | 28 | – |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 13 | 18 | – |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 24 | 30 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-28 | full | 15 | 20 | `birth`, `festivals` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-28 | full | 18 | 29 | `worship`, `festivals` |
+| 34 | `swiecicki` | [swiecicki.yaml](swiecicki.yaml) | 2026-12-28 | partial | 1 | 1 | – |
 
 Not read, where the coverage is partial:
 
+- `egipt-starozytny`: Everything but the passages below.
 - `edition-notes`: The notes of Renouf and Naville in book-of-the-dead-renouf were not gone through beyond the pages that were reported; Budge's introduction to the Book of the Dead was only searched for the names.
 - `gods-of-the-egyptians`: The hits outside the pages read whole were seen in a list made by script, a few lines around each name; the lists of names (vol. 1 pp. 79–86, 98–100, 177–262; vol. 2 pp. 175–185, 291–345) and Plutarch's text (vol. 2 pp. 186–194) were not searched line by line.
+- `swiecicki`: Everything but the passages below.
 
-No evidence file here yet, of the sources that cover this pantheon: `egipt-starozytny`, `golden-ass`, `herodotus`, `herodot`, `swiecicki`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `golden-ass`, `herodotus`, `herodot`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -37,9 +41,11 @@ No topic is one that every source above is silent on.
 - `book-of-the-dead-renouf#r172` `172 p. 350`: Nut, the mother of the gods, stretches out her arms to the dead man; she and Sahu, the son of Ra, are the two great gods of the sky.
 - `book-of-the-dead-renouf#r178` `178 p. 362`: Nut spreads her wings over the dead man in her name of the veil of the sky, and delivers him from all evil in her name of Chnumeturit.
 - `legends-of-the-gods#o2` `p. 103`: Osiris is called 'the son of Nut'; the land of the desert belongs to him by right, and the Two Lands are glad to see him rise upon the throne of his…
+- `isis-and-osiris#ch41` `41`: The Egyptians always call Typhon Seth.
 - `diodorus#a1` `1 p. 21`: The priests tell of gods of the earth who had been mortals and won immortality by wisdom and good deeds. Some were kings of Egypt: Sol, Saturn, Rhea…
 - `edition-notes#bd-4` `book-of-the-dead-1 p. 4`: Nut is the feminine principle of Nu, the watery mass out of which all the gods came. She is the goddess of the sky, across which the boat of the…
 - `edition-notes#bu-215` `legends-of-the-gods p. 215`: The goddess Rhea of Plutarch's story is the Sky-goddess, that is Nut.
+- `edition-notes#mu-4` `mythology-of-all-races-12 p. 4`: The author keeps popular mispronunciations such as Nut, for the true vowels of Egyptian words are not known; Newet or Neyewet would be unsafe…
 - `gods-of-the-egyptians#n2` `vol-1 p. 284`: Nut as the female counterpart of Nu, the watery mass, was regarded as the primeval mother; in later dynastic times several goddesses, such as Hathor…
 - `gods-of-the-egyptians#n8` `vol-2 p. 100`: In the Pyramid Texts Seb is called the "Bull of Nut", and it is said that Nut has brought forth her daughter Venus.
 - `gods-of-the-egyptians#n10` `vol-2 p. 102`: Nut the wife of Seb is for all practical purposes the same being as Nut the wife of Nu, the great watery abyss. Her titles are "the mighty one, the…
@@ -65,6 +71,7 @@ No topic is one that every source above is silent on.
 - `book-of-the-dead-renouf#r172` `172 p. 350`: Nut, the mother of the gods, stretches out her arms to the dead man; she and Sahu, the son of Ra, are the two great gods of the sky.
 - `book-of-the-dead-renouf#r178` `178 p. 362`: Nut spreads her wings over the dead man in her name of the veil of the sky, and delivers him from all evil in her name of Chnumeturit.
 - `legends-of-the-gods#d4` `p. 27`: Nut trembles because of the height. Ra decrees that supports shall bear her up, and the props of heaven come into being. He bids his son Shu set…
+- `egipt-starozytny#e7` `p. 7–8`: Among the Pyramid Texts stand prayers to the goddess Nut. One says to her that the head of her father Shu is hers: she rises above him and rules, for…
 - `edition-notes#bd-4` `book-of-the-dead-1 p. 4`: Nut is the feminine principle of Nu, the watery mass out of which all the gods came. She is the goddess of the sky, across which the boat of the…
 - `edition-notes#bd-75` `book-of-the-dead-1 p. 75`: In the words 'thy mother Nut', to whom the setting sun goes, Nut is the night sky and not the day sky.
 - `edition-notes#bd-93` `book-of-the-dead-1 p. 93`: Shu lifted up the sky, Nut, from the earth, Seb, and placed it upon the steps in Khemennu, or Hermopolis.
@@ -114,6 +121,7 @@ Silent:
 - `legends-of-the-gods#c1` `p. 7`: Shu and Tefnut bring forth Seb and Nut. Seb and Nut bring forth Osiris, Heru-khent-an-maati, Set, Isis and Nephthys at one birth, one after the other.
 - `legends-of-the-gods#d2` `p. 25`: Nu tells Nut to take Ra. She asks her father Nu how this can be; then she becomes a cow and sets Ra upon her back. Men see the god there.
 - `legends-of-the-gods#d4` `p. 27`: Nut trembles because of the height. Ra decrees that supports shall bear her up, and the props of heaven come into being. He bids his son Shu set…
+- `egipt-starozytny#e7` `p. 7–8`: Among the Pyramid Texts stand prayers to the goddess Nut. One says to her that the head of her father Shu is hers: she rises above him and rules, for…
 - `edition-notes#bu-xx` `legends-of-the-gods p. xx`: Nut, the Sky-goddess, and Keb, the Earth-god, are the children of Shu and Tefnut. By day Nut stays above the earth, held up by Shu; when the sun has…
 - `gods-of-the-egyptians#n3` `vol-1 p. 299`: At the creation Shu and Tefnut produced Seb and Nut, Osiris and Isis, Set and Nephthys, and the "Blind Horus", one after the other at one birth.
 - `gods-of-the-egyptians#n7` `vol-2 p. 100`: Nut was the daughter of Shu and Tefnut, the wife of Seb, the Earth-god, and the mother of Osiris and Isis, Set and Nephthys. She was the…
@@ -198,6 +206,7 @@ Silent:
 - `legends-of-the-gods#o1` `p. 101`: Osiris is the beloved of his mother Nut. He is the eldest, the first of his brothers.
 - `legends-of-the-gods#o2` `p. 103`: Osiris is called 'the son of Nut'; the land of the desert belongs to him by right, and the Two Lands are glad to see him rise upon the throne of his…
 - `legends-of-the-gods#h1` `p. 173`: Thoth says to Horus that his father Keb commanded him to recite his spells and that his mother Nut gave them to him.
+- `egipt-starozytny#e8` `p. 8`: The dead king is told that Nut has spread herself over her son, and that he is that son; she protects him.
 - `isis-and-osiris#ch12b` `12`: Hermes loved the goddess and lay with her. Playing draughts against Selene he won a part of each of her lights and made five days of it, which were…
 - `isis-and-osiris#ch12c` `12`: On the first of the five days Osiris was born, on the second Aroueris, the elder Horus, on the third Typhon, who broke out through her side, on the…
 - `isis-and-osiris#ch12d` `12`: Osiris and Aroueris were from Helios, Isis from Hermes, Typhon and Nephthys from Kronos.
@@ -213,6 +222,7 @@ Silent:
 - `gods-of-the-egyptians#n18` `vol-2 p. 108`: The priests of Dendera asserted that the home of Nut was in their city and that she brought forth Isis there, a dark-skinned child, on the fourth of…
 - `gods-of-the-egyptians#n19` `vol-2 p. 109`: The children of Nut were not all born in one place nor on the same day: her five children, Osiris, Horus, Set, Isis and Nephthys, were born on the…
 - `gods-of-the-egyptians#n23` `vol-2 p. 124`: Plutarch's story: Osiris was the son of Rhea, the Egyptian Nut, the wife of Helios, the Egyptian Ra, by Kronos, the Egyptian Seb. Helios declared that…
+- `gods-of-the-egyptians#n24` `vol-2 p. 95–96`: The chief seat of Seb seems to have been Heliopolis. There he and his female counterpart Nut produced the great Egg, out of which the Sun-god sprang…
 - `breasted#b11` `p. 11`: Shu, god of the air, and his wife Tefnut had two children: Geb, god of the earth, and Nut, goddess of the sky. The children of Geb and Nut are Osiris…
 - `breasted#b24` `p. 24`: Osiris is called the 'son of Nut' where the rule of the land is made over to him.
 - `breasted#b115` `p. 115`: Nut is the mother of Re. She opens the double doors of the sky to the dead king.
@@ -252,7 +262,7 @@ Silent:
 
 ### `myth`
 
-32 passages in 9 stories: under "By story" below.
+34 passages in 9 stories: under "By story" below.
 
 ### `worship`
 
@@ -260,6 +270,7 @@ Silent:
 - `legends-of-the-gods#k1` `p. 129`: Nut is among the gods who dwell in the divine house of Khnemu at Abu (Elephantine), with Sept, Anqet, the Nile-god, Shu, Keb, Osiris, Horus, Isis and…
 - `gods-of-the-egyptians#n11` `vol-2 p. 103`: Her shrines were not very numerous: there was a Per-Nut in Memphis and a Het-Nut in the Delta, and three portions of the temple land in Dendera bore…
 - `gods-of-the-egyptians#n22` `vol-2 p. 111`: On the covers of coffins the Egyptians painted Nut with her protecting wings stretched out over the dead and with the emblems of celestial water and…
+- `gods-of-the-egyptians#n24` `vol-2 p. 95–96`: The chief seat of Seb seems to have been Heliopolis. There he and his female counterpart Nut produced the great Egg, out of which the Sun-god sprang…
 - `breasted#b95` `p. 95`: There is a very old hymn to Nut, a piece of ancient ritual. Later it was used as a charm in the house.
 - `breasted#b148` `p. 148–149`: Nut takes the dead into the sky and does not throw them down to the earth. The old hymn in her praise was made part of the texts for the dead king as…
 
@@ -340,10 +351,14 @@ Silent:
 - `book-of-the-dead#c181` `chapters 181 p. 618`: Nut, the mother of Osiris, puts her hands behind him and gives him strength; each day she makes him go forth on his way.
 - `book-of-the-dead-renouf#r177` `177 p. 359`: Nut is said to have created the father out of his earth and Horus after him, and to have bound wings on him like a hawk’s.
 - `legends-of-the-gods#h1` `p. 173`: Thoth says to Horus that his father Keb commanded him to recite his spells and that his mother Nut gave them to him.
+- `egipt-starozytny#e7` `p. 7–8`: Among the Pyramid Texts stand prayers to the goddess Nut. One says to her that the head of her father Shu is hers: she rises above him and rules, for…
+- `egipt-starozytny#e8` `p. 8`: The dead king is told that Nut has spread herself over her son, and that he is that son; she protects him.
 - `diodorus#a1` `1 p. 21`: The priests tell of gods of the earth who had been mortals and won immortality by wisdom and good deeds. Some were kings of Egypt: Sol, Saturn, Rhea…
+- `edition-notes#bu-214` `legends-of-the-gods p. 214`: The god whom Plutarch calls Hermes is the Egyptian Tehuti, or Thoth.
 - `breasted#b143b` `p. 143`: Her care for the dead king belonged at first to the faith of the Sun-god, not to that of Osiris.
 - `breasted#b317` `p. 317`: The Sun-god lifts up his beauty in the body of Nut.
 - `mueller#m60` `p. 60`: The goddess Épet, who helps in childbirth, is later called 'She Who Bears the Sun' and is then treated as one with Nut.
+- `swiecicki#s240` `p. 240`: A hymn says to the god who appears as Hepera that his mother does an act of homage to him with both her hands.
 
 ## By story
 
@@ -360,6 +375,7 @@ Silent:
 ### `creation`
 
 - `gods-of-the-egyptians#n3` `vol-1 p. 299`: At the creation Shu and Tefnut produced Seb and Nut, Osiris and Isis, Set and Nephthys, and the "Blind Horus", one after the other at one birth.
+- `gods-of-the-egyptians#n24` `vol-2 p. 95–96`: The chief seat of Seb seems to have been Heliopolis. There he and his female counterpart Nut produced the great Egg, out of which the Sun-god sprang…
 - `breasted#b11` `p. 11`: Shu, god of the air, and his wife Tefnut had two children: Geb, god of the earth, and Nut, goddess of the sky. The children of Geb and Nut are Osiris…
 - `mueller#m50` `p. 50`: In the teaching of Heliopolis the sun made the air between heaven and earth, Shu and Tefenet, first; after them heaven and earth, Qeb and Nut, came…
 - `mueller#m69` `p. 69`: Shu and Tefenet are the parents of Qeb and Nut. Qeb and Nut had Osiris, Horus, Seth, Isis and Nephthys, from one womb, one after the other.
@@ -380,6 +396,7 @@ Silent:
 - `legends-of-the-gods#d2` `p. 25`: Nu tells Nut to take Ra. She asks her father Nu how this can be; then she becomes a cow and sets Ra upon her back. Men see the god there.
 - `legends-of-the-gods#d3` `p. 25–27`: Ra tells Nut that he has placed himself on his back to stretch himself out. The text explains this: he united himself with Nut.
 - `legends-of-the-gods#d4` `p. 27`: Nut trembles because of the height. Ra decrees that supports shall bear her up, and the props of heaven come into being. He bids his son Shu set…
+- `legends-of-the-gods#d6` `p. 23`: Ra says that he lives, but that his heart has become very weary of being with men. He has slain some of them, but a remnant of worthless ones is left.
 - `gods-of-the-egyptians#n4` `vol-1 p. 367`: Ra was weary. Nu directed the sky goddess Nut to help him and told her to take Ra upon her back; so Nut took the form of a cow, and Ra seated himself…
 - `gods-of-the-egyptians#n5` `vol-1 p. 367–369`: The goddess Nut quaked in all her members. Ra made supports to strengthen her and ordered his son Shu to place himself beneath her, to support her…
 - `mueller#m77` `p. 77`: Nuu told Nut to take the tired sun-god Re' on her back. She became a cow, and Re' sat on her back.

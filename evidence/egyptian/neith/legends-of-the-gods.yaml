@@ -22,6 +22,10 @@ search:
       of every line; those marks and the line numbers of the Egyptian
       text stand inside some quotes, because the stored text has them
       there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (c1).
 coverage: full
 unread: ""
 
@@ -57,6 +61,22 @@ passages:
       The speaker is Isis, to Horus. 79 is a line number of the Egyptian
       text. Budge explains the Cat in a footnote, which is not
       harvested.
+
+  - id: c1
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [other]
+    says: >-
+      Seb and Nut brought forth Osiris, Heru-khent-an-maati, Set, Isis and
+      Nephthys.
+    quotes:
+      - text: "Nut brought forth Osiris"
+        page: 133
+    names: ["Seb", "Nut", "Osiris", "Isis", "Nephthys"]
+    note: >-
+      Neb-er-tcher speaks. Neith is not named: the line says whose son Osiris
+      is.
 
 silent:
   - topic: domains

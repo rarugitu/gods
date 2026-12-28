@@ -6,6 +6,10 @@ search:
   - how: "node tools/sources/find.ts roman/carmentis --source livy --content text: 1 hit, read in context; Evander's words about his mother on the same page were found by reading on"
   - how: "Book 1 was not read through again for this page: the pages with the hits and the passages below were read, the rest was only searched"
   - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md: book 1); it was not harvested"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (l1-7-9).
 coverage: full
 unread: ""
 
@@ -46,6 +50,32 @@ passages:
     note: >-
       Evander speaks. His mother is Carmenta, named a few lines above
       (1.7.8).
+
+  - id: l1-7-9
+    work: history
+    passage: "1.7.9–11"
+    volume: livy-1
+    pages: [69]
+    topics: [myth]
+    story: hercules-and-cacus
+    says: >-
+      Evander is drawn by the crowd of shepherds who accuse the stranger. He
+      asks who he is, and when he hears the name he greets him as Hercules,
+      son of Jupiter: his mother foretold that he would be added to the gods
+      and that an altar would be dedicated to him here. Hercules gives him his
+      hand, accepts the omen and says that he will fulfil the prophecy by
+      setting up the altar.
+    quotes:
+      - text: "Now this Evander was then attracted by the concourse of shepherds"
+        page: 69
+      - text: "my mother, truthful interpreter of Heaven, foretold to me that you should be added to the number of the gods"
+        page: 69
+      - text: "Hercules gave him his hand, and declared that he accepted the omen, and would fulfil the prophecy by establishing and dedicating an altar"
+        page: 69
+    names: ["Evander", "Hercules", "Jupiter"]
+    note: >-
+      The mother is Carmenta, named a few lines above on the same page
+      (l1-7-8). The wider frame of l1-7-10.
 
 silent:
   - topic: symbols

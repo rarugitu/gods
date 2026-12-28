@@ -7,6 +7,10 @@ search:
   - how: "The facing Latin was searched for Cybele, Cybebe, Cybelus, Berecyntia, genetrix, Mater, Dindyma and Idaeus"
   - how: "10.156–158 (lions and Mount Ida as the figurehead of the ship of Aeneas) does not name her, only the footnote does, so it is not harvested"
   - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b9-57, b12-829).
 coverage: full
 unread: ""
 
@@ -216,6 +220,47 @@ passages:
     note: >-
       The footnote says that Cybelus, the mountain, stands here for the
       deity worshipped on it. "?" in the quote is a misread footnote mark.
+
+  - id: b9-57
+    passage: "9.57–72"
+    volume: aeneid-2
+    pages: [129]
+    topics: [myth]
+    story: fire-of-the-ships
+    says: >-
+      Turnus rides round the Trojan camp and looks for a way in, raging like a
+      wolf at a sheepfold. He turns on the fleet, which lies beside the camp,
+      calls to his comrades for fire and takes a burning pine in his hand; the
+      whole band arms itself with torches.
+    quotes:
+      - text: "By what path hurl the prisoned Teucrians from their rampart"
+        page: 129
+      - text: "Hard by the camp’s side lay the fleet"
+        page: 129
+      - text: "this he assails, calling for fire to his exulting comrades"
+        page: 129
+      - text: "spurred on by Turnus’ presence"
+        page: 129
+    names: ["Teucrians", "Rutulian", "Turnus"]
+    note: >-
+      The poet speaks. The goddess is not named: this is the attack from which
+      she saves the ships (b9-80, b9-107).
+
+  - id: b12-829
+    passage: "12.829–830"
+    volume: aeneid-2
+    pages: [369]
+    topics: [other]
+    says: >-
+      The creator of men and things calls Juno the true sister of Jove and
+      Saturn's other child.
+    quotes:
+      - text: "True sister of Jove art thou, and Saturn’s other child"
+        page: 369
+    names: ["Jove", "Saturn"]
+    note: >-
+      Jupiter speaks to Juno. Cybele is not named: the lines make Jupiter and
+      Juno children of Saturn.
 
 silent:
   - topic: parents

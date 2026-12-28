@@ -8,6 +8,10 @@ search:
   - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
   - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
   - how: "Three hits are Frazer's preface (scan page 15) and go into the notes, not here; the hits of \"the Mother\" include the page head on Lara (scan page 131)"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b4-85, b4-243).
 coverage: full
 unread: ""
 
@@ -433,6 +437,47 @@ passages:
     names: [Cybele, Silenus, satyrs, nymphs, Ida]
     note: >-
       She is only the host: the tale goes on to Vesta and Priapus.
+
+  - id: b4-85
+    passage: "4.85–90"
+    volume: fasti-1
+    pages: [223]
+    topics: [other]
+    says: >-
+      Some grudge Venus the honour of the month: they say that April was named
+      from the open season, because spring then opens all things. But Venus
+      claims the month and lays her hand on it.
+    quotes:
+      - text: "they say that April was named from the open"
+        page: 223
+      - text: "Venus claims the month and lays her hand on it"
+        page: 223
+    names: ["Venus", "April"]
+    note: >-
+      The poet speaks to Venus. The goddess of the Megalesia is not named; the
+      passage says that the month of book 4, in which her feast falls, is
+      April.
+
+  - id: b4-243
+    passage: "4.243–246"
+    volume: fasti-1
+    pages: [233]
+    topics: [worship, myth]
+    story: attis
+    says: >-
+      The madness of Attis set an example: the goddess's unmanly ministers
+      still cut themselves while they toss their hair. With these words the
+      Muse answered the poet's question about the cause of the votaries'
+      madness.
+    quotes:
+      - text: "His madness set an example"
+        page: 233
+      - text: "answered my question as to the cause of the madness of the votaries"
+        page: 233
+    names: ["Aonian Muse"]
+    note: >-
+      The Muse has told the story from 4.221 on. The first two lines are also
+      in b4-230.
 
 silent:
   - topic: birth

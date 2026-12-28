@@ -8,20 +8,22 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 9 | 18 | `siblings`, `birth`, `festivals`, `appearance` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 24 | 55 | `parents`, `siblings`, `consorts`, `children`, `birth` |
+| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 12 | 25 | `siblings`, `birth`, `festivals`, `appearance` |
+| 9 | `eneida` | [eneida.yaml](eneida.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 25 | 56 | `parents`, `siblings`, `consorts`, `children`, `birth` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | full | 5 | 6 | `domains`, `parents`, `festivals`, `appearance` |
-| 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-28 | full | 2 | 3 | `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 7 | 12 | – |
+| 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-28 | full | 3 | 5 | `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 8 | 13 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 15 | 29 | `symbols`, `birth` |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 3 | 3 | `symbols`, `siblings`, `consorts`, `birth`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `eneida`: Everything but the passages below.
 - `edition-notes`: The footnotes on the text pages have no address in edition-notes and are not recorded. Read there: Fairclough on Aeneid 12.164 (aeneid-2, scan page 323: Latinus came from the Sun through Circe, mother of Faunus). Frazer's page heads ("Faunus and Omphale", scan page 113) and dated headings have no address either. No editor's note that was read says that Faunus is Inuus, or names Faunus as the god of the Lupercalia. The rest of each index was not read.
 - `smith`: The other hits were seen only in the lines around the name, among them the articles Acis and Sterculius, which give Faunus sons. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `originals`, `hyginus`.
+No evidence file here yet, of the sources that cover this pantheon: `przemiany`, `originals`, `hyginus`.
 
 No topic is one that every source above is silent on.
 
@@ -150,7 +152,7 @@ Silent:
 
 ### `myth`
 
-18 passages in 9 stories: under "By story" below.
+21 passages in 9 stories: under "By story" below.
 
 ### `worship`
 
@@ -190,6 +192,7 @@ Silent:
 - `fasti#b2-429` `2.429–448`: The origin of the blows: when wives bore few children in the days of Romulus, husbands and wives prayed in Juno's grove under the Esquiline. The…
 - `fasti#b4-665` `4.665–672`: Faunus says that Earth must be appeased by the death of two cows, and one heifer is to yield two lives. Numa ponders the dark saying; his wife, the…
 - `fasti#b5-101` `5.101–102`: Faunus, the half-goat god, is worshipped by the Luperci in their loin-cloths, when the severed hides purify the crowded streets.
+- `fasti#b2-381` `2.381–382`: The poet turns to the question why the place is called the Lupercal and why the day has such a name.
 - `livy#l1-5-1` `history 1.5.1–2`: The Palatine is said to have been the scene of the merry festival of the Lupercalia, still kept in Livy's day, even before Rome was founded. Evander…
 - `livy#l1-5-3` `history 1.5.3`: While the young men were busy with this rite, robbers angry at the loss of their plunder lay in wait for them. Romulus defended himself; Remus was…
 - `edition-notes#fa-pxi` `fasti-1 p. xi`: At the Lupercalia women were thought to conceive children when they were struck with strips of goatskin.
@@ -231,9 +234,12 @@ Silent:
 ### `other`
 
 - `aeneid#b8-314` `8.314–315`: Evander tells Aeneas that in the woodlands where Rome will stand native Fauns and Nymphs once dwelt, with a race of men born from tree trunks and hard…
+- `aeneid#b7-37` `7.37–45`: The poet calls on Erato to help him tell who the kings were and how ancient Latium stood when the foreign host first landed on Ausonia's shore. King…
 - `fasti#b4-751` `4.751–762`: At the Parilia the shepherd prays for pardon if the nymphs and the half-goat god were put to flight at the sight of him. He prays that he may not see…
 - `metamorphoses#b1-192` `1.192–195`: Jove names nymphs, fauns, satyrs and sylvan deities of the mountains among the lesser powers that he has under him, whom the gods do not yet think…
 - `metamorphoses#b6-392` `6.392–395`: The country people, the fauns, the satyrs and the nymphs weep for Marsyas.
+- `livy#l1-18-9` `history 1.18.9–10`: The augur lays his hand on Numa's head and prays to Father Jupiter for signs that Numa Pompilius is to be king in Rome. The signs appear, and Numa is…
+- `edition-notes#me-p465` `metamorphoses-2 p. 465`: Latium is a country in Central Italy; Rome was in it.
 - `smith#faunus-8` `Faunus`: From the way he gave his oracles he was held to be the author of spectral appearances and terrifying sounds, and he is described as a wanton god who…
 - `smith#faunus-9` `Faunus`: Faunus gradually came to be identified with the Arcadian Pan, and the Fauni with the Greek satyrs.
 - `smith#faunus-14` `Lupercus`: Lupercus was an ancient Italian divinity whom shepherds worshipped as the protector of their flocks against wolves and as the promoter of their…
@@ -279,6 +285,8 @@ Silent:
 
 - `aeneid#b7-92` `7.92–103`: King Latinus himself slaughters a hundred sheep and lies down on their fleeces. A voice comes from the deep grove: he must not marry his daughter to a…
 - `aeneid#b7-254` `7.254–258`: When the envoys of Aeneas come, Latinus turns over in his mind the oracle of ancient Faunus and concludes that this is the stranger whom the fates…
+- `aeneid#b7-249` `7.249–273`: Latinus thinks of his daughter's marriage and of the oracle of ancient Faunus: Aeneas must be the stranger whom the fates have marked out as his…
+- `eneida#b7-99` `7.99–100`: Foreign sons-in-law are coming; they will make these lands famous and raise the family to the stars.
 
 ### `romulus-and-remus-and-the-cattle-robbers`
 
@@ -287,3 +295,4 @@ Silent:
 ### `war-in-latium`
 
 - `aeneid#b12-772` `12.772–783`: The spear of Aeneas sticks fast in the root of the felled olive. Turnus begs Faunus for pity, and Earth to hold the steel fast, since he has always…
+- `aeneid#b12-784` `12.784–787`: A goddess, changed again into the charioteer Metiscus, gives Turnus his sword back. Venus, angry that the bold nymph was allowed this, comes near and…

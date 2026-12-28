@@ -6,6 +6,10 @@ search:
   - how: "node tools/sources/find.ts roman/fortuna --source aeneid --content text: 26 hits, all to be read (ambiguous), all read in context. In each, Fortune is luck or chance as a power; none speaks of a temple, a rite or an image of the goddess"
   - how: "Kept are the places where Fortune acts or is addressed as a person. Left out as repetitions: 2.385, 3.16, 3.53, 4.109, 4.653, 5.356, 5.625, 6.96, 8.15, 8.127, 9.282, 10.43, 10.49, 11.43, 11.413, 12.41, 12.405 and 12.677"
   - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b8-313, b8-331, b10-276, b11-441).
 coverage: full
 unread: ""
 
@@ -129,6 +133,73 @@ passages:
     names: [Fortune, Fates]
     note: >-
       Juno speaks to Juturna.
+
+  - id: b8-313
+    passage: "8.313"
+    volume: aeneid-2
+    pages: [93]
+    topics: [other]
+    says: >-
+      King Evander is called the founder of Rome's citadel.
+    quotes:
+      - text: "Then King Evander, founder of Rome’s citadel"
+        page: 93
+    names: ["Evander", "Rome"]
+    note: >-
+      The poet speaks. The line says who the speaker of b8-333 is.
+
+  - id: b8-331
+    passage: "8.331–335"
+    volume: aeneid-2
+    pages: [95]
+    topics: [domains]
+    says: >-
+      Evander says that the people of Italy have since named their river Tiber
+      after the king Thybris. He himself, driven from his fatherland, was set
+      down in this land by almighty Fortune and inevitable Fate.
+    quotes:
+      - text: "we of Italy have since called our river Tiber"
+        page: 95
+      - text: "almighty Fortune and inevitable Fate planted on this soil"
+        page: 95
+    names: ["Thybris", "Italy", "Tiber", "Fortune", "Fate"]
+    note: >-
+      Evander speaks. The wider frame of b8-333.
+
+  - id: b10-276
+    passage: "10.276–287"
+    volume: aeneid-2
+    pages: [203]
+    topics: [other]
+    says: >-
+      Turnus does not lose hope of seizing the shore first and driving the
+      enemy off as they land. He calls on his men to attack while the Trojans
+      are confused: Fortune aids the daring. Meanwhile Aeneas lands his crews.
+    quotes:
+      - text: "Yet fearless Turnus lost not the firm hope, to seize the shore first, and drive the coming foe from land"
+        page: 203
+      - text: "Fortune aids the daring."
+        page: 203
+      - text: "Meanwhile Aeneas lands his crews"
+        page: 203
+    names: ["Turnus", "Fortune", "Aeneas"]
+    note: >-
+      Turnus speaks in between. The wider frame of b10-284.
+
+  - id: b11-441
+    passage: "11.441"
+    volume: aeneid-2
+    pages: [277]
+    topics: [other]
+    says: >-
+      The speaker names himself: Turnus, second in valour to none of his
+      fathers.
+    quotes:
+      - text: "have I, Turnus, second in valour to none of my fathers"
+        page: 277
+    names: ["Turnus", "Latinus"]
+    note: >-
+      The line says who has spoken of Fortune in b11-425.
 
 silent:
   - topic: names

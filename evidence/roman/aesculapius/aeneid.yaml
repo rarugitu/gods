@@ -6,6 +6,10 @@ search:
   - how: "node tools/sources/find.ts roman/aesculapius --source aeneid --content text: 2 hits, all read in context; one is the footnote that names him"
   - how: "Read around it: scan pages 67 and 69 (Virbius and Hippolytus) whole. The facing Latin was searched for Phoebigena, Paeonius and Paeon: 12.401 (a physician girt in Paeonian fashion, scan page 339) says nothing of him"
   - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b7-774).
 coverage: full
 unread: ""
 
@@ -32,6 +36,26 @@ passages:
       The poem does not name him. The footnote on the page does:
       "Aesculapius, son of Apollo (the Healer)". Hippolytus then lives on as
       Virbius in the grove of Egeria (7.774–777, same page).
+
+  - id: b7-774
+    passage: "7.774–777"
+    volume: aeneid-2
+    pages: [69]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      Trivia hides Hippolytus in a secret place and sends him to the nymph
+      Egeria and her grove. There, alone in the woods of Italy, he is to live
+      out his days under the name of Virbius.
+    quotes:
+      - text: "kindly goddess, hides Hippolytus in a secret dwell- ing"
+        page: 69
+      - text: "alone, amid Italian woods, he might live out his inglorious days, and take the altered name of Virbius"
+        page: 69
+    names: ["Trivia", "Hippolytus", "Egeria", "Virbius"]
+    note: >-
+      The poet speaks. Trivia is Diana, whose love is named at 7.769. The
+      healer who revived him has just been struck down (b7-765).
 
 silent:
   - topic: names

@@ -10,18 +10,20 @@ An overview in three parts: the sources that were harvested; what they have on e
 |---|---|---|---|---|---|---|---|
 | 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 9 | 14 | `siblings`, `consorts`, `children`, `birth`, `myth`, `festivals` |
 | 20 | `book-of-the-dead-renouf` | [book-of-the-dead-renouf.yaml](book-of-the-dead-renouf.yaml) | 2026-12-28 | full | 3 | 4 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
-| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 5 | 10 | `parents`, `consorts`, `birth`, `festivals` |
+| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 8 | 18 | `parents`, `consorts`, `birth`, `festivals` |
 | 23 | `isis-and-osiris` | [isis-and-osiris.yaml](isis-and-osiris.yaml) | 2026-12-28 | full | 1 | 2 | `names`, `symbols`, `parents`, `consorts`, `festivals`, `appearance` |
 | 25 | `herodotus` | [herodotus.yaml](herodotus.yaml) | 2026-12-28 | full | 11 | 17 | `parents`, `consorts`, `appearance` |
 | 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-28 | full | 1 | 1 | `names`, `domains`, `symbols`, `parents`, `consorts`, `myth`, `appearance` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 11 | 15 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 25 | 33 | – |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 1 | 4 | – |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 26 | 34 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-28 | full | 4 | 8 | `parents`, `myth`, `worship`, `festivals` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-28 | full | 12 | 17 | `siblings`, `myth`, `festivals` |
 
 Not read, where the coverage is partial:
 
 - `edition-notes`: The notes of Renouf and Naville in book-of-the-dead-renouf were not gone through beyond the pages that were reported; Budge's introduction to the Book of the Dead was only searched for the names.
+- `smith`: Everything but the passages below.
 - `gods-of-the-egyptians`: The hits outside the pages read whole were seen in a list made by script, a few lines around each name; the lists of names (vol. 1 pp. 79–86, 98–100, 177–262; vol. 2 pp. 175–185, 291–345) and Plutarch's text (vol. 2 pp. 186–194) were not searched line by line.
 
 No evidence file here yet, of the sources that cover this pantheon: `egipt-starozytny`, `golden-ass`, `herodot`, `swiecicki`, `originals`.
@@ -44,6 +46,7 @@ No topic is one that every source above is silent on.
 - `edition-notes#bu-90` `legends-of-the-gods p. 90`: Nekhebet is the goddess of the South and Uatchet the goddess of the North. They are the 'two Uraei-goddesses', whose place was above the brow of the…
 - `edition-notes#me-288` `thrice-greatest-hermes-1 p. 288`: Wadjet: the city Boutos in Plutarch is generally taken for Buto. Its Egyptian name was Per-Uatchit.
 - `edition-notes#re-49` `book-of-the-dead-renouf p. 49`: Wadjet: the name Uat'it means 'the pale one' and is a name of the Dawn; in chapter 17 the fiery dawn is meant.
+- `smith#buto-1` `Buto`: Buto is an Egyptian divinity whom the Greeks identified with their Leto. She was worshipped above all in the town of Buto, which has its name from…
 - `gods-of-the-egyptians#t1` `vol-1 p. 24`: The uraeus goddess Uatchet had the great centre of her worship at Per-Uatchet (Buto) in the Delta, and the vulture goddess Nekhebet at the city of…
 - `gods-of-the-egyptians#t3` `vol-1 p. 329`: One of the names of a king was his name as lord of the shrines of Nekhebet and Uatchit.
 - `gods-of-the-egyptians#t8` `vol-1 p. 440`: Nekhebet was the right eye of the sun during his journey in the Underworld, and Uatchet his left eye. As a form of the primeval abyss Nekhebet is…
@@ -192,7 +195,7 @@ Silent:
 
 ### `myth`
 
-10 passages in 2 stories: under "By story" below.
+13 passages in 2 stories: under "By story" below.
 
 Silent:
 
@@ -218,6 +221,7 @@ Silent:
 - `edition-notes#bd-lxiii` `book-of-the-dead-1 p. lxiii`: Wadjet: a pyramid text of King Pepi II speaks of Uatchit who dwells in Tep.
 - `edition-notes#me-288` `thrice-greatest-hermes-1 p. 288`: Wadjet: the city Boutos in Plutarch is generally taken for Buto. Its Egyptian name was Per-Uatchit.
 - `edition-notes#mu-403` `mythology-of-all-races-12 p. 403`: Both goddesses are sometimes shown as vultures. Buto (Wadjet) seems at first to have ruled only one quarter of her city, called Pe. 'The Goddess of…
+- `smith#buto-1` `Buto`: Buto is an Egyptian divinity whom the Greeks identified with their Leto. She was worshipped above all in the town of Buto, which has its name from…
 - `gods-of-the-egyptians#t1` `vol-1 p. 24`: The uraeus goddess Uatchet had the great centre of her worship at Per-Uatchet (Buto) in the Delta, and the vulture goddess Nekhebet at the city of…
 - `gods-of-the-egyptians#t2` `vol-1 p. 93`: Uatchet became the head of the company of gods at Per-Uatchet, and Nekhebet at her own city. The priests of Heliopolis themselves counted Uatchet…
 - `gods-of-the-egyptians#t5` `vol-1 p. 439`: Nekhebet was declared to be the daughter of Ra and the "divine wife of Khent Amenti". Her shrine stood where the village of El-Kab is now, and later…
@@ -238,6 +242,7 @@ Silent:
 
 - `herodotus#b59` `2.59`: The fifth of the great yearly assemblies of the Egyptians is held at Buto for Leto, that is Wadjet.
 - `herodotus#b63` `2.63`: At Buto the people who come together every year only offer sacrifice.
+- `smith#buto-1` `Buto`: Buto is an Egyptian divinity whom the Greeks identified with their Leto. She was worshipped above all in the town of Buto, which has its name from…
 - `gods-of-the-egyptians#t16` `vol-1 p. 444`: Under the name of Apt Uatchet was regarded as the goddess of the eleventh month of the Egyptian year.
 
 Silent:
@@ -288,6 +293,7 @@ Silent:
 - `herodotus#b133` `2.133`: The oracle of Buto told King Mykerinos that he had only six years to live. When he complained, it answered that he had not done what was fated: Egypt…
 - `herodotus#b152` `2.152`: The oracle of Leto at Buto, the most truthful in Egypt, told Psammetichos that vengeance would come when men of bronze appeared from the sea. Then…
 - `herodotus#b156c` `2.156`: Apollo and Artemis are children of Dionysos and Isis; Leto became their nurse and saviour.
+- `gods-of-the-egyptians#t26` `vol-2 p. 138`: Khent-Amenti is one of the two commonest titles of Osiris.
 
 ## By story
 
@@ -304,5 +310,8 @@ Silent:
 - `legends-of-the-gods#w1` `p. 63`: Horus of Behutet becomes the Winged Disk at the front of the Boat of Ra. He sets both goddesses, Nekhebet and Uatchet, beside him as two serpents, to…
 - `legends-of-the-gods#w2` `p. 91`: In Ta-sti he does so again: Nekhebit and Uatchit are with him in the form of serpents. The fiends lose their boldness through fear and die…
 - `legends-of-the-gods#w3` `p. 91`: The gods praise the deed done by means of the two Serpent Goddesses. Ra Heru-khuti says that the great one of the two shall be called Ur-Uatchti.
+- `legends-of-the-gods#w5` `p. 57`: Ra-Harmachis tells Heru-Behutet, the son who came forth from him, to overthrow the enemies at once. Heru-Behutet flies up to the horizon in the form…
+- `legends-of-the-gods#w6` `p. 61`: The enemies of Ra rush into the water and take the forms of crocodiles and hippopotami. Heru-Behutet and his followers strike them with iron spears…
+- `legends-of-the-gods#w7` `p. 65`: Heru-Behutet makes a great overthrow among the enemies. Those who are left try to escape, their hearts full of fear of him.
 - `gods-of-the-egyptians#t17` `vol-1 p. 479`: In the form of a winged disk Horus of Behutet took with him Nekhebet and Uatchit in the form of two serpents, that they might destroy the crocodiles…
 - `gods-of-the-egyptians#t18` `vol-1 p. 483`: Later the two serpents were to consume with fire the rebels who still remained. Thoth put the winged sun-disk with uraei into the sanctuaries of all…

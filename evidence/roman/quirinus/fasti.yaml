@@ -9,6 +9,10 @@ search:
   - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
   - how: "One hit (scan page 117) is Frazer's critical note and goes into the notes"
   - how: "Romulus is taken in only where the lines call him Quirinus or tell how he became a god"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b3-43, b6-351, b6-797).
 coverage: full
 unread: ""
 
@@ -277,6 +281,61 @@ passages:
     names: [Quirinus, Fates]
     note: >-
       The editor's heading gives 29 June.
+
+  - id: b3-43
+    passage: "3.43–45"
+    volume: fasti-1
+    pages: [155]
+    topics: [parents, birth, myth]
+    story: birth-of-romulus-and-remus
+    says: >-
+      Before the year had run its course Silvia became a mother.
+    quotes:
+      - text: "Silvia became a mother"
+        page: 155
+    names: ["Silvia", "Vesta"]
+    note: >-
+      Her sons are Remus and Quirinus, named in the sentence before (3.41–42,
+      b3-41).
+
+  - id: b6-351
+    passage: "6.351–378"
+    volume: fasti-1
+    pages: [361, 363]
+    topics: [myth]
+    story: baker-jupiter
+    says: >-
+      The Gauls press hard on the Capitol and the siege has brought a famine.
+      Jupiter calls the gods together, and Mars complains of the shame of
+      Rome. Then Venus, Quirinus with the augur's staff and the striped gown,
+      and Vesta plead for their own Latium. Jupiter answers that Gaul will be
+      defeated.
+    quotes:
+      - text: "The Capitol was surrounded and hard pressed by the fierce Gauls"
+        page: 361
+      - text: "Rome lies at the foot of the Alpine foe"
+        page: 361
+      - text: "Then Venus and Quirinus, in the pomp of augur’s staff and striped gown, and Vesta pleaded hard for their own Latium"
+        page: 363
+      - text: "Gaul will be vanquished and will pay the penalty"
+        page: 363
+    names: ["Capitol", "Gauls", "Jupiter", "Mars", "Venus", "Quirinus", "Vesta", "Latium"]
+    note: >-
+      Mars speaks in 6.355–374. The wider frame of b6-375.
+
+  - id: b6-797
+    passage: "6.797"
+    volume: fasti-1
+    pages: [393]
+    topics: [festivals]
+    says: >-
+      The day after is the birthday of the Kalends of July.
+    quotes:
+      - text: "To-morrow is the birthday of the Kalends of July"
+        page: 393
+    names: ["Kalends of July"]
+    note: >-
+      It fixes the day of the temple of Quirinus (b6-795) at the end of June.
 
 silent:
   - topic: consorts

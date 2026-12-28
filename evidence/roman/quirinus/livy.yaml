@@ -8,6 +8,10 @@ search:
   - how: "Not harvested here: the birth, youth and reign of Romulus (1.3.10–1.15), which name no god but Mars, Jupiter and Neptune"
   - how: "Book 1 was not read through again for this page: the pages with the hits and the passages below were read, the rest was only searched"
   - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md: book 1); it was not harvested"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (l1-18-1, l1-18-9, l1-20-1).
 coverage: full
 unread: ""
 
@@ -156,6 +160,62 @@ passages:
     names: [Romulus]
     note: >-
       The thought of the sons of Ancus. Quirinus is not named.
+
+  - id: l1-18-1
+    work: history
+    passage: "1.18.1"
+    volume: livy-1
+    pages: [103]
+    topics: [other]
+    says: >-
+      Numa Pompilius had a great name for justice and piety. His home was
+      Cures, a town of the Sabines.
+    quotes:
+      - text: "Cures, a town of the Sabines, was his home"
+        page: 103
+    names: ["Numa Pompilius", "Cures", "Sabines"]
+    note: >-
+      Quirinus is not named. The passage says what Cures is, the town that the
+      Fasti link with his name.
+
+  - id: l1-18-9
+    work: history
+    passage: "1.18.9–10"
+    volume: livy-1
+    pages: [107]
+    topics: [other]
+    says: >-
+      The augur prays to Father Jupiter for signs that Numa Pompilius is to be
+      king in Rome. When they appear, Numa is declared king.
+    quotes:
+      - text: "upon their appearance Numa was declared king"
+        page: 107
+    names: ["Jupiter", "Numa Pompilius", "Numa"]
+    note: >-
+      Quirinus is not named. The passage says that the Numa who gave him a
+      flamen (l1-20-2) was king.
+
+  - id: l1-20-1
+    work: history
+    passage: "1.20.1–2"
+    volume: livy-1
+    pages: [111]
+    topics: [worship]
+    says: >-
+      Numa expected that a warlike nation would have more kings like Romulus
+      than like Numa. So that the sacred duties of the king should not be
+      neglected, he appointed a flamen for Jupiter as his perpetual priest,
+      and added two more, one for Mars and one for Quirinus.
+    quotes:
+      - text: "more kings like Romulus than like Numa"
+        page: 111
+      - text: "appointed a flamen for Jupiter, as his perpetual priest"
+        page: 111
+      - text: "To him he added two other flamens, one for Mars, the other for Quirinus"
+        page: 111
+    names: ["Flamen Dialis", "Romulus", "Numa", "Jupiter", "Mars", "Quirinus"]
+    note: >-
+      The wider frame of l1-20-2.
 
 silent:
   - topic: names

@@ -22,6 +22,10 @@ search:
       of every line; those marks and the line numbers of the Egyptian
       text stand inside some quotes, because the stored text has them
       there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (w5, w6, w7).
 coverage: full
 unread: ""
 
@@ -115,6 +119,67 @@ passages:
     names: [Uatchit, Nekhebit]
     note: >-
       The titles of King Tcheser.
+
+  - id: w5
+    passage: "p. 57"
+    volume: legends-of-the-gods
+    pages: [183]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Ra-Harmachis tells Heru-Behutet, the son who came forth from him, to
+      overthrow the enemies at once. Heru-Behutet flies up to the horizon in
+      the form of the great Winged Disk.
+    quotes:
+      - text: "Then the Majesty of Réa- Harmachis said unto thy divine Ka, O Heru-Behutet"
+        page: 183
+      - text: "O son of Ré, thou exalted one, who didst proceed"
+        page: 183
+      - text: "the horizon in the form of the great Winged Disk"
+        page: 183
+    names: ["Ra", "Heru-Khuti", "Réa-Harmachis", "Heru-Behutet"]
+    note: >-
+      Nekhebit and Uatchit are not named: they join him on p. 63 (w1).
+
+  - id: w6
+    passage: "p. 61"
+    volume: legends-of-the-gods
+    pages: [187]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      The enemies of Ra rush into the water and take the forms of crocodiles
+      and hippopotami. Heru-Behutet and his followers strike them with iron
+      spears and chains.
+    quotes:
+      - text: "the enemies [of Ra] rushed into the water, and they took the forms of [croco- diles and] hippopotami"
+        page: 187
+      - text: "when Heru-Behutet arrived"
+        page: 187
+      - text: "they smote the crocodiles and the hippopotami"
+        page: 187
+    names: ["Ra", "Ra-Heru-Khuti", "Heru-Behutet", "Thoth"]
+    note: >-
+      The two goddesses are not named on this page.
+
+  - id: w7
+    passage: "p. 65"
+    volume: legends-of-the-gods
+    pages: [191]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet makes a great overthrow among the enemies. Those who are
+      left try to escape, their hearts full of fear of him.
+    quotes:
+      - text: "And Heru-Behutet made a great overthroy among them"
+        page: 191
+      - text: "hearts were stricken through fear of him"
+        page: 191
+    names: ["Heru-Behutet", "Ra"]
+    note: >-
+      The two goddesses are not named on this page. "overthroy" is stored for
+      "overthrow".
 
 silent:
   - topic: parents

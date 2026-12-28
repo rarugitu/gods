@@ -8,17 +8,23 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 16 | 39 | `children` |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 17 | 41 | `children` |
+| 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | partial | 1 | 3 | – |
+| 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-28 | partial | 2 | 3 | – |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 2 | 4 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 7 | 9 | `symbols`, `parents`, `siblings`, `children`, `birth`, `myth`, `appearance` |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 2 | 2 | `names`, `symbols`, `parents`, `siblings`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `metamorphoses`: Everything but the passages below.
+- `livy`: Everything but the passages below.
+- `edition-notes`: Everything but the passages below.
 - `smith`: The hits in articles about persons were seen only in the lines around the name. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at.
 
-No evidence file here yet, of the sources that cover this pantheon: `aeneid`, `eneida`, `metamorphoses`, `przemiany`, `livy`, `edition-notes`, `originals`, `hyginus`.
+No evidence file here yet, of the sources that cover this pantheon: `aeneid`, `eneida`, `przemiany`, `originals`, `hyginus`.
 
-Every source above is silent on: `children`.
+No topic is one that every source above is silent on.
 
 ## By topic
 
@@ -98,7 +104,7 @@ Silent:
 
 ### `myth`
 
-4 passages in 3 stories: under "By story" below.
+5 passages in 4 stories: under "By story" below.
 
 Silent:
 
@@ -148,15 +154,24 @@ Silent:
 
 ### `variant`
 
-No passage.
+- `metamorphoses#b10-725` `10.725–735`: Venus promises that her grief for Adonis shall have a lasting monument: his blood shall be changed to a flower. She sprinkles the blood with nectar… Note: The goddess who speaks is Venus, who is not named in these lines; the editor's index says it (edition-notes#me-p432). Disagrees with fasti#b5-221…
 
 ### `other`
 
 - `fasti#b5-213` `5.213–220`: The colours in her garden cannot be counted. When the dew is off, the Hours in dappled clothes gather her gifts in light baskets, and the Graces twine…
+- `fasti#b5-191` `5.191–194`: The poet asks the goddess to tell him herself who she is, for the opinion of men is fallacious. She answers, and while she speaks her lips breathe…
+- `livy#l1-18-10` `history 1.18.10`: When the signs that the augur had asked for appeared, Numa was declared king.
+- `livy#l1-20-1` `history 1.20.1–2`: Numa turned to the appointment of priests. So that the sacred duties of the king should not be neglected, he appointed a flamen for Jupiter as his…
+- `edition-notes#me-p432` `metamorphoses-2 p. 432`: Adonis was the son of Myrrha by her father Cinyras. Venus loved him for his beauty; a boar killed him, and from his blood Venus made the anemone…
+- `edition-notes#me-p500` `metamorphoses-2 p. 500`: Zephyrus is the west wind.
 - `smith#flora-4` `Flora`: Writers who wanted to bring the Roman religion into contempt told that Flora had been a courtesan like Acca Laurentia, who left a large property to…
 - `smith#flora-5` `Flora`: The likeness of the names Flora and Chloris led the later Romans to identify the two goddesses.
 
 ## By story
+
+### `adonis`
+
+- `metamorphoses#b10-725` `10.725–735`: Venus promises that her grief for Adonis shall have a lasting monument: his blood shall be changed to a flower. She sprinkles the blood with nectar…
 
 ### `birth-of-mars`
 

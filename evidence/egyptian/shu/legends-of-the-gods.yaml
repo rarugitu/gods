@@ -22,6 +22,10 @@ search:
       of every line; those marks and the line numbers of the Egyptian
       text stand inside some quotes, because the stored text has them
       there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (r1, r2).
 coverage: full
 unread: ""
 
@@ -339,6 +343,43 @@ passages:
     names: [Horus, Shu]
     note: >-
       The speaker is Isis, lamenting over Horus.
+
+  - id: r1
+    passage: "p. 51"
+    volume: legends-of-the-gods
+    pages: [177]
+    topics: [myth]
+    story: ra-and-isis
+    says: >-
+      Ra, bitten by a serpent, is asked by Isis for his name. He answers with
+      his deeds: he is the maker of the heavens and the earth.
+    quotes:
+      - text: "Isis said unto Ra, “O my divine father, tell me thy name"
+        page: 177
+      - text: "[And Ra said], “I am the maker of the heavens and the earth"
+        page: 177
+    names: ["Isis", "Ra"]
+    note: >-
+      Ra speaks. Shu is not named.
+
+  - id: r2
+    passage: "p. 53"
+    volume: legends-of-the-gods
+    pages: [179]
+    topics: [myth]
+    story: ra-and-isis
+    says: >-
+      Ra goes on: he is Khepera in the morning, Ra at noon and Temu in the
+      evening.
+    quotes:
+      - text: "I am Khepera in the morning, and Ra"
+        page: 179
+      - text: "at the time of his culmination (i.e., noon), and Temu"
+        page: 179
+    names: ["Khepera", "Ra", "Temu"]
+    note: >-
+      Ra speaks to Isis (p. 51). Shu is not named: the words link Khepera,
+      from whom he comes in the creation stories, with Ra.
 
 silent:
   - topic: festivals

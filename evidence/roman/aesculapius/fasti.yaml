@@ -7,6 +7,10 @@ search:
   - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for the ten Roman pages of phase 3"
   - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
   - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b1-165, b2-47, b6-739).
 coverage: full
 unread: ""
 
@@ -103,6 +107,71 @@ passages:
       addition; the Latin of 6.761 has only "deus est", "he is a god".
       Clymenus has a kingdom of the dead in the sense of the lines; the page
       does not explain the name.
+
+  - id: b1-165
+    passage: "1.165–175"
+    volume: fasti-1
+    pages: [51]
+    topics: [festivals]
+    says: >-
+      The poet asks why the first day of the year is not free from lawsuits.
+      Janus answers that he gave the birthday of the year to business, so that
+      the whole year should not be idle. The poet asks too why he offers to
+      Janus first and why glad words are spoken on his Calends.
+    quotes:
+      - text: "Next I wondered why the first day was not exempt from lawsuits"
+        page: 51
+      - text: "the birthday of the year"
+        page: 51
+      - text: "why are glad words spoken on thy Calends"
+        page: 51
+    names: ["Janus"]
+    note: >-
+      The poet talks with Janus. Aesculapius is not named: the lines say that
+      the day of his temple (fasti#b1-289) is the first of the year, the
+      Calends of Janus.
+
+  - id: b2-47
+    passage: "2.47–51"
+    volume: fasti-1
+    pages: [93]
+    topics: [other]
+    says: >-
+      In the old order the month of Janus was the first, as it is now, and the
+      month that follows January was the last. The month of Janus came first
+      because the door comes first.
+    quotes:
+      - text: "the month that follows January"
+        page: 93
+      - text: "For the month of Janus came first because the door"
+        page: 93
+    names: ["Janus", "January", "Terminus"]
+    note: >-
+      Aesculapius is not named: the lines say that the month of Janus is
+      January.
+
+  - id: b6-739
+    passage: "6.739–745"
+    volume: fasti-1
+    pages: [389]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      Hippolytus, cursed by Theseus, was on his way to Troezen when a bull
+      parted the waters before him. The horses took fright and dragged him
+      over the crags; tangled in the reins, he gave up the ghost, to Diana's
+      great rage.
+    quotes:
+      - text: "the youth was journeying to Troezen"
+        page: 389
+      - text: "Fear seized the startled steeds; in vain their master held them back, they dragged him along the crags and flinty rocks"
+        page: 389
+      - text: "till he gave up the ghost, much to Diana’s rage"
+        page: 389
+    names: ["Phaedra", "Theseus", "Troezen", "Hippolytus", "Diana"]
+    note: >-
+      The poet speaks. The son of Coronis raises him in the next lines
+      (b6-745).
 
 silent:
   - topic: names

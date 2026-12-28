@@ -8,11 +8,11 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 31 | 60 | `parents`, `siblings`, `consorts`, `festivals` |
+| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 32 | 62 | `parents`, `siblings`, `consorts`, `festivals` |
 | 20 | `book-of-the-dead-renouf` | [book-of-the-dead-renouf.yaml](book-of-the-dead-renouf.yaml) | 2026-12-28 | full | 6 | 10 | `parents`, `siblings`, `consorts`, `birth`, `worship`, `festivals`, `appearance` |
-| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 18 | 29 | `festivals` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 13 | 20 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 22 | 26 | – |
+| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 20 | 33 | `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 14 | 21 | – |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 23 | 30 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-28 | full | 10 | 14 | `siblings`, `worship`, `festivals`, `appearance` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-28 | full | 20 | 28 | `festivals` |
 
@@ -99,6 +99,7 @@ No topic is one that every source above is silent on.
 - `legends-of-the-gods#h2` `p. 177`: The right eye of Horus is like Shu and his left eye like Tefnut, the children of Ra.
 - `edition-notes#bd-215` `book-of-the-dead-1 p. 215`: The blossoms of Shu are the rays of the sun.
 - `edition-notes#mu-369` `mythology-of-all-races-12 p. 369`: How the name was spoken is not quite certain; it may be Shou. The Egyptians played on it with words for 'to spit out', and perhaps with 'to be dry'…
+- `edition-notes#bd-318` `book-of-the-dead-2 p. 318`: The supports of Shu are the four pillars at the south, north, west and east of heaven, on which the heavens were believed to rest.
 - `gods-of-the-egyptians#s13` `vol-2 p. 89`: Shu is shown as a man who wears on his head one feather, or two, or four; the sign of the feather is read shu. When he has no feather he bears the…
 - `gods-of-the-egyptians#s18` `vol-2 p. 92`: The four pillars which held up the sky at the four cardinal points were called the "pillars of Shu". Shu was the breath of the god Ra.
 - `breasted#b112` `p. 112`: Shu and Tefnut are the 'two lions' to whom the dead king is led.
@@ -194,7 +195,7 @@ Silent:
 
 ### `myth`
 
-38 passages in 12 stories: under "By story" below.
+41 passages in 13 stories: under "By story" below.
 
 ### `worship`
 
@@ -234,6 +235,7 @@ Silent:
 - `edition-notes#bd-50` `book-of-the-dead-1 p. 50`: The double Lion-god is the god Shu and the goddess Tefnut.
 - `gods-of-the-egyptians#s13` `vol-2 p. 89`: Shu is shown as a man who wears on his head one feather, or two, or four; the sign of the feather is read shu. When he has no feather he bears the…
 - `gods-of-the-egyptians#s14` `vol-2 p. 89`: As god of the space between the earth and the sky Shu holds up the sky with his two hands, one at the place of sunrise and the other at the place of…
+- `gods-of-the-egyptians#s23` `vol-2 p. 97–98`: Several papyri have pictures of the first act of creation. Seb lies on the ground; beside him stands Shu, who holds up on his raised hands the heavens…
 - `mueller#m44` `p. 44`: Shu is the space of air that keeps heaven apart from the earth and the ocean. He is often shown as a man who lifts the sky with his hands or holds one…
 - `mueller#m44c` `p. 44`: At first Shu had the shape of a lion. That is why the town where he was worshipped was called Leontopolis.
 - `mueller#m44d` `p. 44`: Tefenet, a lioness, is the twin sister and the wife of Shu.
@@ -270,6 +272,7 @@ Silent:
 - `book-of-the-dead#c133v` `chapters 133 p. 403`: In a picture of the boat of the sun Shu sits, human-headed, with Tefnut, Seb, Nut, Osiris, Isis and Hathor, and with the hawk-headed Horus.
 - `book-of-the-dead#c154a` `chapters 154 p. 519`: A man who decays perishes in the sight of the god Shu, as do every god and goddess, bird, fish and creeping thing.
 - `book-of-the-dead#c154b` `chapters 154 p. 520`: The dead man says that he will not decay nor see corruption before the eye of the god Shu.
+- `book-of-the-dead#c125b` `chapters 125 p. 375–376`: In the hall of double Maati each part of the door asks the dead man for its name before it lets him in. The guardian of the leaf of the door is named…
 - `book-of-the-dead-renouf#r125` `125 p. 219`: A part of the door of the judgment hall is called 'The Knee of Shu, which he hath lent for the support of Osiris'.
 - `book-of-the-dead-renouf#r130` `130 p. 257`: When the doors of the boats of the sun are opened, he scents Shu and sets Tefnut in motion.
 - `book-of-the-dead-renouf#r154` `154 p. 322–323`: Whoever among gods, birds, fishes and all animals has lost the eye of Shu is powerless. The dead man says that he does not lose it and does not decay.
@@ -332,6 +335,11 @@ Silent:
 
 - `gods-of-the-egyptians#s2` `vol-1 p. 260`: In the last hour of the night a red disk stands in the wall of thick darkness, and from it comes a human head, the "image of Shu", who stretches out…
 
+### `ra-and-isis`
+
+- `legends-of-the-gods#r1` `p. 51`: Ra, bitten by a serpent, is asked by Isis for his name. He answers with his deeds: he is the maker of the heavens and the earth.
+- `legends-of-the-gods#r2` `p. 53`: Ra goes on: he is Khepera in the morning, Ra at noon and Temu in the evening.
+
 ### `ra-leaves-the-earth`
 
 - `legends-of-the-gods#d2` `p. 25`: The god Nu tells his son Shu to be the Eye for his father and to avenge him.
@@ -352,6 +360,7 @@ Silent:
 - `edition-notes#bd-93` `book-of-the-dead-1 p. 93`: Shu was the first-born son of Ra by the goddess Hathor, the sky. He stood for the light. He lifted up the sky, Nut, from the earth, Seb, and placed it…
 - `edition-notes#re-43` `book-of-the-dead-renouf p. 43`: Seb, the earth, and Nut, the sky, sleep in each other's arms at night. Shu, the daylight at sunrise and the son of Ra, parts them and raises the sky…
 - `gods-of-the-egyptians#s22` `vol-2 p. 98`: Shu put himself between the bodies of Seb and Nut and lifted Nut up on his raised hands, and so formed the earth and the sky. This act brought into…
+- `gods-of-the-egyptians#s23` `vol-2 p. 97–98`: Several papyri have pictures of the first act of creation. Seb lies on the ground; beside him stands Shu, who holds up on his raised hands the heavens…
 - `breasted#b11` `p. 10–11`: Shu, god of the air, separated the earth from the sky. After that he went on holding up the sky, standing with his feet on the earth. A falcon brought…
 
 ### `shu-at-ombos`

@@ -8,6 +8,10 @@ search:
   - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
   - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
   - how: "Two hits (scan page 103) are Frazer's critical note on the gate and go into the notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b5-107, b6-527, b6-551).
 coverage: full
 unread: ""
 
@@ -239,6 +243,56 @@ passages:
         page: 375
     names: [Ino, Leucothea, Matuta, Portunus, Palaemon]
     note: ""
+
+  - id: b5-107
+    passage: "5.107–109"
+    volume: fasti-1
+    pages: [293]
+    topics: [other]
+    says: >-
+      Calliope ends her speech and is praised by her sisters. The poet does
+      not know which Muse to follow and asks for the favour of them all.
+    quotes:
+      - text: "Calliopea ended in her turn"
+        page: 293
+      - text: "May the favour of all the Muses alike attend me"
+        page: 293
+    names: ["Calliopea", "Muses"]
+    note: >-
+      These lines say who has told of Evander and his prophetic mother at
+      5.91–98 (b5-91).
+
+  - id: b6-527
+    passage: "6.527–530"
+    volume: fasti-1
+    pages: [373]
+    topics: [myth]
+    story: ino-becomes-matuta
+    says: >-
+      The name of Ino was on many lips. It is said that she entered the home
+      of loyal Carmentis as a guest and stilled her long hunger there.
+    quotes:
+      - text: "Ino, was on many lips. It is said that as a guest thou didst enter the home of loyal Carmentis"
+        page: 373
+    names: ["Rumour", "Ino", "Carmentis"]
+    note: >-
+      The poet speaks to Ino. The meal follows in b6-529.
+
+  - id: b6-551
+    passage: "6.551–554"
+    volume: fasti-1
+    pages: [375]
+    topics: [other]
+    says: >-
+      The goddess hates female slaves. One of the handmaids of the daughter of
+      Cadmus used to lie with her husband Athamas.
+    quotes:
+      - text: "One of thy handmaids, daughter of Cadmus, used often to submit"
+        page: 375
+    names: ["Cadmus", "Athamas"]
+    note: >-
+      The poet speaks to Ino, now Matuta; the passage says whose daughter the
+      guest of Carmentis is. Carmentis is not named.
 
 silent:
   - topic: consorts

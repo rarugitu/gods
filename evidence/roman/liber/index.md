@@ -10,7 +10,8 @@ An overview in three parts: the sources that were harvested; what they have on e
 |---|---|---|---|---|---|---|---|
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 12 | 16 | `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 21 | 46 | `siblings`, `children` |
-| 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | partial | 11 | 22 | `birth` |
+| 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | partial | 14 | 30 | – |
+| 12 | `przemiany` | [przemiany.yaml](przemiany.yaml) | 2026-12-28 | partial | 1 | 2 | – |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 5 | 8 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 7 | 11 | `symbols`, `children`, `birth`, `myth`, `appearance` |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 1 | 1 | `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
@@ -18,12 +19,13 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 Not read, where the coverage is partial:
 
-- `metamorphoses`: The passages on Semele, Pentheus, the sailors and the daughters of Minyas (3.259–315, 3.528–733, 4.31–415) were seen in the search, but not harvested: they are Greek matter without a word on the Italian god.
+- `metamorphoses`: The passages on Semele, Pentheus, the sailors and the daughters of Minyas (3.262–309, 3.528–733, 4.31–415) were seen in the search, but not harvested: they are Greek matter without a word on the Italian god.
+- `przemiany`: Everything but the passages below.
 - `edition-notes`: The footnotes on the text pages have no address in edition-notes and are not recorded. Read there: Miller on Metamorphoses 4.17 (metamorphoses-1, scan page 199: Liber either from liber, "the free", or from libo, he to whom libations of wine are poured); Fairclough on Aeneid 4.302 and 4.469 (aeneid-1, scan pages 443 and 453). Frazer's page heads ("Ariadne as Libera") and dated headings (17 March) have no address either. Of the many entries on Bacchus in Miller's index only those on his names were read whole, with the opening of the entry Bacchus; the by-names of the list at Metamorphoses 4.11–15 other than Lyaeus are Greek and were left out. The rest of each index was not read.
 - `smith`: Of the 249 hits to read only those that the name map gives to the god, and those of the forms Libera, Liberum and Liberalia, were looked at. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at.
 - `hyginus`: The Greek fables with a hit were not all read again here; evidence/greek/dionysus/hyginus.yaml has them. They were left out on purpose.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `livy`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -39,6 +41,8 @@ No topic is one that every source above is silent on.
 - `fasti#b3-771` `3.771–778`: Boys receive the gown of liberty on his day. Perhaps because he always seems a boy and a youth; perhaps because he is a father, and fathers commend…
 - `metamorphoses#b3-519` `3.519–525`: Tiresias foretells to Pentheus that the new god Liber, son of Semele, will come, and that he will be torn to pieces if he does not honour him.
 - `metamorphoses#b4-4` `4.4–17`: At a feast of Bacchus in Thebes the servants are free from work, and the women put on skins, loosen their hair, wear garlands and carry the…
+- `metamorphoses#b3-513` `3.513–527`: Pentheus, son of Echion, who scoffs at the gods, mocks the seer Tiresias. Tiresias warns him that the new god Liber, son of Semele, will come, and…
+- `przemiany#b11-134` `11.134–136`: Midas lifts his hands to heaven and begs Father Leneus to forgive him, to have mercy and to save him from his glittering end.
 - `edition-notes#me-p467` `metamorphoses-2 p. 467`: Liber is an old Italian god who presided over planting and fruitfulness; later he was identified with the Greek Bacchus.
 - `edition-notes#me-p467-lyaeus` `metamorphoses-2 p. 467`: Lyaeus, a by-name of Bacchus, means the deliverer from care.
 - `edition-notes#ae-p532` `aeneid-2 p. 532`: Liber is the same as Bacchus. Lenaeus means "of the wine-press", "of Bacchus".
@@ -97,6 +101,8 @@ Silent:
 - `fasti#b3-715` `3.715–718`: The poet will not tell of Semele, to whom Jupiter came with his thunderbolts, nor how the boy was carried to his time in his father's body.
 - `fasti#b6-483` `6.483–488`: The poet calls on Bacchus, whose hair is twined with grapes and ivy. Semele was burned when Jupiter did as she asked. Ino, her sister, took the child…
 - `metamorphoses#b3-519` `3.519–525`: Tiresias foretells to Pentheus that the new god Liber, son of Semele, will come, and that he will be torn to pieces if he does not honour him.
+- `metamorphoses#b3-260` `3.260–261`: Juno is stung to know that Semele is pregnant with the seed of mighty Jove.
+- `metamorphoses#b3-310` `3.310–317`: Semele is consumed by the bolts of Jove. The babe, not yet fully formed, is taken from her womb and, if the report may be believed, sewn into his…
 - `edition-notes#ae-p517` `aeneid-2 p. 517`: Bacchus is the son of Jupiter and Semele, god of wine and of poets. The name also stands for the vine and for wine.
 - `smith#liber-5` `Liber`: Cicero calls Liber and Libera children of Ceres. The Romans identified Libera with Cora or Persephone, the daughter of Demeter (Ceres).
 - `hyginus#f224` `fabulae 224 p. 131–132`: In the list of those who from mortals became immortal: Liber, son of Jupiter and Semele, and Ariadne, daughter of Minos and Pasiphae, whom father…
@@ -146,17 +152,17 @@ Silent:
 - `fasti#b3-499` `3.499–506`: She says that his horns won her heart, as the horns of a bull won her mother's, and that he is said to have been born in the fire and snatched from it…
 - `fasti#b3-715` `3.715–718`: The poet will not tell of Semele, to whom Jupiter came with his thunderbolts, nor how the boy was carried to his time in his father's body.
 - `fasti#b6-483` `6.483–488`: The poet calls on Bacchus, whose hair is twined with grapes and ivy. Semele was burned when Jupiter did as she asked. Ino, her sister, took the child…
+- `metamorphoses#b3-310` `3.310–317`: Semele is consumed by the bolts of Jove. The babe, not yet fully formed, is taken from her womb and, if the report may be believed, sewn into his…
 
 Silent:
 
 - `aeneid`: Nothing.
-- `metamorphoses`: The birth from Semele and the thigh of Jove (3.259–315) is Greek matter and was not harvested here.
 - `smith`: The article Liber, read whole, says nothing on it
 - `bulfinch`: Both hits were read in context; neither tells it. Bacchus was not read for Liber.
 
 ### `myth`
 
-20 passages in 9 stories: under "By story" below.
+24 passages in 10 stories: under "By story" below.
 
 Silent:
 
@@ -256,6 +262,8 @@ Silent:
 - `fasti#b3-763` `3.763–770`: A woman kneads the cakes because Bacchus rouses bands of women with his thyrsus; an old one, because that age likes wine. She wears ivy, which is…
 - `fasti#b5-167` `5.167`: Some think that the Hyades nursed Bacchus.
 - `fasti#b6-483` `6.483–488`: The poet calls on Bacchus, whose hair is twined with grapes and ivy. Semele was burned when Jupiter did as she asked. Ino, her sister, took the child…
+- `metamorphoses#b3-260` `3.260–261`: Juno is stung to know that Semele is pregnant with the seed of mighty Jove.
+- `metamorphoses#b3-310` `3.310–317`: Semele is consumed by the bolts of Jove. The babe, not yet fully formed, is taken from her womb and, if the report may be believed, sewn into his…
 
 ### `daughters-of-anius`
 
@@ -274,6 +282,11 @@ Silent:
 
 - `metamorphoses#b11-85` `11.85–105`: Peasants bring the captive Silenus to King Midas, who had learnt the rites of Bacchus from Orpheus. Midas feasts him ten days and gives him back to…
 - `metamorphoses#b11-106` `11.106–145`: Bread, meat and wine turn to gold at his touch, and Midas, hungry and thirsty, begs the god for mercy. Bacchus takes the gift back and sends him to…
+- `przemiany#b11-134` `11.134–136`: Midas lifts his hands to heaven and begs Father Leneus to forgive him, to have mercy and to save him from his glittering end.
+
+### `pentheus`
+
+- `metamorphoses#b3-513` `3.513–527`: Pentheus, son of Echion, who scoffs at the gods, mocks the seer Tiresias. Tiresias warns him that the new god Liber, son of Semele, will come, and…
 
 ### `war-in-latium`
 

@@ -7,6 +7,10 @@ search:
   - how: "Read whole: Fortuna, Tyche, Praenestina, Primigenia, Redux, Automatia"
   - how: "Read in part, around the name: Tullius (Servius Tullius), Coriolanus, Salus, Equester, Pudicitia, Maximus (the temple of Fors Fortuna built by Carvilius), Catulus (Fortuna hujusce diei), Tuditanus"
   - how: "Read and left out: temples vowed by generals (Fortuna equestris, Fors Fortuna, hujusce diei, Primigenia), which are named without anything on the goddess; Greek statues of Tyche"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (fortuna-10, fortuna-11).
 coverage: partial
 unread: "The other hits were seen only in the lines around the name. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at."
 
@@ -185,6 +189,37 @@ passages:
       page 714) says that Salus was represented like Fortuna, with a rudder
       and a globe at her feet. Refs as printed: Pind. Ol. xii.; Paus. vii. 26.
       § 3; Artemid. ii. 37.
+
+  - id: fortuna-10
+    passage: "Amaltheia"
+    volume: smith-1
+    pages: [154]
+    topics: [symbols]
+    says: >-
+      The horn of plenty was often given as an attribute to the figures of
+      Tyche or Fortuna.
+    quotes:
+      - text: "horn of plenty was frequently given as an attribute to the representations of Tyche or Fortuna"
+        page: 154
+    names: ["Amaltheia", "Tyche", "Fortuna"]
+    note: >-
+      The horn is that of Amaltheia. Refs as printed: Paus. iv. cO. § 4, vii.
+      26. § 3.
+
+  - id: fortuna-11
+    passage: "Salus"
+    volume: smith-3
+    pages: [714]
+    topics: [symbols]
+    says: >-
+      The goddess Salus is shown, like Fortuna, with a rudder and with a globe
+      at her feet.
+    quotes:
+      - text: "represented, like Fortuna, with a rudder, a globe at her feet"
+        page: 714
+    names: ["Salus", "Fortuna"]
+    note: >-
+      Said of Salus as the goddess of the public welfare.
 
 silent:
   - topic: siblings

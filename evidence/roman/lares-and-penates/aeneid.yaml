@@ -7,6 +7,10 @@ search:
   - how: "The facing Latin pages of the poem were searched for Penates, Penatis, Penatibus and Lar in all its cases, and each place was compared with the English: the translation prints the name only at 3.12, 3.148 and 8.679 (Penates) and 5.744, 8.543 and 9.259 (Lar); elsewhere it says household gods, hearth-gods, home-gods, gods, or home"
   - how: "Read and left out as bare mentions: 2.320 and 8.11 (vanquished gods), 3.603 (gods of Ilium), 5.632 (household gods), 3.15 (the allied gods of Thrace); and 1.527, 4.21, 8.123 and 11.264, where the Latin Penates is a house"
   - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b1-1, b1-380, b1-483, b2-1, b2-268, b3-129, b3-179).
 coverage: full
 unread: ""
 
@@ -393,6 +397,151 @@ passages:
     note: >-
       Aeneas speaks. The Penates are not named; the gods he brings to Latium
       are those of 1.5–7.
+
+  - id: b1-1
+    passage: "1.1–6"
+    volume: aeneid-1
+    pages: [267]
+    topics: [myth, other]
+    story: wanderings-of-aeneas
+    says: >-
+      The poet sings of arms and of the man who, exiled by fate, came first
+      from the coasts of Troy to Italy. He suffered much on sea and land and
+      in war until he should build a city and bring his gods to Latium.
+    quotes:
+      - text: "Arms I sing and the man who first from the coasts of Troy, exiled by fate, came to Italy"
+        page: 267
+      - text: "till he should build a city and bring his gods to Latium"
+        page: 267
+    names: ["Troy", "Italy", "Juno", "Latium"]
+    note: >-
+      The man, Aeneas, is not named here. The wider frame of b1-5; the gods
+      are called only "his gods".
+
+  - id: b1-380
+    passage: "1.378–380"
+    volume: aeneid-1
+    pages: [293]
+    topics: [myth]
+    story: wanderings-of-aeneas
+    says: >-
+      Aeneas says who he is: he carries with him in his fleet his household
+      gods, snatched from the foe, and he is seeking Italy, his country.
+    quotes:
+      - text: "I am Aeneas the good, who carry with me in my fleet my house- hold gods, snatched from the foe"
+        page: 293
+      - text: "Italy I seek, my country"
+        page: 293
+    names: ["Aeneas", "Italy", "Jove"]
+    note: >-
+      Aeneas speaks to Venus, whom he does not know. b1-378 holds the first
+      two lines alone.
+
+  - id: b1-483
+    passage: "1.483–484"
+    volume: aeneid-1
+    pages: [301]
+    topics: [other]
+    says: >-
+      In the pictures that Aeneas looks at, Achilles has dragged Hector three
+      times round the walls of Troy and is selling the lifeless body for gold.
+    quotes:
+      - text: "Thrice had Achilles dragged Hector round the walls of Troy and was selling the lifeless body for gold"
+        page: 301
+    names: ["Achilles", "Hector", "Troy"]
+    note: >-
+      The household gods are not named. The passage says that Hector, who
+      gives them to Aeneas in the dream (b2-268), is dead.
+
+  - id: b2-1
+    passage: "2.1–2"
+    volume: aeneid-1
+    pages: [321]
+    topics: [other]
+    says: >-
+      All fall silent, and father Aeneas begins to speak from his high couch.
+    quotes:
+      - text: "from his lofty couch father Aeneas thus began"
+        page: 321
+    names: ["Aeneas"]
+    note: >-
+      The poet speaks. Books 2 and 3 are told by Aeneas himself; these lines
+      say who the "I" of b2-268 to b3-179 is.
+
+  - id: b2-268
+    passage: "2.268–292"
+    volume: aeneid-1
+    pages: [339, 341]
+    topics: [myth]
+    story: fall-of-troy
+    says: >-
+      In the first sleep of the night Hector appears to Aeneas, in tears, torn
+      and black with dust and blood. Aeneas greets him as the surest hope of
+      the Trojans. Hector tells him to flee: the foe holds the walls and Troy
+      is falling.
+    quotes:
+      - text: "there seemed to stand Hector, most sorrowful and shedding floods of tears"
+        page: 339
+      - text: "O surest hope of the Trojans"
+        page: 339
+      - text: "Ah, flee, goddess-born"
+        page: 339
+      - text: "Troy falls from her lofty height"
+        page: 341
+    names: ["Hector", "Achilles", "Troy"]
+    note: >-
+      Aeneas tells it. The words by which Hector hands over the household gods
+      follow at once (b2-293).
+
+  - id: b3-129
+    passage: "3.129–139"
+    volume: aeneid-1
+    pages: [383, 385]
+    topics: [myth]
+    story: wanderings-of-aeneas
+    says: >-
+      The crews cry "On to Crete and our forefathers!", and the ships reach
+      the ancient shores of the Curetes. Aeneas works on the walls of his
+      chosen city and calls it Pergamum. Suddenly a pestilence comes from the
+      sky, wasting bodies, trees and crops.
+    quotes:
+      - text: "On to Crete and our forefathers !"
+        page: 383
+      - text: "work on the walls of my chosen city, call it Pergamum"
+        page: 383
+      - text: "came a pestilence and season of death, to"
+        page: 383
+      - text: "the wasting of our bodies and the piteous ruin of trees and crops"
+        page: 385
+    names: ["Crete", "Curetes", "Pergamum"]
+    note: >-
+      Aeneas tells it. The household gods are not named; they appear to him in
+      the night after this (b3-148).
+
+  - id: b3-179
+    passage: "3.172–191"
+    volume: aeneid-1
+    pages: [387]
+    topics: [myth, worship]
+    story: wanderings-of-aeneas
+    says: >-
+      Awed by the vision and the voice of the gods, Aeneas rises, prays and
+      offers pure gifts on the hearth, and tells his father all. Anchises sees
+      his error and says that they should yield to Phoebus. They leave this
+      home too, some of them staying behind, and set sail.
+    quotes:
+      - text: "Awed by such a vision and the voice of gods"
+        page: 387
+      - text: "offer pure gifts upon the hearth"
+        page: 387
+      - text: "Let us yield to Phoebus and at his warning pursue the better course"
+        page: 387
+      - text: "This home, too, we quit and, leaving some behind, spread our sails"
+        page: 387
+    names: ["Anchises", "Cassandra", "Hesperia", "Phoebus"]
+    note: >-
+      Aeneas tells it. The home they leave is the one in Crete (b3-129).
+      b3-172 holds the first lines alone.
 
 silent:
   - topic: parents

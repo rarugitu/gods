@@ -14,6 +14,10 @@ search:
   - how: >-
       The endnotes (scan pp. 469–536) were searched for the name and are
       not harvested, since they stand outside the text
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (m100, m163).
 coverage: full
 unread: ""
 
@@ -278,6 +282,38 @@ passages:
     note: >-
       Quoted: the hymn to Amen-Re' in the papyrus at Cairo. The second
       quote is Müller's.
+
+  - id: m100
+    passage: "p. 100"
+    volume: mythology-of-all-races-12
+    pages: [126]
+    topics: [other]
+    says: >-
+      The goddess of justice is called the daughter of the sun-god Re'.
+    quotes:
+      - text: "the daughter of (the sun-god) Re'"
+        page: 126
+    names: ["Re'"]
+    note: >-
+      Müller's words, about the goddess of the West and of justice. Min is not
+      named: the line says that Re' is the sun-god.
+
+  - id: m163
+    passage: "p. 163"
+    volume: mythology-of-all-races-12
+    pages: [193]
+    topics: [symbols, worship]
+    says: >-
+      Little is known about the bull of Min, which was perhaps white.
+    quotes:
+      - text: "Regarding the (white?) bull of Min"
+        page: 193
+      - text: "we know little"
+        page: 193
+    names: ["Min"]
+    note: >-
+      Müller's words, in his chapter on the worship of animals. The sentence
+      names other sacred cattle too. See m139d (p. 139).
 
 silent:
   - topic: myth

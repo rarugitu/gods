@@ -7,6 +7,10 @@ search:
   - how: "Virgil never calls her Perenna, never makes her a goddess and does not tell what became of her after Dido's death. This file holds what he says of Dido's sister, for a page that gets the connection from another source"
   - how: "In book 4 the scan pages 423, 425, 427, 451, 453, 455, 463, 465, 467 and 469 were read whole; the places where she is only my sister were read with them"
   - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b1-344, b1-613, b4-1).
 coverage: full
 unread: ""
 
@@ -135,6 +139,64 @@ passages:
       Anna is not named in these lines; she is the sister of 4.634. Nothing
       more is told of her in the poem.
 
+  - id: b1-344
+    passage: "1.344–347"
+    volume: aeneid-1
+    pages: [291]
+    topics: [siblings]
+    says: >-
+      Dido loved her husband Sychaeus dearly; her father had given her to him
+      as a maiden. The kingdom of Tyre was held by her brother Pygmalion, a
+      monster of crime.
+    quotes:
+      - text: "fondly loved by unhappy Dido"
+        page: 291
+      - text: "the kingdom of Tyre was in the hands of her brother Pygmalion"
+        page: 291
+    names: ["Sychaeus", "Dido", "Tyre", "Pygmalion"]
+    note: >-
+      Venus speaks to Aeneas. Anna is not named: she is Dido's sister (4.8–9,
+      b4-8), and Pygmalion is Dido's brother.
+
+  - id: b1-613
+    passage: "1.613–622"
+    volume: aeneid-1
+    pages: [309, 311]
+    topics: [parents]
+    says: >-
+      Sidonian Dido is amazed at the sight of Aeneas. She remembers how Teucer
+      came to Sidon, when her father Belus was laying waste Cyprus and held it
+      under his rule.
+    quotes:
+      - text: "Sidonian Dido was amazed"
+        page: 309
+      - text: "my father Belus was then wasting rich Cyprus, and held it under his victorious sway"
+        page: 311
+    names: ["Dido", "Aeneas", "Teucer", "Sidon", "Belus", "Cyprus"]
+    note: >-
+      Dido speaks from "What fate pursues thee" on. Anna is not named: Belus
+      is the father of Dido, whose sister Anna is (4.8–9, b4-8).
+
+  - id: b4-1
+    passage: "4.1–9"
+    volume: aeneid-1
+    pages: [423]
+    topics: [siblings, myth]
+    story: aeneas-and-dido
+    says: >-
+      The queen, long struck by love, finds no rest: the looks and words of
+      the hero stay fast in her heart. At dawn she speaks to her sister Anna
+      of the dreams that frighten her.
+    quotes:
+      - text: "But the queen, long since smitten with a grievous love-pang"
+        page: 423
+      - text: "Anna, my sister, what dreams thrill me with fears"
+        page: 423
+    names: ["Anna"]
+    note: >-
+      The queen is Dido; she is not named on this page. The wider frame of
+      b4-8.
+
 silent:
   - topic: names
     how: "The name Perenna does not occur."
@@ -152,3 +214,5 @@ silent:
     how: "Nothing."
   - topic: appearance
     how: "She is not described."
+  - topic: symbols
+    how: "No animal, plant or object is named as hers."

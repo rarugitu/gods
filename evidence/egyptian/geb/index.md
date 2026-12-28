@@ -10,11 +10,11 @@ An overview in three parts: the sources that were harvested; what they have on e
 |---|---|---|---|---|---|---|---|
 | 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 31 | 58 | `parents`, `siblings`, `birth`, `festivals` |
 | 20 | `book-of-the-dead-renouf` | [book-of-the-dead-renouf.yaml](book-of-the-dead-renouf.yaml) | 2026-12-28 | full | 7 | 12 | `names`, `parents`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
-| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 14 | 22 | `siblings`, `birth`, `festivals`, `appearance` |
+| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 18 | 30 | `siblings`, `birth`, `festivals`, `appearance` |
 | 23 | `isis-and-osiris` | [isis-and-osiris.yaml](isis-and-osiris.yaml) | 2026-12-28 | full | 3 | 3 | `domains`, `siblings`, `worship`, `appearance` |
 | 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-28 | full | 3 | 5 | `domains`, `worship`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 13 | 20 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 22 | 27 | – |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 15 | 24 | – |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 23 | 29 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-28 | full | 20 | 25 | `symbols`, `worship`, `festivals` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-28 | full | 16 | 21 | `birth`, `festivals` |
 
@@ -42,6 +42,7 @@ No topic is one that every source above is silent on.
 - `edition-notes#re-68` `book-of-the-dead-renouf p. 68`: Seb is above all the Erpa of the gods. The title cannot be translated without spoiling its sense.
 - `edition-notes#mu-368` `mythology-of-all-races-12 p. 368`: The oldest form of the god's name seems to have been Gebeb. Müller writes Qeb after the Greek forms; Seb, the reading of the first scholars of Egypt…
 - `edition-notes#bu-215` `legends-of-the-gods p. 215`: Kronos, with whom Rhea has a secret love in Plutarch's story, is the Earth-god, that is Keb.
+- `edition-notes#bu-7` `legends-of-the-gods p. 7`: Heru-khent-an-maati means the Blind Horus. The five gods, he and Osiris, Set, Isis and Nephthys, were all born at one time.
 - `gods-of-the-egyptians#g4` `vol-2 p. 51`: Khnemu had four rams' heads; the third was the head of Seb and stood for the Khnemu of Het-urt. According to Brugsch the four heads, of Ra, Shu, Seb…
 - `gods-of-the-egyptians#g5` `vol-2 p. 94`: Seb was the son of Shu and Tefnut, the brother and husband of Nut, and the father of Osiris and Isis, Set and Nephthys, and some say of one of the…
 - `gods-of-the-egyptians#g8` `vol-2 p. 95`: He is often styled the hereditary, tribal chief of the gods (erpat). In the Book of the Dead he is one of the gods who watch the weighing of the…
@@ -209,6 +210,7 @@ Silent:
 - `legends-of-the-gods#i2` `p. 167`: Horus is the son of the sublime god who proceeded from Keb.
 - `legends-of-the-gods#h1` `p. 173`: Thoth says to Horus that his father Keb commanded him to recite his spells and that his mother Nut gave them to him.
 - `legends-of-the-gods#h2` `p. 177`: Horus is called the son of Keb.
+- `legends-of-the-gods#c3` `p. 13`: In the second version of the History of Creation Shu and Tefnut bring forth Osiris, Heru-khenti-an-maa, Set, Isis and Nephthys, and these have many…
 - `isis-and-osiris#ch12b` `12`: Some say that a certain Pamyle was told by a voice to cry out the birth of Osiris; therefore she nursed him, and Kronos entrusted him to her.
 - `isis-and-osiris#ch12c` `12`: Of the five gods born to Rhea only Typhon and Nephthys were from Kronos. Osiris and Aroueris were from Helios, Isis from Hermes.
 - `diodorus#a2` `1 p. 22`: Saturn reigned, married his sister Rhea and begot Osiris and Isis. Others say that Jupiter and Juno were the parents of the five gods Osiris, Isis…
@@ -216,10 +218,12 @@ Silent:
 - `edition-notes#bd-18` `book-of-the-dead-1 p. 18`: Seb is the son of Shu and Tefnut, the husband of Nut, and the father by her of Osiris, Isis, Set, Nephthys and a 'Horus dwelling in darkness'.
 - `edition-notes#bu-xx` `legends-of-the-gods p. xx`: Keb, the Earth-god, is the child of Shu and Tefnut, as is Nut. His embraces caused Nut to bear five gods at one birth: Osiris, Horus, Set, Isis and…
 - `edition-notes#re-47` `book-of-the-dead-renouf p. 48`: The god Nehebkau is the son of Seb and Renenut.
+- `edition-notes#bu-7` `legends-of-the-gods p. 7`: Heru-khent-an-maati means the Blind Horus. The five gods, he and Osiris, Set, Isis and Nephthys, were all born at one time.
 - `gods-of-the-egyptians#g5` `vol-2 p. 94`: Seb was the son of Shu and Tefnut, the brother and husband of Nut, and the father of Osiris and Isis, Set and Nephthys, and some say of one of the…
 - `gods-of-the-egyptians#g16` `vol-2 p. 99`: Two passages of the Book of the Dead allude to a myth that is otherwise unknown: Osiris shut in his father Seb together with his mother Nut on the day…
 - `gods-of-the-egyptians#g18` `vol-2 p. 124`: In Plutarch's story Kronos is the Egyptian Seb. By him Rhea, the Egyptian Nut, the wife of Helios, the Egyptian Ra, was with child, and Osiris was…
 - `gods-of-the-egyptians#g22` `vol-2 p. 297`: Saa, the god of the intelligence, is said to have been begotten by Seb.
+- `gods-of-the-egyptians#g23` `vol-2 p. 109`: The five children of Nut, Osiris, Horus, Set, Isis and Nephthys, were born on the five extra days of the year, one on each: Osiris on the first…
 - `breasted#b9` `p. 9`: The Pyramid Texts know four children of Geb.
 - `breasted#b11` `p. 11`: Geb, god of the earth, and Nut, goddess of the sky, are the children of Shu and Tefnut. Their own children are Osiris, Set, Isis and Nephthys.
 - `breasted#b22` `p. 22`: The 'children of Geb' were covered with green plants, as Osiris is.
@@ -247,7 +251,7 @@ Silent:
 
 ### `myth`
 
-38 passages in 17 stories: under "By story" below.
+41 passages in 17 stories: under "By story" below.
 
 ### `worship`
 
@@ -303,6 +307,7 @@ Silent:
 - `book-of-the-dead-renouf#r136` `136 p. 270`: At the staircase by the Uarit of Nut, Seb and Nut bewail their hearts. Note: Budge translates the opposite: 'The hearts of Seb and Nut are glad' (136 p. 409).
 - `legends-of-the-gods#h1` `p. 173`: Thoth says to Horus that his father Keb commanded him to recite his spells and that his mother Nut gave them to him. Note: The hymn is spoken to Horus, who a few lines before comes forth from Osiris (p. 173): Keb as his father disagrees with that.
 - `legends-of-the-gods#h2` `p. 177`: Horus is called the son of Keb. Note: The speaker is Thoth (p. 175). In the same spell Horus the Elder is the son of Ra, and the father of Horus is Osiris.
+- `legends-of-the-gods#c3` `p. 13`: In the second version of the History of Creation Shu and Tefnut bring forth Osiris, Heru-khenti-an-maa, Set, Isis and Nephthys, and these have many… Note: Disagrees with the first version (p. 7, c1), where Seb and Nut are the parents of the five. Seb and Nut are not named on this page.
 - `isis-and-osiris#ch12c` `12`: Of the five gods born to Rhea only Typhon and Nephthys were from Kronos. Osiris and Aroueris were from Helios, Isis from Hermes. Note: Disagrees with legends-of-the-gods p. 7, where Seb and Nut bring forth all five. Budge says that Plutarch's Rhea is Nut and his Kronos Keb (Seb)…
 - `diodorus#a2` `1 p. 22`: Saturn reigned, married his sister Rhea and begot Osiris and Isis. Others say that Jupiter and Juno were the parents of the five gods Osiris, Isis… Note: The book gives two accounts of the parents; legends-of-the-gods p. 7 has Seb and Nut as parents of all five. The stored text prints 'Satam' for…
 - `gods-of-the-egyptians#g14` `vol-2 p. 98`: As a creative god Seb was identified with Tem and so, as Brugsch pointed out, became the "father of his father". Some attributes of Nut were assigned… Note: Disagrees with p. 94, where he is the son of Shu: here he stands before his own father.
@@ -320,9 +325,11 @@ Silent:
 - `book-of-the-dead#c169` `chapters 169 p. 573`: Seb has opened the dead man's blind eyes and given him the power to stretch out his legs.
 - `book-of-the-dead#bb658` `other-texts p. 658`: In the Book of Breathings a libation is made for the dead man in the Hall of Seb, and his soul is made divine in the House of Seb.
 - `legends-of-the-gods#h1` `p. 173`: Thoth says to Horus that his father Keb commanded him to recite his spells and that his mother Nut gave them to him.
+- `legends-of-the-gods#o5` `p. 97`: The hymn begins with a greeting to Osiris, lord of eternity and king of the gods.
 - `isis-and-osiris#ch12b` `12`: Some say that a certain Pamyle was told by a voice to cry out the birth of Osiris; therefore she nursed him, and Kronos entrusted him to her.
 - `diodorus#a1` `1 p. 21`: The priests tell of gods of the earth who had been mortals and won immortality by wisdom and good deeds. Some were kings of Egypt: Sol, Saturn, Rhea…
 - `edition-notes#mu-399` `mythology-of-all-races-12 p. 399`: A papyrus at Turin lists the gods who were kings on earth. Qeb stands first, before Osiris, Seth, Horus and Thout.
+- `edition-notes#bu-lxxi` `legends-of-the-gods p. lxxi–lxxiv`: The Metternich Stele is covered with nearly three hundred figures of gods. Among its spells stands a long story told by Isis, of her troubles and of…
 - `breasted#b18` `p. 18`: When the Nile flood comes, Geb groans: he has looked for Osiris in the field and struck the one who harmed him.
 - `breasted#b21` `p. 21`: When the flood comes, Geb tells Osiris that his heart lives and his limbs move.
 
@@ -337,6 +344,7 @@ Silent:
 - `legends-of-the-gods#c1` `p. 7`: Shu and Tefnut bring forth Seb and Nut. Seb and Nut bring forth Osiris, Heru-khent-an-maati, Set, Isis and Nephthys at one birth, one after the other.
 - `isis-and-osiris#ch12a` `12`: Kronos, that is Geb, united in secret with Rhea. Helios noticed it and laid a curse on her, that she should not give birth in any month or year.
 - `gods-of-the-egyptians#g18` `vol-2 p. 124`: In Plutarch's story Kronos is the Egyptian Seb. By him Rhea, the Egyptian Nut, the wife of Helios, the Egyptian Ra, was with child, and Osiris was…
+- `gods-of-the-egyptians#g23` `vol-2 p. 109`: The five children of Nut, Osiris, Horus, Set, Isis and Nephthys, were born on the five extra days of the year, one on each: Osiris on the first…
 
 ### `creation`
 
@@ -393,6 +401,8 @@ Silent:
 
 - `legends-of-the-gods#d2` `p. 31`: Before he leaves, Ra has Thoth call Seb and tells him to make war on the serpents that are in him, whose magical powers he knows. Seb is to go to Nu…
 - `legends-of-the-gods#d3` `p. 33`: Seb is to write for each nest of his serpents that they must do no harm. Since they want a father, he shall be a father to them in this land for ever.
+- `legends-of-the-gods#d5` `p. 23`: Ra says that he lives, but that his heart has become very weary of being with men. He has slain some of them, but a remnant of worthless ones is left.
+- `legends-of-the-gods#d6` `p. 27`: Ra says that he is departing from men, and that whoever would see him must come after him.
 - `gods-of-the-egyptians#g2` `vol-1 p. 369`: Before Ra withdrew to heaven he had Seb called and told him that strife had arisen by reason of the snakes in his territory. Seb was to find out their…
 - `mueller#m78` `p. 78–79`: When Re' leaves the earth, he sends Thout for Qeb and warns him about the snakes that live in him. Qeb is to go to Nuu and to write a magic text for…
 

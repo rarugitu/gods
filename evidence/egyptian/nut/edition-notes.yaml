@@ -22,6 +22,10 @@ search:
       Read whole: Budge's introduction to legends-of-the-gods, pp.
       xviii–xxiii, xxviii–xxx and lii–lxvii. In
       book-of-the-dead-renouf only the reported pages were read
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (bu-214, mu-4).
 coverage: partial
 unread: >-
   The notes of Renouf and Naville in book-of-the-dead-renouf were
@@ -252,5 +256,39 @@ passages:
     note: >-
       Naville's opinion, in his note on chapter 162; the chapter
       does not name the cow.
+
+  - id: bu-214
+    work: legends-of-the-gods
+    passage: "p. 214"
+    volume: legends-of-the-gods
+    pages: [340]
+    topics: [other]
+    says: >-
+      The god whom Plutarch calls Hermes is the Egyptian Tehuti, or Thoth.
+    quotes:
+      - text: "The Egyptian Tebuti, or Thoth"
+        page: 340
+    names: ["Tebuti", "Thoth"]
+    note: >-
+      Budge's footnote 2 to "Hermes" in Plutarch, chapter 11. Nut is not
+      named. The note says who the Hermes of isis-and-osiris#ch12a is.
+      "Tebuti" is stored for "Tehuti".
+
+  - id: mu-4
+    work: mythology-of-all-races-12
+    passage: "p. 4"
+    volume: mythology-of-all-races-12
+    pages: [30]
+    topics: [names]
+    says: >-
+      The author keeps popular mispronunciations such as Nut, for the true
+      vowels of Egyptian words are not known; Newet or Neyewet would be unsafe
+      attempts.
+    quotes:
+      - text: "to follow popular mispro nunciations like Nut than to try Newet, Neyewet, and other unsafe attempts"
+        page: 30
+    names: ["Nut", "Newet", "Neyewet"]
+    note: >-
+      Müller's preface.
 
 silent: []

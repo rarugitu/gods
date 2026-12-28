@@ -7,6 +7,10 @@ search:
   - how: "The English and Latin pages of book 1 were searched for Faunus, Inuus, Pan and the Lupercal: the name Faunus does not occur"
   - how: "Book 1 was not read through again for this page: the pages with the hits and the passages below were read, the rest was only searched"
   - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md: book 1); it was not harvested"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (l1-18-9).
 coverage: full
 unread: ""
 
@@ -50,6 +54,25 @@ passages:
     note: >-
       The rite is the Lupercalia of 1.5.1–2 (same page). No god acts in the
       story.
+
+  - id: l1-18-9
+    work: history
+    passage: "1.18.9–10"
+    volume: livy-1
+    pages: [107]
+    topics: [other]
+    says: >-
+      The augur lays his hand on Numa's head and prays to Father Jupiter for
+      signs that Numa Pompilius is to be king in Rome. The signs appear, and
+      Numa is declared king.
+    quotes:
+      - text: "Numa Pompilius, whose head I am touching, be king in Rome"
+        page: 107
+      - text: "upon their appearance Numa was declared king"
+        page: 107
+    names: ["Jupiter", "Numa Pompilius", "Numa"]
+    note: >-
+      Faunus is not named. The passage says who the Numa of fasti#b4-641 is.
 
 silent:
   - topic: domains

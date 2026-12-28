@@ -8,16 +8,18 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 8 | 9 | `names`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 11 | 20 | `parents`, `children`, `birth` |
+| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 12 | 16 | `names`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
+| 9 | `eneida` | [eneida.yaml](eneida.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 12 | 21 | `parents`, `children`, `birth` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | full | 3 | 3 | `symbols`, `parents`, `worship`, `festivals` |
-| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 9 | 16 | `siblings`, `children`, `birth`, `festivals`, `appearance` |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 11 | 18 | `siblings`, `children`, `birth`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `eneida`: Everything but the passages below.
 - `smith`: The other hits were seen only in the lines around the name. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `edition-notes`, `bulfinch`, `originals`, `hyginus`.
+No evidence file here yet, of the sources that cover this pantheon: `przemiany`, `livy`, `edition-notes`, `bulfinch`, `originals`, `hyginus`.
 
 No topic is one that every source above is silent on.
 
@@ -40,6 +42,7 @@ Silent:
 ### `domains`
 
 - `aeneid#b8-333` `8.333–335`: Evander says that almighty Fortune and inevitable Fate set him down in Italy when he was driven from his fatherland.
+- `aeneid#b8-331` `8.331–335`: Evander says that the people of Italy have since named their river Tiber after the king Thybris. He himself, driven from his fatherland, was set down…
 - `fasti#b1-209` `1.209–210`: Since the Fortune of this place raised her head and Rome touched the topmost gods, riches and the lust for wealth have grown.
 - `fasti#b4-145` `4.145–150`: Women give incense to Virile Fortune at the place wet with warm water. All undress there, and every blemish of the body is seen; for a little incense…
 - `fasti#b6-781` `6.781–784`: The common people worship her because the founder of her temple is said to have been one of them and to have risen to the crown. She suits slaves too…
@@ -53,6 +56,8 @@ Silent:
 
 - `smith#fortuna-2` `Fortuna`: Plutarch tells that on entering Rome she put off her wings and shoes and threw away the globe, because she meant to stay among the Romans for good.
 - `smith#fortuna-9` `Tyche`: Smith calls the Greek Tyche the Fortuna of the Romans. In Pindar she is a daughter of Zeus the Liberator. The rudder shows her as the one who guides…
+- `smith#fortuna-10` `Amaltheia`: The horn of plenty was often given as an attribute to the figures of Tyche or Fortuna.
+- `smith#fortuna-11` `Salus`: The goddess Salus is shown, like Fortuna, with a rudder and with a globe at her feet.
 
 Silent:
 
@@ -169,6 +174,11 @@ Silent:
 - `aeneid#b10-284` `10.284`: Turnus urges his men to attack the landing Trojans: Fortune aids the daring.
 - `aeneid#b11-425` `11.425–427`: Turnus says that time has repaired many an ill, and that Fortune, a fitful visitant, has mocked many a man and then set him up again on firm ground.
 - `aeneid#b12-147` `12.147–149`: Juno says that she protected Turnus and his city as long as Fortune seemed to permit it and the Fates let the state of Latium prosper.
+- `aeneid#b8-313` `8.313`: King Evander is called the founder of Rome's citadel.
+- `aeneid#b10-276` `10.276–287`: Turnus does not lose hope of seizing the shore first and driving the enemy off as they land. He calls on his men to attack while the Trojans are…
+- `aeneid#b11-441` `11.441`: The speaker names himself: Turnus, second in valour to none of his fathers.
+- `eneida#b10-285` `10.285`: Luck itself favours men who are bold in battle.
+- `fasti#b6-479` `6.479–480`: On this day, it is said, Servius consecrated a temple to Mother Matuta with his own sceptred hands.
 - `smith#fortuna-2` `Fortuna`: Plutarch tells that on entering Rome she put off her wings and shoes and threw away the globe, because she meant to stay among the Romans for good.
 - `smith#fortuna-9` `Tyche`: Smith calls the Greek Tyche the Fortuna of the Romans. In Pindar she is a daughter of Zeus the Liberator. The rudder shows her as the one who guides…
 

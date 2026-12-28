@@ -8,12 +8,12 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 43 | 91 | `siblings`, `consorts` |
+| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 45 | 96 | `siblings`, `consorts` |
 | 20 | `book-of-the-dead-renouf` | [book-of-the-dead-renouf.yaml](book-of-the-dead-renouf.yaml) | 2026-12-28 | full | 12 | 30 | `siblings`, `consorts`, `festivals`, `appearance` |
-| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 7 | 7 | `consorts`, `children`, `birth`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 11 | 13 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 23 | 27 | – |
-| 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-28 | full | 24 | 28 | `siblings`, `festivals` |
+| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 9 | 12 | `consorts`, `children`, `birth`, `festivals`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 13 | 15 | – |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 25 | 33 | – |
+| 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-28 | full | 25 | 30 | `siblings`, `festivals` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-28 | full | 13 | 17 | `siblings`, `consorts`, `festivals` |
 
 Not read, where the coverage is partial:
@@ -233,7 +233,7 @@ Silent:
 
 ### `myth`
 
-29 passages in 11 stories: under "By story" below.
+32 passages in 11 stories: under "By story" below.
 
 ### `worship`
 
@@ -252,6 +252,7 @@ Silent:
 - `gods-of-the-egyptians#a8` `vol-1 p. 332`: A king who visited Heliopolis sealed the sanctuary of Ra and then went into the Temple of Tem, where he performed all the ceremonies connected with…
 - `gods-of-the-egyptians#a9` `vol-1 p. 349`: Tem, or Temu, or Atem, was originally the local god of Annu, or Heliopolis. In the dynastic period he was one of the forms of Ra and the…
 - `gods-of-the-egyptians#a16` `vol-1 p. 353`: Tem was the great god of Pithom, whose sacred name was Pa-Atemt, in the Eighth Nome of Lower Egypt; Budge holds it for tolerably certain that he was…
+- `gods-of-the-egyptians#a8b` `vol-1 p. 331`: When Piankhi invaded Egypt, about 750 B.C., he visited Heliopolis after the capture of Memphis. He washed in the lake, made offerings to Ra, entered…
 - `breasted#b10` `p. 10`: At Heliopolis the Sun-god was seen as an old man who walks unsteadily down to the west.
 - `breasted#b13` `p. 13`: The oldest hymn to the sun greets Atum, who came into being by himself.
 - `breasted#b42` `p. 42`: Atum stands at the head of the nine gods of Heliopolis, the ennead.
@@ -266,6 +267,9 @@ Silent:
 
 - `book-of-the-dead#c140a` `chapters 140 p. 426`: On the last day of the second month of the season pert, when the Utchat is full, Tem rises on the horizon; there are shouts of gladness in the shrine…
 - `book-of-the-dead#c140b` `chapters 140 p. 428`: When the Utchat is full, four altars are lit for Ra-Tem, four for the Utchat and four for the gods who have been named, with bread, cakes, incense and…
+- `book-of-the-dead#c125-362` `chapters 125 p. 362`: The dead man says that he has seen the Eye of Ra when it was full in Annu, on the day at the end of the second month of the season Pert.
+- `book-of-the-dead#c140t` `chapters 140 p. 425–426`: This text is to be recited on the last day of the second month of the season Pert, when the Eye, the Utchat, is full.
+- `edition-notes#bd-426` `book-of-the-dead-2 p. 426`: The second month of the season Pert is the sixth month of the Egyptian year, which the Copts call Mekhir.
 
 Silent:
 
@@ -316,10 +320,13 @@ Silent:
 - `book-of-the-dead#c116` `chapters 116 p. 344`: Three gods, Thoth the Hidden One, Sa and Tem, are the souls that the dead man says he knows; they are great at the festival of the month and little at…
 - `book-of-the-dead#c154` `chapters 154 p. 518`: Osiris is told that he went into the land of everlastingness with his father Tem, whose body never saw corruption.
 - `book-of-the-dead#c183` `chapters 183 p. 626`: The rank that Horus receives with the throne of Seb was founded by the god Temu and is written on an iron tablet.
+- `book-of-the-dead#c140t` `chapters 140 p. 425–426`: This text is to be recited on the last day of the second month of the season Pert, when the Eye, the Utchat, is full.
 - `legends-of-the-gods#r1` `p. 47`: Ra, bitten by the serpent, tells the gods that he has been invoked by Temu and Heru-Hekennu.
 - `edition-notes#mu-370` `mythology-of-all-races-12 p. 370`: In the Pyramid Texts an old god Ruruti, whose name was later mixed up with 'the two lions', is named side by side with Atum.
+- `edition-notes#bd-4` `book-of-the-dead-1 p. 4`: Nut is the feminine principle of Nu, the watery mass out of which all the gods were evolved.
 - `breasted#b125b` `p. 125`: Atum was once in darkness; the dead king is to kindle light for him.
 - `breasted#b361` `p. 361`: The priests of Amon said that Amon had become Atum at Heliopolis.
+- `breasted#b43` `p. 43`: The priests of Ptah, the master craftsman of the gods, whose temple was at Memphis, worked out an early system of the gods with Ptah of Memphis as its…
 
 ## By story
 
@@ -339,6 +346,8 @@ Silent:
 - `book-of-the-dead#c17-93` `chapters 17 p. 93`: The speaker says that he is Tem in rising, the only One, and came into existence in Nu; he is Ra who rose in the beginning.
 - `book-of-the-dead#c78a` `chapters 78 p. 252`: Tem himself created the divine Khu with whom the dead man dwells; this Khu came into being from the eyelashes of his eye.
 - `book-of-the-dead-renouf#r78` `78 p. 143`: Tmu himself called the bright one in glory into being, whose origin is from the apple of his eye; he is the Unique in heaven.
+- `legends-of-the-gods#c1` `p. 3`: The Book of Knowing the Evolutions of Ra gives the words of the god Neb-er-tcher. He came into being in the form of Khepera and was alone, for he had…
+- `legends-of-the-gods#c2` `p. 5`: The god, still alone, brings forth from himself the gods Shu and Tefnut. From being one god he becomes three.
 - `edition-notes#bu-lviii` `legends-of-the-gods p. lviii`: Temu gave the magical power of his life to Shu and Tefnut by embracing them.
 - `edition-notes#mu-379` `mythology-of-all-races-12 p. 379`: The first beings are those 'which Atumu himself had created, which he formed from the plants (and ?) his eye'.
 - `gods-of-the-egyptians#a6` `vol-1 p. 297`: In the text of king Pepi, Tem goes to Annu and, by his own hand, produces the two children Shu and Tefnut.
@@ -380,6 +389,7 @@ Silent:
 
 - `book-of-the-dead#c39` `chapters 39 p. 169`: When Apep is driven back, Tem calls to the soldiers of Ra to make their faces strong, for he has driven back the god Nentcha.
 - `gods-of-the-egyptians#a4` `vol-1 p. 184`: In the Underworld the gods under the direction of Tem form two companies, whose duty is to carry out his commands for the slaughter of the arch-fiend…
+- `gods-of-the-egyptians#a22b` `vol-1 p. 182–184`: In the Third Division of the Tuat Tem stands to the left of the boat of the sun, with the serpent Apep and two groups of nine gods. These gods are…
 
 ### `weighing-of-the-heart`
 

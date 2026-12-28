@@ -22,6 +22,10 @@ search:
       of every line; those marks and the line numbers of the Egyptian
       text stand inside some quotes, because the stored text has them
       there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (f1b).
 coverage: full
 unread: ""
 
@@ -296,6 +300,29 @@ passages:
     note: >-
       The speaker is Thoth (p. 175). 159 is a line number of the
       Egyptian text.
+
+  - id: f1b
+    passage: "p. 121–123"
+    volume: legends-of-the-gods
+    pages: [247, 249]
+    topics: [myth]
+    story: khnum-and-the-seven-years-famine
+    says: >-
+      The king writes to Matar, governor of the temple-cities of the South,
+      that Hapi has not risen high enough for seven years and grain is very
+      scarce. He asks where Hapi, the Nile, is born, and what god or goddess
+      presides over it.
+    quotes:
+      - text: "Matar was Ha Prince, and Erpa, and Governor of the temple-cities in the Land of the South"
+        page: 247
+      - text: "Grain is very scarce"
+        page: 247
+      - text: "Where is the place of birth of Hipi (the Nile)? “What god, or what goddess, presideth(?) over it"
+        page: 249
+    names: ["Matar", "Hapi", "Hipi", "I-em-hetep", "Ptah"]
+    note: >-
+      The king speaks in his letter. Khnemu is not named in it. The wider
+      frame of f1.
 
 silent:
   - topic: parents

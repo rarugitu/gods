@@ -22,6 +22,10 @@ search:
       of every line; those marks and the line numbers of the Egyptian
       text stand inside some quotes, because the stored text has them
       there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (c1, c2).
 coverage: full
 unread: ""
 
@@ -129,6 +133,45 @@ passages:
       - text: "Tem and the Company of the gods have commanded"
         page: 319
     names: [Thoth, Ra, Tem]
+
+  - id: c1
+    passage: "p. 3"
+    volume: legends-of-the-gods
+    pages: [129]
+    topics: [myth]
+    story: creation
+    says: >-
+      The Book of Knowing the Evolutions of Ra gives the words of the god
+      Neb-er-tcher. He came into being in the form of Khepera and was alone,
+      for he had not yet sent forth from himself Shu and Tefnut.
+    quotes:
+      - text: "words which the god Neb-er-tcher spake"
+        page: 129
+      - text: "myself the god Shu, and I had not spit out from"
+        page: 129
+      - text: "myself the goddess Tefnut"
+        page: 129
+    names: ["Neb-er-tcher", "Khepera", "Shu", "Tefnut", "Ra"]
+    note: >-
+      Neb-er-tcher speaks; Tem is not named.
+
+  - id: c2
+    passage: "p. 5"
+    volume: legends-of-the-gods
+    pages: [131]
+    topics: [myth]
+    story: creation
+    says: >-
+      The god, still alone, brings forth from himself the gods Shu and Tefnut.
+      From being one god he becomes three.
+    quotes:
+      - text: "I sent forth from myself"
+        page: 131
+      - text: "issue in the form of the gods Shu and Tefnut"
+        page: 131
+    names: ["Shu", "Tefnut", "Nu"]
+    note: >-
+      Neb-er-tcher speaks (p. 3, c1); Tem is not named.
 
 silent:
   - topic: birth

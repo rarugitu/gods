@@ -22,6 +22,10 @@ search:
       of every line; those marks and the line numbers of the Egyptian
       text stand inside some quotes, because the stored text has them
       there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (d6).
 coverage: full
 unread: ""
 
@@ -264,6 +268,28 @@ passages:
       The hymn is spoken to Horus, who a few lines before is said to be
       brought forth by the goddess Isis from Osiris (p. 173): Nut as his
       mother disagrees with that.
+
+  - id: d6
+    passage: "p. 23"
+    volume: legends-of-the-gods
+    pages: [149]
+    topics: [myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Ra says that he lives, but that his heart has become very weary of being
+      with men. He has slain some of them, but a remnant of worthless ones is
+      left.
+    quotes:
+      - text: "Ra said, “I live, but my heart hath become exceed-"
+        page: 149
+      - text: "weary? with existence with them (ie, with"
+        page: 149
+      - text: "a remnant of worthless ones"
+        page: 149
+    names: ["Ra", "Nu"]
+    note: >-
+      Nut is not named. The words open the story in which Ra goes up on her
+      back (d2, d3).
 
 silent:
   - topic: festivals

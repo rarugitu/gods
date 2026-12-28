@@ -8,11 +8,11 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 10 | 18 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `myth`, `festivals` |
+| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 11 | 21 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `myth`, `festivals` |
 | 20 | `book-of-the-dead-renouf` | [book-of-the-dead-renouf.yaml](book-of-the-dead-renouf.yaml) | 2026-12-28 | full | 3 | 5 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
-| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 2 | 2 | `domains`, `parents`, `children`, `festivals`, `appearance` |
+| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 3 | 3 | `domains`, `parents`, `children`, `festivals`, `appearance` |
 | 23 | `isis-and-osiris` | [isis-and-osiris.yaml](isis-and-osiris.yaml) | 2026-12-28 | full | 3 | 6 | `parents`, `children`, `festivals`, `appearance` |
-| 25 | `herodotus` | [herodotus.yaml](herodotus.yaml) | 2026-12-28 | full | 7 | 14 | `domains`, `parents`, `children`, `appearance` |
+| 25 | `herodotus` | [herodotus.yaml](herodotus.yaml) | 2026-12-28 | full | 8 | 16 | `domains`, `parents`, `children`, `appearance` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 9 | 14 | – |
 | 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 22 | 29 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-28 | full | 1 | 1 | `symbols`, `children`, `myth`, `worship`, `appearance` |
@@ -237,6 +237,7 @@ Silent:
 
 ### `variant`
 
+- `book-of-the-dead#h8` `other-texts p. 8`: A hymn says to Ra that his father is Nu and his mother is Nut, and that he is crowned as Ra-Heru-khuti. Note: Disagrees with gods-of-the-egyptians#e3, where it is Neith who gave birth to Ra. Neith is not named on this page.
 - `edition-notes#mu-393` `mythology-of-all-races-12 p. 393`: One Pyramid Text has the idea that Neith too was a wife of Seth. Müller thinks that the name Nephthys was misread. Note: Müller's endnote 58 to chapter V; the text is Pyr. 1521. The name Nephthys is the one that the other sources give to the wife of Seth.
 - `edition-notes#mu-410` `mythology-of-all-races-12 p. 410`: Neith of Sais is called 'mistress of the Libyans', but nothing in her is Libyan: gods of the border lands are sometimes called masters of the foreign… Note: Müller's endnote 1 to chapter VIII; it explains mueller m142c. Budge holds that she was of Libyan origin (gods-of-the-egyptians e4).
 - `gods-of-the-egyptians#e19` `vol-1 p. 463`: The unguents that she mixed for Osiris preserved his body from destruction and made it young again. In late dynastic texts she was regarded as a… Note: Osiris as her son disagrees with the usual account, in which Nut is his mother (vol. 2 p. 100).
@@ -251,7 +252,9 @@ Silent:
 - `book-of-the-dead-renouf#r164` `164 p. 336`: Neith, the burning one, after whom nothing remains, stands at the prow of the boat of her father.
 - `legends-of-the-gods#h1` `p. 155`: A loud voice cries in the House of Net (Neith), a great outcry from the mouth of the Cat, and the gods ask what it is.
 - `legends-of-the-gods#h2` `p. 167`: Horus is called the nursling of the Cat who dwells in the House of Neith.
+- `legends-of-the-gods#c1` `p. 7`: Seb and Nut brought forth Osiris, Heru-khent-an-maati, Set, Isis and Nephthys.
 - `isis-and-osiris#ch62` `62`: The Egyptians often call Isis by the name of Athena, which means something like 'I have come from myself'.
+- `herodotus#b174` `2.174`: Amasis, before he became king, loved drinking and jesting and even stole. As king he honoured only the gods whose Oracles had found him guilty, for he…
 - `edition-notes#bu-166` `legends-of-the-gods p. 166`: The Cat who dwells in the House of Neith is the Cat of the Persea tree in Heliopolis, known from chapter 17 of the Book of the Dead.
 - `mueller#m136` `p. 136`: The lion-headed goddess Menehtet was taken for Neith.
 

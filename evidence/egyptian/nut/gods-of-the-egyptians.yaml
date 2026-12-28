@@ -15,6 +15,10 @@ search:
       Not harvested: Budge's extracts from the Book of the Dead and
       the Pyramid Texts that only repeat what is cited here, and the
       comparison with the Virgin Mary (vol. 2 pp. 107–108)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (n24).
 coverage: partial
 unread: >-
   The hits outside the pages read whole were seen in a list made by
@@ -447,5 +451,25 @@ passages:
     note: >-
       Budge's summary of Plutarch; his translation of the text is on
       pp. 186–187.
+
+  - id: n24
+    work: vol-2
+    passage: "p. 95–96"
+    volume: gods-of-the-egyptians-2
+    pages: [151, 152]
+    topics: [worship, children, myth]
+    story: creation
+    says: >-
+      The chief seat of Seb seems to have been Heliopolis. There he and his
+      female counterpart Nut produced the great Egg, out of which the Sun-god
+      sprang in the form of a phoenix.
+    quotes:
+      - text: "appears to have been at Heliopolis, where he and his female counterpart Nut produced the great Egg whereout sprang the Sun-"
+        page: 151
+      - text: "god under the form of a phoenix"
+        page: 152
+    names: ["Seb", "Nut", "Sun-god"]
+    note: >-
+      Budge's account; his footnote names Brugsch, Religion, p. 577.
 
 silent: []

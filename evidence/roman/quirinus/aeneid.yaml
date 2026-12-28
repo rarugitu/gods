@@ -6,6 +6,10 @@ search:
   - how: "node tools/sources/find.ts roman/quirinus --source aeneid --content text: 6 hits, all read in context; two are footnotes"
   - how: "The facing Latin was searched for Quirinus, Quirinalis and Romulus. The places for Romulus are 1.276, 6.778, 6.876, 8.342, 8.638 and 8.654. Only the two that speak of his birth and of his place in heaven are kept; the rest are bare mentions of the king"
   - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b1-223).
 coverage: full
 unread: ""
 
@@ -118,6 +122,29 @@ passages:
     note: >-
       The poet speaks of a custom of Latium, Alba and Rome (7.601–603). "4"
       in the quote is the mark of a footnote.
+
+  - id: b1-223
+    passage: "1.223–256"
+    volume: aeneid-1
+    pages: [283, 285]
+    topics: [myth, other]
+    story: jupiters-prophecy-of-rome
+    says: >-
+      Jupiter looks down from the top of the sky on sea and lands. Venus comes
+      to him in tears and reminds him of his promise that the Romans should
+      arise from the Trojans and rule sea and land. The Father of men and gods
+      smiles, kisses his daughter and begins to speak.
+    quotes:
+      - text: "Jupiter looked forth upon the sail-winged sea"
+        page: 283
+      - text: "the Romans were to arise"
+        page: 283
+      - text: "the Father of men and gods gently kissed his daughter's lips, and then spake"
+        page: 285
+    names: ["Jupiter", "Venus", "Aeneas", "Romans"]
+    note: >-
+      Quirinus is not named: the lines say who speaks, and to whom, in the
+      prophecy that names him (b1-273, b1-292).
 
 silent:
   - topic: names

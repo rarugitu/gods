@@ -14,6 +14,10 @@ search:
   - how: >-
       Not harvested: extracts from the Book of the Dead that only name
       Seb (vol. 2 p. 95), and hymns where he appears in a formula
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (g23).
 coverage: partial
 unread: >-
   The hits outside the pages read whole were seen in a list made by
@@ -399,5 +403,26 @@ passages:
     names: [Seb, Saa]
     note: >-
       Budge quotes Chapter clxxiv. of the Book of the Dead.
+
+  - id: g23
+    work: vol-2
+    passage: "p. 109"
+    volume: gods-of-the-egyptians-2
+    pages: [175]
+    topics: [children, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      The five children of Nut, Osiris, Horus, Set, Isis and Nephthys, were
+      born on the five extra days of the year, one on each: Osiris on the
+      first, Heru-ur on the second, Set on the third, Isis on the fourth,
+      Nephthys on the fifth.
+    quotes:
+      - text: "her five children, i.e., Osiris, Horus, Set, Isis, and Nephthys, were born on the five epagomenal days of the year"
+        page: 175
+      - text: "Heru-ur"
+        page: 175
+    names: ["Nut", "Osiris", "Heru-ur", "Set", "Isis", "Nephthys"]
+    note: >-
+      Budge's words, about Nut; Seb is not named as the father on this page.
 
 silent: []

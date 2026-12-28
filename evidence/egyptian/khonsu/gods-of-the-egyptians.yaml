@@ -11,6 +11,10 @@ search:
       Read whole: vol. 1 pp. 24, 30–34, 91–95, 102–103, 282–307, 329,
       348–371, 422–425, 438–444, 450–465; vol. 2 pp. 17–20, 33–41,
       47–67, 85–112, 124–125, 258, 353–358, 372–377
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (o1b, o18, o19, o20).
 coverage: partial
 unread: >-
   The hits outside the pages read whole were seen in a list made by
@@ -322,5 +326,81 @@ passages:
       - text: "which were dedicated to lunar gods, e.g., of Khensu at Thebes"
         page: 481
     names: [Khensu]
+
+  - id: o1b
+    work: vol-1
+    passage: "p. 37–38"
+    volume: gods-of-the-egyptians-1
+    pages: [64, 65]
+    topics: [myth]
+    story: king-unas-eats-the-gods
+    says: >-
+      In the texts of Unas and Teta the dead king is called the lord of heaven
+      and of all that is in it. The gods on whose bodies Unas fed were first
+      caught in snares, then examined and bound.
+    quotes:
+      - text: "The dead king in the texts of Unas"
+        page: 64
+      - text: "The gods upon whose bodies Unas fed were snared"
+        page: 65
+    names: ["Unas", "Teta", "Am-kehuu", "Tcheser-tep-f", "Her-thertu"]
+    note: >-
+      Budge retells the Pyramid Text. The part of Khensu follows on p. 38
+      (o1).
+
+  - id: o18
+    work: vol-2
+    passage: "p. 28"
+    volume: gods-of-the-egyptians-2
+    pages: [54]
+    topics: [other]
+    says: >-
+      In the New Empire the chief female counterpart of Amen-Ra, the king of
+      the gods, was Mut, whose name means "Mother".
+    quotes:
+      - text: "Amen-Ra, the king of the gods, in the New Empire was Mut"
+        page: 54
+    names: ["Amen-Ra", "Mut"]
+    note: >-
+      Budge's words. Khensu is not named: they say who his parents are.
+
+  - id: o19
+    work: vol-2
+    passage: "p. 292–293"
+    volume: gods-of-the-egyptians-2
+    pages: [402, 403]
+    topics: [festivals]
+    says: >-
+      In the list of the gods and goddesses of the months of the year, Khensu
+      is the deity of the ninth month.
+    quotes:
+      - text: "The Gods and Goddesses of the Months of the Year"
+        page: 402
+      - text: "God Khensu"
+        page: 403
+    names: ["Khensu"]
+    note: >-
+      Budge's list. The heading stands at the foot of p. 292, the god on p.
+      293. The stored text of p. 293 has the months and the gods apart; the
+      number of the month was read on the page image (scan page 403).
+
+  - id: o20
+    work: vol-2
+    passage: "p. 364–365"
+    volume: gods-of-the-egyptians-2
+    pages: [480, 481]
+    topics: [symbols, worship]
+    says: >-
+      The most revered of the apes was the companion of Thoth, commonly known
+      as the dog-headed ape. Sacred apes of this kind were kept in many
+      temples of lunar gods, for example in that of Khensu at Thebes.
+    quotes:
+      - text: "commonly known as the Dog-headed Ape"
+        page: 480
+      - text: "sacred cynocephali were kept in many temples which were dedicated to lunar gods, e.g., of Khensu at Thebes"
+        page: 481
+    names: ["Dog-headed Ape", "Thoth", "Khensu"]
+    note: >-
+      Budge's words. The wider frame of o17.
 
 silent: []

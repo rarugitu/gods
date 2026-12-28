@@ -8,8 +8,9 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 22 | 30 | `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 14 | 26 | `consorts`, `children` |
+| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 29 | 48 | `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
+| 9 | `eneida` | [eneida.yaml](eneida.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 15 | 28 | `consorts`, `children` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | full | 4 | 6 | `parents`, `festivals`, `appearance` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-28 | full | 4 | 4 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 3 | 5 | – |
@@ -19,10 +20,11 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 Not read, where the coverage is partial:
 
+- `eneida`: Everything but the passages below.
 - `edition-notes`: The footnotes on the text pages have no address in edition-notes and are not recorded. Read there: Foster on Livy 1.29.4 (livy-1, scan page 144: each family had its lar, a special deity who protected the household, and its penates, guardians of the penus, the family store of provisions); Fairclough on Aeneid 3.12 (aeneid-1, scan page 375: some see two sets of gods, the Penates and the great gods; Varro identified them) and 8.543 (aeneid-2, scan page 109: the Lar as the tutelary spirit of the dwelling). Frazer's page heads ("The Mother of the Lares", "The Guardian Lares") and dated headings have no address either. The rest of each index was not read.
 - `smith`: The other hits were seen only in the lines around the name. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `przemiany`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -149,7 +151,7 @@ Silent:
 
 ### `myth`
 
-25 passages in 8 stories: under "By story" below.
+31 passages in 8 stories: under "By story" below.
 
 Silent:
 
@@ -169,6 +171,8 @@ Silent:
 - `aeneid#b8-678` `8.678–681`: On the shield of Aeneas Augustus Caesar leads the Italians into the battle of Actium with the senate, the people and the great gods of the Penates.
 - `aeneid#b9-257` `9.257–261`: Ascanius adjures Nisus and Euryalus by the great gods of the house, by the Lar of Assaracus and by the shrine of hoary Vesta to bring his father back.
 - `aeneid#b12-192` `12.192–194`: In his oath before the duel with Turnus Aeneas promises that, if he wins, he will give the Latins gods and their rites; Latinus shall keep the sword…
+- `aeneid#b3-179` `3.172–191`: Awed by the vision and the voice of the gods, Aeneas rises, prays and offers pure gifts on the hearth, and tells his father all. Anchises sees his…
+- `eneida#b2-303` `2.303–305`: Troy, in her fall, gives her holy things and her Penates to Aeneas: he is to take them as companions and give them a city.
 - `fasti#b2-571` `2.571–582`: On the Feralia an old woman among girls performs rites for Tacita, the Silent Goddess: with three fingers she puts three lumps of incense under the…
 - `fasti#b2-617` `2.617–638`: The day after the Feralia is the Caristia, named from dear (cari) kinsfolk. A crowd of relations comes to the family gods; nobody who has wronged his…
 - `fasti#b5-129` `5.129–132`: On the Calends of May an altar to the Guardian Lares was founded, with small images of the gods. Curius had vowed them, but time has worn them away.
@@ -235,11 +239,15 @@ Silent:
 ### `other`
 
 - `aeneid#b8-678` `8.678–681`: On the shield of Aeneas Augustus Caesar leads the Italians into the battle of Actium with the senate, the people and the great gods of the Penates.
+- `aeneid#b1-1` `1.1–6`: The poet sings of arms and of the man who, exiled by fate, came first from the coasts of Troy to Italy. He suffered much on sea and land and in war…
+- `aeneid#b1-483` `1.483–484`: In the pictures that Aeneas looks at, Achilles has dragged Hector three times round the walls of Troy and is selling the lifeless body for gold.
+- `aeneid#b2-1` `2.1–2`: All fall silent, and father Aeneas begins to speak from his high couch.
 - `fasti#b2-571` `2.571–582`: On the Feralia an old woman among girls performs rites for Tacita, the Silent Goddess: with three fingers she puts three lumps of incense under the…
 - `fasti#b4-801` `4.801–806`: One reason for leaping through the flames at the Parilia: when Rome was founded, the household gods were ordered to be moved to the new houses. The…
 - `fasti#b1-527` `1.527–530`: Carmentis foretells that Aeneas will bring his sacred burden and his father. She asks Vesta to admit the gods of Ilium: one day the same hand will…
 - `fasti#b3-423` `3.423–428`: The poet addresses the gods of ancient Troy, the prize whose weight saved Aeneas from the foe: a priest of the line of Aeneas now tends the gods of…
 - `fasti#b4-77` `4.77–78`: Aeneas brought his gods from the flames of Ilium into Italy.
+- `fasti#b2-567` `2.567–570`: The souls of the dead wander about only until as many days of the month are left as there are feet in the poet's verses. That day is called the…
 - `metamorphoses#b3-538` `3.538–540`: Pentheus reminds the elders of Thebes that they sailed far over the sea and planted here their Tyre and their wandering Penates.
 - `metamorphoses#b15-450` `15.450–452`: Helenus prophesied the greatness of Rome to Aeneas as he bore his guardian gods with him.
 - `livy#l1-29-4` `history 1.29.4`: When the Romans destroy Alba, its people must leave in haste: they carry off what they can and abandon their lares and penates and the houses where…
@@ -268,6 +276,8 @@ Silent:
 - `aeneid#b2-512` `2.512–517`: In the midst of Priam's house, under the open sky, stands a huge altar, and an old laurel leans over it and clasps the household gods in its shade.…
 - `aeneid#b2-717` `2.717–720`: Leaving Troy, Aeneas asks his father to take the sacred things and their country's household gods in his hand: for himself, fresh from battle and…
 - `aeneid#b2-747` `2.747–748`: Before he goes back into the burning city for his wife, Aeneas puts Ascanius, Anchises and the household gods of Troy in the charge of his companions…
+- `aeneid#b2-268` `2.268–292`: In the first sleep of the night Hector appears to Aeneas, in tears, torn and black with dust and blood. Aeneas greets him as the surest hope of the…
+- `eneida#b2-303` `2.303–305`: Troy, in her fall, gives her holy things and her Penates to Aeneas: he is to take them as companions and give them a city.
 - `metamorphoses#b13-623` `13.623–627`: Aeneas leaves fallen Troy with the sacred images on his shoulders and another sacred thing, his father; of all his wealth he chooses these and his son…
 
 ### `juturna`
@@ -291,6 +301,10 @@ Silent:
 - `aeneid#b3-172` `3.172–178`: Aeneas is awed by the vision and the voice of the gods. It was no mere dream: he seemed to know their looks, their filleted hair and their living…
 - `aeneid#b6-66` `6.65–68`: Aeneas prays to the Sibyl that the Trojans may rest in Latium, with the wandering gods and storm-tossed powers of Troy.
 - `aeneid#b7-120` `7.120–122`: When the sign has been fulfilled that tells Aeneas he has reached his journey's end, he greets the land and the faithful gods of Troy: here is their…
+- `aeneid#b1-1` `1.1–6`: The poet sings of arms and of the man who, exiled by fate, came first from the coasts of Troy to Italy. He suffered much on sea and land and in war…
+- `aeneid#b1-380` `1.378–380`: Aeneas says who he is: he carries with him in his fleet his household gods, snatched from the foe, and he is seeking Italy, his country.
+- `aeneid#b3-129` `3.129–139`: The crews cry "On to Crete and our forefathers!", and the ships reach the ancient shores of the Curetes. Aeneas works on the walls of his chosen city…
+- `aeneid#b3-179` `3.172–191`: Awed by the vision and the voice of the gods, Aeneas rises, prays and offers pure gifts on the hearth, and tells his father all. Anchises sees his…
 - `smith#lares-12` `Penates`: Lavinium too had the Penates, whom Aeneas had brought from Troy. Every consul, dictator and praetor had to sacrifice to the Penates and Vesta there…
 
 ### `war-in-latium`

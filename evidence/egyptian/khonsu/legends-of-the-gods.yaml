@@ -23,6 +23,10 @@ search:
       of every line; those marks and the line numbers of the Egyptian
       text stand inside some quotes, because the stored text has them
       there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b1b, h2).
 coverage: full
 unread: ""
 
@@ -172,6 +176,42 @@ passages:
     note: >-
       29 is a line number of the Egyptian text. That he is the Moon
       stands only in Budge's footnote.
+
+  - id: b1b
+    passage: "p. 113"
+    volume: legends-of-the-gods
+    pages: [239]
+    topics: [myth]
+    story: khonsu-and-the-princess-of-bekhten
+    says: >-
+      The Prince of Bekhten sends a messenger to the king a second time and
+      asks him to command that a god be brought to fight the spirit.
+    quotes:
+      - text: "And the Prince of Bekhten sent a messenger a second time"
+        page: 239
+      - text: "command that a god be brought hither"
+        page: 239
+    names: ["Bekhten"]
+    note: >-
+      The prince speaks through his messenger. It stands between b0 and b1.
+
+  - id: h2
+    passage: "p. 145"
+    volume: legends-of-the-gods
+    pages: [271]
+    topics: [other]
+    says: >-
+      A chapter is for casting a spell on the cat. Ra is called to come to his
+      daughter, whom a scorpion has stung on a lonely road.
+    quotes:
+      - text: "THE CHAPTER OF CASTING A SPELL ON THE CAT"
+        page: 271
+      - text: "A scorpion hath “stung her"
+        page: 271
+    names: ["Ra"]
+    note: >-
+      The spell from which h1 (p. 149) comes. Khensu is not named on this
+      page.
 
 silent:
   - topic: parents

@@ -8,21 +8,23 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 12 | 30 | `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
+| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 13 | 32 | `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
 | 20 | `book-of-the-dead-renouf` | [book-of-the-dead-renouf.yaml](book-of-the-dead-renouf.yaml) | 2026-12-28 | full | 4 | 9 | `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
 | 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 1 | 1 | `domains`, `parents`, `consorts`, `worship`, `festivals` |
 | 25 | `herodotus` | [herodotus.yaml](herodotus.yaml) | 2026-12-28 | full | 2 | 6 | `names`, `parents`, `consorts`, `festivals` |
 | 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-28 | full | 4 | 7 | `names`, `parents`, `consorts`, `festivals` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 9 | 14 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 18 | 24 | – |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 19 | 26 | – |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-28 | full | 11 | 17 | `siblings`, `children`, `festivals` |
+| 34 | `swiecicki` | [swiecicki.yaml](swiecicki.yaml) | 2026-12-28 | partial | 1 | 2 | – |
 
 Not read, where the coverage is partial:
 
 - `edition-notes`: The notes of Renouf and Naville in book-of-the-dead-renouf were not gone through beyond the pages that were reported; Budge's introduction to the Book of the Dead was only searched for the names.
 - `gods-of-the-egyptians`: The hits outside the pages read whole were seen in a list made by script, a few lines around each name; the lists of names (vol. 1 pp. 79–86, 98–100, 177–262; vol. 2 pp. 175–185, 291–345) and Plutarch's text (vol. 2 pp. 186–194) were not searched line by line.
+- `swiecicki`: Everything but the passages below.
 
-No evidence file here yet, of the sources that cover this pantheon: `egipt-starozytny`, `isis-and-osiris`, `golden-ass`, `herodot`, `breasted`, `swiecicki`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `egipt-starozytny`, `isis-and-osiris`, `golden-ass`, `herodot`, `breasted`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -50,6 +52,7 @@ No topic is one that every source above is silent on.
 - `gods-of-the-egyptians#b15` `vol-2 p. 356`: The centre of the cult of Sebek was Ombos, where he was held to be the father of Heru-ur and was identified with Seb. As Sebek-Ra-Temu he was the…
 - `mueller#m148b` `p. 148`: Later, above all at Ombos, Sobk became a form of the sun-god, Sobk-Re'. In other places people tried to make him one with Osiris.
 - `mueller#m166` `p. 166`: At Arsinoe a tame crocodile of Sobk was kept, and pious visitors fed it. Strabo described this and says that it was called Suchos.
+- `swiecicki#s205` `p. 205`: At Nubyt (Ombos) the god Subk, with the head of a crocodile, was worshipped.
 
 Silent:
 
@@ -183,6 +186,7 @@ Silent:
 - `mueller#m148c` `p. 148`: At Ombos Sobk was worshipped together with Hat-hor.
 - `mueller#m161` `p. 161`: The holy crocodiles of Sobk seem to have bred in the temples.
 - `mueller#m166` `p. 166`: At Arsinoe a tame crocodile of Sobk was kept, and pious visitors fed it. Strabo described this and says that it was called Suchos.
+- `swiecicki#s205` `p. 205`: At Nubyt (Ombos) the god Subk, with the head of a crocodile, was worshipped.
 
 Silent:
 
@@ -207,6 +211,7 @@ Silent:
 - `gods-of-the-egyptians#b5` `vol-1 p. 455`: In the text of Unas the dead king is Sebek with the green feather, who watches and raises up his forehead, and he rises like Sebek, the son of Net.
 - `gods-of-the-egyptians#b11` `vol-2 p. 355`: Sebek is shown as a crocodile-headed man who wears a solar disk with a uraeus, or a pair of horns with a disk and a pair of plumes, and often simply…
 - `mueller#m223` `p. 223`: Late pictures of a god without a name, who stands for the whole world, sometimes borrow from the crocodile Sobk.
+- `swiecicki#s205` `p. 205`: At Nubyt (Ombos) the god Subk, with the head of a crocodile, was worshipped.
 
 Silent:
 
@@ -217,6 +222,7 @@ Silent:
 - `book-of-the-dead#c88` `chapters 88 p. 279`: Changed into a crocodile, the dead man says that he is the divine crocodile that dwells in terror and seizes its prey; people bow to him in the city… Note: Budge's text does not name Sebek here. Renouf puts the name in his title of the chapter and says in a note that Sebak is not always named in the…
 - `edition-notes#mu-409` `mythology-of-all-races-12 p. 408–409`: Sobk's home was Ba'eru. By a mistake or a change of the copyists the Book of the Dead made it Bekhu, the mountain of sunrise, and this helped to make… Note: Müller's endnote 99 to chapter VII. It disagrees with the plain reading of Bakhau as the sunrise mountain (Budge, book-of-the-dead-2 p. 315 note 1).
 - `gods-of-the-egyptians#b18` `vol-2 p. 358`: Another legend relates that Isis had to make the little ark for her son Horus of papyrus plants, because only so could she protect him from the attack… Note: Disagrees with p. 356, where Sebek is the helper of the child Horus.
+- `gods-of-the-egyptians#b20` `vol-2 p. 378`: The Frog-goddess Heqet was at first the female counterpart of Khnemu, by whom she became the mother of Heru-ur. Note: Disagrees with p. 109 (b7), where Heqet is the female counterpart of Sebek-Ra of Kom Ombo. Sebek is not named on this page.
 
 ### `other`
 
@@ -226,6 +232,7 @@ Silent:
 - `book-of-the-dead#c108b` `chapters 108 p. 316`: The divine souls of the West are Tem, Sebek, the lord of Bakhau, and Hathor, the lady of the evening.
 - `book-of-the-dead#c136` `chapters 136 p. 408`: In heaven with Ra, in the form of an ape, the dead man turns back the paths of Nut at the staircase of the god Sebek.
 - `book-of-the-dead#c153` `chapters 153 p. 511`: Escaping from the net of the underworld, the dead man asks to rise up like the god Sebek.
+- `book-of-the-dead#c153a` `chapters 153 p. 510`: The chapter is for coming forth from the net. It is spoken by the Osiris Nu, the overseer of the house of the overseer of the seal; he asks the…
 - `book-of-the-dead-renouf#r153` `153 p. 315`: The dead man, coming out of the net, will shine like Sebak.
 - `diodorus#a4` `1 p. 89`: Another account says that King Menas, chased by his own dogs into the lake of Meris, was carried across by a crocodile. In thanks he built the city…
 - `mueller#m20` `p. 20`: Sobk was worshipped in many places, yet no myth is told of him.

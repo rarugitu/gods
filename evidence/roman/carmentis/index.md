@@ -8,9 +8,9 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 2 | 2 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `festivals`, `appearance` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 12 | 28 | `symbols`, `consorts` |
-| 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-28 | full | 2 | 2 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `worship`, `festivals`, `appearance` |
+| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 4 | 5 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `festivals`, `appearance` |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 15 | 32 | `symbols`, `consorts` |
+| 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-28 | full | 3 | 5 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `worship`, `festivals`, `appearance` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 2 | 4 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 9 | 13 | `symbols`, `birth`, `appearance` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-28 | full | 1 | 2 | `domains`, `symbols`, `parents`, `siblings`, `consorts`, `birth`, `worship`, `festivals`, `appearance` |
@@ -122,7 +122,7 @@ Silent:
 
 ### `myth`
 
-12 passages in 4 stories: under "By story" below.
+14 passages in 4 stories: under "By story" below.
 
 ### `worship`
 
@@ -169,7 +169,11 @@ No passage.
 
 ### `other`
 
+- `aeneid#b8-138` `8.138–139`: Aeneas says to Evander that his father is Mercury, whom fair Maia bore on the cold peak of Cyllene.
+- `aeneid#b8-308` `8.308–313`: After the rites the old king walks back to the city, keeping Aeneas and his son beside him and talking on the way. Aeneas admires all he sees and asks…
 - `fasti#b2-201` `2.201–204`: The three hundred Fabii marched out by the right-hand arch of Carmentis' gate; it carries a bad omen, and nobody should go that way.
+- `fasti#b5-107` `5.107–109`: Calliope ends her speech and is praised by her sisters. The poet does not know which Muse to follow and asks for the favour of them all.
+- `fasti#b6-551` `6.551–554`: The goddess hates female slaves. One of the handmaids of the daughter of Cadmus used to lie with her husband Athamas.
 - `smith#carmentis-5` `Camenae`: She was put to death by her son at the age of 110 years and then obtained divine honours.
 
 ## By story
@@ -187,11 +191,13 @@ No passage.
 
 - `fasti#b1-583` `1.583–586`: After Hercules had killed Cacus and set up the Greatest Altar, Evander's mother told that the time was near when earth would be done with him. The…
 - `livy#l1-7-10` `history 1.7.10`: Evander greets Hercules: his mother, truthful interpreter of Heaven, foretold that Hercules would be added to the number of the gods and that an altar…
+- `livy#l1-7-9` `history 1.7.9–11`: Evander is drawn by the crowd of shepherds who accuse the stranger. He asks who he is, and when he hears the name he greets him as Hercules, son of…
 
 ### `ino-becomes-matuta`
 
 - `fasti#b6-529` `6.529–533`: Ino, landed at the Tiber with her child, was the guest of Carmentis. The Tegean priestess quickly baked her cakes on the hearth, and the goddess still…
 - `fasti#b6-535` `6.535–550`: Ino asked the prophetess for her fate. Carmentis was filled with the godhead and became holier and taller than before. She foretold that Ino's labours…
+- `fasti#b6-527` `6.527–530`: The name of Ino was on many lips. It is said that she entered the home of loyal Carmentis as a guest and stilled her long hunger there.
 
 ### `invention-of-letters`
 

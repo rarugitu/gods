@@ -8,10 +8,10 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 5 | 12 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals` |
+| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-28 | full | 6 | 14 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals` |
 | 20 | `book-of-the-dead-renouf` | [book-of-the-dead-renouf.yaml](book-of-the-dead-renouf.yaml) | 2026-12-28 | full | 2 | 4 | `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
-| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 15 | 29 | `parents`, `consorts`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 11 | 17 | – |
+| 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-28 | full | 16 | 32 | `parents`, `consorts`, `festivals`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 12 | 18 | – |
 | 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-28 | partial | 21 | 27 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-28 | full | 2 | 2 | `consorts`, `myth`, `worship`, `appearance` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-28 | full | 18 | 22 | `parents`, `siblings`, `festivals` |
@@ -167,7 +167,7 @@ Silent:
 
 ### `myth`
 
-20 passages in 5 stories: under "By story" below.
+21 passages in 5 stories: under "By story" below.
 
 Silent:
 
@@ -243,11 +243,13 @@ Silent:
 - `book-of-the-dead#c36` `chapters 36 p. 161`: The dead man drives away the insect Apshait by saying that he is Khnemu, the lord of Peshennu.
 - `book-of-the-dead#c57` `chapters 57 p. 201`: The dead man's house in Annu was built for him by the goddess Sesheta, and the god Khnemu set it up on its walls.
 - `book-of-the-dead#c63b` `chapters 63 p. 210`: The dead man lies down like Khnemu, who dwells among lions.
+- `book-of-the-dead#c57b` `chapters 57 p. 200`: The chapter is for snuffing the air and having mastery over the water in the underworld. It is spoken by Nu, triumphant, the overseer of the house of…
 - `book-of-the-dead-renouf#r36` `36 p. 85`: The dead man drives away the Apshait by saying that he is Chnemu, the lord of Shennu, who brings the words of the gods to Ra.
 - `book-of-the-dead-renouf#r57` `57 p. 110`: The dead man's dwelling in Heliopolis was built by the goddess Seshait and raised on its foundation by Chnum.
 - `legends-of-the-gods#d1` `p. 37–39`: The Aged One, Ra, says that his soul is the soul of Shu, of Khnemu and of other gods.
 - `legends-of-the-gods#h1` `p. 155`: In the texts against poison the speaker drives back a fiend with the words 'I am Khnemu, the Lord of Her-urt'.
 - `edition-notes#bu-lxii` `legends-of-the-gods p. lxii`: The inscription with the legend of the famine was cut in the time of the Ptolemies, probably for the priests of Khnemu. They gained by it: the text…
+- `edition-notes#bu-121` `legends-of-the-gods p. 121`: Tcheser was a king of the Third Dynasty, famous as the builder of the Step Pyramid at Sakkarah.
 - `mueller#m219` `p. 219`: A commentary says that the soul of Shu is Khnum.
 
 ## By story
@@ -274,6 +276,7 @@ Silent:
 - `legends-of-the-gods#f7` `p. 133`: Khnemu complains that precious stones have lain in the ground from of old and that no man has worked them to build or restore the houses of the gods.
 - `legends-of-the-gods#f9` `p. 135`: Khnemu promises that the Nile will rise for the king and fail in no year. Plants and trees will bend under their fruit, misery will pass away and the…
 - `legends-of-the-gods#f10` `p. 135–137`: The king wakes and makes a decree in the temple: Khnemu, lord of the city of Qebhet and governor of Ta-Sti, receives the land on both banks for twenty…
+- `legends-of-the-gods#f1b` `p. 121–123`: The king writes to Matar, governor of the temple-cities of the South, that Hapi has not risen high enough for seven years and grain is very scarce. He…
 - `edition-notes#bu-lxi` `legends-of-the-gods p. lxi`: The god of the First Cataract is the great god Khnemu. The Nile stayed low, and Egypt starved for seven years, because the people no longer worshipped…
 - `gods-of-the-egyptians#k14` `vol-2 p. 52–53`: For seven years the Nile had not risen well and Egypt starved. King Tcheser asked the governor Mater where the Nile rose and who was its god. Mater…
 - `gods-of-the-egyptians#k15` `vol-2 p. 53–54`: The king made offerings and prayed in the temple of Khnemu. The god appeared and said, "I am Khnemu the Creator"; he complained that no one repaired…

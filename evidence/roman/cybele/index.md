@@ -8,20 +8,22 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 11 | 21 | `parents`, `siblings`, `consorts`, `birth`, `festivals` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 22 | 48 | `birth` |
+| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-28 | full | 13 | 26 | `parents`, `siblings`, `consorts`, `birth`, `festivals` |
+| 9 | `eneida` | [eneida.yaml](eneida.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-28 | full | 24 | 52 | `birth` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-28 | full | 5 | 11 | `parents`, `children`, `festivals` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 8 | 15 | – |
-| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 18 | 34 | `siblings`, `consorts` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 10 | 17 | – |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-28 | partial | 20 | 37 | `siblings`, `consorts` |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-28 | full | 5 | 6 | `domains`, `parents`, `siblings`, `birth`, `festivals` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-28 | full | 2 | 2 | `domains`, `symbols`, `parents`, `siblings`, `consorts`, `birth`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `eneida`: Everything but the passages below.
 - `edition-notes`: The footnotes on the text pages have no address in edition-notes and are not recorded. Read there: Fairclough on Aeneid 2.788 (aeneid-1, scan page 373: "i.e. Cybele"), 6.785 (scan page 587: she wears a crown of walls in works of art because she first taught men to fortify cities), 9.84, 9.112, 9.619, 10.157 and 11.768 (aeneid-2, scan pages 131, 132, 167, 193 and 299); Miller on Metamorphoses 10.686 (metamorphoses-2, scan page 123); the apparatus of Hyginus on fable 191 (scan page 184). Frazer's dated headings (Fasti, 4 April) have no address either. The rest of each index was not read.
 - `smith`: The other hits, above all the 100 and more of the name Rhea, were not read, since the name is that of the Greek goddess; the article Rhea does not always say which of the two it means. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `przemiany`, `livy`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -147,7 +149,7 @@ Silent:
 
 ### `myth`
 
-34 passages in 8 stories: under "By story" below.
+37 passages in 8 stories: under "By story" below.
 
 ### `worship`
 
@@ -166,6 +168,7 @@ Silent:
 - `fasti#b4-349` `4.349–352`: The goddess collects money in small coins because the people gave their coppers, with which Metellus built her temple.
 - `fasti#b4-361` `4.361–366`: The men who unman themselves are called Galli after the Gallus, a river of mad water between green Cybele and high Celaenae: whoever drinks of it goes…
 - `fasti#b4-367` `4.367–372`: A dish of herbs is set on the tables of the Mistress. People of old lived on pure milk and wild herbs; white cheese is mixed with pounded herbs so…
+- `fasti#b4-243` `4.243–246`: The madness of Attis set an example: the goddess's unmanly ministers still cut themselves while they toss their hair. With these words the Muse…
 - `metamorphoses#b10-686` `10.686–695`: Hippomenes and Atalanta pass a temple deep in the woods, which Echion once built to the mother of the gods in payment of a vow. Venus fills Hippomenes…
 - `edition-notes#ae-p517` `aeneid-2 p. 517`: Berecyntus is a mountain in Phrygia, sacred to Cybele; the word Berecyntian comes from it.
 - `edition-notes#ae-p521` `aeneid-2 p. 521`: The Corybantes are priests of Cybele.
@@ -223,9 +226,15 @@ Silent:
 
 ### `other`
 
+- `aeneid#b12-829` `12.829–830`: The creator of men and things calls Juno the true sister of Jove and Saturn's other child.
 - `fasti#b4-191` `4.191–196`: Frightened by the noise, the poet asks the goddess for someone whom he may question. The Cybelean goddess tells her learned granddaughters, the Muses…
+- `fasti#b4-85` `4.85–90`: Some grudge Venus the honour of the month: they say that April was named from the open season, because spring then opens all things. But Venus claims…
+- `edition-notes#me-p478` `metamorphoses-2 p. 478`: Paean is a name of Apollo as the god of healing.
+- `edition-notes#me-p485` `metamorphoses-2 p. 485`: Phrygia is a country in Asia Minor.
 - `smith#cybele-2` `Rhea`: The Greeks who settled in Asia identified the Asiatic goddess, who was worshipped there with wild and enthusiastic rites, with Rhea. In Phrygia Rhea…
 - `smith#cybele-16` `Agdistis`: In Pausanias Agdistis is a being begotten by Zeus of the Earth, at once man and woman. The gods unmanned it, and an almond-tree grew up from it, whose…
+- `smith#cybele-19` `Palatinus`: Palatinus is a surname of Apollo at Rome. After the battle of Actium Augustus dedicated a temple to him on the Palatine hill.
+- `smith#cybele-20` `Saturnus`: The ancients themselves always identified Saturnus with the Greek Cronos, though Smith finds no likeness between the attributes of the two.
 
 ## By story
 
@@ -240,6 +249,7 @@ Silent:
 - `fasti#b4-221` `4.221–230`: Why do her ministers castrate themselves? In the woods Attis, a handsome Phrygian boy, bound the tower-bearing goddess to himself by a chaste passion.…
 - `fasti#b4-230` `4.230–244`: The angry goddess took revenge. She cut the tree with whose life the Naiad's fate was bound, and the Naiad died. Attis went mad, fled to the top of…
 - `fasti#b5-227` `5.227`: Flora names Attis among those from whose wounds she made a flower grow.
+- `fasti#b4-243` `4.243–246`: The madness of Attis set an example: the goddess's unmanly ministers still cut themselves while they toss their hair. With these words the Muse…
 - `metamorphoses#b10-103` `10.103–105`: The pine with its bare trunk and leafy top is dear to the mother of the gods, because Attis, dear to Cybele, gave up his human form and stiffened into…
 - `edition-notes#me-p441` `metamorphoses-2 p. 441`: Attis was a beautiful young Phrygian shepherd whom Cybele loved and made her priest. He broke his vow of chastity, she drove him mad, and in his…
 - `smith#cybele-13` `Atys`: In Ovid Cybele loved the beautiful shepherd Atys and made him her priest on condition that he stayed chaste. He broke his word with a nymph, and the…
@@ -259,6 +269,8 @@ Silent:
 - `aeneid#b9-93` `9.93–106`: Jupiter answers his mother that ships made by mortal hands cannot be immortal. But he promises that those which reach Italy and bring Aeneas to the…
 - `aeneid#b9-107` `9.107–122`: When Turnus sets out to burn the ships, the Mother keeps the torches from her sacred ships. A strange light shines, a great cloud runs across the sky…
 - `aeneid#b10-219` `10.219–235`: The former ships, now nymphs of the sea by the command of gracious Cybele, swim to meet Aeneas and tell him that his camp is besieged. They were pines…
+- `aeneid#b9-57` `9.57–72`: Turnus rides round the Trojan camp and looks for a way in, raging like a wolf at a sheepfold. He turns on the fleet, which lies beside the camp, calls…
+- `eneida#b9-117` `9.117–118`: A voice tells the ships to tear their ropes and go free: so their mother commands, and they are to be nymphs of the water.
 - `metamorphoses#b14-535` `14.535–547`: When Turnus sets the Trojan ships on fire, the holy mother of the gods remembers that their pines were felled on the top of Ida. With the beat of…
 - `metamorphoses#b14-546` `14.546–565`: With one of the winds the all-fostering mother breaks the ropes of the Phrygian ships and drives them under the water, where they become sea-nymphs.…
 

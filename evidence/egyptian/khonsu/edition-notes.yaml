@@ -22,6 +22,10 @@ search:
       Read whole: Budge's introduction to legends-of-the-gods, pp.
       xviii–xxiii, xxviii–xxx and lii–lxvii. In
       book-of-the-dead-renouf only the reported pages were read
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (bu-lxxviii, mu-362).
 coverage: partial
 unread: >-
   The notes of Renouf and Naville in book-of-the-dead-renouf were
@@ -228,5 +232,40 @@ passages:
       the right reading is a name of the god of Herakleopolis. It
       bears on mueller m132 and p. 34: the sign cannot be used as a
       symbol of Khonsu.
+
+  - id: bu-lxxviii
+    work: legends-of-the-gods
+    passage: "p. lxxviii"
+    volume: legends-of-the-gods
+    pages: [118]
+    topics: [other]
+    says: >-
+      The Two Lands are Egypt.
+    quotes:
+      - text: "the Two Lands, ie., Egypt."
+        page: 118
+    names: ["Two Lands", "Egypt"]
+    note: >-
+      Budge's introduction, where he retells how Thoth promises Horus the
+      throne. Khensu is not named.
+
+  - id: mu-362
+    work: mythology-of-all-races-12
+    passage: "p. 362"
+    volume: mythology-of-all-races-12
+    pages: [470]
+    topics: [worship, other]
+    says: >-
+      Sometimes the Theban triad was Amon, Amonet and Mut. Then the minor male
+      god Khonsu, who usually took the place that Amonet has here, was set
+      aside to keep the number three.
+    quotes:
+      - text: "Sometimes the Theban triad was Amon, Amonet, and Mut"
+        page: 470
+      - text: "the minor male god Khons(u), who usually took the place here occupied by Amonet"
+        page: 470
+    names: ["Amon", "Amonet", "Mut", "Khons(u)"]
+    note: >-
+      Müller's note 6 to his chapter on the worship of the gods.
 
 silent: []
