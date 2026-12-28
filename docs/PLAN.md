@@ -237,7 +237,7 @@ Decision 13 in section 12. P2.1 comes first because the trees and the comparison
 
 ### Phase 3: growth and quizzes
 
-Decision 14 in section 12. Task P2.4 is left to an independent audit; nothing of phase 3 is merged before it closes, so that it reads a site that stands still.
+Decision 14 in section 12. Task P2.4 is left to an independent audit. Phase 3 was to wait for it; the owner released the 100 pages and the quizzes before it (decision 15), so the audit now reads the site with them.
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
@@ -246,7 +246,7 @@ Decision 14 in section 12. Task P2.4 is left to an independent audit; nothing of
 | P3.3 | **Quiz format.** Questions that rest on approved statements of the pages; checks, stamp and approval as for pages | Each check has one passing and one failing test; a fresh agent has reviewed the code | M | done |
 | P3.4 | **Quiz questions** from the 56 approved pages, in English and Polish | Every question is approved by the checks in both languages | L | done |
 | P3.5 | **Quiz page.** Runs in the browser, no account, nothing stored about the reader. A start page, and a page for each mythology and for the mixed quiz; ten questions a round, one at a time, each with its source straight after the answer | The owner picks one of two designs, shown at phone and desktop width (A, one question at a time, 2026-12-28); browser and accessibility tests pass in both languages | L | done |
-| P3.6 | **Pages.** The chain of section 7 for the 44 pages, images and glossary entries. One group page first, because the group format has not been used yet. One branch and one pull request for each mythology | Every file is approved by the checks in both languages | L | todo |
+| P3.6 | **Pages.** The chain of section 7 for the 44 pages, images and glossary entries. One group page first, because the group format has not been used yet. One branch and one pull request for all four mythologies, because the pages were written at the same time | Every file is approved by the checks in both languages | L | done: every file is approved by the checks in both languages (2026-12-28) |
 | P3.7 | **Questions for the new pages, audit and release** | No open finding; the owner's final yes | M | todo |
 
 The new pages (groups in italics):
@@ -372,3 +372,4 @@ Decided on 2026-12-23, unless the row gives another date.
 | 12 | Auto-merge (2026-12-25) | "Please do auto merge on from the next PR onward". Every pull request after number 11 has auto-merge on. The rules of `main` still ask for a green `ci` and the owner's approval |
 | 13 | Phase 2 begins with the data (2026-12-26) | The owner had the data of the 56 pages reviewed and said: "read it, and act on it". The recommended answers to its questions D1 to D11 are taken; they stand in `CONTENT-FORMAT.md` (section 6), in `CONTENT-GUIDE.md` (section 7) and in the tasks P2.2 and P2.3 |
 | 14 | Phase 3 begins (2026-12-28) | "source the 100 gods/groups materials and prepare the quizzes. use many subagents to make work parallel". The limit of three agents at once (decision 3) does not hold for this task; no two agents write in one file. P2.4 is left "for independen audit" |
+| 15 | The 100 pages and the quizzes go public (2026-12-28) | "if all is fine then do PR. from my side looks ok and is ready to be public". Said after the owner had seen the preview; P2.4 is still open, and the questions for the 44 new pages follow in P3.7. The limit for the search index is 240 kB |
