@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hermes`, [`content/gods/greek/hermes.yaml`](../../../content/gods/greek/hermes.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 75 (53 sentences, 5 domains, 4 symbols, 13 relatives)
 - **Checker's verdicts:** 75 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 205; 205 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:edcd62df198c74059ff42d2a8c5d7f1f48d9695018f19444e3140fcec4cfda76`
+- **Fingerprint of the English text and its evidence:** `sha256:dd2a79e3616bc2835afcc02441d1258b53a85df3f8d620b43465de38398adbc3`
 
 ## <a id="contents"></a>Contents
 
@@ -346,7 +346,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
 #### <a id="st-child-pan"></a>`child-pan`
 
-<strong>Children: Pan<sup>→ greek/pan, no page yet</sup> · otherParent: `consort-daughter-of-dryops`</strong>
+<strong>Children: Pan<sup>→ greek/pan</sup> · otherParent: `consort-daughter-of-dryops`</strong>
 
 - *Homeric Hymns* 19\.1–2, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 499](https://archive.org/details/hesiodhomerichym00hesi_0/page/n498/mode/1up) (printed 443)
 
@@ -1096,7 +1096,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
 #### <a id="st-pan-5"></a>`pan-5`
 
-<strong>They call the boy Pan, because he delights the hearts of them all.</strong>
+<strong>They call the boy <ins>Pan</ins><sup>→ greek/pan</sup>, because he delights the hearts of them all.</strong>
 
 - *Homeric Hymns* 19\.45–47, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 501](https://archive.org/details/hesiodhomerichym00hesi_0/page/n500/mode/1up) (printed 445), [scan page 503](https://archive.org/details/hesiodhomerichym00hesi_0/page/n502/mode/1up) (printed 447)
 
@@ -1112,7 +1112,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 503.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="myth-sent"></a>Sent by Zeus (`sent`)
 
@@ -1550,7 +1550,7 @@ Main version: rank 6 (`homeric-hymns`). This variant: rank 7 (`apollodorus`). �
 
 ### <a id="var-v-pan"></a>Variant `v-pan`: Penelope as the mother of Pan
 
-Differs from [`child-pan`](#st-child-pan) (Relatives): Children: Pan<sup>→ greek/pan, no page yet</sup> · otherParent: `consort-daughter-of-dryops`
+Differs from [`child-pan`](#st-child-pan) (Relatives): Children: Pan<sup>→ greek/pan</sup> · otherParent: `consort-daughter-of-dryops`
 
 Main version: rank 6 (`homeric-hymns`). This variant: rank 6 (`homeric-hymns`). Both rest on the same source.
 
@@ -1590,7 +1590,7 @@ Relatives that belong to this variant: [`consort-penelope`](#st-consort-penelope
 
 ### <a id="var-v-hybris"></a>Variant `v-hybris`: Pan as a son of Zeus
 
-Differs from [`child-pan`](#st-child-pan) (Relatives): Children: Pan<sup>→ greek/pan, no page yet</sup> · otherParent: `consort-daughter-of-dryops`
+Differs from [`child-pan`](#st-child-pan) (Relatives): Children: Pan<sup>→ greek/pan</sup> · otherParent: `consort-daughter-of-dryops`
 
 Main version: rank 6 (`homeric-hymns`). This variant: rank 7 (`apollodorus`). ✅ The main version has the higher-ranked source.
 
@@ -1753,10 +1753,10 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-28
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1787,7 +1787,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hermes` | `en` | `sha256:edcd62df198c74059ff42d2a8c5d7f1f48d9695018f19444e3140fcec4cfda76` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hermes` | `en` | `sha256:dd2a79e3616bc2835afcc02441d1258b53a85df3f8d620b43465de38398adbc3` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:argus` | `en` | `sha256:e75fced90dd662f9cd17a1d0301b7b0a9639012b3dc595a087324a65b5fb8196`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:golden-wand` | `en` | `sha256:2c5274e2d13afea1ea7bb06fe199f3bdb04c5af8531b07f4dd4da55bf82cab6d`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:hermes-ring-met` | `en` | `sha256:154ae1987e0c3a1a8ff366bdc5c996ac42d6dcaebadd4a2ca82f56ddc94acb55` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

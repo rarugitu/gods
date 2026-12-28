@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](skadi.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/skadi`, [`content/gods/norse/skadi.yaml`](../../../content/gods/norse/skadi.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:82b870d9b497f677d18eb88c36349b7f9a63016173f89712d6debea53f8b734f`
+- **Fingerprint of the Polish text:** `sha256:6e18e816e29e4d965513dbc63d7e1fedfbfda0fc48cc2c24a6c5e8e90c067776`
 
 ## <a id="contents"></a>Contents
 
@@ -39,6 +39,7 @@ Nothing on this sheet is marked for attention.
 | Relative `consort-njord` | Njord | Njord |
 | Relative `consort-odin` | Odin | Odyn |
 | Relative `child-saeming` | Saeming | Saeming |
+| Relative `group-asynjur` | Asynjur | Asynie |
 | Title of the myth `amends` | Amends for her father | Zadośćuczynienie za ojca |
 | Title of the myth `marriage` | The mountains and the sea | Góry i morze |
 | Title of the myth `loki` | Skadi and Loki | Skadi i Loki |
@@ -56,6 +57,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
+| Heading over relatives of kind `member-of` | Member of | Należy do |
 
 Notes of the language check on names, labels and the file:
 
@@ -103,7 +105,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-loki-1"></a>`loki-1` | Skadi and Njord are among the guests at the feast of the sea god Aegir, where <ins>Loki</ins><sup>→ norse/loki</sup> insults the gods. | Skadi i Njord są wśród gości na uczcie Aegira, boga morza, na której <ins>Loki</ins><sup>→ norse/loki</sup> obraża bogów. |
+| <a id="st-loki-1"></a>`loki-1` | Skadi and Njord are among the guests at the feast of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, where <ins>Loki</ins><sup>→ norse/loki</sup> insults the gods. | Skadi i Njord są wśród gości na uczcie <ins>Aegira</ins><sup>→ norse/aegir-and-ran</sup>, boga morza, na której <ins>Loki</ins><sup>→ norse/loki</sup> obraża bogów. |
 | <a id="st-loki-2"></a>`loki-2` | Skadi tells him that he will not be free for long, for the gods will bind him on the rocks. | Skadi mówi Lokiemu, że nie pozostanie długo na wolności, bo bogowie zwiążą go na skałach. |
 | <a id="st-loki-3"></a>`loki-3` | Loki answers that he was first and last at the deadly fight in which her father Thjazi was caught. | Loki odpowiada, że był pierwszy i ostatni w śmiertelnej walce, w której schwytano jej ojca, Thjaziego. |
 | <a id="st-loki-4"></a>`loki-4` | If that is so, says Skadi, cold counsel for him will always come from her home and her fields. | Jeśli tak było, mówi Skadi, to z jej domu i pól zawsze będzie przychodzić do niego zimna rada. |
@@ -132,6 +134,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Poetic Edda*, Hyndluljoth 32, trans. Bellows | *Edda poetycka*, Hyndluljoth 32, przeł. Bellows (ang.) |
 | *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 9, przeł. Laing (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 187, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 187, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson (ang.) |
 | *Poetic Edda*, Lokasenna 65, trans. Bellows | *Edda poetycka*, Lokasenna 65, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 54, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 54, przeł. Anderson (ang.) |
@@ -221,7 +224,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/skadi` | `pl` | `sha256:82b870d9b497f677d18eb88c36349b7f9a63016173f89712d6debea53f8b734f` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/skadi` | `pl` | `sha256:6e18e816e29e4d965513dbc63d7e1fedfbfda0fc48cc2c24a6c5e8e90c067776` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:skadi-illustration-california` | `pl` | `sha256:9f0bef5115900e2806d961d8789ac31820df54407e0e90fc1003eb89317c3d5f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/skadi pl` prints it from the content file.

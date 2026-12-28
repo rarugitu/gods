@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/valkyries`, [`content/gods/norse/valkyries.yaml`](../../../content/gods/norse/valkyries.yaml) · group page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 66 (48 sentences, 2 domains, 4 symbols, 12 relatives)
 - **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -1254,7 +1254,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:valkyries-illustration-toronto`, [`content/images/valkyries-illustration-toronto.yaml`](../../../content/images/valkyries-illustration-toronto.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/valkyries-illustration-toronto.jpg" alt="Book illustration: riders in winged helmets and flying cloaks, some with spears, gallop across a stormy sky, with lightning on the right. The Ride of the Valkyrs." width="360">
 

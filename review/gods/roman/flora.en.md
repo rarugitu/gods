@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/flora`, [`content/gods/roman/flora.yaml`](../../../content/gods/roman/flora.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 36 (30 sentences, 3 domains, 1 symbol, 1 relative, 1 cited name form)
 - **Checker's verdicts:** 35 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -361,7 +361,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 301.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > This garden my husband filled with noble flowers and said, ‘Goddess, be queen of flowers.’
 
@@ -829,7 +829,7 @@ No relative carries this variant. Reason given: The version is about who makes a
 
   ✅ Found word for word on scan page 309.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > <strong>\[S\]he</strong> warns us to use life’s flower, while it still blooms
 
@@ -861,7 +861,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:flora-statuette-met`, [`content/images/flora-statuette-met.yaml`](../../../content/images/flora-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/flora-statuette-met.jpg" alt="Terracotta statuette of a seated young woman in a thin, pleated dress, with flowers in her hair and a garland of flowers in her hands. Flora." width="360">
 
@@ -884,7 +884,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
+- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 

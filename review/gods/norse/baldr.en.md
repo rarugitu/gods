@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/baldr`, [`content/gods/norse/baldr.yaml`](../../../content/gods/norse/baldr.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 59 (49 sentences, 2 symbols, 8 relatives)
 - **Checker's verdicts:** 59 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 140; 138 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:b9653b8a6766365064a6237660d52c8f52bcc1c06ce9d27f4ef5bbe7580ae186`
+- **Fingerprint of the English text and its evidence:** `sha256:ad11872832442e6af7579b8d25326e7cbd3ffb85d4cfae9ebefed422ff603e7d`
 
 ## <a id="contents"></a>Contents
 
@@ -139,7 +139,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-hod"></a>`sibling-hod`
 
-<strong>Siblings: Hod<sup>→ norse/hod, no page yet</sup></strong>
+<strong>Siblings: Hod<sup>→ norse/hod</sup></strong>
 
 - *The Poetic Edda (Bellows)*, p. 25<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
 
@@ -279,7 +279,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s4"></a>`s4`
 
-<strong>But the mistletoe has not sworn, and through <ins>Loki</ins><sup>→ norse/loki</sup>'s trick the blind god Hod kills Baldr with it.</strong>
+<strong>But the mistletoe has not sworn, and through <ins>Loki</ins><sup>→ norse/loki</sup>'s trick the blind god <ins>Hod</ins><sup>→ norse/hod</sup> kills Baldr with it.</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 140](https://archive.org/details/youngereddaalsoc00snoruoft/page/n139/mode/1up) (printed 132)
 
@@ -301,7 +301,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 97.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s5"></a>`s5`
 
@@ -1057,7 +1057,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-saxo-story-7"></a>`saxo-story-7`
 
-<strong>Three days later Baldr dies of the wound, and his army buries him in a mound.</strong>
+<strong>Baldr dies of the wound, and his army buries him in a mound.</strong>
 
 - Saxo Grammaticus, *Danish History*, book 3, p. 93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
 
@@ -1065,7 +1065,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 229.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1111,7 +1111,7 @@ Main version: rank 15 (`prose-edda`). This variant: rank 17 (`saxo`). ✅ The ma
 
 #### <a id="st-v-death-1"></a>`v-death-1`
 
-<strong>In Saxo's <em>Danish History</em>, Hother wounds Baldr with a sword, and three days later Baldr dies.</strong>
+<strong>In Saxo's <em>Danish History</em>, Hother wounds Baldr with a sword, and Baldr dies of the wound.</strong>
 
 - Saxo Grammaticus, *Danish History*, book 3, pp. 92–93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 228](https://archive.org/details/firstninebooksof00saxouoft/page/n227/mode/1up) (printed 92), [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
 
@@ -1127,7 +1127,7 @@ Main version: rank 15 (`prose-edda`). This variant: rank 17 (`saxo`). ✅ The ma
 
   ✅ Found word for word on scan page 229.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="var-v-domain"></a>Variant `v-domain`: Breidablik on earth
 
@@ -1356,7 +1356,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/baldr` | `en` | `sha256:b9653b8a6766365064a6237660d52c8f52bcc1c06ce9d27f4ef5bbe7580ae186` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/baldr` | `en` | `sha256:ad11872832442e6af7579b8d25326e7cbd3ffb85d4cfae9ebefed422ff603e7d` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:ragnarok` | `en` | `sha256:130b683418dbed34b84a4e6ff743c42b335847c7918f594d5cee74432d812f34`<br>recorded with `with: norse/baldr` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:baldr-etching-rijksmuseum` | `en` | `sha256:3dfca262a34b793875b35a2dc503c9676a6e28d5ff562c702c09f963608b72cd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

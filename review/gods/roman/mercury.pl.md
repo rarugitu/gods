@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](mercury.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/mercury`, [`content/gods/roman/mercury.yaml`](../../../content/gods/roman/mercury.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 29 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:57db0d57d376d6fb89d8d14305414d8a3524227ae12f0aaadf26187ec10113b7`
+- **Fingerprint of the Polish text:** `sha256:e1ca496c6e536b072979c0e0ab3304f18c4e58c6ec119d533178e0f75803d79c`
 
 ## <a id="contents"></a>Contents
 
@@ -39,7 +39,9 @@ Nothing on this sheet is marked for attention.
 | Relative `parent-jupiter` | Jupiter | Jowisz |
 | Relative `parent-maia` | Maia | Maja |
 | Relative `consort-chione` | Chione | Chione |
+| Relative `consort-carmentis` | Carmentis | Karmenta |
 | Relative `child-autolycus` | Autolycus | Autolykos |
+| Relative `child-evander` | Evander | Ewander |
 | Relative `counterpart-hermes` | Hermes | Hermes |
 | Title of the myth `errand` | The errand to Aeneas | Poselstwo do Eneasza |
 | Title of the myth `lara` | Lara and the Lares | Lara i Lary |
@@ -100,7 +102,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-lara-3"></a>`lara-3` | Jupiter tears out her tongue and has Mercury lead her to the land of the dead. | Jowisz wyrywa Larze język i każe Merkuremu zaprowadzić ją do krainy zmarłych. |
 | <a id="st-lara-4"></a>`lara-4` | On the way, it is said, Mercury falls in love with her, and he wants to use force. | Po drodze, jak opowiadają, Merkury zakochuje się w niej i chce użyć siły. |
 | <a id="st-lara-5"></a>`lara-5` | Lara pleads with a look and tries in vain to speak. | Lara błaga spojrzeniem i na próżno próbuje mówić. |
-| <a id="st-lara-6"></a>`lara-6` | She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome. | Zachodzi w ciążę i rodzi bliźnięta, Lary, które strzegą rozstajnych dróg i zawsze czuwają nad Rzymem. |
+| <a id="st-lara-6"></a>`lara-6` | She becomes pregnant and bears twins, the <ins>Lares</ins><sup>→ roman/lares-and-penates</sup>, who guard the crossroads and always watch over Rome. | Zachodzi w ciążę i rodzi bliźnięta, <ins>Lary</ins><sup>→ roman/lares-and-penates</sup>, które strzegą rozstajnych dróg i zawsze czuwają nad Rzymem. |
 
 ### Myth: Battus and the stone
 
@@ -122,7 +124,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-may-1"></a>`v-may-1` | In Ovid's <em>Fasti</em>, the Muse Polyhymnia derives the name of May from the goddess Majesty, and Urania from the elders, in Latin <em>maiores</em><sup>la</sup>. | W <em>Fasti</em> Owidiusza Muza Polihymnia wywodzi nazwę maja od bogini Majestatu, a Urania od starszych, po łacinie <em>maiores</em><sup>la</sup>. |
+| <a id="st-v-may-1"></a>`v-may-1` | In Ovid's <em>Fasti</em>, the <ins>Muse</ins><sup>→ greek/muses</sup> Polyhymnia derives the name of May from the goddess Majesty, and Urania from the elders, in Latin <em>maiores</em><sup>la</sup>. | W <em>Fasti</em> Owidiusza <ins>Muza</ins><sup>→ greek/muses</sup> Polihymnia wywodzi nazwę maja od bogini Majestatu, a Urania od starszych, po łacinie <em>maiores</em><sup>la</sup>. |
 | <a id="st-v-may-2"></a>`v-may-2` | The Muse Calliope derives it from Maia, the mother of Mercury; there Ovid does not decide, but elsewhere he himself names the elders. | Muza Kalliope wywodzi ją od Mai, matki Merkurego; Owidiusz tam sprawy nie rozstrzyga, ale w innych miejscach sam wskazuje starszych. |
 
 ### Worship
@@ -157,7 +159,11 @@ Each citation of the page once, as the English and the Polish page print it.
 | Virgil, *Aeneid* 8\.138–139, trans. Fairclough | Wergiliusz, *Eneida* 8\.138–139, przeł. Fairclough (ang.) |
 | Ovid, *Metamorphoses* 11\.301–313, trans. Miller | Owidiusz, *Metamorfozy* 11\.301–313, przeł. Miller (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 441 | *Metamorfozy (Miller), t. 2*, s. 441 |
+| Virgil, *Aeneid* 8\.313, trans. Fairclough | Wergiliusz, *Eneida* 8\.313, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 8\.333–336, trans. Fairclough | Wergiliusz, *Eneida* 8\.333–336, przeł. Fairclough (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Camenae | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Camenae |
 | Ovid, *Metamorphoses* 11\.303–313, trans. Miller | Owidiusz, *Metamorfozy* 11\.303–313, przeł. Miller (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 455 | *Metamorfozy (Miller), t. 2*, s. 455 |
 | Virgil, *Aeneid* 4\.220–237, trans. Fairclough | Wergiliusz, *Eneida* 4\.220–237, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 4\.356–359, trans. Fairclough | Wergiliusz, *Eneida* 4\.356–359, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 4\.211–225, trans. Fairclough | Wergiliusz, *Eneida* 4\.211–225, przeł. Fairclough (ang.) |
@@ -246,7 +252,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/mercury` | `pl` | `sha256:57db0d57d376d6fb89d8d14305414d8a3524227ae12f0aaadf26187ec10113b7` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/mercury` | `pl` | `sha256:e1ca496c6e536b072979c0e0ab3304f18c4e58c6ec119d533178e0f75803d79c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:mercury-statuette-met` | `pl` | `sha256:d3013e4e56c700ac4ece08d02e610611da3e64adc9400960f7e3b1d38604f6b4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/mercury pl` prints it from the content file.

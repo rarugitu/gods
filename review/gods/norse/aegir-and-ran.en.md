@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/aegir-and-ran`, [`content/gods/norse/aegir-and-ran.yaml`](../../../content/gods/norse/aegir-and-ran.yaml) · group page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 41 (37 sentences, 1 domain, 1 symbol, 2 relatives)
 - **Checker's verdicts:** 41 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -343,7 +343,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 196.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Then the asas became aware that Ran had a net in which she caught all men who perish at sea.
 
@@ -596,6 +596,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-28): The shown quote opens with a quotation mark that is never closed, because the stanza goes on; no other page shows a verse quote so. The words agree with the page image. Recommended: leave the opening mark out of the shown text. **Answer:** The opening quotation mark is left out of the shown text (standing rule of the owner, 2026-12-24).
@@ -760,7 +762,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 341.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Helgi bade higher hoist the sails,\
   > Nor did the ships’-folk shun the waves,\
@@ -877,7 +879,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:aegir-and-ran-illustration-california`, [`content/images/aegir-and-ran-illustration-california.yaml`](../../../content/images/aegir-and-ran-illustration-california.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/aegir-and-ran-illustration-california.jpg" alt="Book illustration: a bearded man in a wreath sits on a rock under water; behind him a woman grasps a rope beside an anchor. Mermaids at right. Ögir and Ran." width="360">
 

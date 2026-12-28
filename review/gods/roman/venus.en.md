@@ -1187,7 +1187,7 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
-- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
+- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-28
 - [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>

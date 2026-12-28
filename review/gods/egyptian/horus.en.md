@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/horus`, [`content/gods/egyptian/horus.yaml`](../../../content/gods/egyptian/horus.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 70 (52 sentences, 3 domains, 5 symbols, 10 relatives)
 - **Checker's verdicts:** 70 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 1 exempt sentence · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 175; 175 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:4c4e8239b675e85c69c25f842156259c4f37f6cd01907fe8f47bed81df2e4d36`
+- **Fingerprint of the English text and its evidence:** `sha256:0ad8fe611e4a1cdf148b29910d76ff6f799597d72d884f933a16badbe5b26929`
 
 ## <a id="contents"></a>Contents
 
@@ -846,7 +846,7 @@ No citation: the sentence is **exempt**. Reason given: Says what the page holds 
 
 #### <a id="st-suit-5"></a>`suit-5`
 
-<strong>In an Egyptian text quoted by Breasted, the earth god Geb makes Set king of Upper Egypt and Horus king of Lower Egypt.</strong>
+<strong>In an Egyptian text quoted by Breasted, the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> makes Set king of Upper Egypt and Horus king of Lower Egypt.</strong>
 
 - *Legends of the Gods (Budge)*, p. xx<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 50](https://archive.org/details/india.history.resource.91924/page/n50/mode/1up) (printed XX)
 
@@ -868,7 +868,7 @@ No citation: the sentence is **exempt**. Reason given: Says what the page holds 
 
   ✅ Found word for word on scan page 66.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-suit-6"></a>`suit-6`
 
@@ -1773,7 +1773,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/horus` | `en` | `sha256:4c4e8239b675e85c69c25f842156259c4f37f6cd01907fe8f47bed81df2e4d36` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/horus` | `en` | `sha256:0ad8fe611e4a1cdf148b29910d76ff6f799597d72d884f933a16badbe5b26929` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:abydos` | `en` | `sha256:909eb1a6f9a71b6a76c73334c22a5966265aedc79a1cb9209066c2ca21238e37`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:eye-of-horus` | `en` | `sha256:47128741b81684797c21501b1750c5d7c37a4252cfc0ec9c791569d1bf69dc5e`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:four-sons-of-horus` | `en` | `sha256:ca8246ad252a8f90d6b87b52ae547b1ef3e0ed02c8be1785f2b3eb93586ba16e`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

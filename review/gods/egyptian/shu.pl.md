@@ -8,10 +8,10 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Sentences:** 50 · **texts without a Polish form:** 0
+- **Sentences:** 51 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:7979cf7ddc755656da8c91ded88eb57a4d986d7c9e2622a08b556448359e0bd9`
+- **Fingerprint of the Polish text:** `sha256:c403d7b74a5614b24912326500bcba30d499583fa4c9b9a8572b2006e11feeb6`
 
 ## <a id="contents"></a>Contents
 
@@ -33,7 +33,7 @@ Nothing on this sheet is marked for attention.
 |   | English | Polish |
 |---|---|---|
 | Main name | Shu | Szu |
-| Symbol `feather` | Feather on the head | pióro na głowie |
+| Symbol `head-feather` | Feather on the head | pióro na głowie |
 | Symbol `lion` | Lion | lew |
 | Symbol `pillars` | Pillars of the sky | filary nieba |
 | Relative `ra` | Ra | Ra |
@@ -47,6 +47,7 @@ Nothing on this sheet is marked for attention.
 | Relative `isis` | Isis | Izyda |
 | Relative `set` | Set | Set |
 | Relative `nephthys` | Nephthys | Neftyda |
+| Relative `min` | Min | Min |
 | Title of the myth `birth` | Born of one god | Zrodzony z jednego boga |
 | Title of the myth `parting` | The parting of sky and earth | Niebo oddzielone od ziemi |
 | Title of the myth `cow` | Under the heavenly cow | Pod niebiańską krową |
@@ -56,6 +57,7 @@ Nothing on this sheet is marked for attention.
 | Title of the variant `v-hathor` | Son of Hathor | Syn Hathor |
 | Title of the variant `v-abyss` | Born of the abyss | Zrodzony z otchłani |
 | Title of the variant `v-osiris` | Father of Osiris | Ojciec Ozyrysa |
+| Title of the variant `v-min` | Father of Min | Ojciec Mina |
 
 The same in every language: Shu (`egy-Latn`, Ancient Egyptian); Shou (`en`, English).
 
@@ -81,7 +83,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Shu, the scholar Breasted writes, is the air god who parted earth and sky and then went on holding up the sky. | Szu, pisze uczony Breasted, jest bogiem powietrza, który rozdzielił ziemię i niebo, a potem nadal podtrzymywał niebo. |
 | <a id="st-s2"></a>`s2` | In <em>The Destruction of Mankind</em>, an Egyptian text, the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup> calls him his son. | W <em>Zagładzie ludzkości</em>, tekście egipskim, bóg słońca <ins>Ra</ins><sup>→ egyptian/ra</sup> nazywa go swoim synem. |
-| <a id="st-s3"></a>`s3` | His children by the goddess Tefnut are the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>. | Dziećmi Szu i bogini Tefnut są bóg ziemi Geb<sup>→ egyptian/geb, not in Polish yet</sup> i bogini nieba <ins>Nut</ins><sup>→ egyptian/nut</sup>. |
+| <a id="st-s3"></a>`s3` | His children by the goddess Tefnut are the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>. | Dziećmi Szu i bogini Tefnut są bóg ziemi <ins>Geb</ins><sup>→ egyptian/geb</sup> i bogini nieba <ins>Nut</ins><sup>→ egyptian/nut</sup>. |
 | <a id="st-s4"></a>`s4` | When Nut trembles at the height, Ra asks Shu to stand under her and take her upon his head. | Gdy Nut drży z powodu wysokości, Ra prosi Szu, by stanął pod nią i wziął ją na głowę. |
 | <a id="st-s5"></a>`s5` | In the <em>Book of the Dead</em> a dead man speaks as Shu and draws air to the bounds of heaven and earth. | W <em>Księdze Umarłych</em> pewien zmarły przemawia jako Szu i doprowadza powietrze aż do krańców nieba i ziemi. |
 
@@ -148,7 +150,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-atum-1"></a>`v-atum-1` | In the Pyramid Texts, as Breasted translates them, Shu comes forth from the god Atum. | W Tekstach Piramid, w przekładzie Breasteda, Szu wychodzi z boga Atuma. |
+| <a id="st-v-atum-1"></a>`v-atum-1` | In the Pyramid Texts, as Breasted translates them, Shu comes forth from the god <ins>Atum</ins><sup>→ egyptian/atum</sup>. | W Tekstach Piramid, w przekładzie Breasteda, Szu wychodzi z boga <ins>Atuma</ins><sup>→ egyptian/atum</sup>. |
 | <a id="st-v-atum-2"></a>`v-atum-2` | A spell there says that Atum spewed out Shu and spat out Tefnut. | Jedno z zawartych tam zaklęć mówi, że Atum wyrzucił Szu z ust, a Tefnut wypluł. |
 
 ### Variant: Son of Hathor
@@ -168,6 +170,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-osiris-1"></a>`v-osiris-1` | In a second version of the creation story Shu and Tefnut themselves bring forth Osiris, Set, Isis and Nephthys. | W drugiej wersji opowieści o stworzeniu świata to Szu i Tefnut wydają na świat Ozyrysa, Seta, Izydę i Neftydę. |
+
+### Variant: Father of Min
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-min-1"></a>`v-min-1` | One version that Müller gives makes the god <ins>Min</ins><sup>→ egyptian/min</sup> a son of Shu. | Jedna z wersji, które podaje Müller, czyni boga <ins>Mina</ins><sup>→ egyptian/min</sup> synem Szu. |
 
 ### Worship
 
@@ -214,6 +222,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Egyptian Book of the Dead (Renouf and Naville)*, p. 229 | *Egipska Księga Umarłych (Renouf i Naville)*, s. 229 |
 | *Legends of the Gods*, p. 7, trans. Budge | *Legends of the Gods*, s. 7, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 13, trans. Budge | *Legends of the Gods*, s. 13, przeł. Budge (ang.) |
+| Müller, *Egyptian Mythology*, p. 139 | Müller, *Egyptian Mythology*, s. 139 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, pp. 10–11 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 10–11 |
 | *Legends of the Gods (Budge)*, p. xxix | *Legends of the Gods (Budge)*, s. xxix |
 | *Legends of the Gods*, p. 3, trans. Budge | *Legends of the Gods*, s. 3, przeł. Budge (ang.) |
@@ -307,7 +316,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/shu` | `pl` | `sha256:7979cf7ddc755656da8c91ded88eb57a4d986d7c9e2622a08b556448359e0bd9` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `egyptian/shu` | `pl` | `sha256:c403d7b74a5614b24912326500bcba30d499583fa4c9b9a8572b2006e11feeb6` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:shu-amulet-met` | `pl` | `sha256:6771c4a12c77ccec89c8956d290fb5515563b6e81aff4957bddfdd0b762b2c70` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/shu pl` prints it from the content file.

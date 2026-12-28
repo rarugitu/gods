@@ -296,7 +296,7 @@ Shown on the English page and not on the Polish page: a quote on [`cattle-6`](#s
 - **Record:** `image:helios-plate-toronto`, [`content/images/helios-plate-toronto.yaml`](../../../content/images/helios-plate-toronto.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/helios-plate-toronto.jpg" alt="Tablica z książki według malowidła na wazie: mężczyzna z promieniami wokół głowy powozi czterema skrzydlatymi końmi; przed nim cztery małe nagie postacie nurkują lub stoją. Helios i gwiazdy." width="360">
+<img src="../../../content/images/helios-plate-toronto.jpg" alt="Tablica z książki według malowidła na wazie: mężczyzna z promieniami wokół głowy powozi czterema skrzydlatymi końmi; wokół nich cztery małe nagie postacie nurkują, stoją lub się wynurzają. Helios i gwiazdy." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -305,7 +305,7 @@ Shown on the English page and not on the Polish page: a quote on [`cattle-6`](#s
 | Date | printed in 1905 | druk z 1905 roku |
 | Institution | Robarts Library, University of Toronto | Robarts Library, Uniwersytet w Toronto |
 | Credit | Robarts – University of Toronto, via the Internet Archive | Robarts – University of Toronto, via the Internet Archive |
-| Alt text | Book plate after a vase: a man with rays around his head drives four winged horses; four small naked figures dive or stand before him. Helios and Stars. | Tablica z książki według malowidła na wazie: mężczyzna z promieniami wokół głowy powozi czterema skrzydlatymi końmi; przed nim cztery małe nagie postacie nurkują lub stoją. Helios i gwiazdy. |
+| Alt text | Book plate after a vase: a man with rays around his head drives four winged horses; around them four small naked figures dive, stand or rise. Helios and Stars. | Tablica z książki według malowidła na wazie: mężczyzna z promieniami wokół głowy powozi czterema skrzydlatymi końmi; wokół nich cztery małe nagie postacie nurkują, stoją lub się wynurzają. Helios i gwiazdy. |
 
 ## <a id="approval"></a>Approval
 
@@ -320,7 +320,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/helios` | `pl` | `sha256:c9e6d7facd06aa07e3d4505ac16db78df202242c5315e11e233203705e2f9dbb` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:helios-plate-toronto` | `pl` | `sha256:bfad7bcccf754999a132d152ce33b8fd738c1622967ac0a6ee39ee871a1a893f` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:helios-plate-toronto` | `pl` | `sha256:d3e7e520dee2af232850bc4ddb52dc1965588813e3797d2877417400d1aebe80` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/helios pl` prints it from the content file.
 

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/nut`, [`content/gods/egyptian/nut.yaml`](../../../content/gods/egyptian/nut.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 71 (47 sentences, 4 domains, 2 symbols, 17 relatives, 1 cited name form)
 - **Checker's verdicts:** 70 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -1237,6 +1237,8 @@ Belongs to the variant [`v-fathers`](#var-v-fathers), not to the main version.
 
   ✅ Found word for word on scan page 245.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-sun-3"></a>`sun-3`
@@ -1287,7 +1289,7 @@ Belongs to the variant [`v-fathers`](#var-v-fathers), not to the main version.
 
   ✅ Found word for word on scan page 312.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Hail, thou sycamore tree of the goddess Nut! Grant thou to me of \[the water and of\] the air which dwell in thee.
 
@@ -1350,6 +1352,8 @@ Belongs to the variant [`v-fathers`](#var-v-fathers), not to the main version.
   > Nut2 rozpostarła sję ponad synem swoim, a nim (właśnie) jesteś ty, (o królu), i chroni ciebie
 
   ✅ Found word for word on scan page 13.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 - Budge, *The Gods of the Egyptians, vol. 2*, p. 106<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 170](https://archive.org/details/godsofegyptianso02budg/page/n169/mode/1up) (printed 106)
 
@@ -1793,7 +1797,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:nut-stela-met`, [`content/images/nut-stela-met.yaml`](../../../content/images/nut-stela-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/nut-stela-met.jpg" alt="Limestone stela dedicated by Nebiry: Nut sits with a long staff and a looped cross in her hands before a table heaped with offerings, under a winged sun disk." width="360">
 
@@ -1817,7 +1821,7 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
-- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-25
+- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 

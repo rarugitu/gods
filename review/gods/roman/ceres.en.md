@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/ceres`, [`content/gods/roman/ceres.yaml`](../../../content/gods/roman/ceres.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 45 (27 sentences, 4 domains, 3 symbols, 11 relatives)
-- **Checker's verdicts:** 45 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 48 (28 sentences, 4 domains, 3 symbols, 13 relatives)
+- **Checker's verdicts:** 48 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 130; 130 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6`
+- **Quoted passages:** 134; 134 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:fd0fa2d8bfbf90cf45a8c383df610f5603a930a1411a1c40243c81c489e5d8f1`
 
 ## <a id="contents"></a>Contents
 
@@ -369,6 +369,34 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
   ✅ Found word for word on scan page 497.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-liber"></a>`child-liber`
+
+<strong>Children: Liber<sup>→ roman/liber</sup> · otherParent: `unknown`</strong>
+
+Belongs to the variant [`v-liber`](#var-v-liber), not to the main version.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 791](https://archive.org/details/dictionaryofgree02smituoft/page/n790/mode/1up) (printed 777)
+
+  > calls Liber and Libera children of Ceres
+
+  ✅ Found word for word on scan page 791.
+
+✅ **Checker: supported** (2026-12-28).
+
+#### <a id="st-child-libera"></a>`child-libera`
+
+<strong>Children: Libera<sup>→ roman/libera, no page yet</sup> · otherParent: `unknown`</strong>
+
+Belongs to the variant [`v-liber`](#var-v-liber), not to the main version.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 791](https://archive.org/details/dictionaryofgree02smituoft/page/n790/mode/1up) (printed 777)
+
+  > calls Liber and Libera children of Ceres
+
+  ✅ Found word for word on scan page 791.
+
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-counterpart-demeter"></a>`counterpart-demeter`
 
@@ -866,6 +894,30 @@ Relatives that belong to this variant: [`parent-rhea`](#st-parent-rhea).
 
 ✅ **Checker: supported** (2026-12-24).
 
+### <a id="var-v-liber"></a>Variant `v-liber`: Liber and Libera as her children
+
+Differs from [`child-proserpina`](#st-child-proserpina) (Relatives): Children: Proserpina<sup>→ roman/proserpina, no page yet</sup> · otherParent: `consort-jupiter`
+
+Main version: rank 11 (`metamorphoses`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`child-liber`](#st-child-liber), [`child-libera`](#st-child-libera).
+
+#### <a id="st-v-liber-1"></a>`v-liber-1`
+
+<strong>According to Smith's <em>Dictionary</em>, Cicero calls <ins>Liber</ins><sup>→ roman/liber</sup> and the goddess Libera children of Ceres.</strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 790](https://archive.org/details/dictionaryofgree02smituoft/page/n789/mode/1up) (printed 776), [scan page 791](https://archive.org/details/dictionaryofgree02smituoft/page/n790/mode/1up) (printed 777)
+
+  > Liber and the feminine Libera were ancient Italian divi- nities
+
+  ✅ Found word for word on scan page 790.
+
+  > calls Liber and Libera children of Ceres
+
+  ✅ Found word for word on scan page 791.
+
+✅ **Checker: supported** (2026-12-28).
+
 ### <a id="var-v-cerealia"></a>Variant `v-cerealia`: The date of the Cerealia
 
 Differs from [`festivals-1`](#st-festivals-1) (Festivals): In the <em>Fasti</em>, the games of Ceres came in April; at her festival, the Cerealia, horses raced in the Circus on 19 April.
@@ -1091,7 +1143,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/ceres` | `en` | `sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/ceres` | `en` | `sha256:fd0fa2d8bfbf90cf45a8c383df610f5603a930a1411a1c40243c81c489e5d8f1` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:ceres-fresco-met` | `en` | `sha256:07274c479c0ae4d86fcaf0a4266002ce4695c0930837911543d9a63af5a83bcd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/ceres en` prints it from the content file.

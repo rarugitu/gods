@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](odin.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/odin`, [`content/gods/norse/odin.yaml`](../../../content/gods/norse/odin.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Sentences:** 89 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Sentences:** 86 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 4 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:1be6dfafdd5748e1fb43a733b5e5af1a56e73b6a485e176b7229b47f00a19b16`
+- **Fingerprint of the Polish text:** `sha256:62e4f72497180c69a365d94aac68757204f663a459e587626ea4df6879d5b556`
 
 ## <a id="contents"></a>Contents
 
@@ -104,7 +104,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-s2"></a>`s2` | He is the husband of <ins>Frigg</ins><sup>→ norse/frigg</sup> and the father of <ins>Thor</ins><sup>→ norse/thor</sup> and <ins>Baldr</ins><sup>→ norse/baldr</sup>. | Jest mężem <ins>Frigg</ins><sup>→ norse/frigg</sup> oraz ojcem <ins>Thora</ins><sup>→ norse/thor</sup> i <ins>Baldura</ins><sup>→ norse/baldr</sup>. |
 | <a id="st-s3"></a>`s3` | He gives an eye for a drink from a well of wisdom and hangs nine nights on a tree. | Oddaje oko za łyk ze studni mądrości i przez dziewięć nocy wisi na drzewie. |
 | <a id="st-s4"></a>`s4` | He chooses fallen warriors for his hall, <ins>Valhalla</ins><sup>→ glossary:valhalla</sup>, and gives poets the mead of poetry. | Wybiera poległych wojowników do swego dworu, <ins>Walhalli</ins><sup>→ glossary:valhalla</sup>, i daje poetom miód poezji. |
-| <a id="st-s5"></a>`s5` | At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills him, and his son Vidar avenges him. | W czasie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, końca świata, zabija go wilk <ins>Fenrir</ins><sup>→ glossary:fenrir</sup>, a syn Widar mści jego śmierć. |
+| <a id="st-s5"></a>`s5` | At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills him, and his son <ins>Vidar</ins><sup>→ norse/vidar</sup> avenges him. | W czasie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, końca świata, zabija go wilk <ins>Fenrir</ins><sup>→ glossary:fenrir</sup>, a syn <ins>Widar</ins><sup>→ norse/vidar</sup> mści jego śmierć. |
 
 ### Myth: The making of the world
 
@@ -151,7 +151,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-hall-1"></a>`hall-1` | In Valhalla, as one poem of the <em>Poetic Edda</em> tells, Odin each day chooses men who have fallen in battle. | W Walhalli, jak mówi jedna z pieśni <em>Eddy poetyckiej</em>, Odyn każdego dnia wybiera wojowników poległych w bitwie. |
 | <a id="st-hall-2"></a>`hall-2` | The same poem also says that <ins>Freyja</ins><sup>→ norse/freyja</sup> chooses half of the dead, and Odin has the other half. | Ta sama pieśń mówi też, że <ins>Freja</ins><sup>→ norse/freyja</sup> wybiera połowę zmarłych, a drugą połowę ma Odyn. |
-| <a id="st-hall-3"></a>`hall-3` | He sends the <ins>Valkyries</ins><sup>→ glossary:valkyries</sup> to every battle, where they choose who is to die. | Na każdą bitwę posyła <ins>walkirie</ins><sup>→ glossary:valkyries</sup>, a one wybierają tam, kto ma zginąć. |
+| <a id="st-hall-3"></a>`hall-3` | He sends the <ins>Valkyries</ins><sup>→ norse/valkyries</sup> to every battle, where they choose who is to die. | Na każdą bitwę posyła <ins>walkirie</ins><sup>→ norse/valkyries</sup>, a one wybierają tam, kto ma zginąć. |
 | <a id="st-hall-4"></a>`hall-4` | The heroes in his hall fight each other every day, and then all are healed. | Bohaterowie w jego dworze codziennie walczą ze sobą, a potem wszyscy są znów zdrowi. |
 | <a id="st-hall-5"></a>`hall-5` | Odin feeds the wolves Geri and Freki but lives on wine alone. | Odyn karmi wilki Geriego i Frekiego, ale sam żywi się tylko winem. |
 | <a id="st-hall-7"></a>`hall-7` | Two ravens, Hugin and Munin, tell him all that they see and hear. | Dwa kruki, Hugin i Munin, opowiadają mu o wszystkim, co widzą i słyszą. |
@@ -164,7 +164,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-baldr-1"></a>`baldr-1` | Odin's son Baldr has evil dreams. | Baldur, syn Odyna, ma złe sny. |
 | <a id="st-baldr-2"></a>`baldr-2` | Odin rides <ins>Sleipnir</ins><sup>→ glossary:sleipnir</sup> down to the world of the dead and wakes a wise-woman from her grave with magic. | Odyn jedzie na <ins>Sleipnirze</ins><sup>→ glossary:sleipnir</sup> w dół, do świata zmarłych, i czarami budzi wieszczkę z grobu. |
-| <a id="st-baldr-3"></a>`baldr-3` | She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him. | Wieszczka mówi mu, że Baldura zabije niewidomy bóg Hod, a pomści go syn Odyna, Wali. |
+| <a id="st-baldr-3"></a>`baldr-3` | She tells him that the blind god <ins>Hod</ins><sup>→ norse/hod</sup> will kill Baldr, and that Odin's son Vali will avenge him. | Wieszczka mówi mu, że Baldura zabije niewidomy bóg <ins>Hod</ins><sup>→ norse/hod</sup>, a pomści go syn Odyna, Wali. |
 | <a id="st-baldr-4"></a>`baldr-4` | Guided by <ins>Loki</ins><sup>→ norse/loki</sup>, Hod shoots mistletoe at Baldr and kills him. | Kierowany przez <ins>Lokiego</ins><sup>→ norse/loki</sup>, Hod strzela do Baldura jemiołą i zabija go. |
 | <a id="st-baldr-5"></a>`baldr-5` | Odin grieves most, because he best understands what the gods have lost. | Odyn boleje najbardziej, bo najlepiej rozumie, co bogowie utracili. |
 | <a id="st-baldr-7"></a>`baldr-7` | <ins>Hel</ins><sup>→ norse/hel</sup>, who gives homes to those who die of sickness or old age, promises to release Baldr if all things weep for him. | <ins>Hel</ins><sup>→ norse/hel</sup>, która daje dom tym, co umierają z choroby lub ze starości, obiecuje wypuścić Baldura, jeśli wszystko po nim zapłacze. |
@@ -209,7 +209,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-avenger-1"></a>`v-avenger-1` | In Saxo's <em>Danish History</em>, the avenger of Baldr is Boe, Odin's son by Rinda. | W <em>Gesta Danorum</em> Saxo Gramatyka mścicielem Baldura jest Boe, syn Odyna i Rindy. |
-| <a id="st-v-avenger-2"></a>`v-avenger-2` | He wins, but dies of his wounds the next day. | Zwycięża, ale następnego dnia umiera od ran. |
+| <a id="st-v-avenger-2"></a>`v-avenger-2` | He wins, but dies of his wounds. | Zwycięża, ale umiera od ran. |
 
 ### Variant: A death in bed
 
@@ -314,8 +314,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Poetic Edda*, Hovamol 139–140, trans. Bellows | *Edda poetycka*, Hovamol 139–140, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 43, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 43, przeł. Anderson (ang.) |
 | *Poetic Edda*, Grimnismol 23, trans. Bellows | *Edda poetycka*, Grimnismol 23, przeł. Bellows (ang.) |
-| *Poetic Edda*, Voluspo 31, trans. Bellows | *Edda poetycka*, Voluspo 31, przeł. Bellows (ang.) |
-| *Poetic Edda*, Grimnismol 46, trans. Bellows | *Edda poetycka*, Grimnismol 46, przeł. Bellows (ang.) |
 | *Poetic Edda*, Grimnismol 30, trans. Bellows | *Edda poetycka*, Grimnismol 30, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 15 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 15 (przekład własny) |
 
@@ -493,20 +491,6 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 | <a id="g-valhalla--g2"></a>`g2` | Its rafters are spears, and its roof is of shields. | Jej krokwie to włócznie, a dach jest z tarcz. |
 | <a id="g-valhalla--g3"></a>`g3` | It has 540 doors, and 800 fighters go to war through each one. | Ma 540 drzwi, a przez każde z nich wyrusza na wojnę 800 wojowników. |
 
-### <a id="g-valkyries"></a>Valkyries (`glossary:valkyries`)
-
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-
-|   | English | Polish |
-|---|---|---|
-| Term | Valkyries | walkirie |
-
-|   | English | Polish |
-|---|---|---|
-| <a id="g-valkyries--g1"></a>`g1` | The Valkyries are maidens of <ins>Odin</ins><sup>→ norse/odin</sup> who ride over the earth. | Walkirie to panny <ins>Odyna</ins><sup>→ norse/odin</sup>, które konno przemierzają ziemię. |
-| <a id="g-valkyries--g2"></a>`g2` | He sends them to every battle, where they choose who is to die and decide the victory. | Odyn posyła je na każdą bitwę, a one wybierają tam, kto ma zginąć, i rozstrzygają o zwycięstwie. |
-| <a id="g-valkyries--g3"></a>`g3` | In <ins>Valhalla</ins><sup>→ glossary:valhalla</sup> they carry the drink round. | W <ins>Walhalli</ins><sup>→ glossary:valhalla</sup> roznoszą napoje. |
-
 ### <a id="g-yggdrasil"></a>Yggdrasil (`glossary:yggdrasil`)
 
 - **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
@@ -533,7 +517,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/odin` | `pl` | `sha256:1be6dfafdd5748e1fb43a733b5e5af1a56e73b6a485e176b7229b47f00a19b16` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/odin` | `pl` | `sha256:62e4f72497180c69a365d94aac68757204f663a459e587626ea4df6879d5b556` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:asgard` | `pl` | `sha256:f87eb3ad64c38b05ebcb64201720e54105fbeff8181f6259aa067434b99d18ea`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:draupnir` | `pl` | `sha256:43ce5e826102e6a24c4f56fbdc27e8d37ffbedf990a77d812d80ef00fe02a920`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:fenrir` | `pl` | `sha256:e124614d813a46641862943bbc895323ce0aad01129eaeb13f9a3378b137b283`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
@@ -542,7 +526,6 @@ This review covers language and name forms only, so this fingerprint does not co
 | `glossary:runes` | `pl` | `sha256:96b86ce66e54e3cc27be4f681bde126ec7c6fe2fb52d52b2de2b201b3f9361ff`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:sleipnir` | `pl` | `sha256:6a078ed288c977d737ade4ab41db16a50f20b97cba9164c467c394032f5bacae`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:valhalla` | `pl` | `sha256:052110de8b950e7cdb08ec3b4ae351cedf6206ad1b9b8ff88939547f6a8b1206`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:valkyries` | `pl` | `sha256:59510c50627e07c3aa05fe27dfaa1ab6f5f78bea2a0bb5c997210d5fee596ede`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:yggdrasil` | `pl` | `sha256:4d7734bab968772b2ac9bca3135f2f8448d034d8e7beeabde4976593abdc87b5`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:odin-watercolour-smk` | `pl` | `sha256:9efcf1707f4aa260a274c2f3e95c6c27e986ab9c93f608a465107da940c7f07d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

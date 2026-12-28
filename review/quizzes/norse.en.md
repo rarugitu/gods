@@ -520,7 +520,7 @@ The right answer rests on:
 
   > a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from.
 
-- [`norse/baldr` `s4`](../gods/norse/baldr.en.md#st-s4): But the mistletoe has not sworn, and through <ins>Loki</ins><sup>→ norse/loki</sup>'s trick the blind god Hod kills Baldr with it.
+- [`norse/baldr` `s4`](../gods/norse/baldr.en.md#st-s4): But the mistletoe has not sworn, and through <ins>Loki</ins><sup>→ norse/loki</sup>'s trick the blind god <ins>Hod</ins><sup>→ norse/hod</sup> kills Baldr with it.
 
   Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson
 
@@ -638,7 +638,7 @@ Level: medium. About: `norse/thor`.
 
 The right answer rests on:
 
-- [`norse/thor` `kettle-1`](../gods/norse/thor.en.md#st-kettle-1): The giant Aegir has to give the gods a feast, and he asks Thor to bring a kettle for the ale.
+- [`norse/thor` `kettle-1`](../gods/norse/thor.en.md#st-kettle-1): The giant <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup> has to give the gods a feast, and he asks Thor to bring a kettle for the ale.
 
   *Poetic Edda*, Hymiskvitha 1–3, trans. Bellows
 
@@ -1546,7 +1546,7 @@ Level: hard. About: `norse/njord`. Follows `prose-edda` `gylfe`, named by the wo
 
 The right answer rests on:
 
-- [`norse/njord` `war-6`](../gods/norse/njord.en.md#st-war-6): In return the Vanir receive the god Honir.
+- [`norse/njord` `war-6`](../gods/norse/njord.en.md#st-war-6): In return the Vanir receive the god <ins>Honir</ins><sup>→ norse/honir</sup>.
 
   Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23, trans. Anderson
 

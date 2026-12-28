@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](dionysus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/dionysus`, [`content/gods/greek/dionysus.yaml`](../../../content/gods/greek/dionysus.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 53 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:b786a38768a165440ffcf5ab68163d9ecdb5e380675b60b39c4c8f6c2230685a`
+- **Fingerprint of the Polish text:** `sha256:923a0c2d77c995548a1b67f70936ca100821f54e37448a66981f9575c213f164`
 
 ## <a id="contents"></a>Contents
 
@@ -47,6 +47,7 @@ Nothing on this sheet is marked for attention.
 | Relative `child-staphylus` | Staphylus | Stafylos |
 | Relative `child-oenopion` | Oenopion | Ojnopion |
 | Relative `child-peparethus` | Peparethus | Peparetos |
+| Relative `counterpart-liber` | Liber | Liber |
 | Title of the myth `birth` | Born from the thigh of Zeus | Zrodzony z uda Zeusa |
 | Title of the myth `pirates` | Dionysus and the pirates | Dionizos i piraci |
 | Title of the myth `lycurgus` | Lycurgus and the ox-goad | Likurg i oścień na woły |
@@ -71,6 +72,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
+| Heading over relatives of kind `counterpart` | Counterparts | Odpowiedniki |
 
 Notes of the language check on names, labels and the file:
 
@@ -120,7 +122,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-lycurgus-1"></a>`lycurgus-1` | In the <em>Iliad</em>, the warrior <ins>Diomedes</ins><sup>→ glossary:diomedes</sup> tells of Lycurgus, the son of Dryas, who fought against the gods. | W <em>Iliadzie</em> wojownik <ins>Diomedes</ins><sup>→ glossary:diomedes</sup> opowiada o Likurgu, synu Dryasa, który walczył przeciw bogom. |
 | <a id="st-lycurgus-2"></a>`lycurgus-2` | Lycurgus, he says, drove the nurses of Dionysus down over the mount of Nysa and struck them with an ox-goad. | Mówi, że Likurg pognał piastunki Dionizosa w dół zboczem góry Nysa i bił je ościeniem na woły. |
-| <a id="st-lycurgus-3"></a>`lycurgus-3` | Dionysus himself fled in dread into the sea, where the sea goddess Thetis received him. | Sam Dionizos uciekł w trwodze do morza, gdzie przyjęła go morska bogini Tetyda. |
+| <a id="st-lycurgus-3"></a>`lycurgus-3` | Dionysus himself fled in dread into the sea, where the sea goddess <ins>Thetis</ins><sup>→ greek/thetis</sup> received him. | Sam Dionizos uciekł w trwodze do morza, gdzie przyjęła go morska bogini <ins>Tetyda</ins><sup>→ greek/thetis</sup>. |
 | <a id="st-lycurgus-4"></a>`lycurgus-4` | The gods grew angry, Diomedes says, and Zeus made Lycurgus blind, and he did not live long. | Bogowie się rozgniewali, mówi Diomedes, a Zeus oślepił Likurga i ten nie żył już długo. |
 
 ### Myth: The wanderings and Pentheus
@@ -149,8 +151,8 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-zagreus-1"></a>`v-zagreus-1` | Smith's <em>Dictionary</em> tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with Persephone. | <em>Słownik</em> Smitha mówi o mistycznym Dionizosie, zwanym Zagreusem, którego Zeus pod postacią smoka miał spłodzić z Persefoną. |
-| <a id="st-v-zagreus-2"></a>`v-zagreus-2` | The <ins>Titans</ins><sup>→ glossary:titans</sup> tear Zagreus to pieces, and <ins>Athena</ins><sup>→ greek/athena</sup> carries his heart to Zeus. | <ins>Tytani</ins><sup>→ glossary:titans</sup> rozszarpują Zagreusa, a <ins>Atena</ins><sup>→ greek/athena</sup> zanosi jego serce Zeusowi. |
+| <a id="st-v-zagreus-1"></a>`v-zagreus-1` | Smith's <em>Dictionary</em> tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with <ins>Persephone</ins><sup>→ greek/persephone</sup>. | <em>Słownik</em> Smitha mówi o mistycznym Dionizosie, zwanym Zagreusem, którego Zeus pod postacią smoka miał spłodzić z <ins>Persefoną</ins><sup>→ greek/persephone</sup>. |
+| <a id="st-v-zagreus-2"></a>`v-zagreus-2` | The <ins>Titans</ins><sup>→ greek/titans</sup> tear Zagreus to pieces, and <ins>Athena</ins><sup>→ greek/athena</sup> carries his heart to Zeus. | <ins>Tytani</ins><sup>→ greek/titans</sup> rozszarpują Zagreusa, a <ins>Atena</ins><sup>→ greek/athena</sup> zanosi jego serce Zeusowi. |
 
 ### Variant: The place of his birth
 
@@ -198,6 +200,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Zagreus |
 | Hesiod, *Theogony* 947–949, trans. Evelyn-White | Hezjod, *Teogonia* 947–949, przeł. Evelyn-White (ang.) |
 | Apollodorus, *Epitome* 1\.9, trans. Frazer | Apollodoros, *Epitome* 1\.9, przeł. Frazer (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 467 | *Metamorfozy (Miller), t. 2*, s. 467 |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Liber |
 | *Homeric Hymns* 7\.1–12, trans. Evelyn-White | *Hymny homeryckie* 7\.1–12, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 7\.51–53, trans. Evelyn-White | *Hymny homeryckie* 7\.51–53, przeł. Evelyn-White (ang.) |
 | Apollodorus, *The Library* 3\.5.2, trans. Frazer | Apollodoros, *Biblioteka* 3\.5.2, przeł. Frazer (ang.) |
@@ -283,7 +287,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-ariadne"></a>Ariadne (`glossary:ariadne`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 |   | English | Polish |
 |---|---|---|
@@ -334,8 +338,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/dionysus` | `pl` | `sha256:b786a38768a165440ffcf5ab68163d9ecdb5e380675b60b39c4c8f6c2230685a` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:ariadne` | `pl` | `sha256:2e264ce95932a914b4e7dbe8f5e3596ebf4fbcfce958305ba7bc2040dc0346ba`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/dionysus` | `pl` | `sha256:923a0c2d77c995548a1b67f70936ca100821f54e37448a66981f9575c213f164` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:ariadne` | `pl` | `sha256:d14b795220b7da4bf89ea54b6a67393293f40406fa8bd610a3aad0cc426d614a`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:semele` | `pl` | `sha256:75e7492e92317615db8e640d8e542126700dbb31b424f0ff2366f73a9f1666df`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:thyrsus` | `pl` | `sha256:a1cab33117d8014cbe0b7d06664b07040f19d7eafb9b393d22d9259dd8cf4653`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:dionysus-statuette-met` | `pl` | `sha256:14facac8cddcf790ed79c1c2d76dc5e48dba4075af092bf80610ba80164fff4f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

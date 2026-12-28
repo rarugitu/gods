@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](intro-egyptian.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `page:intro-egyptian`, [`content/pages/intro-egyptian.yaml`](../../content/pages/intro-egyptian.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 39 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:0cb969545e238e3f252beeb71776485000abaf1aaa7421c6cbea2feefd0c8a9b`
+- **Fingerprint of the Polish text:** `sha256:5a38ac98a37ea77f9e09b478e25d21d8a15e50c2518a447abc73342a8755ef66`
 
 ## <a id="contents"></a>Contents
 
@@ -46,9 +46,9 @@ Nothing on this sheet is marked for attention.
 |---|---|---|
 | <a id="st-begin-1"></a>`begin-1` | <em>The Book of Knowing the Evolutions of Ra</em>, an Egyptian text, tells of a time without sky or earth. | <em>Księga poznania przemian Ra</em>, egipski tekst, opowiada o czasach, gdy nie było ani nieba, ani ziemi. |
 | <a id="st-begin-2"></a>`begin-2` | A creator called Neb-er-tcher raises things up out of Nun, the first waters. | Stwórca imieniem Neb-er-dżer wydobywa rzeczy z Nuna, czyli z pierwotnych wód. |
-| <a id="st-begin-3"></a>`begin-3` | Without help he brings the god Shu and the goddess Tefnut into being. | Bez niczyjej pomocy powołuje do istnienia boga Szu i boginię Tefnut. |
+| <a id="st-begin-3"></a>`begin-3` | Without help he brings the god <ins>Shu</ins><sup>→ egyptian/shu</sup> and the goddess Tefnut into being. | Bez niczyjej pomocy powołuje do istnienia boga <ins>Szu</ins><sup>→ egyptian/shu</sup> i boginię Tefnut. |
 | <a id="st-begin-4"></a>`begin-4` | When he weeps, men and women spring from his tears. | Gdy płacze, z jego łez powstają mężczyźni i kobiety. |
-| <a id="st-begin-5"></a>`begin-5` | The children of Shu and Tefnut are the earth god Geb and the sky goddess Nut. | Dziećmi Szu i Tefnut są bóg ziemi Geb i bogini nieba Nut. |
+| <a id="st-begin-5"></a>`begin-5` | The children of Shu and Tefnut are the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>. | Dziećmi Szu i Tefnut są bóg ziemi <ins>Geb</ins><sup>→ egyptian/geb</sup> i bogini nieba <ins>Nut</ins><sup>→ egyptian/nut</sup>. |
 | <a id="st-begin-6"></a>`begin-6` | Geb and Nut are the parents of <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup>, <ins>Set</ins><sup>→ egyptian/set</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>. | Geb i Nut są rodzicami <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup>, <ins>Izydy</ins><sup>→ egyptian/isis</sup>, <ins>Seta</ins><sup>→ egyptian/set</sup> i <ins>Neftydy</ins><sup>→ egyptian/nephthys</sup>. |
 | <a id="st-ra-1"></a>`ra-1` | The sun god <ins>Ra</ins><sup>→ egyptian/ra</sup> is king of gods and human beings in the legend <em>The Destruction of Mankind</em>. | W legendzie <em>Zagłada ludzkości</em> bóg słońca <ins>Ra</ins><sup>→ egyptian/ra</sup> jest królem bogów i ludzi. |
 | <a id="st-ra-2"></a>`ra-2` | His Eye goes out as the goddess <ins>Hathor</ins><sup>→ egyptian/hathor</sup> against people who revile him and kills men and women. | Jego Oko wyrusza jako bogini <ins>Hathor</ins><sup>→ egyptian/hathor</sup> przeciw ludziom, którzy złorzeczą Ra, i zabija mężczyzn i kobiety. |
@@ -72,7 +72,7 @@ Nothing on this sheet is marked for attention.
 | <a id="st-dead-5"></a>`dead-5` | The gods find Ani righteous and grant him a home for ever in the Field of Peace. | Bogowie uznają Aniego za prawego i przyznają mu wieczny dom na Polu Pokoju. |
 | <a id="st-cities-1"></a>`cities-1` | The religious texts of Egypt, Budge warns, hold beliefs that conflict with one another. | Teksty religijne Egiptu, ostrzega Budge, zawierają wierzenia, które są ze sobą sprzeczne. |
 | <a id="st-cities-2"></a>`cities-2` | Some very old cities, he writes, had their own gods, whom priests made the head of the company of gods. | Niektóre bardzo stare miasta, pisze, miały własnych bogów, a kapłani stawiali ich na czele zgromadzenia bogów. |
-| <a id="st-cities-3"></a>`cities-3` | At <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, according to Breasted, the old god Atum stood at the head of nine gods, an <ins>ennead</ins><sup>→ glossary:ennead</sup>. | W <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, według Breasteda, dawny bóg Atum stał na czele dziewięciu bogów, czyli <ins>Enneady</ins><sup>→ glossary:ennead</sup>. |
+| <a id="st-cities-3"></a>`cities-3` | At <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, according to Breasted, the old god <ins>Atum</ins><sup>→ egyptian/atum</sup> stood at the head of nine gods, an <ins>ennead</ins><sup>→ glossary:ennead</sup>. | W <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, według Breasteda, dawny bóg <ins>Atum</ins><sup>→ egyptian/atum</sup> stał na czele dziewięciu bogów, czyli <ins>Enneady</ins><sup>→ glossary:ennead</sup>. |
 | <a id="st-cities-4"></a>`cities-4` | The priests of Memphis, Breasted adds, taught that <ins>Ptah</ins><sup>→ egyptian/ptah</sup>, the craftsman of the gods, had made all gods, even Atum. | Kapłani z Memfis, dodaje Breasted, nauczali, że <ins>Ptah</ins><sup>→ egyptian/ptah</sup>, rzemieślnik wśród bogów, stworzył wszystkich bogów, nawet Atuma. |
 | <a id="st-cities-5"></a>`cities-5` | Ptah’s wife, Budge writes, is <ins>Sekhmet</ins><sup>→ egyptian/sekhmet</sup>, who has a lioness’s head. | Żoną Ptaha, pisze Budge, jest <ins>Sachmet</ins><sup>→ egyptian/sekhmet</sup>, która ma głowę lwicy. |
 | <a id="st-cities-6"></a>`cities-6` | <ins>Amun</ins><sup>→ egyptian/amun</sup>, a little-known god of Thebes, gained the chief place, Breasted writes, when a family from that city ruled Egypt. | <ins>Amon</ins><sup>→ egyptian/amun</sup>, mało znany bóg Teb, zdobył pierwsze miejsce, pisze Breasted, gdy Egiptem rządziła rodzina z tego miasta. |
@@ -157,7 +157,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `page:intro-egyptian` | `pl` | `sha256:0cb969545e238e3f252beeb71776485000abaf1aaa7421c6cbea2feefd0c8a9b` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `page:intro-egyptian` | `pl` | `sha256:5a38ac98a37ea77f9e09b478e25d21d8a15e50c2518a447abc73342a8755ef66` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint page:intro-egyptian pl` prints it from the content file.
 

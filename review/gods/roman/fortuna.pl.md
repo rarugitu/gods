@@ -212,7 +212,7 @@ Shown on the English page and not on the Polish page: a quote on [`aeneid-2`](#s
 - **Record:** `image:fortuna-statuette-met`, [`content/images/fortuna-statuette-met.yaml`](../../../content/images/fortuna-statuette-met.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/fortuna-statuette-met.jpg" alt="Brązowa statuetka bogini Fortuny: stojąca kobieta w długiej szacie i wysokim nakryciu głowy, o zatartej twarzy, z rogiem obfitości i ułamanym, rozwidlonym elementem." width="360">
+<img src="../../../content/images/fortuna-statuette-met.jpg" alt="Brązowa statuetka bogini Fortuny: stojąca kobieta o zatartej twarzy, w wysokim nakryciu głowy, z rogiem obfitości; brak prawej dłoni, niżej ułamany, rozwidlony element." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -221,7 +221,7 @@ Shown on the English page and not on the Polish page: a quote on [`aeneid-2`](#s
 | Date | about 2nd century AD | ok. II w. n.e. |
 | Institution | Metropolitan Museum of Art, New York | Metropolitan Museum of Art, Nowy Jork |
 | Credit | Metropolitan Museum of Art, New York, Purchase, 1896, 96.9.400 | Metropolitan Museum of Art, New York, Purchase, 1896, 96.9.400 |
-| Alt text | Bronze statuette of the goddess Fortuna: a standing woman in a long robe and tall headdress, her face worn away, with a horn of plenty and a broken, forked piece. | Brązowa statuetka bogini Fortuny: stojąca kobieta w długiej szacie i wysokim nakryciu głowy, o zatartej twarzy, z rogiem obfitości i ułamanym, rozwidlonym elementem. |
+| Alt text | Bronze statuette of the goddess Fortuna: a standing woman, face worn away, with tall headdress and horn of plenty; her right hand is missing, a forked piece broken off below. | Brązowa statuetka bogini Fortuny: stojąca kobieta o zatartej twarzy, w wysokim nakryciu głowy, z rogiem obfitości; brak prawej dłoni, niżej ułamany, rozwidlony element. |
 
 ## <a id="approval"></a>Approval
 
@@ -236,7 +236,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `roman/fortuna` | `pl` | `sha256:670a675a2288bdf4be83deca5d9688e594afc4429b6bfaf922a59ebd1d96c8a2` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:fortuna-statuette-met` | `pl` | `sha256:0142aa717f847b5684cb16c606e75aba9dfdc64697e3c45ca58d515e230f36ef` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:fortuna-statuette-met` | `pl` | `sha256:ecc64c53ea063fb032706a39d37848c8cb3b6171345a8f11a8823d9242f58877` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/fortuna pl` prints it from the content file.
 

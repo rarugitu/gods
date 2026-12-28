@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/two-ladies`, [`content/gods/egyptian/two-ladies.yaml`](../../../content/gods/egyptian/two-ladies.yaml) · group page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 52 (41 sentences, 3 domains, 3 symbols, 3 relatives, 2 cited name forms)
 - **Checker's verdicts:** 50 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -225,8 +225,6 @@ Name forms that carry a citation:
 #### <a id="st-parent-ra"></a>`parent-ra`
 
 <strong>Parents: Ra<sup>→ egyptian/ra</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Ra was approved before this page was written.
 
 - Budge, *The Gods of the Egyptians, vol. 1*, pp. 443–444<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 514](https://archive.org/details/cu31924092320500/page/n514/mode/1up) (printed 443), [scan page 515](https://archive.org/details/cu31924092320500/page/n515/mode/1up)
 
@@ -638,7 +636,7 @@ The page of the relative does not record this. Reason given: The page of Ra was 
 
   ✅ Found word for word on scan page 189.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > And he placed by his side the goddess Nekhebet and the goddess Uatchet<strong>,</strong> in the form of two serpents, that they might make the enemies to quake in \[all\] their limbs
 
@@ -1138,7 +1136,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:two-ladies-relief-met`, [`content/images/two-ladies-relief-met.yaml`](../../../content/images/two-ladies-relief-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/two-ladies-relief-met.jpg" alt="Limestone relief plaque with Wadjet and Nekhbet, the “Two Ladies”: a rearing cobra and a standing vulture, both facing right, each on a half-round base." width="360">
 

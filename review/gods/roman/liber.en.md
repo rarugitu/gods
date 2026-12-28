@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/liber`, [`content/gods/roman/liber.yaml`](../../../content/gods/roman/liber.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 50 (31 sentences, 4 domains, 5 symbols, 6 relatives, 4 cited name forms)
 - **Checker's verdicts:** 46 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 117; 117 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:b3571456931b792f44630be5c0f23c2163c21607fe610239abfef4ef421d72c7`
+- **Fingerprint of the English text and its evidence:** `sha256:129df7536a9d7df07c7c1da421106af7d2f39a31a36f06f6a2412342c4ddc079`
 
 ## <a id="contents"></a>Contents
 
@@ -265,8 +265,6 @@ Name forms that carry a citation:
 
 <strong>Parents: Jupiter<sup>→ roman/jupiter</sup></strong>
 
-The page of the relative does not record this. Reason given: The page of Jupiter was approved before this page was written; it records this son under the name Bacchus.
-
 - Ovid, *Fasti* 3\.714–718, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 201](https://archive.org/details/fastiofovid0001jame/page/n200/mode/1up) (printed 163)
 
   > O Bacchus, be gracious to thy bard
@@ -313,8 +311,6 @@ The page of the relative does not record this. Reason given: The page of Jupiter
 
 Belongs to the variant [`v-ceres`](#var-v-ceres), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Ceres was approved before this page was written.
-
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 791](https://archive.org/details/dictionaryofgree02smituoft/page/n790/mode/1up) (printed 777)
 
   > calls Liber and Libera children of Ceres
@@ -339,7 +335,7 @@ Belongs to the variant [`v-ceres`](#var-v-ceres), not to the main version.
 
 #### <a id="st-consort-ariadne"></a>`consort-ariadne`
 
-<strong>Unions: Ariadne<sup>→ roman/ariadne, no page yet</sup></strong>
+<strong>Unions: Ariadne<sup>→ glossary:ariadne</sup></strong>
 
 - Ovid, *Fasti* 3\.460–462, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 185](https://archive.org/details/fastiofovid0001jame/page/n184/mode/1up) (printed 147)
 
@@ -362,8 +358,6 @@ Belongs to the variant [`v-ceres`](#var-v-ceres), not to the main version.
 #### <a id="st-counterpart-dionysus"></a>`counterpart-dionysus`
 
 <strong>Counterparts: Dionysus<sup>→ greek/dionysus</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Dionysus was approved before this page was written.
 
 - *Metamorphoses (Miller), vol. 2*, p. 467<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 477](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n476/mode/1up) (printed 467)
 
@@ -797,6 +791,8 @@ The page of the relative does not record this. Reason given: The page of Dionysu
 
   ✅ Found word for word on scan page 22.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
   > l wybaw dobroczyńco! przed zgonem błyszczącym.
 
   ✅ Found word for word on scan page 22.
@@ -1021,7 +1017,7 @@ Relatives that belong to this variant: [`parent-ceres`](#st-parent-ceres), [`sib
 
   ✅ Found word for word on scan page 205.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > <strong>\[B\]ecause</strong> thou art Liber, the gown of liberty is assumed and a freer (<strong>liberior</strong>) life is entered upon under thine auspices<strong>.</strong>
 
@@ -1053,7 +1049,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:liber-denarius-chicago`, [`content/images/liber-denarius-chicago.yaml`](../../../content/images/liber-denarius-chicago.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/liber-denarius-chicago.jpg" alt="Silver coin: a young head in profile, wearing a wreath of leaves and berries, with long curls falling on the neck. Denarius (Coin) Depicting the God Liber." width="360">
 
@@ -1077,6 +1073,7 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:semele`](../greek/dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-26
+- [`glossary:ariadne`](../greek/dionysus.en.md#g-ariadne) Ariadne: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1098,7 +1095,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/liber` | `en` | `sha256:b3571456931b792f44630be5c0f23c2163c21607fe610239abfef4ef421d72c7` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `roman/liber` | `en` | `sha256:129df7536a9d7df07c7c1da421106af7d2f39a31a36f06f6a2412342c4ddc079` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:liber-denarius-chicago` | `en` | `sha256:b7552e40e0dfd2aa75259d0fba25ae8684d4546e01ab178e25c4a13d415cbeff` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/liber en` prints it from the content file.

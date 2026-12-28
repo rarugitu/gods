@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/neith`, [`content/gods/egyptian/neith.yaml`](../../../content/gods/egyptian/neith.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 67 (46 sentences, 5 domains, 4 symbols, 9 relatives, 3 cited name forms)
 - **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -294,7 +294,7 @@ Name forms that carry a citation:
 
 Belongs to the variant [`v-daughter`](#var-v-daughter), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Ra was approved before this page was written.
+The page of the relative does not record this. Reason given: The page of Ra holds five variants already, the most a page may have.
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 454<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 529](https://archive.org/details/cu31924092320500/page/n529/mode/1up) (printed 454)
 
@@ -402,7 +402,7 @@ Belongs to the variant [`v-sobek`](#var-v-sobek), not to the main version.
 
 Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Ra was approved before this page was written.
+The page of the relative does not record this. Reason given: The page of Ra holds five variants already, the most a page may have.
 
 - *Legends of the Gods (Budge)*, p. 211<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 337](https://archive.org/details/india.history.resource.91924/page/n337/mode/1up) (printed 211)
 
@@ -432,7 +432,7 @@ The page of the relative does not record this. Reason given: The page of Ra was 
 
 Belongs to the variant [`v-osiris`](#var-v-osiris), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Osiris was approved before this page was written.
+The page of the relative does not record this. Reason given: The page of Osiris holds five variants already, the most a page may have.
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 463<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 542](https://archive.org/details/cu31924092320500/page/n542/mode/1up) (printed 463)
 
@@ -447,8 +447,6 @@ The page of the relative does not record this. Reason given: The page of Osiris 
 <strong>Children: Amun<sup>→ egyptian/amun</sup> · otherParent: `unknown`</strong>
 
 Belongs to the variant [`v-amun`](#var-v-amun), not to the main version.
-
-The page of the relative does not record this. Reason given: The page of Amun was approved before this page was written.
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 464<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 543](https://archive.org/details/cu31924092320500/page/n543/mode/1up) (printed 464)
 
@@ -786,7 +784,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 295.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > I am all that has been and is and shall be, and no mortal has ever re-vealed my robe<strong>.</strong>
 
@@ -1512,7 +1510,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:neith-statuette-met`, [`content/images/neith-statuette-met.yaml`](../../../content/images/neith-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/neith-statuette-met.jpg" alt="Metal statuette of Neit: a woman in a long, close-fitting dress steps forward; her tall crown and broad collar are inlaid with gold-coloured lines." width="360">
 

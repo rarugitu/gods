@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hathor.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/hathor`, [`content/gods/egyptian/hathor.yaml`](../../../content/gods/egyptian/hathor.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Sentences:** 39 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Sentences:** 40 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:143350084f2df18d0b842bac6d755a7fe08dee955df31cfd606dd2c3ae5b7e55`
+- **Fingerprint of the Polish text:** `sha256:67d008d4912e3de8289510d5335fe3a4117e18dd1b410e81eafc589c3168ad8e`
 
 ## <a id="contents"></a>Contents
 
@@ -41,8 +41,10 @@ Nothing on this sheet is marked for attention.
 | Relative `nut` | Nut | Nut |
 | Relative `ra-consort` | Ra | Ra |
 | Relative `horus-consort` | Horus | Horus |
+| Relative `sobek-consort` | Sobek | Sobek |
 | Relative `shu` | Shu | Szu |
 | Relative `ehi` | Ehi | Ehi |
+| Relative `khonsu` | Khonsu | Chonsu |
 | Relative `aphrodite` | Aphrodite | Afrodyta |
 | Title of the myth `eye` | Sent out as the Eye | Wysłana jako Oko |
 | Title of the myth `nubia` | The return from Nubia | Powrót z Nubii |
@@ -50,6 +52,7 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `seven` | The seven Hathors | Siedem Hathor |
 | Title of the variant `v-ra` | Mother or daughter of Ra | Matka albo córka Ra |
 | Title of the variant `v-shu` | Mother of Shu | Matka Szu |
+| Title of the variant `v-ombos` | A family at Ombos | Rodzina w Ombos |
 
 The same in every language: Ḥet-Ḥert (`egy-Latn`, Ancient Egyptian); Hat-hor (`en`, English); Hator (`pl`, Polski).
 
@@ -99,7 +102,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-nubia-1"></a>`nubia-1` | The scholar Müller retells another story from very late texts: the sun’s eye, as Hathor or the goddess Tefnut, leaves Egypt for Nubia. | Uczony Müller przekazuje inną opowieść, z bardzo późnych tekstów: oko słońca, jako Hathor albo bogini Tefnut, opuszcza Egipt i udaje się do Nubii. |
 | <a id="st-nubia-2"></a>`nubia-2` | She lives there as a wild lioness or lynx. | Bogini żyje tam jako dzika lwica albo dziki ryś. |
-| <a id="st-nubia-3"></a>`nubia-3` | The sun god sends out two gods to bring her back: Shu, the brother of Tefnut, and <ins>Thoth</ins><sup>→ egyptian/thoth</sup>. | Bóg słońca wysyła dwóch bogów, by ją sprowadzili z powrotem: Szu, brata Tefnut, i <ins>Thota</ins><sup>→ egyptian/thoth</sup>. |
+| <a id="st-nubia-3"></a>`nubia-3` | The sun god sends out two gods to bring her back: <ins>Shu</ins><sup>→ egyptian/shu</sup>, the brother of Tefnut, and <ins>Thoth</ins><sup>→ egyptian/thoth</sup>. | Bóg słońca wysyła dwóch bogów, by ją sprowadzili z powrotem: <ins>Szu</ins><sup>→ egyptian/shu</sup>, brata Tefnut, i <ins>Thota</ins><sup>→ egyptian/thoth</sup>. |
 | <a id="st-nubia-4"></a>`nubia-4` | They wander through all Nubia and find her at last in the mountain of sunrise, in the east. | Posłańcy wędrują przez całą Nubię i w końcu znajdują boginię na wschodzie, na górze wschodzącego słońca. |
 | <a id="st-nubia-5"></a>`nubia-5` | They win her consent with some difficulty, above all by the wise words of Thoth. | Z pewnym trudem zyskują jej zgodę, przede wszystkim dzięki mądrym słowom Thota. |
 | <a id="st-nubia-6"></a>`nubia-6` | In Egypt she is received with music, dancing and banquets, and at <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup> she is reconciled with her father. | W Egipcie boginię witają muzyka, tańce i uczty, a w <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup> godzi się ona ze swoim ojcem. |
@@ -119,7 +122,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-seven-1"></a>`seven-1` | In the Egyptian <em>Tale of the Two Brothers</em>, Budge writes, seven Hathors act as fairies who foretell the future. | W egipskiej <em>Opowieści o dwóch braciach</em>, pisze Budge, siedem Hathor występuje jako wróżki, które przepowiadają przyszłość. |
-| <a id="st-seven-2"></a>`seven-2` | They come to look at the wife whom the god Khnum has made for the younger brother, Bata. | Przychodzą obejrzeć żonę, którą bóg Chnum stworzył dla młodszego brata, Baty. |
+| <a id="st-seven-2"></a>`seven-2` | They come to look at the wife whom the god <ins>Khnum</ins><sup>→ egyptian/khnum</sup> has made for the younger brother, Bata. | Przychodzą obejrzeć żonę, którą bóg <ins>Chnum</ins><sup>→ egyptian/khnum</sup> stworzył dla młodszego brata, Baty. |
 | <a id="st-seven-3"></a>`seven-3` | She is more beautiful than any other woman on earth. | Żona Baty jest piękniejsza od wszystkich innych kobiet na ziemi. |
 | <a id="st-seven-4"></a>`seven-4` | With one voice the seven say that a knife will cause her death. | Siedem Hathor mówi jednym głosem, że przyczyną jej śmierci będzie nóż. |
 | <a id="st-seven-5"></a>`seven-5` | Müller writes that the seven foretell above all the future of every child at its birth. | Müller pisze, że siedem Hathor przepowiada przede wszystkim przyszłość każdego dziecka przy jego narodzinach. |
@@ -135,6 +138,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-shu-1"></a>`v-shu-1` | Budge calls the god Shu the first-born son of Ra by Hathor; in the creation legend, he writes, one god brings Shu forth alone. | Budge nazywa boga Szu pierworodnym synem Ra i Hathor; w legendzie o stworzeniu świata, jak pisze, jeden bóg sam wydaje Szu na świat. |
+
+### Variant: A family at Ombos
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-ombos-1"></a>`v-ombos-1` | At Ombos, Müller writes in a note, <ins>Khonsu</ins><sup>→ egyptian/khonsu</sup> appears as the son of Hathor and of <ins>Sobek</ins><sup>→ egyptian/sobek</sup>, now a sun god. | W Ombos, pisze Müller w przypisie, <ins>Chonsu</ins><sup>→ egyptian/khonsu</sup> występuje jako syn Hathor i <ins>Sobka</ins><sup>→ egyptian/sobek</sup>, teraz już boga słońca. |
 
 ### Worship
 
@@ -173,6 +182,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead*, ch. 52, p. 194, trans. Budge | *Księga Umarłych*, rozdz. 52, s. 194, przeł. Budge (ang.) |
 | Müller, *Egyptian Mythology*, p. 41 | Müller, *Egyptian Mythology*, s. 41 |
 | Müller, *Egyptian Mythology*, p. 102 | Müller, *Egyptian Mythology*, s. 102 |
+| *Egyptian Mythology (Müller)*, p. 366 | *Egyptian Mythology (Müller)*, s. 366 |
+| Müller, *Egyptian Mythology*, p. 148 | Müller, *Egyptian Mythology*, s. 148 |
 | Müller, *Egyptian Mythology*, p. 133 | Müller, *Egyptian Mythology*, s. 133 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 430 | Budge, *The Gods of the Egyptians, t. 1*, s. 430 |
 | *Legends of the Gods*, p. 19, trans. Budge | *Legends of the Gods*, s. 19, przeł. Budge (ang.) |
@@ -253,7 +264,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/hathor` | `pl` | `sha256:143350084f2df18d0b842bac6d755a7fe08dee955df31cfd606dd2c3ae5b7e55` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/hathor` | `pl` | `sha256:67d008d4912e3de8289510d5335fe3a4117e18dd1b410e81eafc589c3168ad8e` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hathor-panel-met` | `pl` | `sha256:156a03210d959efc8b8d8beb9f093404973988e3d052a013b4cc002f83ad9ce0` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/hathor pl` prints it from the content file.

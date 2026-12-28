@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](ares.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/ares`, [`content/gods/greek/ares.yaml`](../../../content/gods/greek/ares.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 43 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:73c70a7bfe62c78faee59166bc18371901c315a8c6b50942c6c36379bd56bb05`
+- **Fingerprint of the Polish text:** `sha256:296281755f2db1c6c0e3025ccaf0376d3d592092d9f1f82c1256d1d12bb37457`
 
 ## <a id="contents"></a>Contents
 
@@ -43,6 +43,7 @@ Nothing on this sheet is marked for attention.
 | Relative `consort-aphrodite` | Aphrodite | Afrodyta |
 | Relative `consort-astyoche` | Astyoche | Astyoche |
 | Relative `consort-agraulus` | Agraulus | Agraulos |
+| Relative `consort-eos` | Eos | Eos |
 | Relative `child-panic` | Panic | Panika |
 | Relative `child-fear` | Fear | Strach |
 | Relative `child-harmonia` | Harmonia | Harmonia |
@@ -187,6 +188,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Hesiod, *Theogony* 933–937, trans. Evelyn-White | Hezjod, *Teogonia* 933–937, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 2\.511–516, trans. Murray | Homer, *Iliada* 2\.511–516, przeł. Murray (ang.) |
 | Apollodorus, *The Library* 3\.14.2, trans. Frazer | Apollodoros, *Biblioteka* 3\.14.2, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 1\.4.4, trans. Frazer | Apollodoros, *Biblioteka* 1\.4.4, przeł. Frazer (ang.) |
 | Apollodorus, *The Library* 3\.4.2, trans. Frazer | Apollodoros, *Biblioteka* 3\.4.2, przeł. Frazer (ang.) |
 | Homer, *Iliad* 5\.590–595, trans. Murray | Homer, *Iliada* 5\.590–595, przeł. Murray (ang.) |
 | Homer, *Iliad* 5\.888–891, trans. Murray | Homer, *Iliada* 5\.888–891, przeł. Murray (ang.) |
@@ -285,7 +287,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/ares` | `pl` | `sha256:73c70a7bfe62c78faee59166bc18371901c315a8c6b50942c6c36379bd56bb05` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/ares` | `pl` | `sha256:296281755f2db1c6c0e3025ccaf0376d3d592092d9f1f82c1256d1d12bb37457` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:ares-drawing-chicago` | `pl` | `sha256:215b6dc1a95179fa5e1d16a59f71d9a0a0473accd08e8bca713915b2767525c2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/ares pl` prints it from the content file.

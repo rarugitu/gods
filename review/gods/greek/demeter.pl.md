@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](demeter.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/demeter`, [`content/gods/greek/demeter.yaml`](../../../content/gods/greek/demeter.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Sentences:** 51 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Sentences:** 52 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:c8d23a11c1f6ceeede617cd1e5dfd8a4488932a34ab64d7db6bcbd6aeefe55da`
+- **Fingerprint of the Polish text:** `sha256:d51c0c0e6b6e2e06cde3dd34f4286c563bbe1cbc4dbf93ebfbe6940cba74cebf`
 
 ## <a id="contents"></a>Contents
 
@@ -51,6 +51,7 @@ Nothing on this sheet is marked for attention.
 | Relative `child-persephone` | Persephone | Persefona |
 | Relative `child-plutus` | Plutus | Plutos |
 | Relative `child-arion` | Arion | Arion |
+| Relative `child-hecate` | Hecate | Hekate |
 | Relative `counterpart-ceres` | Ceres | Ceres |
 | Title of the myth `search` | The search for Persephone | Poszukiwanie Persefony |
 | Title of the myth `nurse` | The nurse at Eleusis | Piastunka w Eleusis |
@@ -59,6 +60,7 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `mysteries` | Her mysteries and her grain | Jej misteria i jej zboże |
 | Title of the myth `iasion` | Iasion, Plutus and Arion | Jazjon, Plutos i Arion |
 | Title of the variant `v-styx` | Another mother of Persephone | Inna matka Persefony |
+| Title of the variant `v-hecate` | Hecate as her daughter | Hekate jako jej córka |
 | Title of the variant `v-iasion` | Iasion as an attacker | Jazjon jako napastnik |
 | Title of the variant `v-hermion` | Who tells Demeter | Kto powiadamia Demeter |
 | Title of the variant `v-demophon` | The end of the child | Śmierć dziecka |
@@ -87,8 +89,8 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Demeter is the goddess of grain and of the fruits of the earth. | Demeter jest boginią zboża i płodów ziemi. |
-| <a id="st-s2"></a>`s2` | She is a daughter of Cronos and Rhea and a sister of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Jest córką Kronosa i Rei oraz siostrą <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
-| <a id="st-s3"></a>`s3` | By Zeus she has a daughter, Persephone, whom <ins>Hades</ins><sup>→ greek/hades</sup>, a brother of Zeus and Demeter, carries off. | Ma z Zeusem córkę, Persefonę, którą porywa <ins>Hades</ins><sup>→ greek/hades</sup>, brat Zeusa i Demeter. |
+| <a id="st-s2"></a>`s2` | She is a daughter of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and a sister of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Jest córką <ins>Kronosa</ins><sup>→ greek/cronos</sup> i Rei oraz siostrą <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
+| <a id="st-s3"></a>`s3` | By Zeus she has a daughter, <ins>Persephone</ins><sup>→ greek/persephone</sup>, whom <ins>Hades</ins><sup>→ greek/hades</sup>, a brother of Zeus and Demeter, carries off. | Ma z Zeusem córkę, <ins>Persefonę</ins><sup>→ greek/persephone</sup>, którą porywa <ins>Hades</ins><sup>→ greek/hades</sup>, brat Zeusa i Demeter. |
 | <a id="st-s4"></a>`s4` | In her grief and anger Demeter lets no seed sprout, and famine threatens the whole of mankind. | W smutku i gniewie Demeter nie pozwala wykiełkować żadnemu ziarnu, a całej ludzkości grozi głód. |
 | <a id="st-s5"></a>`s5` | At <ins>Eleusis</ins><sup>→ glossary:eleusis</sup> the people build her a temple, and she teaches her mysteries to the kings. | W <ins>Eleusis</ins><sup>→ glossary:eleusis</sup> lud buduje jej świątynię, a ona uczy królów swoich misteriów. |
 
@@ -100,8 +102,8 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-search-2"></a>`search-2` | With the leave of <ins>Zeus</ins><sup>→ greek/zeus</sup>, his brother <ins>Hades</ins><sup>→ greek/hades</sup> carries her off by force. | Za zgodą <ins>Zeusa</ins><sup>→ greek/zeus</sup> jego brat <ins>Hades</ins><sup>→ greek/hades</sup> porywa ją siłą. |
 | <a id="st-search-3"></a>`search-3` | Demeter hears her daughter cry out and speeds over land and sea to look for her. | Demeter słyszy krzyk córki i pędzi przez ląd i morze, by jej szukać. |
 | <a id="st-search-4"></a>`search-4` | For nine days she wanders over the earth with flaming torches in her hands. | Przez dziewięć dni wędruje po ziemi z płonącymi pochodniami w rękach. |
-| <a id="st-search-5"></a>`search-5` | On the tenth day she meets Hecate, the daughter of Persaeus, who heard Persephone’s voice but did not see who took her. | Dziesiątego dnia spotyka Hekatę, córkę Persajosa, która słyszała głos Persefony, ale nie widziała, kto ją zabrał. |
-| <a id="st-search-6"></a>`search-6` | Together they go to Helios, who looks down with his beams over all the earth and sea. | Razem idą do Heliosa, który swoimi promieniami spogląda z góry na całą ziemię i morze. |
+| <a id="st-search-5"></a>`search-5` | On the tenth day she meets <ins>Hecate</ins><sup>→ greek/hecate</sup>, the daughter of Persaeus, who heard Persephone’s voice but did not see who took her. | Dziesiątego dnia spotyka <ins>Hekatę</ins><sup>→ greek/hecate</sup>, córkę Persajosa, która słyszała głos Persefony, ale nie widziała, kto ją zabrał. |
+| <a id="st-search-6"></a>`search-6` | Together they go to <ins>Helios</ins><sup>→ greek/helios</sup>, who looks down with his beams over all the earth and sea. | Razem idą do <ins>Heliosa</ins><sup>→ greek/helios</sup>, który swoimi promieniami spogląda z góry na całą ziemię i morze. |
 | <a id="st-search-7"></a>`search-7` | He tells Demeter that Zeus gave the girl to Hades as his wife, and that Hades took her down to his realm of gloom. | Helios mówi Demeter, że Zeus dał dziewczynę Hadesowi za żonę i że Hades zabrał ją w dół, do swojego królestwa mroku. |
 | <a id="st-search-8"></a>`search-8` | Angry with Zeus, she leaves the company of the gods and goes among men. | Rozgniewana na Zeusa Demeter opuszcza grono bogów i idzie między ludzi. |
 
@@ -167,6 +169,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-v-styx-1"></a>`v-styx-1` | Apollodorus says in one place that Zeus had Persephone by Styx, but in another he calls Demeter’s lost daughter Persephone. | Apollodoros mówi w jednym miejscu, że Persefonę urodziła Zeusowi Styks, ale w innym nazywa Persefoną zaginioną córkę Demeter. |
 
+### Variant: Hecate as her daughter
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-hecate-1"></a>`v-hecate-1` | According to Smith’s <em>Dictionary</em>, others make Hecate a daughter of Zeus and Demeter, sent out by her father to look for Persephone. | Według <em>Słownika</em> Smitha inni uważają Hekatę za córkę Zeusa i Demeter i podają, że ojciec wysłał ją na poszukiwanie Persefony. |
+
 ### Variant: Iasion as an attacker
 
 |   | English | Polish |
@@ -205,6 +213,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Homer, *Odyssey* 11\.217–218, trans. Murray | Homer, *Odyseja* 11\.217–218, przeł. Murray (ang.) |
 | Hesiod, *Theogony* 969–974, trans. Evelyn-White | Hezjod, *Teogonia* 969–974, przeł. Evelyn-White (ang.) |
 | Apollodorus, *The Library* 3\.6.8, trans. Frazer | Apollodoros, *Biblioteka* 3\.6.8, przeł. Frazer (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hecate | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Hecate |
 | *Homeric Hymns* 2\.470–483, trans. Evelyn-White | *Hymny homeryckie* 2\.470–483, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 2\.77–87, trans. Evelyn-White | *Hymny homeryckie* 2\.77–87, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 2\.302–313, trans. Evelyn-White | *Hymny homeryckie* 2\.302–313, przeł. Evelyn-White (ang.) |
@@ -337,7 +346,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/demeter` | `pl` | `sha256:c8d23a11c1f6ceeede617cd1e5dfd8a4488932a34ab64d7db6bcbd6aeefe55da` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/demeter` | `pl` | `sha256:d51c0c0e6b6e2e06cde3dd34f4286c563bbe1cbc4dbf93ebfbe6940cba74cebf` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:eleusis` | `pl` | `sha256:f73b882fa81c51de877113495d8cbdda16157a07e6bb51eff1c5947cae96c0e8`<br>recorded with `with: greek/demeter` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:demeter-figurine-cleveland` | `pl` | `sha256:c52bcd9df05a23cf741a841e808899e52534a2cd489522b3a7c000df65ce8eb9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

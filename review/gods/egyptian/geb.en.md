@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/geb`, [`content/gods/egyptian/geb.yaml`](../../../content/gods/egyptian/geb.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 65 (44 sentences, 5 domains, 2 symbols, 11 relatives, 3 cited name forms)
 - **Checker's verdicts:** 62 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -471,7 +471,7 @@ Name forms that carry a citation:
 
 Belongs to the variant [`v-sun`](#var-v-sun), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Ra was approved before this page was written.
+The page of the relative does not record this. Reason given: The page of Ra holds five variants already, the most a page may have.
 
 - Budge, *The Gods of the Egyptians, vol. 2*, pp. 95–96<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 151](https://archive.org/details/godsofegyptianso02budg/page/n150/mode/1up) (printed 95), [scan page 152](https://archive.org/details/godsofegyptianso02budg/page/n151/mode/1up) (printed 96)
 
@@ -923,7 +923,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 159.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Since, however, they indeed wish for a father, thou shalt be a father unto them in this land for ever.
 
@@ -1099,7 +1099,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 66.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1537,9 +1537,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:geb-engraving-getty`, [`content/images/geb-engraving-getty.yaml`](../../../content/images/geb-engraving-getty.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/geb-engraving-getty.jpg" alt="Line drawing in a book: five standing Egyptian figures, the first with a goose on his head, the third with an animal's head. Seb, Osiris-Apis, Sarapis." width="360">
+<img src="../../../content/images/geb-engraving-getty.jpg" alt="Line drawing in a book: five standing Egyptian figures, the first two labelled Seb, one with a goose on his head; the third has an animal's head. Seb, Osiris-Apis, Sarapis." width="360">
 
 | Field | Value |
 |---|---|
@@ -1550,7 +1550,7 @@ The image has a record and an approval of its own.
 | Institution | Getty Research Institute |
 | Licence | Public domain (`public-domain`) |
 | Credit | Getty Research Institute, via the Internet Archive |
-| Alt text | Line drawing in a book: five standing Egyptian figures, the first with a goose on his head, the third with an animal's head. Seb, Osiris-Apis, Sarapis. |
+| Alt text | Line drawing in a book: five standing Egyptian figures, the first two labelled Seb, one with a goose on his head; the third has an animal's head. Seb, Osiris-Apis, Sarapis. |
 | AI-generated | no |
 | Image file | [`geb-engraving-getty.jpg`](../../../content/images/geb-engraving-getty.jpg), sha256 `6134e38adb448703c3860a531f872e087a15e6da512f0dba9e7ea6fe8c4a4c6f` |
 
@@ -1560,9 +1560,9 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:ennead`](osiris.en.md#g-ennead) Ennead: approved by the checks on 2026-12-25
+- [`glossary:ennead`](osiris.en.md#g-ennead) Ennead: approved by the checks on 2026-12-28
 - [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
-- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-25
+- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1579,7 +1579,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `egyptian/geb` | `en` | `sha256:7bfab6a19a28b5e07a24f1d278d10c9da40455e8713b2d580211cfaccd17bd31` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:geb-engraving-getty` | `en` | `sha256:03ec0507b2dfc03360f660d07b54067f35952a2ca06b34774f2920e4df51a988` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:geb-engraving-getty` | `en` | `sha256:a5ebc93419c8165f54f8c4d0534e9349d4be18fa5c9ab7b92996454f6bc1a4e0` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/geb en` prints it from the content file.
 

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/prometheus`, [`content/gods/greek/prometheus.yaml`](../../../content/gods/greek/prometheus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 67 (52 sentences, 5 domains, 1 symbol, 8 relatives, 1 cited name form)
 - **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -549,7 +549,7 @@ Belongs to the variant [`v-asia`](#var-v-asia), not to the main version.
 
   ✅ Found word for word on scan page 177.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 - Hesiod, *Works and Days* 47–52, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 61](https://archive.org/details/hesiodhomerichym00hesi_0/page/n60/mode/1up) (printed 5), [scan page 63](https://archive.org/details/hesiodhomerichym00hesi_0/page/n62/mode/1up) (printed 7)
 
@@ -1231,6 +1231,8 @@ Main version: rank 7 (`apollodorus`). This variant: rank 11 (`metamorphoses`). �
 
   ✅ Found word for word on scan page 60.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
   > Pozwala mu wyniosłe obracać wejrzenia.
 
   ✅ Found word for word on scan page 60.
@@ -1353,7 +1355,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:prometheus-painting-rijksmuseum`, [`content/images/prometheus-painting-rijksmuseum.yaml`](../../../content/images/prometheus-painting-rijksmuseum.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/prometheus-painting-rijksmuseum.jpg" alt="Oil painting: a bearded man chains a nearly naked man who lies head down, mouth open; a man in a winged hat watches. Prometheus Being Chained by Vulcan." width="360">
 
@@ -1377,7 +1379,7 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 

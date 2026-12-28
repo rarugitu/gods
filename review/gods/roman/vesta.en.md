@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/vesta`, [`content/gods/roman/vesta.yaml`](../../../content/gods/roman/vesta.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 39 (26 sentences, 2 domains, 2 symbols, 8 relatives, 1 cited name form)
 - **Checker's verdicts:** 38 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 107; 107 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:c2d7d893a8e8b530b7b632fbe91683b2482ed5bfd58575fbea54b42e4ef7bbe5`
+- **Fingerprint of the English text and its evidence:** `sha256:539de7dfd9ee25c9a634db6af8425fc9718c107a661b7d7ec4c76548af08ca50`
 
 ## <a id="contents"></a>Contents
 
@@ -373,7 +373,7 @@ Name forms that carry a citation:
 
 #### <a id="st-ass-1"></a>`ass-1`
 
-<strong>Ovid tells how Cybele, a goddess with a crown of towers, invites the gods to a feast.</strong>
+<strong>Ovid tells how <ins>Cybele</ins><sup>→ roman/cybele</sup>, a goddess with a crown of towers, invites the gods to a feast.</strong>
 
 - Ovid, *Fasti* 4\.191, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 229](https://archive.org/details/fastiofovid0001jame/page/n228/mode/1up) (printed 191)
 
@@ -387,7 +387,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 359.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-ass-2"></a>`ass-2`
 
@@ -1113,7 +1113,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/vesta` | `en` | `sha256:c2d7d893a8e8b530b7b632fbe91683b2482ed5bfd58575fbea54b42e4ef7bbe5` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `roman/vesta` | `en` | `sha256:539de7dfd9ee25c9a634db6af8425fc9718c107a661b7d7ec4c76548af08ca50` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:palladium` | `en` | `sha256:854c03bbaa366b2679c2a81b66a552212bb7415248ea1baafd097101993eec5f`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:vestal-virgins` | `en` | `sha256:91f49b573f7d616fcc957861fabd4d4005671e1cc4aa74e0a9381df94b177d4d`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:vesta-engraving-rijksmuseum` | `en` | `sha256:6c23ee50e2b92b72819bf3dca1ae9f4cc4f86398206028ae60c97eacd1114966` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

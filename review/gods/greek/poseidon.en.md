@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/poseidon`, [`content/gods/greek/poseidon.yaml`](../../../content/gods/greek/poseidon.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 84 (49 sentences, 3 domains, 4 symbols, 28 relatives)
 - **Checker's verdicts:** 84 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 248; 248 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:5b7c43225121f85ac53291faf0c7f7ae06bd7ef6a9b6d2bbbf1338d35c131a4e`
+- **Fingerprint of the English text and its evidence:** `sha256:1b5a421a65c9673916725e5bc74f5c30edb7cb0ca3591429cae157bf03a56b64`
 
 ## <a id="contents"></a>Contents
 
@@ -206,7 +206,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
+<strong>Parents: Cronos<sup>→ greek/cronos</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -808,7 +808,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s3"></a>`s3`
 
-<strong>He is a son of Cronos and Rhea and an elder brother of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
+<strong>He is a son of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and an elder brother of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -836,7 +836,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 109.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s4"></a>`s4`
 
@@ -956,7 +956,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-titans-3"></a>`titans-3`
 
-<strong>In the war with the <ins>Titans</ins><sup>→ glossary:titans</sup>, the <ins>Cyclopes</ins><sup>→ glossary:cyclopes</sup>, one-eyed sons of Earth, give Poseidon a <ins>trident</ins><sup>→ glossary:trident</sup>.</strong>
+<strong>In the war with the <ins>Titans</ins><sup>→ greek/titans</sup>, the <ins>Cyclopes</ins><sup>→ glossary:cyclopes</sup>, one-eyed sons of <ins>Earth</ins><sup>→ greek/gaia</sup>, give Poseidon a <ins>trident</ins><sup>→ glossary:trident</sup>.</strong>
 
 - Apollodorus, *The Library* 1\.1.2, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 67](https://archive.org/details/apollodoruslibra01apol/page/n66/mode/1up) (printed 3), [scan page 69](https://archive.org/details/apollodoruslibra01apol/page/n68/mode/1up) (printed 5)
 
@@ -986,7 +986,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 75.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-titans-4"></a>`titans-4`
 
@@ -1781,7 +1781,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ### <a id="var-v-birth-order"></a>Variant `v-birth-order`
 
-Differs from [`s3`](#st-s3) (Summary): He is a son of Cronos and Rhea and an elder brother of <ins>Zeus</ins><sup>→ greek/zeus</sup>.
+Differs from [`s3`](#st-s3) (Summary): He is a son of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and an elder brother of <ins>Zeus</ins><sup>→ greek/zeus</sup>.
 
 Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main version has the higher-ranked source.
 
@@ -2316,9 +2316,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
-- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-26
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
+- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-28
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-28
 - [`glossary:perseus`](athena.en.md#g-perseus) Perseus: approved by the checks on 2026-12-24
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
@@ -2346,7 +2345,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/poseidon` | `en` | `sha256:5b7c43225121f85ac53291faf0c7f7ae06bd7ef6a9b6d2bbbf1338d35c131a4e` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/poseidon` | `en` | `sha256:1b5a421a65c9673916725e5bc74f5c30edb7cb0ca3591429cae157bf03a56b64` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:medusa` | `en` | `sha256:501aae193331b43cf474bbce31170f94227d8cc4c270f3141553a0a4d9c35b4a`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:odysseus` | `en` | `sha256:e5eb6845326d019b2649f58f14f088643f47a5c1def818716a3ff561d82a0299`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:pegasus` | `en` | `sha256:915bd4153b3a7fbafacf41f38ecbcb23d63c96c0d8de3490742cd70acaf852d7`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

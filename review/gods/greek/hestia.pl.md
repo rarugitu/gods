@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hestia.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hestia`, [`content/gods/greek/hestia.yaml`](../../../content/gods/greek/hestia.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 26 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:bfc9b75d6c5b36cad5a750b291fe8f64c3827081e35a0321e03a6143301bf614`
+- **Fingerprint of the Polish text:** `sha256:51f44653e5e8c801e0359639db3388afd8a086e76dbe0bb3e18b530f263d49c6`
 
 ## <a id="contents"></a>Contents
 
@@ -65,7 +65,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-s1"></a>`s1` | Hestia is a daughter of Cronos and Rhea and a sister of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Hestia jest córką Kronosa i Rei oraz siostrą <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
+| <a id="st-s1"></a>`s1` | Hestia is a daughter of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and a sister of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Hestia jest córką <ins>Kronosa</ins><sup>→ greek/cronos</sup> i Rei oraz siostrą <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
 | <a id="st-s2"></a>`s2` | According to Smith's <em>Dictionary</em>, she is the goddess of the hearth, or rather of the fire that burns on it. | Według <em>Słownika</em> Smitha jest boginią ogniska domowego, a właściwie ognia, który na nim płonie. |
 | <a id="st-s3"></a>`s3` | She refuses to marry and swears to remain a maiden. | Odmawia wyjścia za mąż i przysięga, że pozostanie dziewicą. |
 | <a id="st-s4"></a>`s4` | In the <em>Homeric Hymns</em>, she has an everlasting place and the highest honour in the dwellings of gods and mortals. | W <em>Hymnach homeryckich</em> ma wieczne miejsce i najwyższą cześć w domach bogów i śmiertelnych. |
@@ -204,7 +204,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hestia` | `pl` | `sha256:bfc9b75d6c5b36cad5a750b291fe8f64c3827081e35a0321e03a6143301bf614` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hestia` | `pl` | `sha256:51f44653e5e8c801e0359639db3388afd8a086e76dbe0bb3e18b530f263d49c6` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hestia-engraving-rijksmuseum` | `pl` | `sha256:f7f66b88cfb26427ac0c57a814f793ee2513775154b7d4466bfdded6e1a5eb1a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hestia pl` prints it from the content file.

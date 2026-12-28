@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/freyr`, [`content/gods/norse/freyr.yaml`](../../../content/gods/norse/freyr.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 64 (51 sentences, 4 domains, 3 symbols, 5 relatives, 1 cited name form)
-- **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 65 (51 sentences, 4 domains, 3 symbols, 6 relatives, 1 cited name form)
+- **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 155; 154 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:e71e118edb510c11a69fe32ac078dc75093ab76c432616b11e8771a03a6a9f5c`
+- **Quoted passages:** 159; 158 found word for word on the cited scan page, ⚠️ **1 not**
+- **Fingerprint of the English text and its evidence:** `sha256:46846b955ccdb76c2f7885fc909ef87e440990aae069f1dda5071990d2c85a6f`
 
 ## <a id="contents"></a>Contents
 
@@ -309,6 +309,34 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-26).
 
+#### <a id="st-group-vanir"></a>`group-vanir`
+
+<strong>Member of: Vanir<sup>→ norse/vanir</sup></strong>
+
+- *Poetic Edda*, Skirnismol 19, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 153](https://archive.org/details/poeticedda00edda/page/n152/mode/1up) (printed 113)
+
+  > Here will I give thee, Gerth, To buy thy troth that Freyr shall be Deemed to be dearest to you.
+
+  ✅ Found word for word on scan page 153.
+
+- *Poetic Edda*, Skirnismol 38–40, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 159](https://archive.org/details/poeticedda00edda/page/n158/mode/1up) (printed 119)
+
+  > Though I did not believe that I should so love Ever one of the Wanes.
+
+  ✅ Found word for word on scan page 159.
+
+  > And nine nights hence to the son of Njorth Will Gerth there grant delight.
+
+  ✅ Found word for word on scan page 159.
+
+- *The Poetic Edda (Bellows)*, p. 10<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 50](https://archive.org/details/poeticedda00edda/page/n49/mode/1up) (printed 10)
+
+  > Chief among the Wanes were Njorth and his children, Freyr and Freyja
+
+  ✅ Found word for word on scan page 50.
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-summary"></a>Summary
@@ -421,7 +449,7 @@ Name forms that carry a citation:
 
 #### <a id="st-kin-1"></a>`kin-1`
 
-<strong>Freyr, the son of Njord, belongs to the <ins>Vanir</ins><sup>→ glossary:aesir-and-vanir</sup>.</strong>
+<strong>Freyr, the son of Njord, belongs to the <ins>Vanir</ins><sup>→ norse/vanir</sup>.</strong>
 
 - *Poetic Edda*, Skirnismol 38–40, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 159](https://archive.org/details/poeticedda00edda/page/n158/mode/1up) (printed 119)
 
@@ -439,7 +467,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 62.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-kin-loki"></a>`kin-loki`
 
@@ -1435,7 +1463,6 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:ragnarok`](baldr.en.md#g-ragnarok) Ragnarok: approved by the checks on 2026-12-24
-- [`glossary:aesir-and-vanir`](freyja.en.md#g-aesir-and-vanir) Aesir and Vanir: approved by the checks on 2026-12-24
 - [`glossary:draupnir`](odin.en.md#g-draupnir) Draupnir: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1452,7 +1479,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/freyr` | `en` | `sha256:e71e118edb510c11a69fe32ac078dc75093ab76c432616b11e8771a03a6a9f5c` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/freyr` | `en` | `sha256:46846b955ccdb76c2f7885fc909ef87e440990aae069f1dda5071990d2c85a6f` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:skidbladnir` | `en` | `sha256:83cd61fad524ba356e31ca8efdfde3e5285d8878e036469002e3b3a51df5adad`<br>recorded with `with: norse/freyr` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:freyr-engraving-smk` | `en` | `sha256:e20db6ae556d5329c7d19566b05663964e6f7d28aae9c3055da75e4e8810ddba` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

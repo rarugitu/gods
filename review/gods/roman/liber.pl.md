@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 31 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:c725026ff1f8c0f95a644e4db41b481959be0256a80e946c6b1ce3f9359af0be`
+- **Fingerprint of the Polish text:** `sha256:5b691acb60c7e7751297ec569719a9803668508acb996e2c74c503f1cc021d4d`
 
 ## <a id="contents"></a>Contents
 
@@ -251,7 +251,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/liber` | `pl` | `sha256:c725026ff1f8c0f95a644e4db41b481959be0256a80e946c6b1ce3f9359af0be` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `roman/liber` | `pl` | `sha256:5b691acb60c7e7751297ec569719a9803668508acb996e2c74c503f1cc021d4d` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:liber-denarius-chicago` | `pl` | `sha256:eacef08ab6cde9c86f139891a9f7c604718000e10fc28921f11e50c5563e53cb` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/liber pl` prints it from the content file.

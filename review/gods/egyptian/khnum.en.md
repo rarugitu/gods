@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/khnum`, [`content/gods/egyptian/khnum.yaml`](../../../content/gods/egyptian/khnum.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 56 (39 sentences, 3 domains, 4 symbols, 6 relatives, 4 cited name forms)
 - **Checker's verdicts:** 52 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -1244,7 +1244,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:khnum-amulet-met`, [`content/images/khnum-amulet-met.yaml`](../../../content/images/khnum-amulet-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/khnum-amulet-met.jpg" alt="Bright blue faience amulet of Khnum: a striding figure in a short, pleated kilt, arms at the sides, with a ram's head and curled horns." width="360">
 
@@ -1267,7 +1267,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-25
+- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-28
 - [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
 - [`glossary:abydos`](horus.en.md#g-abydos) Abydos: approved by the checks on 2026-12-25
 

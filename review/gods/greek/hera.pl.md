@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hera.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hera`, [`content/gods/greek/hera.yaml`](../../../content/gods/greek/hera.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 58 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:a7fcc9d7cb9a92f81fce00128b18ad539dfa84f06f33e4c69e0a19b46bb67d35`
+- **Fingerprint of the Polish text:** `sha256:6f86ff0b8673a60af983132584acfd1791918e5ba0c3ef7d53210243ea691902`
 
 ## <a id="contents"></a>Contents
 
@@ -88,7 +88,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-s1"></a>`s1` | Hera, a daughter of Cronos and Rhea, is the sister and the wife of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Hera, córka Kronosa i Rei, jest siostrą i żoną <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
+| <a id="st-s1"></a>`s1` | Hera, a daughter of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea, is the sister and the wife of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Hera, córka <ins>Kronosa</ins><sup>→ greek/cronos</sup> i Rei, jest siostrą i żoną <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
 | <a id="st-s3"></a>`s3` | The <em>Homeric Hymns</em> call her the queen of the immortals, who surpasses all in beauty. | <em>Hymny homeryckie</em> nazywają ją królową nieśmiertelnych, która wszystkich przewyższa pięknością. |
 | <a id="st-s4"></a>`s4` | According to Smith's <em>Dictionary</em>, she is the goddess of marriage and of the birth of children. | Według <em>Słownika</em> Smitha jest boginią małżeństwa i narodzin dzieci. |
 | <a id="st-s5"></a>`s5` | In her anger with <ins>Heracles</ins><sup>→ glossary:heracles</sup>, a son of Zeus, she brings up the Hydra of Lerna. | Rozgniewana na <ins>Heraklesa</ins><sup>→ glossary:heracles</sup>, syna Zeusa, wychowuje Hydrę z Lerny. |
@@ -111,9 +111,9 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-anger-1"></a>`anger-1` | Angry and at odds with Zeus, Hera bears <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> without union with him. | Rozgniewana na Zeusa i skłócona z nim Hera, nie łącząc się z mężem, rodzi <ins>Hefajstosa</ins><sup>→ greek/hephaestus</sup>. |
 | <a id="st-anger-2"></a>`anger-2` | In the <em>Iliad</em>, Hephaestus says that he fell far by the will of his mother, who wished to hide him because he was lame. | W <em>Iliadzie</em> Hefajstos mówi, że spadł daleko – z woli swojej matki, która chciała go ukryć, ponieważ był kulawy. |
-| <a id="st-anger-3"></a>`anger-3` | He adds that Thetis, a daughter of the old man of the sea, and Eurynome, a daughter of Ocean, took him in. | Dodaje, że przygarnęły go Tetyda, córka morskiego starca, i Eurynome, córka Okeanosa. |
+| <a id="st-anger-3"></a>`anger-3` | He adds that <ins>Thetis</ins><sup>→ greek/thetis</sup>, a daughter of the old man of the sea, and Eurynome, a daughter of Ocean, took him in. | Dodaje, że przygarnęły go <ins>Tetyda</ins><sup>→ greek/thetis</sup>, córka morskiego starca, i Eurynome, córka Okeanosa. |
 | <a id="st-anger-4"></a>`anger-4` | In the <em>Homeric Hymns</em>, Hera complains to the gods that Zeus has given birth to <ins>Athena</ins><sup>→ greek/athena</sup> apart from her. | W <em>Hymnach homeryckich</em> Hera skarży się bogom, że Zeus wydał na świat <ins>Atenę</ins><sup>→ greek/athena</sup> bez niej. |
-| <a id="st-anger-5"></a>`anger-5` | She strikes the ground and prays to Earth, Heaven and the <ins>Titans</ins><sup>→ glossary:titans</sup> for a child stronger than Zeus. | Uderza w ziemię i modli się do Ziemi, Nieba i <ins>Tytanów</ins><sup>→ glossary:titans</sup> o dziecko silniejsze od Zeusa. |
+| <a id="st-anger-5"></a>`anger-5` | She strikes the ground and prays to <ins>Earth</ins><sup>→ greek/gaia</sup>, Heaven and the <ins>Titans</ins><sup>→ greek/titans</sup> for a child stronger than Zeus. | Uderza w ziemię i modli się do <ins>Ziemi</ins><sup>→ greek/gaia</sup>, Nieba i <ins>Tytanów</ins><sup>→ greek/titans</sup> o dziecko silniejsze od Zeusa. |
 | <a id="st-anger-6"></a>`anger-6` | For a full year she keeps away from the bed of Zeus, and then she bears Typhaon, a plague to men. | Przez cały rok nie zbliża się do łoża Zeusa, a potem rodzi Tyfaona, plagę dla ludzi. |
 | <a id="st-anger-7"></a>`anger-7` | She gives him to a she-dragon, whom <ins>Apollo</ins><sup>→ greek/apollo</sup> later kills with his bow. | Oddaje go smoczycy, którą <ins>Apollo</ins><sup>→ greek/apollo</sup> później zabija z łuku. |
 
@@ -368,7 +368,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hera` | `pl` | `sha256:a7fcc9d7cb9a92f81fce00128b18ad539dfa84f06f33e4c69e0a19b46bb67d35` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hera` | `pl` | `sha256:6f86ff0b8673a60af983132584acfd1791918e5ba0c3ef7d53210243ea691902` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:heracles` | `pl` | `sha256:202012b72632eef78dfbb5380ab4d852f4bbe9951cdc14096c74f319d0a387aa`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:troy` | `pl` | `sha256:a34a59335c6d4fa163166dbbb38a1757a04fe338a00638e4a432c8e92a0aacb9`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hera-drachm-chicago` | `pl` | `sha256:dab8a46124b298e45958cb2e8bdeaa687f520f29dcccd55c4a6494e183c71985` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

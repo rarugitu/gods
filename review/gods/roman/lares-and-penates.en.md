@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/lares-and-penates`, [`content/gods/roman/lares-and-penates.yaml`](../../../content/gods/roman/lares-and-penates.yaml) · group page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 50 (44 sentences, 3 domains, 1 symbol, 2 relatives)
 - **Checker's verdicts:** 50 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -1002,7 +1002,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:lar-statuette-met`, [`content/images/lar-statuette-met.yaml`](../../../content/images/lar-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/lar-statuette-met.jpg" alt="Bronze statuette of a Lar: a curly-haired young man in a short tunic and boots raises a drinking horn with an animal's head and holds out a dish." width="360">
 

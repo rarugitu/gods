@@ -555,6 +555,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `roman/ceres` `v-rhea` (of `parent-ops`): Rhea as her mother
+- `roman/ceres` `v-liber` (of `child-proserpina`): Liber and Libera as her children
 - `roman/ceres` `v-cerealia` (of `festivals-1`): The date of the Cerealia
 
 ✅ **Checker: supported** (2026-12-28).
@@ -1234,6 +1235,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `roman/ceres` `v-rhea` (of `parent-ops`): Rhea as her mother
+- `roman/ceres` `v-liber` (of `child-proserpina`): Liber and Libera as her children
 - `roman/ceres` `v-cerealia` (of `festivals-1`): The date of the Cerealia
 
 ✅ **Checker: supported** (2026-12-28).
@@ -1511,7 +1513,7 @@ Level: hard. About: `roman/mars`.
 
 The right answer rests on:
 
-- [`roman/mars` `quirinus-3`](../gods/roman/mars.en.md#st-quirinus-3): With his father's horses Romulus rises to the stars and becomes the god Quirinus.
+- [`roman/mars` `quirinus-3`](../gods/roman/mars.en.md#st-quirinus-3): With his father's horses Romulus rises to the stars and becomes the god <ins>Quirinus</ins><sup>→ roman/quirinus</sup>.
 
   Ovid, *Fasti* 2\.475–496, trans. Frazer
 

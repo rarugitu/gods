@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/min`, [`content/gods/egyptian/min.yaml`](../../../content/gods/egyptian/min.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 64 (48 sentences, 2 domains, 4 symbols, 6 relatives, 4 cited name forms)
 - **Checker's verdicts:** 60 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -223,8 +223,6 @@ Name forms that carry a citation:
 
 <strong>Parents: Osiris<sup>→ egyptian/osiris</sup></strong>
 
-The page of the relative does not record this. Reason given: The page of Osiris was approved before this page was written.
-
 - *The Book of the Dead*, ch. 17, p. 95, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 203](https://archive.org/details/bookofdeadenglis0001unse/page/n202/mode/1up) (printed 95)
 
   > Amsu is Horus, the avenger (32) of his father
@@ -261,8 +259,6 @@ The page of the relative does not record this. Reason given: The page of Osiris 
 
 <strong>Parents: Isis<sup>→ egyptian/isis</sup></strong>
 
-The page of the relative does not record this. Reason given: The page of Isis was approved before this page was written.
-
 - Müller, *Egyptian Mythology*, p. 139<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 169](https://archive.org/details/themythologyofal12alexuoft/page/n168/mode/1up) (printed 139)
 
   > regards him as son of the sun (or of Osiris and Isis
@@ -281,7 +277,7 @@ The page of the relative does not record this. Reason given: The page of Isis wa
 
 Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Ra was approved before this page was written.
+The page of the relative does not record this. Reason given: The page of Ra holds five variants already, the most a page may have.
 
 - Müller, *Egyptian Mythology*, p. 100<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 126](https://archive.org/details/themythologyofal12alexuoft/page/n125/mode/1up) (printed 100)
 
@@ -306,8 +302,6 @@ The page of the relative does not record this. Reason given: The page of Ra was 
 <strong>Parents: Shu<sup>→ egyptian/shu</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
-
-The page of the relative does not record this. Reason given: The page of Shu was approved before this page recorded the relation.
 
 - Müller, *Egyptian Mythology*, p. 139<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 169](https://archive.org/details/themythologyofal12alexuoft/page/n168/mode/1up) (printed 139)
 
@@ -455,7 +449,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 203.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > <strong>I</strong> <strong>am</strong> the god <strong>\[Min\]</strong> in his coming forth; may his two plumes be set upon my head for me
 
@@ -827,7 +821,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 270.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Fair of face,\
   > Lord of the crown,\
@@ -1313,7 +1307,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:min-amulet-met`, [`content/images/min-amulet-met.yaml`](../../../content/images/min-amulet-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/min-amulet-met.jpg" alt="Silver amulet of the god Min: a slender standing figure in a flat-topped cap, one arm raised high beside a thin rod, on a small stepped base." width="360">
 
@@ -1336,7 +1330,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-25
+- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 

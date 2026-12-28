@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/jupiter`, [`content/gods/roman/jupiter.yaml`](../../../content/gods/roman/jupiter.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 70 (34 sentences, 5 domains, 5 symbols, 25 relatives, 1 cited name form)
 - **Checker's verdicts:** 69 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 15 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 199; 199 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:1edc295753fe4fd614a0ad1879e782313d22f83ad8e18f8d13f4eba4c3683213`
+- **Fingerprint of the English text and its evidence:** `sha256:2c9bb52c5919f67cfa9c0a729e0109e42f5f4a6c5eef741d24915885641c3220`
 
 ## <a id="contents"></a>Contents
 
@@ -42,7 +42,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`parent-ops`](#st-parent-ops)<br>Relatives | Parents: Ops<sup>→ roman/ops, no page yet</sup> | **Flag, answered** (checker, 2026-12-24): The two passages name different mothers. Ovid (Fasti 4.201–203, the higher-ranked source) calls her Rhea; only Smith says “Jupiter and his mother Ops, the wife of Saturn”. The same article of Smith says that the worship of the mother of the gods brought to Rome was “quite foreign” and “either maintained itself as distinct from the worship of Ops, or became united with it”. Elsewhere Ovid names Ops as the mother of Juno, Ceres and Vesta by Saturn (Fasti 6.285–286). Is Ops the name to show, and should the passage about Rhea stand under it? (Checker, second check: closed because the next flag asks the same question about the passages cited now.)<br>**Flag, answered** (drafter, 2026-12-24): The passage that calls the mother Rhea (Fasti 4.201–203) no longer stands here; the sentence shared-1 still cites it. The index of the Metamorphoses, cited instead, disagrees with itself: Ops on p. 490, but “the son of Saturn and Rhea” on p. 464. Is Ops the name to show? Recommended: yes, because Smith names her as the mother in Roman worship. (Checker adds: Ovid is the higher-ranked source, and by the guide, section 7, rule 1, the main version follows the highest rank. Against that, Ovid himself names Ops as the mother of Juno, Ceres and Vesta by Saturn, Fasti 6.285–286.) **Answer:** Ops is the name to show (owner, 2026-12-24). |
 | [`child-liber`](#st-child-liber)<br>Relatives | Children: Liber<sup>→ roman/liber</sup> · otherParent: `consort-semele` | **Flag, answered** (checker, 2026-12-28): The relative is now named Liber, but the cited lines say only Bacchus. Recommended: keep the name and add a third citation, metamorphoses 3.519–520 (volume metamorphoses-1, page 181), with the quote 'the new god shall come hither, Liber, son of Semele'; the page of Liber cites it for the same relation. **Answer:** The passage 3.519–520 is added, as recommended (standing rule of the owner, 2026-12-24). |
 | [`shield-4`](#st-shield-4)<br>Myth: Numa and the shield from heaven | The god tells the king to cut off a head, and Numa offers an onion. | **Flag, answered** (checker, 2026-12-24): The story leaves out what the king asks for. In Fasti 3.333–336 Numa begs the god for a sure way to atone for thunderbolts, and the god answers in riddles; in 3.341 he adds “A man’s”, and Numa offers hair. Without the request, the reader cannot tell why Jupiter speaks of cutting off a head, or that the onion and the fish are offered in place of a human life. |
-| [`shared-2`](#st-shared-2)<br>Myth: Shared myths | Ovid tells how Saturn, dethroned by Jupiter, stirs up the <ins>Titans</ins><sup>→ glossary:titans</sup>; their war is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Is this only a shared myth? The war is told in the Theogony, but Ovid goes on with a story of his own (Fasti 3.799–808): Briareus is about to burn the entrails of a bull and so conquer the gods, and at Jupiter’s command a kite snatches them away and is set among the stars. The page of Zeus does not tell this, and there Briareos fights on the side of Zeus. Guide, section 8, rules 2 and 3: a different version belongs on the page of Zeus as a variant, a story found only in Roman sources on this page. Is the one line enough? **Answer:** The one sentence is enough (owner, 2026-12-24). |
+| [`shared-2`](#st-shared-2)<br>Myth: Shared myths | Ovid tells how Saturn, dethroned by Jupiter, stirs up the <ins>Titans</ins><sup>→ greek/titans</sup>; their war is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Is this only a shared myth? The war is told in the Theogony, but Ovid goes on with a story of his own (Fasti 3.799–808): Briareus is about to burn the entrails of a bull and so conquer the gods, and at Jupiter’s command a kite snatches them away and is set among the stars. The page of Zeus does not tell this, and there Briareos fights on the side of Zeus. Guide, section 8, rules 2 and 3: a different version belongs on the page of Zeus as a variant, a story found only in Roman sources on this page. Is the one line enough? **Answer:** The one sentence is enough (owner, 2026-12-24). |
 | [`shared-3`](#st-shared-3)<br>Myth: Shared myths | Ovid writes that <ins>Minerva</ins><sup>→ roman/minerva</sup> is said to have leaped from the head of her father, Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Guide, section 5, rule 4 (“the source itself reports hearsay: keep the hedge and name the source”): Ovid says that Minerva “is said to have leaped forth”, and says it in a question about the meaning of her name Capta. “Ovid tells how” makes a plain story of it. |
 | [`v-ides-1`](#st-v-ides-1)<br>Variant: The offering on the Ides | Ovid names two offerings: the ewe-lamb for every month, and a ram for January. | **Flag, answered** (checker, 2026-12-24): “Ovid himself” is unclear: the sentence this differs from (festivals-1) does not name Ovid. Guide, section 7, rule 5: when two passages of the same work disagree, both are cited and the sentence says so. The reader should learn that Ovid names a ewe-lamb for the Ides of every month in one place and a gelded ram for the Ides of January in another. |
 | [`festivals-2`](#st-festivals-2)<br>Festivals | The Vinalia, the feast of new wine on 23 April, belonged to Jupiter and Venus. | **Flag, answered** (checker, 2026-12-24): The sentence is supported but tells half of the passage. Just before the cited lines Ovid asks: “Why then do they call the Vinalia a festival of Venus? And why does that day belong to Jupiter?” (Fasti 4.877–878), and Smith mentions a libation at the temple of Venus on the same day. Should the sentence say that the day was a festival of Venus too? |
@@ -1118,7 +1118,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
 #### <a id="st-shield-2"></a>`shield-2`
 
-<strong>His wife, the nymph Egeria, says that the native gods Picus and Faunus can teach him how to atone for the thunderbolt.</strong>
+<strong>His wife, the nymph Egeria, says that the native gods Picus and <ins>Faunus</ins><sup>→ roman/faunus</sup> can teach him how to atone for the thunderbolt.</strong>
 
 - Ovid, *Fasti* 3\.261–276, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 171](https://archive.org/details/fastiofovid0001jame/page/n170/mode/1up) (printed 133)
 
@@ -1140,7 +1140,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
   ✅ Found word for word on scan page 173.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-shield-3"></a>`shield-3`
 
@@ -1294,7 +1294,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
 #### <a id="st-shared-2"></a>`shared-2`
 
-<strong>Ovid tells how Saturn, dethroned by Jupiter, stirs up the <ins>Titans</ins><sup>→ glossary:titans</sup>; their war is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
+<strong>Ovid tells how Saturn, dethroned by Jupiter, stirs up the <ins>Titans</ins><sup>→ greek/titans</sup>; their war is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
 
 - Ovid, *Fasti* 3\.796–797, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 207](https://archive.org/details/fastiofovid0001jame/page/n206/mode/1up) (printed 169)
 
@@ -1302,7 +1302,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
   ✅ Found word for word on scan page 207.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): Is this only a shared myth? The war is told in the Theogony, but Ovid goes on with a story of his own (Fasti 3.799–808): Briareus is about to burn the entrails of a bull and so conquer the gods, and at Jupiter’s command a kite snatches them away and is set among the stars. The page of Zeus does not tell this, and there Briareos fights on the side of Zeus. Guide, section 8, rules 2 and 3: a different version belongs on the page of Zeus as a variant, a story found only in Roman sources on this page. Is the one line enough? **Answer:** The one sentence is enough (owner, 2026-12-24).
 
@@ -1623,8 +1623,7 @@ Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:semele`](../greek/dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-26
 - [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
-- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
-- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
+- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1656,7 +1655,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/jupiter` | `en` | `sha256:1edc295753fe4fd614a0ad1879e782313d22f83ad8e18f8d13f4eba4c3683213` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `roman/jupiter` | `en` | `sha256:2c9bb52c5919f67cfa9c0a729e0109e42f5f4a6c5eef741d24915885641c3220` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:jupiter-statuette-met` | `en` | `sha256:bb89d3b7567f0e36d3723bb4d9c2f3a306ed1f1c2107c8a9e2e1cac1741f41fd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/jupiter en` prints it from the content file.

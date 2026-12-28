@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](ra.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/ra`, [`content/gods/egyptian/ra.yaml`](../../../content/gods/egyptian/ra.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 56 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:16c54b3a0c27d54159f1e0a11399e4c8a334baac7db9764aae0cb820e40502b3`
+- **Fingerprint of the Polish text:** `sha256:32d1f9dff98f3a9eb01583b98cc53c6dda7a22e66875da1360e0b99dc181811b`
 
 ## <a id="contents"></a>Contents
 
@@ -53,6 +53,7 @@ Nothing on this sheet is marked for attention.
 | Relative `bastet` | Bastet | Bastet |
 | Relative `maat` | Maat | Maat |
 | Relative `mihos` | Mi-hos | Mihos |
+| Relative `two-ladies` | Two Ladies | Dwie Panie |
 | Relative `nut-daughter` | Nut | Nut |
 | Relative `osiris` | Osiris | Ozyrys |
 | Relative `horus` | Horus | Horus |
@@ -92,7 +93,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-summary-1"></a>`summary-1` | Ra is the sun god and, in one legend, the maker of heaven and earth, gods and human beings. | Ra jest bogiem słońca, a według jednej z legend także stwórcą nieba i ziemi, bogów i ludzi. |
-| <a id="st-summary-2"></a>`summary-2` | A hymn in the <em>Book of the Dead</em> calls Nun, the first waters, his father and the sky goddess Nut his mother. | Hymn w <em>Księdze Umarłych</em> nazywa Nuna, czyli pierwotne wody, jego ojcem, a boginię nieba Nut jego matką. |
+| <a id="st-summary-2"></a>`summary-2` | A hymn in the <em>Book of the Dead</em> calls Nun, the first waters, his father and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup> his mother. | Hymn w <em>Księdze Umarłych</em> nazywa Nuna, czyli pierwotne wody, jego ojcem, a boginię nieba <ins>Nut</ins><sup>→ egyptian/nut</sup> jego matką. |
 | <a id="st-summary-3"></a>`summary-3` | Another says that he gave birth to himself. | Inny hymn mówi, że Ra sam siebie zrodził. |
 | <a id="st-summary-4"></a>`summary-4` | He crosses the sky in a boat by day and, as the scholar Budge writes, passes through the underworld at night. | W dzień Ra przemierza niebo w barce, a nocą, jak pisze uczony Budge, przechodzi przez świat podziemny. |
 | <a id="st-summary-5"></a>`summary-5` | In another legend he sends his Eye against people who speak ill of him, and later leaves them for the sky. | W innej legendzie Ra posyła swoje Oko przeciw ludziom, którzy źle o nim mówią, a później odchodzi od nich na niebo. |
@@ -103,11 +104,11 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-creation-1"></a>`creation-1` | <em>The Book of Knowing the Evolutions of Ra</em>, an Egyptian text, tells of the creation in the words of the god Neb-er-tcher. | <em>Księga poznania przemian Ra</em>, egipski tekst, opowiada o stworzeniu słowami boga imieniem Neb-er-dżer. |
 | <a id="st-creation-2"></a>`creation-2` | The title names Ra, but the speaker says that he came into being in the form of Khepri. | Tytuł wymienia Ra, ale ten, kto przemawia, mówi, że powstał w postaci Chepriego. |
-| <a id="st-creation-3"></a>`creation-3` | In another legend Ra says that he is Khepri in the morning, Ra at noon and Atum in the evening. | W innej legendzie Ra mówi, że rano jest Cheprim, w południe Ra, a wieczorem Atumem. |
+| <a id="st-creation-3"></a>`creation-3` | In another legend Ra says that he is Khepri in the morning, Ra at noon and <ins>Atum</ins><sup>→ egyptian/atum</sup> in the evening. | W innej legendzie Ra mówi, że rano jest Cheprim, w południe Ra, a wieczorem <ins>Atumem</ins><sup>→ egyptian/atum</sup>. |
 | <a id="st-creation-4"></a>`creation-4` | Before sky and earth exist, Neb-er-tcher raises things up out of Nun and finds no place to stand. | Gdy nieba i ziemi jeszcze nie ma, Neb-er-dżer wydobywa rzeczy z Nuna i nie znajduje miejsca, na którym mógłby stanąć. |
-| <a id="st-creation-5"></a>`creation-5` | Alone he brings forth the god Shu and the goddess Tefnut. | Sam jeden wydaje na świat boga Szu i boginię Tefnut. |
+| <a id="st-creation-5"></a>`creation-5` | Alone he brings forth the god <ins>Shu</ins><sup>→ egyptian/shu</sup> and the goddess Tefnut. | Sam jeden wydaje na świat boga <ins>Szu</ins><sup>→ egyptian/shu</sup> i boginię Tefnut. |
 | <a id="st-creation-6"></a>`creation-6` | They bring him his Eye, the sun; he weeps, and men and women spring from the tears. | Szu i Tefnut przynoszą mu jego Oko, czyli słońce; bóg płacze, a z łez powstają mężczyźni i kobiety. |
-| <a id="st-creation-7"></a>`creation-7` | Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>. | Dziećmi Szu i Tefnut są bóg ziemi Geb i bogini nieba Nut, a wśród dzieci Geba i Nut są <ins>Ozyrys</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Izyda</ins><sup>→ egyptian/isis</sup> i <ins>Neftyda</ins><sup>→ egyptian/nephthys</sup>. |
+| <a id="st-creation-7"></a>`creation-7` | Shu and Tefnut have the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>. | Dziećmi Szu i Tefnut są bóg ziemi <ins>Geb</ins><sup>→ egyptian/geb</sup> i bogini nieba Nut, a wśród dzieci Geba i Nut są <ins>Ozyrys</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Izyda</ins><sup>→ egyptian/isis</sup> i <ins>Neftyda</ins><sup>→ egyptian/nephthys</sup>. |
 
 ### Myth: The destruction of mankind
 
@@ -193,7 +194,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-worship-2"></a>`worship-2` | The earliest known hymn to the sun, according to Breasted, stands in the <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup> and hails the god as Atum and Khepri. | Najdawniejszy znany hymn do słońca znajduje się, według Breasteda, w <ins>Tekstach Piramid</ins><sup>→ glossary:pyramid-texts</sup> i pozdrawia boga jako Atuma i Chepriego. |
 | <a id="st-worship-3"></a>`worship-3` | Each king of the Fifth Dynasty, he writes, built the sun god a vast sanctuary with a towering obelisk. | Każdy król z V dynastii, pisze Breasted, zbudował bogu słońca ogromne sanktuarium ze strzelistym obeliskiem. |
 | <a id="st-worship-4"></a>`worship-4` | At Heliopolis, says the Greek writer Plutarch, Ra’s servants took no wine into the holy place, as drinking by day in his sight was wrong. | W Heliopolis, mówi grecki pisarz Plutarch, słudzy Ra nie wnosili wina do świętego miejsca, bo nie godziło się pić w dzień na oczach boga. |
-| <a id="st-worship-5"></a>`worship-5` | Plutarch calls him by the Greek name Helios, as Budge notes. | Plutarch, jak zauważa Budge, nazywa Ra greckim imieniem Helios. |
+| <a id="st-worship-5"></a>`worship-5` | Plutarch calls him by the Greek name <ins>Helios</ins><sup>→ greek/helios</sup>, as Budge notes. | Plutarch, jak zauważa Budge, nazywa Ra greckim imieniem <ins>Helios</ins><sup>→ greek/helios</sup>. |
 
 ### Festivals
 
@@ -237,6 +238,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Egyptian Book of the Dead*, ch. 164, p. 336, trans. Naville | *Egipska Księga Umarłych*, rozdz. 164, s. 336, przeł. Naville (ang.) |
 | *The Book of the Dead (Budge), vol. 1*, p. 4 | *Księga Umarłych (Budge), t. 1*, s. 4 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 418 | Budge, *The Gods of the Egyptians, t. 1*, s. 418 |
+| Budge, *The Gods of the Egyptians, vol. 1*, pp. 443–444 | Budge, *The Gods of the Egyptians, t. 1*, s. 443–444 |
 | *The Book of the Dead*, ch. 17, p. 94, trans. Budge | *Księga Umarłych*, rozdz. 17, s. 94, przeł. Budge (ang.) |
 | Plutarch, *On Isis and Osiris* 12, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 12, przeł. Mead (ang.) |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 27 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 27 |
@@ -353,7 +355,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-heliopolis"></a>Heliopolis (`glossary:heliopolis`)
 
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 |   | English | Polish |
 |---|---|---|
@@ -362,7 +364,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |   | English | Polish |
 |---|---|---|
 | <a id="g-heliopolis--g1"></a>`g1` | Heliopolis is the Greek name of an Egyptian city that lay, Budge writes, about five miles north-east of Cairo. | Heliopolis to grecka nazwa egipskiego miasta, które leżało, pisze Budge, około pięciu mil angielskich na północny wschód od Kairu. |
-| <a id="g-heliopolis--g2"></a>`g2` | Its own god, he writes, was at first Atum, whom the priests joined with the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | Bogiem tego miasta, pisze, był początkowo Atum, którego kapłani połączyli z bogiem słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>. |
+| <a id="g-heliopolis--g2"></a>`g2` | Its own god, he writes, was at first <ins>Atum</ins><sup>→ egyptian/atum</sup>, whom the priests joined with the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | Bogiem tego miasta, pisze, był początkowo <ins>Atum</ins><sup>→ egyptian/atum</sup>, którego kapłani połączyli z bogiem słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>. |
 | <a id="g-heliopolis--g3"></a>`g3` | The Egyptians believed, he adds, that Ra bathed every day at sunrise in a pool near by. | Egipcjanie wierzyli, dodaje, że Ra co dzień o wschodzie słońca kąpie się w pobliskiej sadzawce. |
 
 ### <a id="g-pyramid-texts"></a>Pyramid Texts (`glossary:pyramid-texts`)
@@ -391,8 +393,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ra` | `pl` | `sha256:16c54b3a0c27d54159f1e0a11399e4c8a334baac7db9764aae0cb820e40502b3` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:heliopolis` | `pl` | `sha256:2e280afe958a1acada7d9838e38be52ed9add0cd46a81300afd270ce8dc661c0`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/ra` | `pl` | `sha256:32d1f9dff98f3a9eb01583b98cc53c6dda7a22e66875da1360e0b99dc181811b` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:heliopolis` | `pl` | `sha256:368e22a0a26740473af9b56993a98494e97a4003733c3162ffe33b887dd2818c`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:pyramid-texts` | `pl` | `sha256:6bae3a6c12f4ed6733b5809e4d6ededfb2bf3bede09584512f81e78d9f7de0f5`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:ra-stela-met` | `pl` | `sha256:f5e0c76d0c83851f0cee03d002a0cde459e499bd604184b418550ce987ed6bd1` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

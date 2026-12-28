@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](loki.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/loki`, [`content/gods/norse/loki.yaml`](../../../content/gods/norse/loki.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 50 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:21076942dbb22e9aa7404a93af097ae630e9e16d0ef5efe13955d8dce422cba5`
+- **Fingerprint of the Polish text:** `sha256:f82e88a74449d4377231352ca76094864656d4f81a242970a8665f742f400245`
 
 ## <a id="contents"></a>Contents
 
@@ -124,12 +124,12 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-insults-1"></a>`insults-1` | The gods feast in the hall of the giant Aegir, and Loki kills one of Aegir's servants. | Bogowie ucztują we dworze olbrzyma Aegira, a Loki zabija jednego ze sług gospodarza. |
+| <a id="st-insults-1"></a>`insults-1` | The gods feast in the hall of the giant <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, and Loki kills one of Aegir's servants. | Bogowie ucztują we dworze olbrzyma <ins>Aegira</ins><sup>→ norse/aegir-and-ran</sup>, a Loki zabija jednego ze sług gospodarza. |
 | <a id="st-insults-2"></a>`insults-2` | The gods drive him away, but he comes back. | Bogowie przepędzają Lokiego, ale on wraca. |
 | <a id="st-insults-3"></a>`insults-3` | He reminds Odin that they once mixed their blood, and Odin has a seat given to him. | Loki przypomina Odynowi, że kiedyś zmieszali swoją krew, a Odyn każe ustąpić mu miejsca. |
 | <a id="st-insults-4"></a>`insults-4` | Then Loki quarrels with all the gods. | Następnie Loki kłóci się ze wszystkimi bogami. |
 | <a id="st-insults-5"></a>`insults-5` | He tells <ins>Frigg</ins><sup>→ norse/frigg</sup> that he is to blame if her son Baldr no longer rides home. | Mówi <ins>Frigg</ins><sup>→ norse/frigg</sup>, że to z jego winy jej syn Baldur nie przyjeżdża już konno do domu. |
-| <a id="st-insults-6"></a>`insults-6` | It was Loki who gave the blind god Hod the mistletoe that killed Baldr. | To Loki dał niewidomemu bogu Hodowi jemiołę, która zabiła Baldura. |
+| <a id="st-insults-6"></a>`insults-6` | It was Loki who gave the blind god <ins>Hod</ins><sup>→ norse/hod</sup> the mistletoe that killed Baldr. | To Loki dał niewidomemu bogu <ins>Hodowi</ins><sup>→ norse/hod</sup> jemiołę, która zabiła Baldura. |
 | <a id="st-insults-7"></a>`insults-7` | In the end Thor comes and threatens Loki with his hammer, Mjolnir, and Loki leaves: he gives way to Thor alone. | W końcu przychodzi Thor i grozi Lokiemu swoim młotem, Mjolnirem, a Loki odchodzi: ustępuje tylko Thorowi. |
 
 ### Myth: The binding of Loki
@@ -286,7 +286,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/loki` | `pl` | `sha256:21076942dbb22e9aa7404a93af097ae630e9e16d0ef5efe13955d8dce422cba5` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/loki` | `pl` | `sha256:f82e88a74449d4377231352ca76094864656d4f81a242970a8665f742f400245` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:midgard-serpent` | `pl` | `sha256:bfe7bd771cc84312a49117b6328224977a9d80312bb3a18f8cdc8b61b4c56dbb`<br>recorded with `with: norse/loki` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:mjolnir` | `pl` | `sha256:00d7cc485bfc5ad4ff1d44354b608e06402c7975cb5fa366e28fbebc6128480e`<br>recorded with `with: norse/loki` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:loki-illustration-toronto` | `pl` | `sha256:ee37ebc6ad4590b54216fc852ec7e00ce89eaed8df200aeb5af83bb5e2bb20a4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

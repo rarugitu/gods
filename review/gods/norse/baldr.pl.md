@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](baldr.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/baldr`, [`content/gods/norse/baldr.yaml`](../../../content/gods/norse/baldr.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 52 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:2a886db570b12f27747bf51fe9d70860a4283cfd64e66d9c0460f4f8ecbe29d6`
+- **Fingerprint of the Polish text:** `sha256:d42af816467b7da6b8d9b14c039944120d9817fdbf381acceb2bf8115050158b`
 
 ## <a id="contents"></a>Contents
 
@@ -80,7 +80,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-s1"></a>`s1` | Baldr, the son of <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Frigg</ins><sup>→ norse/frigg</sup>, is the best of the gods, and light shines from him. | Baldur, syn <ins>Odyna</ins><sup>→ norse/odin</sup> i <ins>Frigg</ins><sup>→ norse/frigg</sup>, jest najlepszym z bogów i bije od niego światło. |
 | <a id="st-s2"></a>`s2` | His home, Breidablik, is in heaven, and nothing unclean can enter it. | Jego dom, Breidablik, znajduje się w niebie i nic nieczystego nie ma do niego wstępu. |
 | <a id="st-s3"></a>`s3` | When he dreams that his life is in danger, Frigg makes almost everything swear not to hurt him. | Gdy Baldurowi śni się, że jego życie jest zagrożone, Frigg każe niemal wszystkiemu przysiąc, że go nie skrzywdzi. |
-| <a id="st-s4"></a>`s4` | But the mistletoe has not sworn, and through <ins>Loki</ins><sup>→ norse/loki</sup>'s trick the blind god Hod kills Baldr with it. | Jemioła jednak nie złożyła przysięgi i przez podstęp <ins>Lokiego</ins><sup>→ norse/loki</sup> niewidomy bóg Hod zabija nią Baldura. |
+| <a id="st-s4"></a>`s4` | But the mistletoe has not sworn, and through <ins>Loki</ins><sup>→ norse/loki</sup>'s trick the blind god <ins>Hod</ins><sup>→ norse/hod</sup> kills Baldr with it. | Jemioła jednak nie złożyła przysięgi i przez podstęp <ins>Lokiego</ins><sup>→ norse/loki</sup> niewidomy bóg <ins>Hod</ins><sup>→ norse/hod</sup> zabija nią Baldura. |
 | <a id="st-s5"></a>`s5` | He stays with <ins>Hel</ins><sup>→ norse/hel</sup>, the goddess of the dead, until after <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world. | Baldur pozostaje u <ins>Hel</ins><sup>→ norse/hel</sup>, bogini zmarłych, dopóki nie minie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, koniec świata. |
 
 ### Myth: The evil dreams
@@ -151,7 +151,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-saxo-story-4"></a>`saxo-story-4` | In a sea battle Odin, Thor and other gods fight for Baldr, until Hother cuts through the handle of Thor's club. | W bitwie morskiej Odyn, Thor i inni bogowie walczą po stronie Baldura, aż Hother przerąbuje trzonek maczugi Thora. |
 | <a id="st-saxo-story-5"></a>`saxo-story-5` | The gods flee, and Hother takes Nanna to Sweden as his queen. | Bogowie uciekają, a Hother zabiera Nannę do Szwecji jako swoją królową. |
 | <a id="st-saxo-story-6"></a>`saxo-story-6` | Baldr defeats Hother in later battles, but at last Hother meets him and stabs him in the side. | W późniejszych bitwach Baldur pokonuje Hothera, ale w końcu Hother spotyka Baldura i przebija mu bok. |
-| <a id="st-saxo-story-7"></a>`saxo-story-7` | Three days later Baldr dies of the wound, and his army buries him in a mound. | Trzy dni później Baldur umiera od rany, a jego wojsko chowa go w kurhanie. |
+| <a id="st-saxo-story-7"></a>`saxo-story-7` | Baldr dies of the wound, and his army buries him in a mound. | Baldur umiera od rany, a jego wojsko chowa go w kurhanie. |
 
 ### Variant: The wife of Hother
 
@@ -163,7 +163,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-death-1"></a>`v-death-1` | In Saxo's <em>Danish History</em>, Hother wounds Baldr with a sword, and three days later Baldr dies. | W <em>Gesta Danorum</em> Saxo Gramatyka Hother rani Baldura mieczem, a trzy dni później Baldur umiera. |
+| <a id="st-v-death-1"></a>`v-death-1` | In Saxo's <em>Danish History</em>, Hother wounds Baldr with a sword, and Baldr dies of the wound. | W <em>Gesta Danorum</em> Saxo Gramatyka Hother rani Baldura mieczem, a Baldur umiera od tej rany. |
 
 ### Variant: Breidablik on earth
 
@@ -309,7 +309,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/baldr` | `pl` | `sha256:2a886db570b12f27747bf51fe9d70860a4283cfd64e66d9c0460f4f8ecbe29d6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/baldr` | `pl` | `sha256:d42af816467b7da6b8d9b14c039944120d9817fdbf381acceb2bf8115050158b` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:ragnarok` | `pl` | `sha256:ab387f40ee34630bccd2e0949611053b497452c59ab92214a0abb3f43b83baaf`<br>recorded with `with: norse/baldr` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:baldr-etching-rijksmuseum` | `pl` | `sha256:547e94ac7b1b12d4ba314be22e29db4b98ce572f6ef4db4cab53cfecfa40bacc` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

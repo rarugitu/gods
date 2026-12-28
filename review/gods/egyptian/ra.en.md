@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/ra`, [`content/gods/egyptian/ra.yaml`](../../../content/gods/egyptian/ra.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 80 (50 sentences, 3 domains, 5 symbols, 19 relatives, 3 cited name forms)
-- **Checker's verdicts:** 77 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 81 (50 sentences, 3 domains, 5 symbols, 20 relatives, 3 cited name forms)
+- **Checker's verdicts:** 78 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 290; 290 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:25b6efdda3742ac082477febd0cc84959ce1a3fb664866484593cb5f9f1c2243`
+- **Quoted passages:** 293; 293 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:4e595f729d646e496f94b1ca669452533bd5c4eceecf971a5923d952b72014dd`
 
 ## <a id="contents"></a>Contents
 
@@ -43,7 +43,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`summary-4`](#st-summary-4)<br>Summary | He crosses the sky in a boat by day and, as the scholar Budge writes, passes through the underworld at night. | **Flag, answered** (checker, 2026-12-25): The way through the underworld at night rests on Budge alone (gods-of-the-egyptians vol-1 p. 323; the hymn on p. 8 has only the way over the sky), and the sentence does not name him (guide, sections 4.6 and 5). Recommended: “He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`creation-4`](#st-creation-4)<br>Myth: The making of the world | Before sky and earth exist, Neb-er-tcher raises things up out of Nun and finds no place to stand. | **Flag, answered** (checker, 2026-12-25): After creation-3, which quotes another legend, “the speaker” seems to be the Ra of that legend, so two texts run together (guide, section 7, rule 6). Recommended: “Before sky and earth exist, Neb-er-tcher raises things up out of Nun, the first waters, and finds no place to stand.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`voyage-3`](#st-voyage-3)<br>Myth: The voyage of the sun | Thoth stands in the bow of the boat to destroy Ra’s enemies. | **Flag, answered** (checker, 2026-12-25): “His enemies” reads as the enemies of Thoth; the hymn says “thy foes” to the sun god. Recommended: “Thoth stands in the bow of the boat to destroy Ra’s enemies.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`g2`](#g-heliopolis--g2)<br>Glossary entry: Heliopolis | Its own god, he writes, was at first Atum, whom the priests joined with the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | **Flag, answered** (checker, 2026-12-25): The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended: “Its own god, he writes, was at first Atum, whom the priests joined with the sun god \[\[egyptian/ra\|Ra\]\].” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`g2`](#g-heliopolis--g2)<br>Glossary entry: Heliopolis | Its own god, he writes, was at first <ins>Atum</ins><sup>→ egyptian/atum</sup>, whom the priests joined with the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | **Flag, answered** (checker, 2026-12-25): The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended: “Its own god, he writes, was at first Atum, whom the priests joined with the sun god \[\[egyptian/ra\|Ra\]\].” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
 
@@ -295,7 +295,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+<strong>Parents: Nut<sup>→ egyptian/nut</sup></strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 8, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 116](https://archive.org/details/bookofdeadenglis0001unse/page/n115/mode/1up) (printed 8)
 
@@ -329,7 +329,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nut-consort"></a>`nut-consort`
 
-<strong>Unions: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+<strong>Unions: Nut<sup>→ egyptian/nut</sup></strong>
 
 - Budge, *The Gods of the Egyptians, vol. 2*, p. 124<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 196](https://archive.org/details/godsofegyptianso02budg/page/n195/mode/1up) (printed 124)
 
@@ -383,7 +383,7 @@ The page of the relative does not record this. Reason given: The page of Isis ho
 
 #### <a id="st-shu"></a>`shu`
 
-<strong>Children: Shu<sup>→ egyptian/shu, no page yet</sup> · otherParent: `none`</strong>
+<strong>Children: Shu<sup>→ egyptian/shu</sup> · otherParent: `none`</strong>
 
 - *Legends of the Gods*, p. 5, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 131](https://archive.org/details/india.history.resource.91924/page/n131/mode/1up) (printed 5)
 
@@ -553,9 +553,29 @@ The page of the relative does not record this. Reason given: The page of Isis ho
 
 ✅ **Checker: supported** (2026-12-26).
 
+#### <a id="st-two-ladies"></a>`two-ladies`
+
+<strong>Children: Two Ladies<sup>→ egyptian/two-ladies</sup> · otherParent: `unknown`</strong>
+
+- Budge, *The Gods of the Egyptians, vol. 1*, pp. 443–444<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 514](https://archive.org/details/cu31924092320500/page/n514/mode/1up) (printed 443), [scan page 515](https://archive.org/details/cu31924092320500/page/n515/mode/1up)
+
+  > The goddess Uatchet cometh unto thee in the form of the
+
+  ✅ Found word for word on scan page 514.
+
+  > as they do for their father Ra
+
+  ✅ Found word for word on scan page 515.
+
+  > Uatchet and Nekhebet rise up on thy head
+
+  ✅ Found word for word on scan page 515.
+
+✅ **Checker: supported** (2026-12-28).
+
 #### <a id="st-nut-daughter"></a>`nut-daughter`
 
-<strong>Children: Nut<sup>→ egyptian/nut, no page yet</sup> · otherParent: `unknown`</strong>
+<strong>Children: Nut<sup>→ egyptian/nut</sup> · otherParent: `unknown`</strong>
 
 Belongs to the variant [`v-nut`](#var-v-nut), not to the main version.
 
@@ -639,7 +659,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 #### <a id="st-helios"></a>`helios`
 
-<strong>Counterparts: Helios<sup>→ greek/helios, no page yet</sup></strong>
+<strong>Counterparts: Helios<sup>→ greek/helios</sup></strong>
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278)
 
@@ -691,7 +711,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 #### <a id="st-summary-2"></a>`summary-2`
 
-<strong>A hymn in the <em>Book of the Dead</em> calls Nun, the first waters, his father and the sky goddess Nut his mother.</strong>
+<strong>A hymn in the <em>Book of the Dead</em> calls Nun, the first waters, his father and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup> his mother.</strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 8, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 116](https://archive.org/details/bookofdeadenglis0001unse/page/n115/mode/1up) (printed 8)
 
@@ -717,7 +737,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
   ✅ Found word for word on scan page 112.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-summary-3"></a>`summary-3`
 
@@ -855,7 +875,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 #### <a id="st-creation-3"></a>`creation-3`
 
-<strong>In another legend Ra says that he is Khepri in the morning, Ra at noon and Atum in the evening.</strong>
+<strong>In another legend Ra says that he is Khepri in the morning, Ra at noon and <ins>Atum</ins><sup>→ egyptian/atum</sup> in the evening.</strong>
 
 - *Legends of the Gods*, p. 53, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 179](https://archive.org/details/india.history.resource.91924/page/n179/mode/1up) (printed 53)
 
@@ -881,7 +901,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
   ✅ Found word for word on scan page 177.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-creation-4"></a>`creation-4`
 
@@ -917,7 +937,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 #### <a id="st-creation-5"></a>`creation-5`
 
-<strong>Alone he brings forth the god Shu and the goddess Tefnut.</strong>
+<strong>Alone he brings forth the god <ins>Shu</ins><sup>→ egyptian/shu</sup> and the goddess Tefnut.</strong>
 
 - *Legends of the Gods*, p. 3, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 129](https://archive.org/details/india.history.resource.91924/page/n129/mode/1up)
 
@@ -939,7 +959,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
   ✅ Found word for word on scan page 131.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-creation-6"></a>`creation-6`
 
@@ -975,7 +995,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 #### <a id="st-creation-7"></a>`creation-7`
 
-<strong>Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.</strong>
+<strong>Shu and Tefnut have the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.</strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 18, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 126](https://archive.org/details/bookofdeadenglis0001unse/page/n125/mode/1up) (printed 18)
 
@@ -1007,7 +1027,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
   ✅ Found word for word on scan page 50.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="myth-mankind"></a>The destruction of mankind (`mankind`)
 
@@ -1767,7 +1787,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 ### <a id="var-v-nut"></a>Variant `v-nut`: Father of Nut
 
-Differs from [`nut`](#st-nut) (Relatives): Parents: Nut<sup>→ egyptian/nut, no page yet</sup>
+Differs from [`nut`](#st-nut) (Relatives): Parents: Nut<sup>→ egyptian/nut</sup>
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 21 (`legends-of-the-gods`). ✅ The main version has the higher-ranked source.
 
@@ -1805,7 +1825,7 @@ Relatives that belong to this variant: [`nut-daughter`](#st-nut-daughter).
 
 ### <a id="var-v-osiris"></a>Variant `v-osiris`: Father of Osiris
 
-Differs from [`creation-7`](#st-creation-7) (Myth: The making of the world): Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.
+Differs from [`creation-7`](#st-creation-7) (Myth: The making of the world): Shu and Tefnut have the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 19 (`book-of-the-dead`). Both rest on the same source.
 
@@ -1831,7 +1851,7 @@ Relatives that belong to this variant: [`osiris`](#st-osiris).
 
 ### <a id="var-v-horus"></a>Variant `v-horus`: Father of Horus
 
-Differs from [`creation-7`](#st-creation-7) (Myth: The making of the world): Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.
+Differs from [`creation-7`](#st-creation-7) (Myth: The making of the world): Shu and Tefnut have the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 31 (`gods-of-the-egyptians`). ✅ The main version has the higher-ranked source.
 
@@ -1855,7 +1875,7 @@ Relatives that belong to this variant: [`isis-consort`](#st-isis-consort), [`hor
 
 ### <a id="var-v-anubis"></a>Variant `v-anubis`: Father of Anubis
 
-Differs from [`creation-7`](#st-creation-7) (Myth: The making of the world): Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.
+Differs from [`creation-7`](#st-creation-7) (Myth: The making of the world): Shu and Tefnut have the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 32 (`breasted`). ✅ The main version has the higher-ranked source.
 
@@ -2011,7 +2031,7 @@ Main version: rank 21 (`legends-of-the-gods`). This variant: rank 32 (`breasted`
 
 #### <a id="st-worship-5"></a>`worship-5`
 
-<strong>Plutarch calls him by the Greek name Helios, as Budge notes.</strong>
+<strong>Plutarch calls him by the Greek name <ins>Helios</ins><sup>→ greek/helios</sup>, as Budge notes.</strong>
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278)
 
@@ -2029,7 +2049,7 @@ Main version: rank 21 (`legends-of-the-gods`). This variant: rank 32 (`breasted`
 
   ✅ Found word for word on scan page 341.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -2121,7 +2141,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-heliopolis"></a>Heliopolis (`glossary:heliopolis`)
 
 - **File:** [`content/glossary/heliopolis.yaml`](../../../content/glossary/heliopolis.yaml) · Place · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Term:** Heliopolis
 
 #### <a id="g-heliopolis--g1"></a>`g1`
@@ -2142,7 +2162,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-heliopolis--g2"></a>`g2`
 
-<strong>Its own god, he writes, was at first Atum, whom the priests joined with the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>.</strong>
+<strong>Its own god, he writes, was at first <ins>Atum</ins><sup>→ egyptian/atum</sup>, whom the priests joined with the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>.</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 330<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 361](https://archive.org/details/cu31924092320500/page/n361/mode/1up)
 
@@ -2154,7 +2174,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 361.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-25): The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended: “Its own god, he writes, was at first Atum, whom the priests joined with the sun god \[\[egyptian/ra\|Ra\]\].” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
@@ -2247,8 +2267,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ra` | `en` | `sha256:25b6efdda3742ac082477febd0cc84959ce1a3fb664866484593cb5f9f1c2243` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:heliopolis` | `en` | `sha256:062286e05fac2416d8105b34db466bef9d127307d89a9b70961810d760593d9b`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/ra` | `en` | `sha256:4e595f729d646e496f94b1ca669452533bd5c4eceecf971a5923d952b72014dd` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:heliopolis` | `en` | `sha256:c1ab8770cae9297d28a6bd8a416da055704072f14a7debe34205bb5524a49465`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:pyramid-texts` | `en` | `sha256:a4c00f80f4cbd44719953c3f0f98d8d5a385c543b4faca6b2c525b0ae4f4ee4d`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:ra-stela-met` | `en` | `sha256:f51b4893d0c7cea55f29be45c59e3c00d2fc15e397eecdb48edc1f02c810161f` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

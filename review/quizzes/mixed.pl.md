@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:f77838e7ee1231ba6eb401e8971dedf32a4ba5aeb132290381cd52c2c7166259`
+- **Fingerprint of the Polish text:** `sha256:d8c463814646056c6ec6a790fa4d6af0ef2205d0501f82c5a9618bbdfd5e0449`
 
 ## <a id="contents"></a>Contents
 
@@ -34,12 +34,12 @@ Nothing on this sheet is marked for attention.
 | Option `zeus` (right) | Zeus | Zeusa |
 | Option `hephaestus` | Hephaestus | Hefajstosa |
 | Explanation | The Greeks called Amun, the king of the Egyptian gods, <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Grecy nazywali Amona, króla egipskich bogów, <ins>Zeusem</ins><sup>→ greek/zeus</sup>. |
-| Question `norse-huntress-like-artemis` | Which Norse goddess hunts with a bow, like the Greek Artemis? | Która nordycka bogini poluje z łukiem, jak grecka Artemida? |
-| Option `skadi` (right) | Skadi | Skadi |
-| Option `idun` | Idun | Idun |
-| Option `frigg` | Frigg | Frigg |
-| Option `freyja` | Freyja | Freja |
-| Explanation | <ins>Skadi</ins><sup>→ norse/skadi</sup>, the ski-goddess, hunts wild animals with her bow; <ins>Artemis</ins><sup>→ greek/artemis</sup> is an archer and a huntress with golden arrows. | <ins>Skadi</ins><sup>→ norse/skadi</sup>, bogini nart, poluje z łukiem na dzikie zwierzęta, a <ins>Artemida</ins><sup>→ greek/artemis</sup> jest łuczniczką i łowczynią o złotych strzałach. |
+| Question `norse-shapers-at-birth` | The Greek Fates give mortals both good and evil. Who come to every child at birth in Norse mythology and shape its life? | Greckie Mojry dają śmiertelnym dobro i zło. Kto w mitologii nordyckiej przychodzi do każdego dziecka przy narodzinach i kształtuje jego życie? |
+| Option `norns` (right) | The Norns | Norny |
+| Option `valkyries` | The Valkyries | Walkirie |
+| Option `vanir` | The Vanir | Wanowie |
+| Option `asynjur` | The Asynjur | Asynie |
+| Explanation | The <ins>Norns</ins><sup>→ norse/norns</sup> come to every child at birth: good ones shape good lives, and evil ones bring misfortune. The Greek <ins>Fates</ins><sup>→ greek/fates</sup> give mortals good and evil too. | <ins>Norny</ins><sup>→ norse/norns</sup> przychodzą do każdego dziecka przy narodzinach: dobre kształtują dobre życie, a złe przynoszą nieszczęście. Greckie <ins>Mojry</ins><sup>→ greek/fates</sup> też dają śmiertelnym dobro i zło. |
 | Question `mars-besides-war` | The Greek Ares and the Roman Mars are both gods of war. What did Mars protect as well, according to Smith's <em>Dictionary</em>? | Grecki Ares i rzymski Mars są bogami wojny. Czym jeszcze według <em>Słownika</em> Smitha opiekował się Mars? |
 | Option `trade` | Trade | Handlem |
 | Option `farming` (right) | Farming | Rolnictwem |
@@ -58,12 +58,12 @@ Nothing on this sheet is marked for attention.
 | Option `writing` | Writing | Pisma |
 | Option `sea` | The sea | Morza |
 | Explanation | <ins>Thoth</ins><sup>→ egyptian/thoth</sup> is the god of the moon, of wisdom and of writing, and <ins>Diana</ins><sup>→ roman/diana</sup> is the goddess of hunting and the moon. | <ins>Thot</ins><sup>→ egyptian/thoth</sup> jest bogiem księżyca, mądrości i pisma, a <ins>Diana</ins><sup>→ roman/diana</sup> jest boginią łowów i księżyca. |
-| Question `no-greek-god-like-him` | Of which Roman god does Ovid say that Greece has no god like him? | O którym rzymskim bogu Owidiusz mówi, że Grecja nie ma boga podobnego do niego? |
-| Option `vulcan` | Vulcan | O Wulkanie |
-| Option `saturn` | Saturn | O Saturnie |
-| Option `mercury` | Mercury | O Merkurym |
-| Option `janus` (right) | Janus | O Janusie |
-| Explanation | Ovid says it of <ins>Janus</ins><sup>→ roman/janus</sup>, the two-headed Roman god of beginnings, doors and gates. | Owidiusz mówi tak o <ins>Janusie</ins><sup>→ roman/janus</sup>, dwugłowym rzymskim bogu początków, drzwi i bram. |
+| Question `animal-of-pan-and-faunus` | Which animal do both the Greek Pan and, in Ovid's <em>Fasti</em>, the Roman Faunus partly resemble? | Do jakiego zwierzęcia są częściowo podobni grecki Pan i, w <em>Fasti</em> Owidiusza, rzymski Faun? |
+| Option `horse` | A horse | Do konia |
+| Option `bull` | A bull | Do byka |
+| Option `wolf` | A wolf | Do wilka |
+| Option `goat` (right) | A goat | Do kozła |
+| Explanation | <ins>Pan</ins><sup>→ greek/pan</sup> has the feet of a goat and two horns, and Ovid describes <ins>Faunus</ins><sup>→ roman/faunus</sup> as half goat. | <ins>Pan</ins><sup>→ greek/pan</sup> ma kozie nogi i dwa rogi, a <ins>Faun</ins><sup>→ roman/faunus</sup> jest u Owidiusza w połowie kozłem. |
 | Question `bird-of-odin-and-apollo` | Which bird is linked with both the Norse Odin and the Roman Apollo? | Który ptak jest związany zarówno z nordyckim Odynem, jak i z rzymskim Apollinem? |
 | Option `raven` (right) | The raven | Kruk |
 | Option `owl` | The owl | Sowa |
@@ -148,7 +148,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:mixed` | `pl` | `sha256:f77838e7ee1231ba6eb401e8971dedf32a4ba5aeb132290381cd52c2c7166259` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:mixed` | `pl` | `sha256:d8c463814646056c6ec6a790fa4d6af0ef2205d0501f82c5a9618bbdfd5e0449` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:mixed pl` prints it from the content file.
 

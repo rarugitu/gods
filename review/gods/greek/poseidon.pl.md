@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](poseidon.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/poseidon`, [`content/gods/greek/poseidon.yaml`](../../../content/gods/greek/poseidon.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 67 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:644fa58f961987b252866381ed68f1d84b6477cf513ec5a49b0b6476d709cdf6`
+- **Fingerprint of the Polish text:** `sha256:3b1749f25a56f8bc825aab9455c73ff55c0f7921adcabf9a191da85ce2f36b66`
 
 ## <a id="contents"></a>Contents
 
@@ -102,7 +102,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Poseidon is the god of the sea, and it is he who shakes the earth. | Posejdon jest bogiem morza i to on trzęsie ziemią. |
 | <a id="st-s2"></a>`s2` | The gods gave him a twofold office, to tame horses and to save ships. | Bogowie powierzyli mu dwojaki urząd: poskramianie koni i ratowanie okrętów. |
-| <a id="st-s3"></a>`s3` | He is a son of Cronos and Rhea and an elder brother of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Jest synem Kronosa i Rei, starszym bratem <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
+| <a id="st-s3"></a>`s3` | He is a son of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and an elder brother of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Jest synem <ins>Kronosa</ins><sup>→ greek/cronos</sup> i Rei, starszym bratem <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
 | <a id="st-s4"></a>`s4` | With his wife Amphitrite he has a son, Triton, who owns the depths of the sea. | Z żoną Amfitrytą ma syna Trytona, do którego należą głębiny morza. |
 | <a id="st-s5"></a>`s5` | In the war of the <em>Iliad</em> he helps the Achaeans against the Trojans, and he makes <ins>Odysseus</ins><sup>→ glossary:odysseus</sup> a wanderer for blinding his son <ins>Polyphemus</ins><sup>→ glossary:polyphemus</sup>. | W wojnie, o której opowiada <em>Iliada</em>, pomaga Achajom przeciw Trojanom, a <ins>Odyseusza</ins><sup>→ glossary:odysseus</sup> skazuje na tułaczkę za oślepienie swojego syna <ins>Polifema</ins><sup>→ glossary:polyphemus</sup>. |
 
@@ -112,7 +112,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-titans-1"></a>`titans-1` | Cronos swallows each of his children at birth, and Poseidon is among them. | Kronos połyka każde ze swoich dzieci zaraz po narodzinach, a wśród nich także Posejdona. |
 | <a id="st-titans-2"></a>`titans-2` | Later Zeus vanquishes Cronos, who brings his children up again. | Później Zeus pokonuje Kronosa, a ten zwraca połknięte dzieci. |
-| <a id="st-titans-3"></a>`titans-3` | In the war with the <ins>Titans</ins><sup>→ glossary:titans</sup>, the <ins>Cyclopes</ins><sup>→ glossary:cyclopes</sup>, one-eyed sons of Earth, give Poseidon a <ins>trident</ins><sup>→ glossary:trident</sup>. | W wojnie z <ins>Tytanami</ins><sup>→ glossary:titans</sup> Posejdon dostaje od <ins>Cyklopów</ins><sup>→ glossary:cyclopes</sup>, jednookich synów Ziemi, <ins>trójząb</ins><sup>→ glossary:trident</sup>. |
+| <a id="st-titans-3"></a>`titans-3` | In the war with the <ins>Titans</ins><sup>→ greek/titans</sup>, the <ins>Cyclopes</ins><sup>→ glossary:cyclopes</sup>, one-eyed sons of <ins>Earth</ins><sup>→ greek/gaia</sup>, give Poseidon a <ins>trident</ins><sup>→ glossary:trident</sup>. | W wojnie z <ins>Tytanami</ins><sup>→ greek/titans</sup> Posejdon dostaje od <ins>Cyklopów</ins><sup>→ glossary:cyclopes</sup>, jednookich synów <ins>Ziemi</ins><sup>→ greek/gaia</sup>, <ins>trójząb</ins><sup>→ glossary:trident</sup>. |
 | <a id="st-titans-4"></a>`titans-4` | The Titans are beaten and hidden in <ins>Tartarus</ins><sup>→ glossary:tartarus</sup>, at the ends of the earth. | Tytani zostają pokonani i ukryci w <ins>Tartarze</ins><sup>→ glossary:tartarus</sup>, na krańcach ziemi. |
 | <a id="st-titans-5"></a>`titans-5` | Poseidon fixes gates of bronze upon the place, so that they cannot go out. | Posejdon zakłada w tym miejscu spiżowe bramy, tak że Tytani nie mogą wyjść. |
 
@@ -456,7 +456,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/poseidon` | `pl` | `sha256:644fa58f961987b252866381ed68f1d84b6477cf513ec5a49b0b6476d709cdf6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/poseidon` | `pl` | `sha256:3b1749f25a56f8bc825aab9455c73ff55c0f7921adcabf9a191da85ce2f36b66` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:medusa` | `pl` | `sha256:150e919dad0381491063d0b1c24ed23fc74c19a26079add64f5e6bc7f60ed2e8`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:odysseus` | `pl` | `sha256:1322bdeef3b13a2c24bf7a35278d2b98f7ec00ebe0be9ca939deaddf44b80b56`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:pegasus` | `pl` | `sha256:1c28a48428cc12fd0c6cfd35e6fbec50776b455f8abc76402b7288b10a25ee78`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

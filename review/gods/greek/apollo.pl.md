@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](apollo.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/apollo`, [`content/gods/greek/apollo.yaml`](../../../content/gods/greek/apollo.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 60 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:e60a495fa5fd18536259ed174a8e707740078b46fdacd5122892049d987f75ba`
+- **Fingerprint of the Polish text:** `sha256:378242310ddc4abe3b031768e7c5acb3e4ef1dd6bdb83d38538e38c45ead5519`
 
 ## <a id="contents"></a>Contents
 
@@ -80,8 +80,8 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-s1"></a>`s1` | Apollo is a son of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess Leto and the brother of <ins>Artemis</ins><sup>→ greek/artemis</sup>. | Apollo jest synem <ins>Zeusa</ins><sup>→ greek/zeus</sup> i bogini Leto oraz bratem <ins>Artemidy</ins><sup>→ greek/artemis</sup>. |
-| <a id="st-s2"></a>`s2` | The <em>Theogony</em> says that there are singers and harpers on earth through him and the Muses, the daughters of Zeus. | <em>Teogonia</em> mówi, że za sprawą jego i Muz, córek Zeusa, są na ziemi śpiewacy i harfiarze. |
+| <a id="st-s1"></a>`s1` | Apollo is a son of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess <ins>Leto</ins><sup>→ greek/leto</sup> and the brother of <ins>Artemis</ins><sup>→ greek/artemis</sup>. | Apollo jest synem <ins>Zeusa</ins><sup>→ greek/zeus</sup> i bogini <ins>Leto</ins><sup>→ greek/leto</sup> oraz bratem <ins>Artemidy</ins><sup>→ greek/artemis</sup>. |
+| <a id="st-s2"></a>`s2` | The <em>Theogony</em> says that there are singers and harpers on earth through him and the <ins>Muses</ins><sup>→ greek/muses</sup>, the daughters of Zeus. | <em>Teogonia</em> mówi, że za sprawą jego i <ins>Muz</ins><sup>→ greek/muses</sup>, córek Zeusa, są na ziemi śpiewacy i harfiarze. |
 | <a id="st-s3"></a>`s3` | In the <em>Homeric Hymns</em>, the newborn god says that lyre and bow will always be dear to him and promises to declare Zeus's will. | W <em>Hymnach homeryckich</em> nowo narodzony bóg mówi, że lira i łuk zawsze będą mu drogie, i obiecuje oznajmiać wolę Zeusa. |
 | <a id="st-s4"></a>`s4` | Below Mount Parnassus he founds his temple and oracle. | Pod górą Parnas zakłada swoją świątynię i wyrocznię. |
 | <a id="st-s5"></a>`s5` | In the <em>Iliad</em>, he sends a plague upon the Achaeans, who attack <ins>Troy</ins><sup>→ glossary:troy</sup>, and saves Hector, the leader of the Trojans. | W <em>Iliadzie</em> zsyła zarazę na Achajów, którzy atakują <ins>Troję</ins><sup>→ glossary:troy</sup>, i ratuje Hektora, wodza Trojan. |
@@ -164,7 +164,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-python-1"></a>`v-python-1` | In Apollodorus, Apollo learns prophecy from Pan, a son of Zeus, and comes to Delphi, where Themis gives the oracles. | U Apollodorosa Apollo uczy się wieszczenia od boga Pana, syna Zeusa, i przybywa do Delf, gdzie wyrocznie wygłasza Temida. |
+| <a id="st-v-python-1"></a>`v-python-1` | In Apollodorus, Apollo learns prophecy from <ins>Pan</ins><sup>→ greek/pan</sup>, a son of Zeus, and comes to Delphi, where Themis gives the oracles. | U Apollodorosa Apollo uczy się wieszczenia od boga <ins>Pana</ins><sup>→ greek/pan</sup>, syna Zeusa, i przybywa do Delf, gdzie wyrocznie wygłasza Temida. |
 | <a id="st-v-python-2"></a>`v-python-2` | The snake Python, which guards the oracle, bars his way; he kills it and takes the oracle over. | Wąż Pyton, który strzeże wyroczni, zagradza mu drogę; Apollo zabija go i przejmuje wyrocznię. |
 
 ### Variant: The mother of Asclepius
@@ -316,7 +316,7 @@ The same in every language: Aesculapius (`en`, English); Eskulap (`pl`, Polski).
 
 ### <a id="g-delos"></a>Delos (`glossary:delos`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 |   | English | Polish |
 |---|---|---|
@@ -324,7 +324,7 @@ The same in every language: Aesculapius (`en`, English); Eskulap (`pl`, Polski).
 
 |   | English | Polish |
 |---|---|---|
-| <a id="g-delos--g1"></a>`g1` | Delos is a rocky island on which the goddess Leto bears <ins>Apollo</ins><sup>→ greek/apollo</sup>, the son of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Delos to skalista wyspa, na której bogini Leto rodzi <ins>Apollina</ins><sup>→ greek/apollo</sup>, syna <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
+| <a id="g-delos--g1"></a>`g1` | Delos is a rocky island on which the goddess <ins>Leto</ins><sup>→ greek/leto</sup> bears <ins>Apollo</ins><sup>→ greek/apollo</sup>, the son of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Delos to skalista wyspa, na której bogini <ins>Leto</ins><sup>→ greek/leto</sup> rodzi <ins>Apollina</ins><sup>→ greek/apollo</sup>, syna <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
 | <a id="g-delos--g2"></a>`g2` | In the <em>Homeric Hymns</em>, the Ionians gather there with their children and wives and delight the god with boxing, dancing and song. | W <em>Hymnach homeryckich</em> Jonowie zbierają się tam z dziećmi i żonami i radują boga walką na pięści, tańcem i śpiewem. |
 
 ### <a id="g-delphi"></a>Delphi (`glossary:delphi`)
@@ -355,9 +355,9 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/apollo` | `pl` | `sha256:e60a495fa5fd18536259ed174a8e707740078b46fdacd5122892049d987f75ba` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/apollo` | `pl` | `sha256:378242310ddc4abe3b031768e7c5acb3e4ef1dd6bdb83d38538e38c45ead5519` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:asclepius` | `pl` | `sha256:cb85175d90f1b3adec1839d352519f9191521b67c582b4e5532013f8062f8a82`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:delos` | `pl` | `sha256:c6c0efe33adbd1e7f5f69fe5f1f15e1f96bcc4de192e46018d1e8979b561734c`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:delos` | `pl` | `sha256:1f79dc76bbe8df62a5f12d43d071760d81b40cff7f52509fbbe86c63fc82aada`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:delphi` | `pl` | `sha256:f5e44499cb8ef9cda542b985461f8ccc15e951f7635d8d1d721338aa2ae9ac4d`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:apollo-fragment-cleveland` | `pl` | `sha256:e662b69a24b33361d8de0ef7f0245012ed2825aab532e5abac43c2d48171ed43` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

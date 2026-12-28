@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/gefjon`, [`content/gods/norse/gefjon.yaml`](../../../content/gods/norse/gefjon.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Statements:** 45 (40 sentences, 2 domains, 3 relatives)
-- **Checker's verdicts:** 45 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Statements:** 46 (40 sentences, 2 domains, 4 relatives)
+- **Checker's verdicts:** 46 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 10 answered
 - **Also:** 1 exempt sentence · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 85; 83 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:459177eb15307b63317ae70ef5e87db648496695cbea35a87fa49722e5a8c63c`
+- **Quoted passages:** 87; 85 found word for word on the cited scan page, ⚠️ **2 not**
+- **Fingerprint of the English text and its evidence:** `sha256:c217d036369daab0c160b82418ed24233693036e5f1312b263e8338e8e7a5c17`
 
 ## <a id="contents"></a>Contents
 
@@ -136,6 +136,22 @@ Belongs to the variant [`v-skjold`](#var-v-skjold), not to the main version.
   > She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow.
 
   ✅ Found word for word on scan page 57.
+
+✅ **Checker: supported** (2026-12-28).
+
+#### <a id="st-group-asynjur"></a>`group-asynjur`
+
+<strong>Member of: Asynjur<sup>→ norse/asynjur</sup></strong>
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 105](https://archive.org/details/youngereddaalsoc00snoruoft/page/n104/mode/1up) (printed 97)
+
+  > Whicli are the goddesses ?
+
+  ✅ Found word for word on scan page 105.
+
+  > The fourth is Gefjun
+
+  ✅ Found word for word on scan page 105.
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -883,7 +899,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:gefjon-illustration-toronto`, [`content/images/gefjon-illustration-toronto.yaml`](../../../content/images/gefjon-illustration-toronto.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/gefjon-illustration-toronto.jpg" alt="Book illustration: a woman in a wreath, holding a leafy branch, drives oxen at a plough; near them a bearded man and two other men. Gefion and King Gylphi." width="360">
 
@@ -908,7 +924,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aesir-and-vanir`](freyja.en.md#g-aesir-and-vanir) Aesir and Vanir: approved by the checks on 2026-12-24
+- [`glossary:aesir-and-vanir`](vanir.en.md#g-aesir-and-vanir) Aesir and Vanir: approved by the checks on 2026-12-28
 - [`glossary:asgard`](odin.en.md#g-asgard) Asgard: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -935,7 +951,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/gefjon` | `en` | `sha256:459177eb15307b63317ae70ef5e87db648496695cbea35a87fa49722e5a8c63c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `norse/gefjon` | `en` | `sha256:c217d036369daab0c160b82418ed24233693036e5f1312b263e8338e8e7a5c17` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:gefjon-illustration-toronto` | `en` | `sha256:d7830e3d364841a020007b8be11796b0d87b69a979ea807d1fe0c7b964fd8afa` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/gefjon en` prints it from the content file.

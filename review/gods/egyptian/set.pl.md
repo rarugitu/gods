@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](set.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/set`, [`content/gods/egyptian/set.yaml`](../../../content/gods/egyptian/set.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 49 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:9c9ca0cbb761e8016cfc419983d1e17db21d5394a6fe2aacf9eee357c394035c`
+- **Fingerprint of the Polish text:** `sha256:8b1dc372d9866f3a98a5c74af1aa385fb2c9f0ee069e7eac27e7b4f5212af9b8`
 
 ## <a id="contents"></a>Contents
 
@@ -83,7 +83,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-summary-1"></a>`summary-1` | Set is a god of storm clouds and thunder and, as the scholar Budge writes, of the desert. | Set jest bogiem burzowych chmur i grzmotu, a także, jak pisze uczony Budge, pustyni. |
-| <a id="st-summary-2"></a>`summary-2` | He is a son of the earth god Geb and the sky goddess Nut. | Jest synem boga ziemi Geba i bogini nieba Nut. |
+| <a id="st-summary-2"></a>`summary-2` | He is a son of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>. | Jest synem boga ziemi <ins>Geba</ins><sup>→ egyptian/geb</sup> i bogini nieba <ins>Nut</ins><sup>→ egyptian/nut</sup>. |
 | <a id="st-summary-3"></a>`summary-3` | Plutarch, a Greek writer, tells how he traps his brother <ins>Osiris</ins><sup>→ egyptian/osiris</sup> in a chest and later tears his body to pieces. | Grecki pisarz Plutarch opowiada, jak Set podstępem zamyka swojego brata <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup> w skrzyni, a później rozrywa jego ciało na części. |
 | <a id="st-summary-4"></a>`summary-4` | The Greek writer Herodotus reports that <ins>Horus</ins><sup>→ egyptian/horus</sup>, the son of Osiris, deposed him and became king of Egypt. | Grecki pisarz Herodot podaje, że <ins>Horus</ins><sup>→ egyptian/horus</sup>, syn Ozyrysa, pozbawił Seta władzy i został królem Egiptu. |
 | <a id="st-summary-5"></a>`summary-5` | Yet in some Egyptian texts he helps the dead and fights the enemies of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | W niektórych egipskich tekstach Set pomaga jednak zmarłym i walczy z wrogami boga słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>. |
@@ -137,7 +137,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-shu-1"></a>`v-shu-1` | A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents. | Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej Szu i Tefnut są dziadkami Seta, w drugiej jego rodzicami. |
+| <a id="st-v-shu-1"></a>`v-shu-1` | A story of the creation survives in two versions: in one <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut are the grandparents of Set, in the other his parents. | Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej <ins>Szu</ins><sup>→ egyptian/shu</sup> i Tefnut są dziadkami Seta, w drugiej jego rodzicami. |
 
 ### Variant: Brother of Horus
 
@@ -338,7 +338,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/set` | `pl` | `sha256:9c9ca0cbb761e8016cfc419983d1e17db21d5394a6fe2aacf9eee357c394035c` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/set` | `pl` | `sha256:8b1dc372d9866f3a98a5c74af1aa385fb2c9f0ee069e7eac27e7b4f5212af9b8` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:apep` | `pl` | `sha256:b5c03a2f2c958bd7a3a79bc434f106033c0073dff3ed7232a772f0b3e7aa272c`<br>recorded with `with: egyptian/set` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:set-amulet-chicago` | `pl` | `sha256:273d8eefd2196719d0151519ca937dac53ebed85059dca952295267d6e779d29` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 43 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:981441d2676d046e9a630329ed7fdfc914223a59e232e94f1c1883eeeb4ace37`
+- **Fingerprint of the Polish text:** `sha256:7cfa0adc88edde550b9613810435454d521af93fe9e89f9c0a650c08c1ab8749`
 
 ## <a id="contents"></a>Contents
 
@@ -137,7 +137,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-hother-baldr-3"></a>`hother-baldr-3` | They tell him that he will soon win if he first gets hold of a food made to strengthen Baldr. | Mówią mu, że wkrótce zwycięży, jeśli najpierw zdobędzie pokarm przygotowany po to, by wzmacniać Baldura. |
 | <a id="st-hother-baldr-4"></a>`hother-baldr-4` | At night he follows three maidens, who carry this food, and plays the lyre for them. | Nocą Hother idzie za trzema pannami, które niosą ten pokarm, i gra im na lirze. |
 | <a id="st-hother-baldr-5"></a>`hother-baldr-5` | He gets none of the food, but they give him a shining belt and a girdle that assures victory. | Nie dostaje nic z tego pokarmu, ale panny dają mu lśniący pas i przepaskę, która zapewnia zwycięstwo. |
-| <a id="st-hother-baldr-6"></a>`hother-baldr-6` | On the way back he meets Baldr and stabs him with his sword, and Baldr dies of the wound three days later. | W drodze powrotnej Hother spotyka Baldura i przebija go mieczem, a trzy dni później Baldur umiera od rany. |
+| <a id="st-hother-baldr-6"></a>`hother-baldr-6` | On the way back he meets Baldr and stabs him with his sword, and Baldr dies of the wound. | W drodze powrotnej Hother spotyka Baldura i przebija go mieczem, a Baldur umiera od rany. |
 | <a id="st-hother-baldr-7"></a>`hother-baldr-7` | Hother avenges Gewar, who has been murdered, and then dies in battle, as seers have foretold. | Hother mści zamordowanego Gewara, a potem ginie w bitwie, tak jak przepowiedzieli wróżbici. |
 
 ### Variant: A man and a king
@@ -157,7 +157,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-boe-1"></a>`v-boe-1` | In Saxo's <em>Danish History</em>, Hother is killed in battle by Boe, Odin's son by Rinda, who dies of his wounds the next day. | W <em>Gesta Danorum</em> Saxo Gramatyka Hother ginie w bitwie z ręki Boe, syna Odyna i Rindy, który nazajutrz umiera od ran. |
+| <a id="st-v-boe-1"></a>`v-boe-1` | In Saxo's <em>Danish History</em>, Hother is killed in battle by Boe, Odin's son by Rinda, who then dies of his wounds. | W <em>Gesta Danorum</em> Saxo Gramatyka Hother ginie w bitwie z ręki Boe, syna Odyna i Rindy, który potem umiera od ran. |
 
 ## <a id="sec-citations"></a>Citations
 
@@ -272,7 +272,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/hod` | `pl` | `sha256:981441d2676d046e9a630329ed7fdfc914223a59e232e94f1c1883eeeb4ace37` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `norse/hod` | `pl` | `sha256:7cfa0adc88edde550b9613810435454d521af93fe9e89f9c0a650c08c1ab8749` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hod-illustration-toronto` | `pl` | `sha256:adc1eb272f05dab3f76bef9481b7706c90ed923e071c0373fcfe27befb875db8` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/hod pl` prints it from the content file.

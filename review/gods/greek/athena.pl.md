@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](athena.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/athena`, [`content/gods/greek/athena.yaml`](../../../content/gods/greek/athena.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 58 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:f541a7117bddb0a27a42a0675ce7f40e36d8155134ab9e512f4218932a8729fd`
+- **Fingerprint of the Polish text:** `sha256:72de4b9b8135702e3d1435b58b1343399052dfb047bcd86ac808a8363af4ef04`
 
 ## <a id="contents"></a>Contents
 
@@ -88,7 +88,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-birth-1"></a>`birth-1` | Hesiod's <em>Theogony</em> holds two accounts of her birth. | <em>Teogonia</em> Hezjoda zawiera dwie opowieści o jej narodzinach. |
 | <a id="st-birth-2"></a>`birth-2` | In the first, Zeus puts his wife Metis in his own belly when she is about to bear Athena. | W pierwszej Zeus umieszcza swoją żonę Metydę we własnym brzuchu, gdy ta ma już urodzić Atenę. |
-| <a id="st-birth-3"></a>`birth-3` | Earth and Heaven advise him to do so, so that no other shall be king of the gods in his place. | Radzą mu to Ziemia i Niebo, aby nikt inny nie został królem bogów w jego miejsce. |
+| <a id="st-birth-3"></a>`birth-3` | <ins>Earth</ins><sup>→ greek/gaia</sup> and Heaven advise him to do so, so that no other shall be king of the gods in his place. | Radzą mu to <ins>Ziemia</ins><sup>→ greek/gaia</sup> i Niebo, aby nikt inny nie został królem bogów w jego miejsce. |
 | <a id="st-birth-4"></a>`birth-4` | Later Zeus himself gives birth to Athena from his own head. | Później Zeus sam rodzi Atenę z własnej głowy. |
 | <a id="st-birth-5"></a>`birth-5` | In the second account, Zeus swallows Metis for fear that she might bear something stronger than his thunderbolt. | W drugiej opowieści Zeus połyka Metydę z obawy, że mogłaby urodzić coś silniejszego od jego pioruna. |
 | <a id="st-birth-6"></a>`birth-6` | Metis conceives Athena straight after she is swallowed, and Metis stays hidden inside Zeus. | Metyda, gdy tylko zostaje połknięta, poczyna Atenę i pozostaje ukryta we wnętrzu Zeusa. |
@@ -160,7 +160,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-axe-1"></a>`v-axe-1` | In Apollodorus, Prometheus, who gives men fire, or, as others say, <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> strikes the head of Zeus with an axe. | U Apollodorosa Prometeusz, który daje ludziom ogień, albo – jak mówią inni – <ins>Hefajstos</ins><sup>→ greek/hephaestus</sup> uderza toporem w głowę Zeusa. |
+| <a id="st-v-axe-1"></a>`v-axe-1` | In Apollodorus, <ins>Prometheus</ins><sup>→ greek/prometheus</sup>, who gives men fire, or, as others say, <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> strikes the head of Zeus with an axe. | U Apollodorosa <ins>Prometeusz</ins><sup>→ greek/prometheus</sup>, który daje ludziom ogień, albo – jak mówią inni – <ins>Hefajstos</ins><sup>→ greek/hephaestus</sup> uderza toporem w głowę Zeusa. |
 | <a id="st-v-axe-2"></a>`v-axe-2` | Athena then leaps up from the top of his head, fully armed, at the river Triton. | Wtedy z czubka jego głowy wyskakuje Atena, w pełnym uzbrojeniu, nad rzeką Tryton. |
 
 ### Variant: v-father
@@ -338,7 +338,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/athena` | `pl` | `sha256:f541a7117bddb0a27a42a0675ce7f40e36d8155134ab9e512f4218932a8729fd` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/athena` | `pl` | `sha256:72de4b9b8135702e3d1435b58b1343399052dfb047bcd86ac808a8363af4ef04` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:perseus` | `pl` | `sha256:0d97b036fe24a854dd17807581a351e6f43ba51d04a421172fd84316950c7ad5`<br>recorded with `with: greek/athena` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:athena-lekythos-cleveland` | `pl` | `sha256:4c654db5e997f3b76dd40017dbf90a7833dfe431882a3a339a7e9218137c493d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

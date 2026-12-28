@@ -114,6 +114,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `greek/demeter` `v-styx` (of `child-persephone`): Another mother of Persephone
+- `greek/demeter` `v-hecate` (of `search-5`): Hecate as her daughter
 - `greek/demeter` `v-iasion` (of `iasion-1`): Iasion as an attacker
 - `greek/demeter` `v-hermion` (of `search-7`): Who tells Demeter
 - `greek/demeter` `v-demophon` (of `nurse-6`): The end of the child
@@ -147,7 +148,7 @@ The right answer rests on:
 
   > The symbol of Poseidon's power was the trident
 
-- [`greek/poseidon` `titans-3`](../gods/greek/poseidon.en.md#st-titans-3): In the war with the <ins>Titans</ins><sup>→ glossary:titans</sup>, the <ins>Cyclopes</ins><sup>→ glossary:cyclopes</sup>, one-eyed sons of Earth, give Poseidon a <ins>trident</ins><sup>→ glossary:trident</sup>.
+- [`greek/poseidon` `titans-3`](../gods/greek/poseidon.en.md#st-titans-3): In the war with the <ins>Titans</ins><sup>→ greek/titans</sup>, the <ins>Cyclopes</ins><sup>→ glossary:cyclopes</sup>, one-eyed sons of <ins>Earth</ins><sup>→ greek/gaia</sup>, give Poseidon a <ins>trident</ins><sup>→ glossary:trident</sup>.
 
   Apollodorus, *The Library* 1\.1.2, trans. Frazer
 
@@ -210,6 +211,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `greek/hades` `v-lots` (of `share-6`): The casting of lots
+- `greek/hades` `v-furies` (of `consort-persephone`): Father of the Furies
 - `greek/hades` `v-forced` (of `seed-3`): The seed eaten by force
 - `greek/hades` `v-half` (of `seed-6`): Half of the year
 
@@ -230,7 +232,7 @@ Level: easy. About: `greek/apollo`.
 
 The right answer rests on:
 
-- [`greek/apollo` `s1`](../gods/greek/apollo.en.md#st-s1): Apollo is a son of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess Leto and the brother of <ins>Artemis</ins><sup>→ greek/artemis</sup>.
+- [`greek/apollo` `s1`](../gods/greek/apollo.en.md#st-s1): Apollo is a son of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess <ins>Leto</ins><sup>→ greek/leto</sup> and the brother of <ins>Artemis</ins><sup>→ greek/artemis</sup>.
 
   Hesiod, *Theogony* 918–920, trans. Evelyn-White
 
@@ -244,7 +246,7 @@ The right answer rests on:
 
   > surely Phoebus shall have here his fragrant altar
 
-- [`greek/artemis` `s1`](../gods/greek/artemis.en.md#st-s1): Artemis is a daughter of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess Leto and the sister of <ins>Apollo</ins><sup>→ greek/apollo</sup>.
+- [`greek/artemis` `s1`](../gods/greek/artemis.en.md#st-s1): Artemis is a daughter of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess <ins>Leto</ins><sup>→ greek/leto</sup> and the sister of <ins>Apollo</ins><sup>→ greek/apollo</sup>.
 
   Hesiod, *Theogony* 918–920, trans. Evelyn-White
 
@@ -812,6 +814,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `greek/demeter` `v-styx` (of `child-persephone`): Another mother of Persephone
+- `greek/demeter` `v-hecate` (of `search-5`): Hecate as her daughter
 - `greek/demeter` `v-iasion` (of `iasion-1`): Iasion as an attacker
 - `greek/demeter` `v-hermion` (of `search-7`): Who tells Demeter
 - `greek/demeter` `v-demophon` (of `nurse-6`): The end of the child
@@ -859,6 +862,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `greek/hades` `v-lots` (of `share-6`): The casting of lots
+- `greek/hades` `v-furies` (of `consort-persephone`): Father of the Furies
 - `greek/hades` `v-forced` (of `seed-3`): The seed eaten by force
 - `greek/hades` `v-half` (of `seed-6`): Half of the year
 - `greek/athena` `v-axe` (of `birth-4`): In Apollodorus, Prometheus, who gives men fire, or, as othe…
@@ -1388,6 +1392,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `greek/hades` `v-lots` (of `share-6`): The casting of lots
+- `greek/hades` `v-furies` (of `consort-persephone`): Father of the Furies
 - `greek/hades` `v-forced` (of `seed-3`): The seed eaten by force
 - `greek/hades` `v-half` (of `seed-6`): Half of the year
 
@@ -1427,6 +1432,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `greek/demeter` `v-styx` (of `child-persephone`): Another mother of Persephone
+- `greek/demeter` `v-hecate` (of `search-5`): Hecate as her daughter
 - `greek/demeter` `v-iasion` (of `iasion-1`): Iasion as an attacker
 - `greek/demeter` `v-hermion` (of `search-7`): Who tells Demeter
 - `greek/demeter` `v-demophon` (of `nurse-6`): The end of the child
@@ -1654,7 +1660,7 @@ Level: hard. About: `greek/dionysus`.
 
 The right answer rests on:
 
-- [`greek/dionysus` `lycurgus-3`](../gods/greek/dionysus.en.md#st-lycurgus-3): Dionysus himself fled in dread into the sea, where the sea goddess Thetis received him.
+- [`greek/dionysus` `lycurgus-3`](../gods/greek/dionysus.en.md#st-lycurgus-3): Dionysus himself fled in dread into the sea, where the sea goddess <ins>Thetis</ins><sup>→ greek/thetis</sup> received him.
 
   Homer, *Iliad* 6\.135–137, trans. Murray
 

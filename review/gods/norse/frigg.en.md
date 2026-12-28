@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/frigg`, [`content/gods/norse/frigg.yaml`](../../../content/gods/norse/frigg.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 45 (38 sentences, 1 domain, 1 symbol, 5 relatives)
-- **Checker's verdicts:** 45 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 46 (38 sentences, 1 domain, 1 symbol, 6 relatives)
+- **Checker's verdicts:** 46 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 112; 111 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:efde86f900ddd4fd23c776bc57b00f6b216951b3d40137a191a2c93eff4ac805`
+- **Quoted passages:** 114; 113 found word for word on the cited scan page, ⚠️ **1 not**
+- **Fingerprint of the English text and its evidence:** `sha256:e7720b60da20ba32ed484c1fee934b3f222cb3d17bc0c6caa6a516d605da4b6c`
 
 ## <a id="contents"></a>Contents
 
@@ -207,6 +207,22 @@ Belongs to the variant [`v-brothers`](#var-v-brothers), not to the main version.
   ✅ Found word for word on scan page 168.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-group-asynjur"></a>`group-asynjur`
+
+<strong>Member of: Asynjur<sup>→ norse/asynjur</sup></strong>
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 105](https://archive.org/details/youngereddaalsoc00snoruoft/page/n104/mode/1up) (printed 97)
+
+  > Whicli are the goddesses ?
+
+  ✅ Found word for word on scan page 105.
+
+  > Frigg is the first
+
+  ✅ Found word for word on scan page 105.
+
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -501,7 +517,7 @@ Belongs to the variant [`v-brothers`](#var-v-brothers), not to the main version.
 
 #### <a id="st-mother-4"></a>`mother-4`
 
-<strong>Loki gives it to the blind god Hod and guides him, and Hod kills Baldr with it.</strong>
+<strong>Loki gives it to the blind god <ins>Hod</ins><sup>→ norse/hod</sup> and guides him, and Hod kills Baldr with it.</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 140](https://archive.org/details/youngereddaalsoc00snoruoft/page/n139/mode/1up) (printed 132)
 
@@ -519,7 +535,7 @@ Belongs to the variant [`v-brothers`](#var-v-brothers), not to the main version.
 
   ✅ Found word for word on scan page 97.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-mother-5"></a>`mother-5`
 
@@ -1027,7 +1043,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/frigg` | `en` | `sha256:efde86f900ddd4fd23c776bc57b00f6b216951b3d40137a191a2c93eff4ac805` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/frigg` | `en` | `sha256:e7720b60da20ba32ed484c1fee934b3f222cb3d17bc0c6caa6a516d605da4b6c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:frigg-engraving-smk` | `en` | `sha256:0d6a7f19040e8317b412f7b11f34e78e5ae5d7b6793f4248f7daed03f656d1f7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/frigg en` prints it from the content file.

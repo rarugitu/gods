@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/ull`, [`content/gods/norse/ull.yaml`](../../../content/gods/norse/ull.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Statements:** 41 (32 sentences, 4 domains, 4 symbols, 1 relative)
-- **Checker's verdicts:** 41 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 7 answered
+- **Statements:** 40 (32 sentences, 4 domains, 3 symbols, 1 relative)
+- **Checker's verdicts:** 40 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 8 answered
 - **Also:** 1 exempt sentence · 4 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 75; 73 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:7ca54db1a45be0c021fdfed8b868b4130719ecd3843bee3fbe48f06beb65d9de`
+- **Quoted passages:** 74; 72 found word for word on the cited scan page, ⚠️ **2 not**
+- **Fingerprint of the English text and its evidence:** `sha256:79e3295ce7c4621eb55e79fe163e450747de98f18a65b5c0bf295d05f3f6c58a`
 
 ## <a id="contents"></a>Contents
 
@@ -160,18 +160,6 @@ This sheet is the record of the check of the **English** text: every statement w
   > umfchreibt man Ull? — Man nennt ihn Sohn der Sif, Stieffohn Thors, Schneefchuh-Afen, Bogen=Afen, Jagd⸗Aſen, Schild-Afen.
 
   ✅ Found word for word on scan page 150.
-
-✅ **Checker: supported** (2026-12-28).
-
-#### <a id="st-ring"></a>`ring`
-
-<strong>Symbol: ring</strong>
-
-- *Poetic Edda*, Atlakvitha en Grönlenzka 32, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 536](https://archive.org/details/poeticedda00edda/page/n535/mode/1up) (printed 494)
-
-  > and the ring of Ull.
-
-  ✅ Found word for word on scan page 536.
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -331,6 +319,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-archer-5"></a>`archer-5`
@@ -475,6 +465,8 @@ This sheet is the record of the check of the **English** text: every statement w
   > Ydalir (deszczu dolina) zwie się, gdzie Uller zbudował mieszkanie.
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -774,7 +766,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:ull-illustration-california`, [`content/images/ull-illustration-california.yaml`](../../../content/images/ull-illustration-california.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/ull-illustration-california.jpg" alt="Book illustration: a bearded man in furs and a hood with animal ears stands on skates on a frozen lake, leaning on a tall bow. Uller, the Bowman." width="360">
 
@@ -811,6 +803,8 @@ Entries this page links to that are reviewed on another sheet:
 
 - **Flag, answered** (checker, 2026-12-28): The ids of the symbols. The guide (section 7) gives the same thing the same id on every page: Skadi has skis and bow, the Valkyries and Ares have shield, Prometheus has ring. Here they are symbol-skis, symbol-bow, symbol-shield and symbol-ring. Recommended: skis, bow, shield and ring; the last is also the id of a myth block here, so call that block ring-of-ull if the format check minds. **Answer:** The symbols are skis, bow, shield and ring, and the myth block is ring-of-ull (standing rule of the owner, 2026-12-24).
 
+- **Flag, answered** (drafter, 2026-12-28): The ring as a symbol (audit P2.4). It rests on one line of one poem, and Honir’s wand was taken out for that reason. Recommended: take the symbol out; the sentences about the ring stay. **Answer:** The symbol ring is taken out; s6 and the block ring-of-ull stay (standing rule of the owner, 2026-12-24).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="approval"></a>Approval
@@ -825,7 +819,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/ull` | `en` | `sha256:7ca54db1a45be0c021fdfed8b868b4130719ecd3843bee3fbe48f06beb65d9de` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `norse/ull` | `en` | `sha256:79e3295ce7c4621eb55e79fe163e450747de98f18a65b5c0bf295d05f3f6c58a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:ull-illustration-california` | `en` | `sha256:a3b3f30ae4e47a5fa23f3a1e0074a2080ac3e186c336a653bb8abfe7f4e1f145` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/ull en` prints it from the content file.

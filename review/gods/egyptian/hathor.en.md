@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/hathor`, [`content/gods/egyptian/hathor.yaml`](../../../content/gods/egyptian/hathor.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 56 (39 sentences, 5 domains, 4 symbols, 7 relatives, 1 cited name form)
-- **Checker's verdicts:** 55 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 59 (40 sentences, 5 domains, 4 symbols, 9 relatives, 1 cited name form)
+- **Checker's verdicts:** 58 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 147; 147 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:e205f3f7d33d6ac2ee1d208b5f3de5ccfb7b2906f648ea52607d3a814579206f`
+- **Quoted passages:** 151; 151 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:32c238ed1ae66a7409204b9128bea850005acca01012b9c3fe13af81b1217d6f`
 
 ## <a id="contents"></a>Contents
 
@@ -263,7 +263,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+<strong>Parents: Nut<sup>→ egyptian/nut</sup></strong>
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 435<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 500](https://archive.org/details/cu31924092320500/page/n500/mode/1up)
 
@@ -303,13 +303,31 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-25).
 
+#### <a id="st-sobek-consort"></a>`sobek-consort`
+
+<strong>Unions: Sobek<sup>→ egyptian/sobek</sup></strong>
+
+Belongs to the variant [`v-ombos`](#var-v-ombos), not to the main version.
+
+- *Egyptian Mythology (Müller)*, p. 366<br>source `edition-notes` · rank 28 · group B · volume `mythology-of-all-races-12` · [scan page 474](https://archive.org/details/themythologyofal12alexuoft/page/n473/mode/1up) (printed 366)
+
+  > Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky
+
+  ✅ Found word for word on scan page 474.
+
+- Müller, *Egyptian Mythology*, p. 148<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 178](https://archive.org/details/themythologyofal12alexuoft/page/n177/mode/1up) (printed 148)
+
+  > Ombos (where he was associated with Hat-hor)
+
+  ✅ Found word for word on scan page 178.
+
+✅ **Checker: supported** (2026-12-28).
+
 #### <a id="st-shu"></a>`shu`
 
-<strong>Children: Shu<sup>→ egyptian/shu, no page yet</sup> · otherParent: `ra-consort`</strong>
+<strong>Children: Shu<sup>→ egyptian/shu</sup> · otherParent: `ra-consort`</strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
-
-The page of the relative does not record this. Reason given: The page of Ra holds five variants already, the most a page may have; its main version lets Ra bring Shu forth alone.
 
 - *The Book of the Dead (Budge), vol. 1*, p. 93<br>source `edition-notes` · rank 28 · group B · volume `book-of-the-dead-1` · [scan page 201](https://archive.org/details/bookofdeadenglis0001unse/page/n200/mode/1up) (printed 93)
 
@@ -317,7 +335,7 @@ The page of the relative does not record this. Reason given: The page of Ra hold
 
   ✅ Found word for word on scan page 201.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-ehi"></a>`ehi`
 
@@ -330,6 +348,20 @@ The page of the relative does not record this. Reason given: The page of Ra hold
   ✅ Found word for word on scan page 163.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-khonsu"></a>`khonsu`
+
+<strong>Children: Khonsu<sup>→ egyptian/khonsu</sup> · otherParent: `sobek-consort`</strong>
+
+Belongs to the variant [`v-ombos`](#var-v-ombos), not to the main version.
+
+- *Egyptian Mythology (Müller)*, p. 366<br>source `edition-notes` · rank 28 · group B · volume `mythology-of-all-races-12` · [scan page 474](https://archive.org/details/themythologyofal12alexuoft/page/n473/mode/1up) (printed 366)
+
+  > Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky
+
+  ✅ Found word for word on scan page 474.
+
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-aphrodite"></a>`aphrodite`
 
@@ -709,7 +741,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 #### <a id="st-nubia-3"></a>`nubia-3`
 
-<strong>The sun god sends out two gods to bring her back: Shu, the brother of Tefnut, and <ins>Thoth</ins><sup>→ egyptian/thoth</sup>.</strong>
+<strong>The sun god sends out two gods to bring her back: <ins>Shu</ins><sup>→ egyptian/shu</sup>, the brother of Tefnut, and <ins>Thoth</ins><sup>→ egyptian/thoth</sup>.</strong>
 
 - Müller, *Egyptian Mythology*, p. 86<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 112](https://archive.org/details/themythologyofal12alexuoft/page/n111/mode/1up) (printed 86)
 
@@ -725,7 +757,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 112.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-nubia-4"></a>`nubia-4`
 
@@ -911,7 +943,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 #### <a id="st-seven-2"></a>`seven-2`
 
-<strong>They come to look at the wife whom the god Khnum has made for the younger brother, Bata.</strong>
+<strong>They come to look at the wife whom the god <ins>Khnum</ins><sup>→ egyptian/khnum</sup> has made for the younger brother, Bata.</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 102<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 129](https://archive.org/details/cu31924092320500/page/n129/mode/1up) (printed 102)
 
@@ -925,7 +957,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 497.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-seven-3"></a>`seven-3`
 
@@ -1044,6 +1076,26 @@ Relatives that belong to this variant: [`shu`](#st-shu).
   ✅ Found word for word on scan page 49.
 
 ✅ **Checker: supported** (2026-12-26).
+
+### <a id="var-v-ombos"></a>Variant `v-ombos`: A family at Ombos
+
+Differs from [`ra-consort`](#st-ra-consort) (Relatives): Unions: Ra<sup>→ egyptian/ra</sup>
+
+Main version: rank 28 (`edition-notes`). This variant: rank 28 (`edition-notes`). Both rest on the same source.
+
+Relatives that belong to this variant: [`sobek-consort`](#st-sobek-consort), [`khonsu`](#st-khonsu).
+
+#### <a id="st-v-ombos-1"></a>`v-ombos-1`
+
+<strong>At Ombos, Müller writes in a note, <ins>Khonsu</ins><sup>→ egyptian/khonsu</sup> appears as the son of Hathor and of <ins>Sobek</ins><sup>→ egyptian/sobek</sup>, now a sun god.</strong>
+
+- *Egyptian Mythology (Müller)*, p. 366<br>source `edition-notes` · rank 28 · group B · volume `mythology-of-all-races-12` · [scan page 474](https://archive.org/details/themythologyofal12alexuoft/page/n473/mode/1up) (printed 366)
+
+  > Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky
+
+  ✅ Found word for word on scan page 474.
+
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1261,7 +1313,7 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:sistrum`](isis.en.md#g-sistrum) Sistrum: approved by the checks on 2026-12-25
-- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-25
+- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1277,7 +1329,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/hathor` | `en` | `sha256:e205f3f7d33d6ac2ee1d208b5f3de5ccfb7b2906f648ea52607d3a814579206f` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/hathor` | `en` | `sha256:32c238ed1ae66a7409204b9128bea850005acca01012b9c3fe13af81b1217d6f` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hathor-panel-met` | `en` | `sha256:2cf7fe13518295f81b4dd60b799aaa9b5957066b1c3daa00639235c8dbab9853` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/hathor en` prints it from the content file.

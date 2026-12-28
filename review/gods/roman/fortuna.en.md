@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/fortuna`, [`content/gods/roman/fortuna.yaml`](../../../content/gods/roman/fortuna.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 41 (32 sentences, 2 domains, 3 symbols, 2 relatives, 2 cited name forms)
 - **Checker's verdicts:** 39 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -586,6 +586,8 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 344.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-aeneid-3"></a>`aeneid-3`
@@ -786,7 +788,7 @@ No relative carries this variant. Reason given: The version is about why a statu
 
   ✅ Found word for word on scan page 391.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
   > Ye flower-crowned skiffs, bear bands of youthful revellers, and let them quaff deep draughts of wine
 
@@ -842,9 +844,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:fortuna-statuette-met`, [`content/images/fortuna-statuette-met.yaml`](../../../content/images/fortuna-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/fortuna-statuette-met.jpg" alt="Bronze statuette of the goddess Fortuna: a standing woman in a long robe and tall headdress, her face worn away, with a horn of plenty and a broken, forked piece." width="360">
+<img src="../../../content/images/fortuna-statuette-met.jpg" alt="Bronze statuette of the goddess Fortuna: a standing woman, face worn away, with tall headdress and horn of plenty; her right hand is missing, a forked piece broken off below." width="360">
 
 | Field | Value |
 |---|---|
@@ -855,7 +857,7 @@ The image has a record and an approval of its own.
 | Institution | Metropolitan Museum of Art, New York |
 | Licence | CC0 1.0 (`cc0`), [licence text](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Credit | Metropolitan Museum of Art, New York, Purchase, 1896, 96.9.400 |
-| Alt text | Bronze statuette of the goddess Fortuna: a standing woman in a long robe and tall headdress, her face worn away, with a horn of plenty and a broken, forked piece. |
+| Alt text | Bronze statuette of the goddess Fortuna: a standing woman, face worn away, with tall headdress and horn of plenty; her right hand is missing, a forked piece broken off below. |
 | AI-generated | no |
 | Image file | [`fortuna-statuette-met.jpg`](../../../content/images/fortuna-statuette-met.jpg), sha256 `f7f236300b4f17655032f425d2e036f228797724118f38645d26386e530ca023` |
 
@@ -889,7 +891,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `roman/fortuna` | `en` | `sha256:14581e6858ca95972d8bd45456f79f4226a9e1291786e7c33168a23fe4cea9ef` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:fortuna-statuette-met` | `en` | `sha256:b0db1d707f799bbb329ffbefc568cbfb04f9f0e4b982036d7f1c4d39d9f08571` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:fortuna-statuette-met` | `en` | `sha256:03d0e18eb5b022509685f72157d774afdbe56ab4f1e453bdddf8bdd36061a8bd` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/fortuna en` prints it from the content file.
 

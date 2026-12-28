@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/aesculapius`, [`content/gods/roman/aesculapius.yaml`](../../../content/gods/roman/aesculapius.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 35 (27 sentences, 1 domain, 2 symbols, 2 relatives, 3 cited name forms)
 - **Checker's verdicts:** 32 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -429,6 +429,8 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 336.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-voyage-6"></a>`voyage-6`
@@ -648,6 +650,8 @@ Name forms that carry a citation:
   > Z bożka czczeni ciałem będziesz, bożkiem z czczego ciała, I tak dwakroć cię zmieni fortuna niestała
 
   ✅ Found word for word on scan page 174.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 - *Metamorphoses (Miller), vol. 2*, p. 434<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 444](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n443/mode/1up) (printed 434)
 
@@ -911,7 +915,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:aesculapius-engraving-rijksmuseum`, [`content/images/aesculapius-engraving-rijksmuseum.yaml`](../../../content/images/aesculapius-engraving-rijksmuseum.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/aesculapius-engraving-rijksmuseum.jpg" alt="Engraving of a statue: a bearded, bare-chested man in a cloak holds a bowl and a thick staff with a snake coiled round it. Statue of Aesculapius." width="360">
 

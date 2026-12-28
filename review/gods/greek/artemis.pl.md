@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](artemis.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/artemis`, [`content/gods/greek/artemis.yaml`](../../../content/gods/greek/artemis.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 51 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:a340fbf49e5b6351b4b4f601b195717735a3af339d5f99b5e3e65e5f58750019`
+- **Fingerprint of the Polish text:** `sha256:14e66319fb0d52d253d97c10d49aa9035b0104c0841dcffbc2313695c9d3260b`
 
 ## <a id="contents"></a>Contents
 
@@ -79,7 +79,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-s1"></a>`s1` | Artemis is a daughter of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess Leto and the sister of <ins>Apollo</ins><sup>→ greek/apollo</sup>. | Artemida jest córką <ins>Zeusa</ins><sup>→ greek/zeus</sup> i bogini Leto oraz siostrą <ins>Apollina</ins><sup>→ greek/apollo</sup>. |
+| <a id="st-s1"></a>`s1` | Artemis is a daughter of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess <ins>Leto</ins><sup>→ greek/leto</sup> and the sister of <ins>Apollo</ins><sup>→ greek/apollo</sup>. | Artemida jest córką <ins>Zeusa</ins><sup>→ greek/zeus</sup> i bogini <ins>Leto</ins><sup>→ greek/leto</sup> oraz siostrą <ins>Apollina</ins><sup>→ greek/apollo</sup>. |
 | <a id="st-s2"></a>`s2` | The <em>Homeric Hymns</em> praise her as a pure maiden, an archer and a huntress with golden arrows. | <em>Hymny homeryckie</em> sławią ją jako czystą dziewicę, łuczniczkę i łowczynię o złotych strzałach. |
 | <a id="st-s3"></a>`s3` | The <em>Iliad</em> calls her the queen of the wild beasts. | <em>Iliada</em> nazywa ją królową dzikich zwierząt. |
 | <a id="st-s4"></a>`s4` | There <ins>Hera</ins><sup>→ greek/hera</sup>, the wife of Zeus, says that he lets Artemis kill any woman she will. | Żona Zeusa, <ins>Hera</ins><sup>→ greek/hera</sup>, mówi tam, że pozwala on Artemidzie zabić każdą kobietę, jaką ta zechce. |
@@ -94,7 +94,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-huntress-3"></a>`huntress-3` | <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>, who rouses passion even in the gods, can never win her for love. | <ins>Afrodyta</ins><sup>→ greek/aphrodite</sup>, która nawet w bogach budzi namiętność, nigdy nie potrafi skłonić jej do miłości. |
 | <a id="st-huntress-4"></a>`huntress-4` | Artemis loves archery, the lyre, dancing, shady woods and the cities of upright people. | Artemida kocha łucznictwo, lirę, taniec, cieniste lasy i miasta prawych ludzi. |
 | <a id="st-huntress-5"></a>`huntress-5` | When she hunts, the mountain tops tremble, the woods echo with the cries of the beasts, and the earth quakes. | Gdy poluje, drżą szczyty gór, lasy rozbrzmiewają krzykiem zwierząt, a ziemia się trzęsie. |
-| <a id="st-huntress-6"></a>`huntress-6` | Afterwards she hangs up her bow in her brother's house at <ins>Delphi</ins><sup>→ glossary:delphi</sup> and leads the dance of the Muses and the Graces, daughters of Zeus. | Potem wiesza łuk w domu swojego brata w <ins>Delfach</ins><sup>→ glossary:delphi</sup> i prowadzi taniec Muz i Charyt, córek Zeusa. |
+| <a id="st-huntress-6"></a>`huntress-6` | Afterwards she hangs up her bow in her brother's house at <ins>Delphi</ins><sup>→ glossary:delphi</sup> and leads the dance of the <ins>Muses</ins><sup>→ greek/muses</sup> and the Graces, daughters of Zeus. | Potem wiesza łuk w domu swojego brata w <ins>Delfach</ins><sup>→ glossary:delphi</sup> i prowadzi taniec <ins>Muz</ins><sup>→ greek/muses</sup> i Charyt, córek Zeusa. |
 | <a id="st-huntress-7"></a>`huntress-7` | In the <em>Odyssey</em>, nymphs play around her as she hunts boars and deer, and Leto is glad at heart. | W <em>Odysei</em> nimfy igrają wokół niej, gdy poluje na dziki i jelenie, a Leto raduje się w sercu. |
 
 ### Myth: The boar of Calydon
@@ -124,7 +124,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-hunters-1"></a>`hunters-1` | In the <em>Odyssey</em>, the goddess Calypso complains that the gods begrudged Dawn her love for the mortal Orion. | W <em>Odysei</em> bogini Kalipso skarży się, że bogowie zazdrościli Jutrzence miłości do śmiertelnika Oriona. |
+| <a id="st-hunters-1"></a>`hunters-1` | In the <em>Odyssey</em>, the goddess Calypso complains that the gods begrudged <ins>Dawn</ins><sup>→ greek/eos</sup> her love for the mortal Orion. | W <em>Odysei</em> bogini Kalipso skarży się, że bogowie zazdrościli <ins>Jutrzence</ins><sup>→ greek/eos</sup> miłości do śmiertelnika Oriona. |
 | <a id="st-hunters-2"></a>`hunters-2` | In the end, she says, Artemis killed him in Ortygia with her gentle arrows. | W końcu, jak mówi, Artemida zabiła go w Ortygii swoimi łagodnymi strzałami. |
 | <a id="st-hunters-3"></a>`hunters-3` | Apollodorus tells of Actaeon, whom the centaur Chiron brings up as a hunter; most say that he sees Artemis bathing. | Apollodoros opowiada o Akteonie, którego centaur Chiron wychowuje na myśliwego; większość mówi, że widzi on Artemidę w kąpieli. |
 | <a id="st-hunters-4"></a>`hunters-4` | At once she turns him into a deer and drives his 50 dogs mad. | Bogini natychmiast zamienia go w jelenia i wprawia w szał jego 50 psów. |
@@ -287,7 +287,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/artemis` | `pl` | `sha256:a340fbf49e5b6351b4b4f601b195717735a3af339d5f99b5e3e65e5f58750019` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/artemis` | `pl` | `sha256:14e66319fb0d52d253d97c10d49aa9035b0104c0841dcffbc2313695c9d3260b` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:artemis-statuette-met` | `pl` | `sha256:52aac1db5dfcb9f235d6becb2a7efca32a8e6ae38a7e807e36b2149c6c66669e` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/artemis pl` prints it from the content file.

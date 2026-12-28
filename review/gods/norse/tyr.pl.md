@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](tyr.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/tyr`, [`content/gods/norse/tyr.yaml`](../../../content/gods/norse/tyr.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 41 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:e92792dfd7260cc15a2ca109e42796685f63b7dd66fa6d7c2b1950d68b44067c`
+- **Fingerprint of the Polish text:** `sha256:818ef9a700505df1c7a43d835e48d421eef9d90ee92e50f7b2f6a6400e92e346`
 
 ## <a id="contents"></a>Contents
 
@@ -79,7 +79,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-battle-1"></a>`battle-1` | The <em>Prose Edda</em> calls Tyr very daring and stout-hearted. | <em>Edda prozaiczna</em> nazywa Tyra bardzo śmiałym i mężnym. |
 | <a id="st-battle-2"></a>`battle-2` | He has power over victory in war, and so warriors should call on him. | Od niego zależy zwycięstwo w wojnie, dlatego wojownicy powinni go wzywać. |
 | <a id="st-battle-3"></a>`battle-3` | The same book says that a man braver than others is called "Tyr-strong", and a very clever one "Tyr-learned". | Ta sama księga mówi, że człowieka odważniejszego niż inni nazywa się „silnym jak Tyr”, a bardzo bystrego „uczonym jak Tyr”. |
-| <a id="st-battle-4"></a>`battle-4` | In the <em>Poetic Edda</em>, the <ins>Valkyrie</ins><sup>→ glossary:valkyries</sup> Sigrdrifa tells the warrior Sigurd to write <ins>runes</ins><sup>→ glossary:runes</sup> of victory on his sword and to call twice on Tyr. | W <em>Eddzie poetyckiej</em> <ins>walkiria</ins><sup>→ glossary:valkyries</sup> Sigrdrifa każe wojownikowi Sigurdowi wypisać na mieczu <ins>runy</ins><sup>→ glossary:runes</sup> zwycięstwa i dwa razy wezwać Tyra. |
+| <a id="st-battle-4"></a>`battle-4` | In the <em>Poetic Edda</em>, the <ins>Valkyrie</ins><sup>→ norse/valkyries</sup> Sigrdrifa tells the warrior Sigurd to write <ins>runes</ins><sup>→ glossary:runes</sup> of victory on his sword and to call twice on Tyr. | W <em>Eddzie poetyckiej</em> <ins>walkiria</ins><sup>→ norse/valkyries</sup> Sigrdrifa każe wojownikowi Sigurdowi wypisać na mieczu <ins>runy</ins><sup>→ glossary:runes</sup> zwycięstwa i dwa razy wezwać Tyra. |
 | <a id="st-battle-5"></a>`battle-5` | Bellows, the translator of the <em>Poetic Edda</em>, calls Tyr the sword-god and notes that "tyr" is also the name of a rune. | Bellows, tłumacz <em>Eddy poetyckiej</em>, nazywa Tyra bogiem miecza i odnotowuje, że „tyr” to także nazwa jednej z run. |
 
 ### Myth: The wolf among the gods
@@ -122,7 +122,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-quarrel-1"></a>`quarrel-1` | Tyr is among the guests at the feast of the sea god Aegir, where <ins>Loki</ins><sup>→ norse/loki</sup> insults the gods. | Tyr jest wśród gości na uczcie Aegira, boga morza, na której <ins>Loki</ins><sup>→ norse/loki</sup> obraża bogów. |
+| <a id="st-quarrel-1"></a>`quarrel-1` | Tyr is among the guests at the feast of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, where <ins>Loki</ins><sup>→ norse/loki</sup> insults the gods. | Tyr jest wśród gości na uczcie <ins>Aegira</ins><sup>→ norse/aegir-and-ran</sup>, boga morza, na której <ins>Loki</ins><sup>→ norse/loki</sup> obraża bogów. |
 | <a id="st-quarrel-2"></a>`quarrel-2` | There Tyr praises <ins>Freyr</ins><sup>→ norse/freyr</sup> as the best of the brave heroes in the home of the gods. | Tyr chwali tam <ins>Frejra</ins><sup>→ norse/freyr</sup> jako najlepszego z dzielnych bohaterów w domu bogów. |
 | <a id="st-quarrel-3"></a>`quarrel-3` | Loki answers that Tyr could never make friendship between two men, and reminds him of his lost hand. | Loki odpowiada, że Tyr nigdy nie potrafił zaprzyjaźnić ze sobą dwóch ludzi, i przypomina mu utraconą dłoń. |
 | <a id="st-quarrel-4"></a>`quarrel-4` | Tyr says that both of them feel a loss: he misses his hand, and Loki misses the wolf. | Tyr mówi, że obaj odczuwają stratę, bo jemu brakuje dłoni, a Lokiemu wilka. |
@@ -239,7 +239,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/tyr` | `pl` | `sha256:e92792dfd7260cc15a2ca109e42796685f63b7dd66fa6d7c2b1950d68b44067c` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/tyr` | `pl` | `sha256:818ef9a700505df1c7a43d835e48d421eef9d90ee92e50f7b2f6a6400e92e346` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:tyr-illustration-california` | `pl` | `sha256:2b4277c25f9d60fb904f4b73997b5c8b6bf8aec773265552362c3d987df5b0b3` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/tyr pl` prints it from the content file.

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](bragi.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/bragi`, [`content/gods/norse/bragi.yaml`](../../../content/gods/norse/bragi.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 27 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:640306b91fbe782add038ae3e87ff430dc3d4a9ac6f7ac9d47261d38e6587d19`
+- **Fingerprint of the Polish text:** `sha256:1ea838f057ef5ac06be74d1325dfb87bdb442dbd1a9537869ab932151176fdba`
 
 ## <a id="contents"></a>Contents
 
@@ -66,7 +66,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-s1"></a>`s1` | Bragi is the god of poetry, famous for his wisdom and his eloquence. | Bragi jest bogiem poezji, sławnym z mądrości i wymowy. |
 | <a id="st-s2"></a>`s2` | The <em>Prose Edda</em> calls him a son of <ins>Odin</ins><sup>→ norse/odin</sup>, and his wife is the goddess <ins>Idun</ins><sup>→ norse/idun</sup>. | <em>Edda prozaiczna</em> nazywa go synem <ins>Odyna</ins><sup>→ norse/odin</sup>, a jego żoną jest bogini <ins>Idun</ins><sup>→ norse/idun</sup>. |
 | <a id="st-s3"></a>`s3` | At a feast he quarrels with <ins>Loki</ins><sup>→ norse/loki</sup>, who calls him the least brave in battle of all the gods and elves there. | Na uczcie kłóci się z <ins>Lokim</ins><sup>→ norse/loki</sup>, który mówi, że ze wszystkich obecnych tam bogów i elfów Bragi jest najmniej odważny w walce. |
-| <a id="st-s4"></a>`s4` | In the <em>Prose Edda</em> he tells Aegir, a visitor in <ins>Asgard</ins><sup>→ glossary:asgard</sup>, many stories of what has happened to the gods. | W <em>Eddzie prozaicznej</em> Bragi opowiada Aegirowi, gościowi w <ins>Asgardzie</ins><sup>→ glossary:asgard</sup>, wiele historii o tym, co przydarzyło się bogom. |
+| <a id="st-s4"></a>`s4` | In the <em>Prose Edda</em> he tells <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, a visitor in <ins>Asgard</ins><sup>→ glossary:asgard</sup>, many stories of what has happened to the gods. | W <em>Eddzie prozaicznej</em> Bragi opowiada <ins>Aegirowi</ins><sup>→ norse/aegir-and-ran</sup>, gościowi w <ins>Asgardzie</ins><sup>→ glossary:asgard</sup>, wiele historii o tym, co przydarzyło się bogom. |
 | <a id="st-s5"></a>`s5` | He also tells him where poetry comes from. | Mówi mu też, skąd pochodzi poezja. |
 
 ### Myth: The god of poetry
@@ -197,7 +197,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/bragi` | `pl` | `sha256:640306b91fbe782add038ae3e87ff430dc3d4a9ac6f7ac9d47261d38e6587d19` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `norse/bragi` | `pl` | `sha256:1ea838f057ef5ac06be74d1325dfb87bdb442dbd1a9537869ab932151176fdba` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:bragi-watercolour-smk` | `pl` | `sha256:ab9812f5c71758f047ac73cb99b7ec4b284804acd77ad056c48c223a9c1f1b43` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/bragi pl` prints it from the content file.

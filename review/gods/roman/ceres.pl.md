@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](ceres.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/ceres`, [`content/gods/roman/ceres.yaml`](../../../content/gods/roman/ceres.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Sentences:** 27 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:0b7b89a257eee6d5f570768fcac82ee93f39d922b673dd0038c881adfb5f4cdf`
+- **Fingerprint of the Polish text:** `sha256:49ad779e466c7d4aaf171de8e4ee8b784d9841fadf40d3fdc60b342b002c06a6`
 
 ## <a id="contents"></a>Contents
 
@@ -46,11 +46,14 @@ Nothing on this sheet is marked for attention.
 | Relative `sibling-vesta` | Vesta | Westa |
 | Relative `consort-jupiter` | Jupiter | Jowisz |
 | Relative `child-proserpina` | Proserpina | Prozerpina |
+| Relative `child-liber` | Liber | Liber |
+| Relative `child-libera` | Libera | Libera |
 | Relative `counterpart-demeter` | Demeter | Demeter |
 | Title of the myth `cyane` | Cyane and Arethusa | Kyane i Aretuza |
 | Title of the myth `hunger` | The hunger of Erysichthon | Głód Erysichtona |
 | Title of the myth `shared` | Shared myths | Wspólne mity |
 | Title of the variant `v-rhea` | Rhea as her mother | Rea jako jej matka |
+| Title of the variant `v-liber` | Liber and Libera as her children | Liber i Libera jako jej dzieci |
 | Title of the variant `v-cerealia` | The date of the Cerealia | Data Cerealiów |
 
 The same in every language: Ceres (`la`, Latin); Cerera (`pl`, Polski).
@@ -124,6 +127,12 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-v-rhea-1"></a>`v-rhea-1` | The index of Miller's edition of the <em>Metamorphoses</em> names Rhea as the mother of Ceres. | Indeks do wydania <em>Metamorfoz</em> w opracowaniu Millera podaje Reę jako matkę Cerery. |
 
+### Variant: Liber and Libera as her children
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-liber-1"></a>`v-liber-1` | According to Smith's <em>Dictionary</em>, Cicero calls <ins>Liber</ins><sup>→ roman/liber</sup> and the goddess Libera children of Ceres. | Według <em>Słownika</em> Smitha Cyceron nazywa <ins>Libera</ins><sup>→ roman/liber</sup> i boginię Liberę dziećmi Cerery. |
+
 ### Variant: The date of the Cerealia
 
 |   | English | Polish |
@@ -169,6 +178,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Ovid, *Metamorphoses* 5\.514–524, trans. Miller | Owidiusz, *Metamorfozy* 5\.514–524, przeł. Miller (ang.) |
 | Ovid, *Metamorphoses* 5\.376–395, trans. Miller | Owidiusz, *Metamorfozy* 5\.376–395, przeł. Miller (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 487 | *Metamorfozy (Miller), t. 2*, s. 487 |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Liber |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Demeter |
 | Ovid, *Przemiany*, book 5, lines 343–345, trans. Kiciński (Polish) | Owidiusz, *Przemiany*, ks. 5, w. 343–345, przeł. Kiciński |
 | Ovid, *Metamorphoses* 5\.376–396, trans. Miller | Owidiusz, *Metamorfozy* 5\.376–396, przeł. Miller (ang.) |
@@ -240,7 +250,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/ceres` | `pl` | `sha256:0b7b89a257eee6d5f570768fcac82ee93f39d922b673dd0038c881adfb5f4cdf` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/ceres` | `pl` | `sha256:49ad779e466c7d4aaf171de8e4ee8b784d9841fadf40d3fdc60b342b002c06a6` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:ceres-fresco-met` | `pl` | `sha256:768b84f9eb352684bef99dc3f1b3acad3464ef06d0825d2444badaba6a6de2fe` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/ceres pl` prints it from the content file.

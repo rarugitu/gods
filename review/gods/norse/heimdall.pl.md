@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](heimdall.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/heimdall`, [`content/gods/norse/heimdall.yaml`](../../../content/gods/norse/heimdall.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 49 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:f08c306b3e360ea0b6fdc898b653b7a1e7c8370b4d9139d0b89e0258337e8f19`
+- **Fingerprint of the Polish text:** `sha256:930db7f9809f504855a18f003d7bfd521b4f5a91e944961e6e67e46dc787d738`
 
 ## <a id="contents"></a>Contents
 
@@ -112,7 +112,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-enemies-1"></a>`enemies-1` | The German edition of the <em>Prose Edda</em> names Loki as the stubborn enemy of Heimdall. | Niemieckie wydanie <em>Eddy prozaicznej</em> nazywa Lokiego nieustępliwym wrogiem Heimdalla. |
 | <a id="st-enemies-2"></a>`enemies-2` | In the same book, the two contend in the shape of seals for <ins>Brisingamen</ins><sup>→ glossary:brisingamen</sup>, the necklace of <ins>Freyja</ins><sup>→ norse/freyja</sup>. | W tej samej księdze obaj pod postacią fok walczą o <ins>Brisingamen</ins><sup>→ glossary:brisingamen</sup>, naszyjnik <ins>Frei</ins><sup>→ norse/freyja</sup>. |
-| <a id="st-enemies-4"></a>`enemies-4` | When Loki insults the gods in the hall of the sea god Aegir, Heimdall calls him drunk and asks why he does not stop. | Gdy Loki obraża bogów we dworze Aegira, boga morza, Heimdall mówi mu, że jest pijany, i pyta, dlaczego nie przestaje. |
+| <a id="st-enemies-4"></a>`enemies-4` | When Loki insults the gods in the hall of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, Heimdall calls him drunk and asks why he does not stop. | Gdy Loki obraża bogów we dworze <ins>Aegira</ins><sup>→ norse/aegir-and-ran</sup>, boga morza, Heimdall mówi mu, że jest pijany, i pyta, dlaczego nie przestaje. |
 | <a id="st-enemies-5"></a>`enemies-5` | Loki answers that an evil fate was fixed for Heimdall long ago: he must always stand on watch with a stiff back. | Loki odpowiada, że dawno temu przeznaczono Heimdallowi zły los i że musi on zawsze stać na straży ze sztywnymi plecami. |
 
 ### Myth: The horn and the last battle
@@ -309,7 +309,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/heimdall` | `pl` | `sha256:f08c306b3e360ea0b6fdc898b653b7a1e7c8370b4d9139d0b89e0258337e8f19` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/heimdall` | `pl` | `sha256:930db7f9809f504855a18f003d7bfd521b4f5a91e944961e6e67e46dc787d738` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:bifrost` | `pl` | `sha256:e0ef354ab3492bc406adf54517db7eccbf31d763e296d7edf7c4160d4c013151`<br>recorded with `with: norse/heimdall` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:gjallarhorn` | `pl` | `sha256:ca793017e2382128eb18566b1bf76e3dc14bcf63a6c3a45f45565fe4cbaaf595`<br>recorded with `with: norse/heimdall` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:heimdall-illustration-toronto` | `pl` | `sha256:109b132581478fff911e73960cfb3134bbe703f0637746cdf36a5111df744bb1` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/njord`, [`content/gods/norse/njord.yaml`](../../../content/gods/norse/njord.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 38 (31 sentences, 3 domains, 4 relatives)
-- **Checker's verdicts:** 38 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 39 (31 sentences, 3 domains, 5 relatives)
+- **Checker's verdicts:** 39 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 97; 94 found word for word on the cited scan page, ⚠️ **3 not**
-- **Fingerprint of the English text and its evidence:** `sha256:8c7158b92aa85824e3d137f834f8620a0ffa0218f73f63125d401070ca906605`
+- **Quoted passages:** 100; 97 found word for word on the cited scan page, ⚠️ **3 not**
+- **Fingerprint of the English text and its evidence:** `sha256:bec8ff9c34ed788c389ca7ecd67c680f9805b6029baa98473f6aea071a0b6ddf`
 
 ## <a id="contents"></a>Contents
 
@@ -205,6 +205,28 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-26).
 
+#### <a id="st-group-vanir"></a>`group-vanir`
+
+<strong>Member of: Vanir<sup>→ norse/vanir</sup></strong>
+
+- *Poetic Edda*, Vafthruthnismol 38–39, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 119](https://archive.org/details/poeticedda00edda/page/n118/mode/1up) (printed 79)
+
+  > Whence came up Njorth to the kin of the gods
+
+  ✅ Found word for word on scan page 119.
+
+  > In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods
+
+  ✅ Found word for word on scan page 119.
+
+- *The Poetic Edda (Bellows)*, p. 10<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 50](https://archive.org/details/poeticedda00edda/page/n49/mode/1up) (printed 10)
+
+  > Chief among the Wanes were Njorth and his children, Freyr and Freyja
+
+  ✅ Found word for word on scan page 50.
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-summary"></a>Summary
@@ -227,7 +249,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s2"></a>`s2`
 
-<strong>He comes from the <ins>Vanir</ins><sup>→ glossary:aesir-and-vanir</sup>, who give him to the other gods as a hostage.</strong>
+<strong>He comes from the <ins>Vanir</ins><sup>→ norse/vanir</sup>, who give him to the other gods as a hostage.</strong>
 
 - *Poetic Edda*, Vafthruthnismol 38–39, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 119](https://archive.org/details/poeticedda00edda/page/n118/mode/1up) (printed 79)
 
@@ -253,7 +275,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 92.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s3"></a>`s3`
 
@@ -411,7 +433,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-war-6"></a>`war-6`
 
-<strong>In return the Vanir receive the god Honir.</strong>
+<strong>In return the Vanir receive the god <ins>Honir</ins><sup>→ norse/honir</sup>.</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 92](https://archive.org/details/youngereddaalsoc00snoruoft/page/n91/mode/1up) (printed 84)
 
@@ -427,7 +449,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 92.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-war-7"></a>`war-7`
 
@@ -592,7 +614,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-kin-1"></a>`kin-1`
 
-<strong>When <ins>Loki</ins><sup>→ norse/loki</sup> insults <ins>Freyja</ins><sup>→ norse/freyja</sup> in the hall of the sea god Aegir, her father Njord defends her.</strong>
+<strong>When <ins>Loki</ins><sup>→ norse/loki</sup> insults <ins>Freyja</ins><sup>→ norse/freyja</sup> in the hall of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, her father Njord defends her.</strong>
 
 - *Poetic Edda*, Lokasenna 27–33, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 201](https://archive.org/details/poeticedda00edda/page/n200/mode/1up) (printed 161), [scan page 202](https://archive.org/details/poeticedda00edda/page/n201/mode/1up) (printed 162)
 
@@ -618,7 +640,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-kin-2"></a>`kin-2`
 
@@ -878,7 +900,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aesir-and-vanir`](freyja.en.md#g-aesir-and-vanir) Aesir and Vanir: approved by the checks on 2026-12-24
+- [`glossary:aesir-and-vanir`](vanir.en.md#g-aesir-and-vanir) Aesir and Vanir: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -894,7 +916,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/njord` | `en` | `sha256:8c7158b92aa85824e3d137f834f8620a0ffa0218f73f63125d401070ca906605` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/njord` | `en` | `sha256:bec8ff9c34ed788c389ca7ecd67c680f9805b6029baa98473f6aea071a0b6ddf` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:njord-illustration-california` | `en` | `sha256:30b1708abd8e239c2b4c1a0a62f0abf94ce340a35439616bc282af5c33c066ae` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/njord en` prints it from the content file.

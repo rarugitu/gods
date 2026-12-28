@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](nephthys.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/nephthys`, [`content/gods/egyptian/nephthys.yaml`](../../../content/gods/egyptian/nephthys.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 37 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:c3152c3a86ff010ae6fb3a71736f06fb5f1491db039781978845e5b082bc2ec7`
+- **Fingerprint of the Polish text:** `sha256:3d4dc7ea39ed7ca50fb0a1e9bfae515d2755adace090368453a3a6967770fc2a`
 
 ## <a id="contents"></a>Contents
 
@@ -80,7 +80,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-summary-1"></a>`summary-1` | Nephthys is a goddess who protects the dead and weeps for her dead brother <ins>Osiris</ins><sup>→ egyptian/osiris</sup>. | Neftyda jest boginią, która chroni zmarłych i opłakuje swojego zmarłego brata <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup>. |
-| <a id="st-summary-2"></a>`summary-2` | She is a daughter of the earth god Geb and the sky goddess Nut, and a sister of <ins>Isis</ins><sup>→ egyptian/isis</sup>. | Jest córką boga ziemi Geba i bogini nieba Nut oraz siostrą <ins>Izydy</ins><sup>→ egyptian/isis</sup>. |
+| <a id="st-summary-2"></a>`summary-2` | She is a daughter of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>, and a sister of <ins>Isis</ins><sup>→ egyptian/isis</sup>. | Jest córką boga ziemi <ins>Geba</ins><sup>→ egyptian/geb</sup> i bogini nieba <ins>Nut</ins><sup>→ egyptian/nut</sup> oraz siostrą <ins>Izydy</ins><sup>→ egyptian/isis</sup>. |
 | <a id="st-summary-3"></a>`summary-3` | Plutarch, a Greek writer, says that she is married to <ins>Set</ins><sup>→ egyptian/set</sup>, who is also her brother. | Grecki pisarz Plutarch mówi, że Neftyda jest żoną <ins>Seta</ins><sup>→ egyptian/set</sup>, który jest też jej bratem. |
 | <a id="st-summary-4"></a>`summary-4` | In his story, however, she has a son, <ins>Anubis</ins><sup>→ egyptian/anubis</sup>, by Osiris. | W jego opowieści bogini ma jednak z Ozyrysem syna, <ins>Anubisa</ins><sup>→ egyptian/anubis</sup>. |
 | <a id="st-summary-5"></a>`summary-5` | In the <em>Book of the Dead</em> it is she who nursed <ins>Horus</ins><sup>→ egyptian/horus</sup>, the son of Isis. | W <em>Księdze Umarłych</em> to Neftyda piastowała <ins>Horusa</ins><sup>→ egyptian/horus</sup>, syna Izydy. |
@@ -123,7 +123,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-shu-1"></a>`v-shu-1` | A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Nephthys, in the other her parents. | Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej Szu i Tefnut są dziadkami Neftydy, w drugiej jej rodzicami. |
+| <a id="st-v-shu-1"></a>`v-shu-1` | A story of the creation survives in two versions: in one <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut are the grandparents of Nephthys, in the other her parents. | Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej <ins>Szu</ins><sup>→ egyptian/shu</sup> i Tefnut są dziadkami Neftydy, w drugiej jej rodzicami. |
 
 ### Variant: The father of Anubis
 
@@ -245,7 +245,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/nephthys` | `pl` | `sha256:c3152c3a86ff010ae6fb3a71736f06fb5f1491db039781978845e5b082bc2ec7` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/nephthys` | `pl` | `sha256:3d4dc7ea39ed7ca50fb0a1e9bfae515d2755adace090368453a3a6967770fc2a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:nephthys-statuette-met` | `pl` | `sha256:852bfe69d55f770dcb51bf84475c1317ae59649afd3887d3637de494274c7720` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/nephthys pl` prints it from the content file.

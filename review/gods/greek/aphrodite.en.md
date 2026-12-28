@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/aphrodite`, [`content/gods/greek/aphrodite.yaml`](../../../content/gods/greek/aphrodite.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 72 (53 sentences, 3 domains, 5 symbols, 11 relatives)
 - **Checker's verdicts:** 72 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 204; 204 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:11344251f302a2c89c4b08c170c5474c2f4f88ecf8c976ba6bb08e82423c40bf`
+- **Fingerprint of the English text and its evidence:** `sha256:c2af5b0778e978d02eb51963d95bca4364888c38fa591a74ac6567ade51af27c`
 
 ## <a id="contents"></a>Contents
 
@@ -529,7 +529,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
 #### <a id="st-birth-1"></a>`birth-1`
 
-<strong>In the <em>Theogony</em>, Cronos cuts off the members of his father Heaven with a sickle and throws them into the sea.</strong>
+<strong>In the <em>Theogony</em>, <ins>Cronos</ins><sup>→ greek/cronos</sup> cuts off the members of his father Heaven with a sickle and throws them into the sea.</strong>
 
 - Hesiod, *Theogony* 168–189, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 147](https://archive.org/details/hesiodhomerichym00hesi_0/page/n146/mode/1up) (printed 91), [scan page 149](https://archive.org/details/hesiodhomerichym00hesi_0/page/n148/mode/1up) (printed 93)
 
@@ -553,7 +553,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
   ✅ Found word for word on scan page 149.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-birth-2"></a>`birth-2`
 
@@ -1289,7 +1289,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
 #### <a id="st-adonis-4"></a>`adonis-4`
 
-<strong>Because the child is beautiful, Aphrodite hides him in a chest and entrusts him to Persephone, whom <ins>Hades</ins><sup>→ greek/hades</sup> once carried off.</strong>
+<strong>Because the child is beautiful, Aphrodite hides him in a chest and entrusts him to <ins>Persephone</ins><sup>→ greek/persephone</sup>, whom <ins>Hades</ins><sup>→ greek/hades</sup> once carried off.</strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -1303,7 +1303,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-adonis-5"></a>`adonis-5`
 
@@ -1877,7 +1877,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/aphrodite` | `en` | `sha256:11344251f302a2c89c4b08c170c5474c2f4f88ecf8c976ba6bb08e82423c40bf` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/aphrodite` | `en` | `sha256:c2af5b0778e978d02eb51963d95bca4364888c38fa591a74ac6567ade51af27c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:aeneas` | `en` | `sha256:96610c8cd5692454db48f58bbcb0e9e1eed30b949773d1efe8bb4210a18e048b`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:cadmus` | `en` | `sha256:92517145ae3ca0377bf3861dae87901c7b055683b3ad1bfeb2d77d26420f7b4f`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:diomedes` | `en` | `sha256:f83c946a0a352adeebcd1cb59725ab1f53b297ba09ccad6027d3fae2eb79318a`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

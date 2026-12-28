@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 27 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:295d2efd8a18b7b97602408314367026a3574449c9b50586e21562e6c5207d5f`
+- **Fingerprint of the Polish text:** `sha256:cfa020691be7cbb1c0804bccb676b1a911874c9b7dc15b754dcb246b2024e7a3`
 
 ## <a id="contents"></a>Contents
 
@@ -105,7 +105,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-bull-1"></a>`bull-1` | Ovid tells how Saturn, angry at the loss of his throne, stirs up the <ins>Titans</ins><sup>→ glossary:titans</sup> to fight. | Owidiusz opowiada, jak Saturn, rozgniewany utratą tronu, podburza <ins>Tytanów</ins><sup>→ glossary:titans</sup> do walki. |
+| <a id="st-bull-1"></a>`bull-1` | Ovid tells how Saturn, angry at the loss of his throne, stirs up the <ins>Titans</ins><sup>→ greek/titans</sup> to fight. | Owidiusz opowiada, jak Saturn, rozgniewany utratą tronu, podburza <ins>Tytanów</ins><sup>→ greek/titans</sup> do walki. |
 | <a id="st-bull-2"></a>`bull-2` | An oracle says that whoever burns the entrails of a bull whose hinder part is a serpent can conquer the gods. | Wyrocznia głosi, że kto spali wnętrzności byka, którego tylna część jest wężem, ten może pokonać bogów. |
 | <a id="st-bull-3"></a>`bull-3` | The bull has been killed and its entrails are almost on the fire when Jupiter orders the birds to snatch them away. | Byk jest już zabity, a jego wnętrzności mają właśnie trafić do ognia, gdy Jowisz każe ptakom je porwać. |
 | <a id="st-bull-4"></a>`bull-4` | The kite brings them to him and is placed among the stars as a reward. | Kania przynosi mu je i w nagrodę zostaje umieszczona wśród gwiazd. |
@@ -248,7 +248,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/saturn` | `pl` | `sha256:295d2efd8a18b7b97602408314367026a3574449c9b50586e21562e6c5207d5f` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `roman/saturn` | `pl` | `sha256:cfa020691be7cbb1c0804bccb676b1a911874c9b7dc15b754dcb246b2024e7a3` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:saturn-engraving-chicago` | `pl` | `sha256:81b1f4ca262060666cb82a13fded8ae8fbfd7b79bb5b0b1b59bfa0ac99efd3ab` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/saturn pl` prints it from the content file.

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/osiris`, [`content/gods/egyptian/osiris.yaml`](../../../content/gods/egyptian/osiris.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 81 (55 sentences, 5 domains, 4 symbols, 16 relatives, 1 cited name form)
-- **Checker's verdicts:** 80 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 82 (55 sentences, 5 domains, 4 symbols, 17 relatives, 1 cited name form)
+- **Checker's verdicts:** 81 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 213; 213 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:ddba62c2efa3acabcc2bb307ec079cfcaee8fd5df30db6afb721758e3007d43f`
+- **Quoted passages:** 219; 219 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:f42216bc64538ff92800ce34620fee2c1b210adaef9bac3eeee77fc8043fac12`
 
 ## <a id="contents"></a>Contents
 
@@ -265,7 +265,7 @@ Name forms that carry a citation:
 
 #### <a id="st-geb"></a>`geb`
 
-<strong>Parents: Geb<sup>→ egyptian/geb, no page yet</sup></strong>
+<strong>Parents: Geb<sup>→ egyptian/geb</sup></strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 18, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 126](https://archive.org/details/bookofdeadenglis0001unse/page/n125/mode/1up) (printed 18)
 
@@ -291,7 +291,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+<strong>Parents: Nut<sup>→ egyptian/nut</sup></strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 18, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 126](https://archive.org/details/bookofdeadenglis0001unse/page/n125/mode/1up) (printed 18)
 
@@ -337,7 +337,7 @@ Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
 
 #### <a id="st-shu"></a>`shu`
 
-<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
+<strong>Parents: Shu<sup>→ egyptian/shu</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -491,6 +491,42 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 ✅ **Checker: supported** (2026-12-26).
 
+#### <a id="st-min"></a>`min`
+
+<strong>Children: Min<sup>→ egyptian/min</sup> · otherParent: `isis-consort`</strong>
+
+- *The Book of the Dead*, ch. 17, p. 95, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 203](https://archive.org/details/bookofdeadenglis0001unse/page/n202/mode/1up) (printed 95)
+
+  > Amsu is Horus, the avenger (32) of his father
+
+  ✅ Found word for word on scan page 203.
+
+- *The Book of the Dead*, ch. 145, p. 461, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 257](https://archive.org/details/bookofdeadenglis0002unse/page/n256/mode/1up) (printed 461)
+
+  > I am Amsu-Heru
+
+  ✅ Found word for word on scan page 257.
+
+  > the heir of his father
+
+  ✅ Found word for word on scan page 257.
+
+  > overthrown all the enemies of my father Osiris
+
+  ✅ Found word for word on scan page 257.
+
+- Müller, *Egyptian Mythology*, p. 139<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 169](https://archive.org/details/themythologyofal12alexuoft/page/n168/mode/1up) (printed 139)
+
+  > regards him as son of the sun (or of Osiris and Isis
+
+  ✅ Found word for word on scan page 169.
+
+  > whence "Min, fair of face,"
+
+  ✅ Found word for word on scan page 169.
+
+✅ **Checker: supported** (2026-12-28).
+
 #### <a id="st-anubis"></a>`anubis`
 
 <strong>Children: Anubis<sup>→ egyptian/anubis</sup> · otherParent: `nephthys-consort`</strong>
@@ -617,7 +653,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 #### <a id="st-summary-2"></a>`summary-2`
 
-<strong>He is the first-born son of the earth god Geb and the sky goddess Nut.</strong>
+<strong>He is the first-born son of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>.</strong>
 
 - *The Book of the Dead*, ch. 128, p. 387, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 183](https://archive.org/details/bookofdeadenglis0002unse/page/n182/mode/1up) (printed 387)
 
@@ -635,7 +671,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 50.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-summary-3"></a>`summary-3`
 
@@ -1391,7 +1427,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 ### <a id="var-v-ra"></a>Variant `v-ra`: Son of the sun god
 
-Differs from [`summary-2`](#st-summary-2) (Summary): He is the first-born son of the earth god Geb and the sky goddess Nut.
+Differs from [`summary-2`](#st-summary-2) (Summary): He is the first-born son of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>.
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 19 (`book-of-the-dead`). Both rest on the same source.
 
@@ -1429,7 +1465,7 @@ Relatives that belong to this variant: [`ra`](#st-ra).
 
 #### <a id="st-v-ra-2"></a>`v-ra-2`
 
-<strong>Plutarch too makes him a son of the sun god, whom he calls Helios.</strong>
+<strong>Plutarch too makes him a son of the sun god, whom he calls <ins>Helios</ins><sup>→ greek/helios</sup>.</strong>
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
 
@@ -1447,11 +1483,11 @@ Relatives that belong to this variant: [`ra`](#st-ra).
 
   ✅ Found word for word on scan page 341.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="var-v-shu"></a>Variant `v-shu`: Son of Shu and Tefnut
 
-Differs from [`summary-2`](#st-summary-2) (Summary): He is the first-born son of the earth god Geb and the sky goddess Nut.
+Differs from [`summary-2`](#st-summary-2) (Summary): He is the first-born son of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>.
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 21 (`legends-of-the-gods`). ✅ The main version has the higher-ranked source.
 
@@ -1459,7 +1495,7 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
 #### <a id="st-v-shu-1"></a>`v-shu-1`
 
-<strong>A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Osiris, in the other his parents.</strong>
+<strong>A story of the creation survives in two versions: in one <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut are the grandparents of Osiris, in the other his parents.</strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -1481,7 +1517,7 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="var-v-elder"></a>Variant `v-elder`: Father of Horus the Elder
 
@@ -1977,7 +2013,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-ennead"></a>Ennead (`glossary:ennead`)
 
 - **File:** [`content/glossary/ennead.yaml`](../../../content/glossary/ennead.yaml) · Being · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Term:** Ennead
 
 #### <a id="g-ennead--g1"></a>`g1`
@@ -2004,7 +2040,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-ennead--g2"></a>`g2`
 
-<strong>One old list names Atum, Shu, Tefnut, Geb, Nut, <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup>, <ins>Set</ins><sup>→ egyptian/set</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.</strong>
+<strong>One old list names <ins>Atum</ins><sup>→ egyptian/atum</sup>, <ins>Shu</ins><sup>→ egyptian/shu</sup>, Tefnut, <ins>Geb</ins><sup>→ egyptian/geb</sup>, <ins>Nut</ins><sup>→ egyptian/nut</sup>, <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup>, <ins>Set</ins><sup>→ egyptian/set</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 2*, pp. 85–86<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 135](https://archive.org/details/godsofegyptianso02budg/page/n134/mode/1up) (printed 85), [scan page 136](https://archive.org/details/godsofegyptianso02budg/page/n135/mode/1up) (printed 86)
 
@@ -2024,7 +2060,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 136.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-25): The first sentence has 27 words, over the ceiling of 25. Recommended, which also mends its verdict: “An ennead is a group of nine gods; the priests of Heliopolis, Budge writes, believed in three such companies of gods.” (gods-of-the-egyptians vol-1 p. 114, “the group of nine gods”, “the three enneads of Heliopolis”, and vol-2 p. 85.) **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
@@ -2131,11 +2167,11 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/osiris` | `en` | `sha256:ddba62c2efa3acabcc2bb307ec079cfcaee8fd5df30db6afb721758e3007d43f` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/osiris` | `en` | `sha256:f42216bc64538ff92800ce34620fee2c1b210adaef9bac3eeee77fc8043fac12` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:ammit` | `en` | `sha256:6599188a44699555ea463e4df22892172f64c5807c9dde83e6b301e0446c4612`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:apis` | `en` | `sha256:e238f1c682d33897b334acd7d2a6ac1706303a358ae115e7fc7098ba003f85d1`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:djed` | `en` | `sha256:744fb97981d5f7036b95141bd86593ac086cc948b90c88df249084a8f6950110`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:ennead` | `en` | `sha256:0ebd7b6eb20ba20b79d3338dc9e809cb12501a7b183da1a006046e8a97955697`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `glossary:ennead` | `en` | `sha256:d2b3380eaf1cbb85ecfdd63cedbf4ccf31fa8d3a2e40d5427efa67cf376b54b2`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:field-of-reeds` | `en` | `sha256:170811eb7463501435c54ac6a4e50f369c5e7bd9d04000accd78ef3ddb2edb78`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:osiris-statuette-cleveland` | `en` | `sha256:772ea384276c896985769679535e8e4e7590b5753db36fdd8dd796094eaed802` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](thor.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/thor`, [`content/gods/norse/thor.yaml`](../../../content/gods/norse/thor.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 49 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:cea53adfd80dfc6fe1a76b8f9ed18872b266288fce9a0335e9f0fa4d1bf2e8e1`
+- **Fingerprint of the Polish text:** `sha256:5deca981da3af206410f4ffff1ea37f4731221e087964f956bae8ed204ccd14a`
 
 ## <a id="contents"></a>Contents
 
@@ -109,7 +109,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-kettle-1"></a>`kettle-1` | The giant Aegir has to give the gods a feast, and he asks Thor to bring a kettle for the ale. | Olbrzym Aegir musi urządzić bogom ucztę i prosi Thora, by przyniósł kocioł na piwo. |
+| <a id="st-kettle-1"></a>`kettle-1` | The giant <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup> has to give the gods a feast, and he asks Thor to bring a kettle for the ale. | Olbrzym <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup> musi urządzić bogom ucztę i prosi Thora, by przyniósł kocioł na piwo. |
 | <a id="st-kettle-2"></a>`kettle-2` | The god <ins>Tyr</ins><sup>→ norse/tyr</sup> says that his father, the giant Hymir, has a kettle a mile deep. | Bóg <ins>Tyr</ins><sup>→ norse/tyr</sup> mówi, że jego ojciec, olbrzym Hymir, ma kocioł głęboki na milę. |
 | <a id="st-kettle-3"></a>`kettle-3` | Thor and Tyr go to Hymir's hall, and Thor rows out to sea with the giant. | Thor i Tyr udają się do dworu Hymira, a Thor wypływa z olbrzymem na morze łodzią wiosłową. |
 | <a id="st-kettle-4"></a>`kettle-4` | Thor puts the head of an ox on his hook, and the Midgard serpent, which surrounds the whole earth, takes the bait. | Thor nabija na hak głowę wołu, a wąż Midgardu, który otacza całą ziemię, chwyta przynętę. |
@@ -310,7 +310,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/thor` | `pl` | `sha256:cea53adfd80dfc6fe1a76b8f9ed18872b266288fce9a0335e9f0fa4d1bf2e8e1` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/thor` | `pl` | `sha256:5deca981da3af206410f4ffff1ea37f4731221e087964f956bae8ed204ccd14a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:thor-engraving-smk` | `pl` | `sha256:06157c34b2ef775797d126bd842e74b4d99d025583f05414631fc0939f8acd21` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/thor pl` prints it from the content file.

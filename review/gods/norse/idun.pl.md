@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](idun.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/idun`, [`content/gods/norse/idun.yaml`](../../../content/gods/norse/idun.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 38 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:02ef0721f08b81efa67c47847b366906df6d57074bf80cda306e20c2c636f807`
+- **Fingerprint of the Polish text:** `sha256:349f66ed1c3b191635dde6fe7b6fb1680ca4601e6048876b831b22c928a074ac`
 
 ## <a id="contents"></a>Contents
 
@@ -35,6 +35,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Main name | Idun | Idun |
 | Symbol `apples` | apples | jabłka |
 | Relative `consort-bragi` | Bragi | Bragi |
+| Relative `group-asynjur` | Asynjur | Asynie |
 | Title of the myth `keeper` | The apples of the gods | Jabłka bogów |
 | Title of the myth `eagle` | Loki and the eagle | Loki i orzeł |
 | Title of the myth `theft` | The theft of Idun | Porwanie Idun |
@@ -50,6 +51,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | Domain `youth` | Youth | Młodość |
 | Heading over relatives of kind `consort` | Unions | Związki |
+| Heading over relatives of kind `member-of` | Member of | Należy do |
 
 Notes of the language check on names, labels and the file:
 
@@ -82,7 +84,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-eagle-1"></a>`eagle-1` | On a journey, the gods <ins>Odin</ins><sup>→ norse/odin</sup>, <ins>Loki</ins><sup>→ norse/loki</sup> and Honir want to cook an ox, but the meat will not get done. | Podczas podróży bogowie <ins>Odyn</ins><sup>→ norse/odin</sup>, <ins>Loki</ins><sup>→ norse/loki</sup> i Honir chcą przyrządzić wołu, ale mięso nie daje się ugotować. |
+| <a id="st-eagle-1"></a>`eagle-1` | On a journey, the gods <ins>Odin</ins><sup>→ norse/odin</sup>, <ins>Loki</ins><sup>→ norse/loki</sup> and <ins>Honir</ins><sup>→ norse/honir</sup> want to cook an ox, but the meat will not get done. | Podczas podróży bogowie <ins>Odyn</ins><sup>→ norse/odin</sup>, <ins>Loki</ins><sup>→ norse/loki</sup> i <ins>Honir</ins><sup>→ norse/honir</sup> chcą przyrządzić wołu, ale mięso nie daje się ugotować. |
 | <a id="st-eagle-2"></a>`eagle-2` | An eagle in the oak above them says that this is his doing, and that the meat will be done if he gets his fill. | Orzeł, który siedzi nad nimi na dębie, mówi, że to jego sprawka i że mięso się ugotuje, jeśli on sam będzie mógł najeść się do syta. |
 | <a id="st-eagle-3"></a>`eagle-3` | They agree, and the eagle takes both thighs and both shoulders of the ox. | Bogowie się zgadzają, a orzeł zabiera oba udźce i obie łopatki wołu. |
 | <a id="st-eagle-4"></a>`eagle-4` | Loki is angry and strikes the eagle with a pole. | Rozgniewany Loki uderza orła drągiem. |
@@ -118,7 +120,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-quarrel-1"></a>`quarrel-1` | Idun and Bragi are among the guests at the feast of the sea god Aegir, where Loki insults the gods. | Idun i Bragi są wśród gości na uczcie Aegira, boga morza, na której Loki obraża bogów. |
+| <a id="st-quarrel-1"></a>`quarrel-1` | Idun and Bragi are among the guests at the feast of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, where Loki insults the gods. | Idun i Bragi są wśród gości na uczcie <ins>Aegira</ins><sup>→ norse/aegir-and-ran</sup>, boga morza, na której Loki obraża bogów. |
 | <a id="st-quarrel-2"></a>`quarrel-2` | When Bragi threatens Loki, Idun asks him not to speak words of spite to Loki in Aegir's hall. | Gdy Bragi grozi Lokiemu, Idun prosi męża, by we dworze Aegira nie mówił do Lokiego złośliwych słów. |
 | <a id="st-quarrel-3"></a>`quarrel-3` | Loki insults her too, and says that she has put her arms around her brother's slayer. | Loki obraża także Idun i mówi, że objęła ramionami zabójcę swojego brata. |
 | <a id="st-quarrel-4"></a>`quarrel-4` | Bellows, the translator of the <em>Poetic Edda</em>, notes that nobody knows who this brother was, or who killed him. | Bellows, tłumacz <em>Eddy poetyckiej</em>, odnotowuje, że nikt nie wie, kim był ten brat ani kto go zabił. |
@@ -141,6 +143,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Poetic Edda (Bellows)*, p. 102 | *Edda poetycka (Bellows)*, s. 102 |
 | Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 184, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 184, przeł. Anderson (ang.) |
 | *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, Brage's Talk 1, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 1, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson (ang.) |
 | *Prose Edda (Anderson)*, p. 286 | *Edda prozaiczna (Anderson)*, s. 286 |
@@ -219,7 +222,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/idun` | `pl` | `sha256:02ef0721f08b81efa67c47847b366906df6d57074bf80cda306e20c2c636f807` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/idun` | `pl` | `sha256:349f66ed1c3b191635dde6fe7b6fb1680ca4601e6048876b831b22c928a074ac` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:idun-illustration-california` | `pl` | `sha256:a430c760f95c83ebf430fcb4b42c0e80ba5b45ded98faf0a67105a0d8143ff89` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/idun pl` prints it from the content file.

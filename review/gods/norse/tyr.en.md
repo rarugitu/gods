@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/tyr`, [`content/gods/norse/tyr.yaml`](../../../content/gods/norse/tyr.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 47 (41 sentences, 2 domains, 1 symbol, 3 relatives)
 - **Checker's verdicts:** 47 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 2 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 125; 123 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:93b43bce936133a546c6a8b8a7410e4938160a19f619ffa3cdea63cc24b73ed6`
+- **Fingerprint of the English text and its evidence:** `sha256:6f0062673d4cf2cbd69d3cf278e08b67cdc19458be5a5f9a75115eae771ef394`
 
 ## <a id="contents"></a>Contents
 
@@ -361,7 +361,7 @@ The page of the relative does not record this. Reason given: An answer of 2026-1
 
 #### <a id="st-battle-4"></a>`battle-4`
 
-<strong>In the <em>Poetic Edda</em>, the <ins>Valkyrie</ins><sup>→ glossary:valkyries</sup> Sigrdrifa tells the warrior Sigurd to write <ins>runes</ins><sup>→ glossary:runes</sup> of victory on his sword and to call twice on Tyr.</strong>
+<strong>In the <em>Poetic Edda</em>, the <ins>Valkyrie</ins><sup>→ norse/valkyries</sup> Sigrdrifa tells the warrior Sigurd to write <ins>runes</ins><sup>→ glossary:runes</sup> of victory on his sword and to call twice on Tyr.</strong>
 
 - *Poetic Edda*, Sigrdrifumol 4–6, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 432](https://archive.org/details/poeticedda00edda/page/n431/mode/1up) (printed 390), [scan page 433](https://archive.org/details/poeticedda00edda/page/n432/mode/1up) (printed 391)
 
@@ -383,7 +383,7 @@ The page of the relative does not record this. Reason given: An answer of 2026-1
 
   ✅ Found word for word on scan page 433.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-battle-5"></a>`battle-5`
 
@@ -827,7 +827,7 @@ The page of the relative does not record this. Reason given: An answer of 2026-1
 
 #### <a id="st-quarrel-1"></a>`quarrel-1`
 
-<strong>Tyr is among the guests at the feast of the sea god Aegir, where <ins>Loki</ins><sup>→ norse/loki</sup> insults the gods.</strong>
+<strong>Tyr is among the guests at the feast of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, where <ins>Loki</ins><sup>→ norse/loki</sup> insults the gods.</strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
@@ -849,7 +849,7 @@ The page of the relative does not record this. Reason given: An answer of 2026-1
 
   ✅ Found word for word on scan page 192.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-quarrel-2"></a>`quarrel-2`
 
@@ -1083,7 +1083,6 @@ Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:fenrir`](odin.en.md#g-fenrir) Fenrir: approved by the checks on 2026-12-24
 - [`glossary:ragnarok`](baldr.en.md#g-ragnarok) Ragnarok: approved by the checks on 2026-12-24
-- [`glossary:valkyries`](odin.en.md#g-valkyries) Valkyries: approved by the checks on 2026-12-24
 - [`glossary:runes`](odin.en.md#g-runes) runes: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1106,7 +1105,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/tyr` | `en` | `sha256:93b43bce936133a546c6a8b8a7410e4938160a19f619ffa3cdea63cc24b73ed6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/tyr` | `en` | `sha256:6f0062673d4cf2cbd69d3cf278e08b67cdc19458be5a5f9a75115eae771ef394` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:tyr-illustration-california` | `en` | `sha256:cf0d8ba11b04d2686401b5d2f23553aeb9d8fb1ce7ed229c3604ec9c30d832f1` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/tyr en` prints it from the content file.

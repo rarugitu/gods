@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/mercury`, [`content/gods/roman/mercury.yaml`](../../../content/gods/roman/mercury.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 42 (29 sentences, 4 domains, 3 symbols, 5 relatives, 1 cited name form)
-- **Checker's verdicts:** 41 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 44 (29 sentences, 4 domains, 3 symbols, 7 relatives, 1 cited name form)
+- **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 145; 145 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:8e417dba11eb0d6cd9bfe15af2bd79bd92008df8df787ba25a69d4436f0d1047`
+- **Quoted passages:** 155; 155 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:86509bc5bd8286685880e403bbc08ae4c0d5b6d8ce9ad7ce0376339849802858`
 
 ## <a id="contents"></a>Contents
 
@@ -42,7 +42,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`s2`](#st-s2)<br>Summary | He is a son of <ins>Jupiter</ins><sup>→ roman/jupiter</sup> and the messenger of the gods. | **Flag, answered** (checker, 2026-12-24): The sentence rests on the index alone, which it does not name (guide, section 5, rule 3). Recommended: keep the sentence and cite before the index Aeneid 4.220–237 (aeneid-1, scan page 437), "Then thus to Mercury he speaks" and "Go forth, my son", and 4.356–359 (scan page 445), "the messenger of the gods". **Answer:** The three lines of the \*Aeneid\* are cited before the index; the sentence stays (standing rule of the owner, 2026-12-24). |
 | [`errand-1`](#st-errand-1)<br>Myth: The errand to Aeneas | In Virgil's <em>Aeneid</em>, the hero <ins>Aeneas</ins><sup>→ glossary:aeneas</sup> lingers in Carthage as the lover of its queen, Dido. | **Flag, answered** (checker, 2026-12-24): The quote "welcomed Aeneas into her realm as lord" is line 4.214, outside the cited 4.215–225. Recommended: 4.211–225. **Answer:** The address is 4.211–225 (standing rule of the owner, 2026-12-24). |
 | [`lara-4`](#st-lara-4)<br>Myth: Lara and the Lares | On the way, it is said, Mercury falls in love with her, and he wants to use force. | **Flag, answered** (drafter, 2026-12-24): Ovid (2.613) says that Mercury “would have used force” (vim parat) and that Lara pleads in vain with a look; the next line says that she is with child. No passage says outright that he raped her. Recommended: give the lines as they are, add nothing and soften nothing. **Answer:** The story follows the lines and draws no conclusion, as recommended (standing rule of the owner, 2026-12-24). |
-| [`lara-6`](#st-lara-6)<br>Myth: Lara and the Lares | She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome. | **Flag, answered** (checker, 2026-12-24): Ovid's line begins "She went with child"; without it, the link between the force and the birth is lost, which softens the story. Recommended: She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome. **Answer:** The recommended sentence is taken (standing rule of the owner, 2026-12-24). |
+| [`lara-6`](#st-lara-6)<br>Myth: Lara and the Lares | She becomes pregnant and bears twins, the <ins>Lares</ins><sup>→ roman/lares-and-penates</sup>, who guard the crossroads and always watch over Rome. | **Flag, answered** (checker, 2026-12-24): Ovid's line begins "She went with child"; without it, the link between the force and the birth is lost, which softens the story. Recommended: She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome. **Answer:** The recommended sentence is taken (standing rule of the owner, 2026-12-24). |
 | [`v-may-2`](#st-v-may-2)<br>Variant: The name of May | The Muse Calliope derives it from Maia, the mother of Mercury; there Ovid does not decide, but elsewhere he himself names the elders. | **Flag, answered** (checker, 2026-12-24): Read by itself, the variant does not say who Maia is, though that is its point for this page. Recommended: The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them. **Answer:** The recommended sentence is taken (standing rule of the owner, 2026-12-24). |
 | [`festivals-1`](#st-festivals-1)<br>Festivals | Ovid puts his festival on the Ides of May, a set day in the month, when the senate had founded his temple. | **Flag, answered** (drafter, 2026-12-24): Smith (Mercurius) puts the festival on 25 May and cites this very passage of the Fasti, which says the Ides. Recommended: follow the Fasti; Smith's date is a slip and no variant. **Answer:** The Ides of May, after Ovid; Smith's date is left out (standing rule of the owner, 2026-12-24). |
 
@@ -284,6 +284,40 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-26).
 
+#### <a id="st-consort-carmentis"></a>`consort-carmentis`
+
+<strong>Unions: Carmentis<sup>→ roman/carmentis</sup></strong>
+
+- Virgil, *Aeneid* 8\.138–139, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 83](https://archive.org/details/virgil0002hrus/page/n82/mode/1up) (printed 71)
+
+  > Your sire is Mercury, whom fair Maia conceived and bore on Cyllene’s cold peak
+
+  ✅ Found word for word on scan page 83.
+
+- Virgil, *Aeneid* 8\.313, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 93](https://archive.org/details/virgil0002hrus/page/n92/mode/1up) (printed 81)
+
+  > Then King Evander, founder of Rome’s citadel
+
+  ✅ Found word for word on scan page 93.
+
+- Virgil, *Aeneid* 8\.333–336, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 95](https://archive.org/details/virgil0002hrus/page/n94/mode/1up) (printed 83)
+
+  > the dread warnings of my mother, the nymph Car- mentis
+
+  ✅ Found word for word on scan page 95.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Camenae<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 607](https://archive.org/details/dictionaryofgre01smituoft/page/n606/mode/1up) (printed 589)
+
+  > The third was Carmenta or Carmentis
+
+  ✅ Found word for word on scan page 607.
+
+  > she was the mother of Evander, the Arcadian, by Hermes
+
+  ✅ Found word for word on scan page 607.
+
+✅ **Checker: supported** (2026-12-28).
+
 #### <a id="st-child-autolycus"></a>`child-autolycus`
 
 <strong>Children: Autolycus<sup>→ roman/autolycus, no page yet</sup> · otherParent: `consort-chione`</strong>
@@ -305,6 +339,42 @@ Name forms that carry a citation:
   ✅ Found word for word on scan page 451.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-evander"></a>`child-evander`
+
+<strong>Children: Evander<sup>→ glossary:evander</sup> · otherParent: `consort-carmentis`</strong>
+
+- Virgil, *Aeneid* 8\.138–139, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 83](https://archive.org/details/virgil0002hrus/page/n82/mode/1up) (printed 71)
+
+  > Your sire is Mercury, whom fair Maia conceived and bore on Cyllene’s cold peak
+
+  ✅ Found word for word on scan page 83.
+
+- Virgil, *Aeneid* 8\.313, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 93](https://archive.org/details/virgil0002hrus/page/n92/mode/1up) (printed 81)
+
+  > Then King Evander, founder of Rome’s citadel
+
+  ✅ Found word for word on scan page 93.
+
+- Virgil, *Aeneid* 8\.333–336, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 95](https://archive.org/details/virgil0002hrus/page/n94/mode/1up) (printed 83)
+
+  > the dread warnings of my mother, the nymph Car- mentis
+
+  ✅ Found word for word on scan page 95.
+
+- *Metamorphoses (Miller), vol. 2*, p. 455<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 465](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n464/mode/1up) (printed 455)
+
+  > Euander, son of Carmentis
+
+  ✅ Found word for word on scan page 465.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Camenae<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 607](https://archive.org/details/dictionaryofgre01smituoft/page/n606/mode/1up) (printed 589)
+
+  > she was the mother of Evander, the Arcadian, by Hermes
+
+  ✅ Found word for word on scan page 607.
+
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-counterpart-hermes"></a>`counterpart-hermes`
 
@@ -682,7 +752,7 @@ Name forms that carry a citation:
 
 #### <a id="st-lara-6"></a>`lara-6`
 
-<strong>She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome.</strong>
+<strong>She becomes pregnant and bears twins, the <ins>Lares</ins><sup>→ roman/lares-and-penates</sup>, who guard the crossroads and always watch over Rome.</strong>
 
 - Ovid, *Fasti* 2\.615–616, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 131](https://archive.org/details/fastiofovid0001jame/page/n130/mode/1up) (printed 93)
 
@@ -690,7 +760,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 131.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): Ovid's line begins "She went with child"; without it, the link between the force and the birth is lost, which softens the story. Recommended: She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome. **Answer:** The recommended sentence is taken (standing rule of the owner, 2026-12-24).
 
@@ -860,7 +930,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 #### <a id="st-v-may-1"></a>`v-may-1`
 
-<strong>In Ovid's <em>Fasti</em>, the Muse Polyhymnia derives the name of May from the goddess Majesty, and Urania from the elders, in Latin <em>maiores</em><sup>la</sup>.</strong>
+<strong>In Ovid's <em>Fasti</em>, the <ins>Muse</ins><sup>→ greek/muses</sup> Polyhymnia derives the name of May from the goddess Majesty, and Urania from the elders, in Latin <em>maiores</em><sup>la</sup>.</strong>
 
 - Ovid, *Fasti* 5\.1–53, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 287](https://archive.org/details/fastiofovid0001jame/page/n286/mode/1up) (printed 249), [scan page 289](https://archive.org/details/fastiofovid0001jame/page/n288/mode/1up) (printed 251)
 
@@ -892,7 +962,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 291.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-v-may-2"></a>`v-may-2`
 
@@ -1137,8 +1207,9 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
+- [`glossary:evander`](faunus.en.md#g-evander) Evander: approved by the checks on 2026-12-28
 - [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
-- [`glossary:tartarus`](../greek/zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
+- [`glossary:tartarus`](../greek/zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-28
 - [`glossary:argus`](../greek/hermes.en.md#g-argus) Argus: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
@@ -1161,7 +1232,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/mercury` | `en` | `sha256:8e417dba11eb0d6cd9bfe15af2bd79bd92008df8df787ba25a69d4436f0d1047` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/mercury` | `en` | `sha256:86509bc5bd8286685880e403bbc08ae4c0d5b6d8ce9ad7ce0376339849802858` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:mercury-statuette-met` | `en` | `sha256:ff9c01699c633d9882e3a2aafbbe36e0e9f1792beaf826f878998b565d65bb2b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/mercury en` prints it from the content file.

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](zeus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Sentences:** 71 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Sentences:** 69 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:c22cd4f28400e678421cf13e9f72a9bf1d4ccc9647a04795ba74e0ed6a98bb8f`
+- **Fingerprint of the Polish text:** `sha256:e42266b724f4a6cff03071d7cef07d8fb7637eb00c8aebbf50636ca5acba62dc`
 
 ## <a id="contents"></a>Contents
 
@@ -56,6 +56,8 @@ Nothing on this sheet is marked for attention.
 | Relative `consort-semele` | Semele | Semele |
 | Relative `consort-alcmene` | Alcmene | Alkmena |
 | Relative `child-athena` | Athena | Atena |
+| Relative `child-fates` | Fates | Mojry |
+| Relative `child-muses` | Muses | Muzy |
 | Relative `child-apollo` | Apollo | Apollo |
 | Relative `child-artemis` | Artemis | Artemida |
 | Relative `child-hebe` | Hebe | Hebe |
@@ -102,17 +104,17 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Zeus is the king of the gods and the greatest among them. | Zeus jest królem bogów i największym spośród nich. |
-| <a id="st-s2"></a>`s2` | He is a son of Cronos and Rhea and the youngest of their children. | Jest synem Kronosa i Rei, najmłodszym z ich dzieci. |
+| <a id="st-s2"></a>`s2` | He is a son of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and the youngest of their children. | Jest synem <ins>Kronosa</ins><sup>→ greek/cronos</sup> i Rei, najmłodszym z ich dzieci. |
 | <a id="st-s3"></a>`s3` | His sister <ins>Hera</ins><sup>→ greek/hera</sup> is his wife. | Za żonę ma swoją siostrę <ins>Herę</ins><sup>→ greek/hera</sup>. |
 | <a id="st-s4"></a>`s4` | He reigns in the sky and holds the lightning and the thunderbolt. | Króluje w niebie i dzierży błyskawicę oraz piorun. |
-| <a id="st-s5"></a>`s5` | He overcomes his father Cronos by might, drives the Titans from heaven and shares out the honours of the gods. | Siłą pokonuje swego ojca Kronosa, wypędza Tytanów z nieba i rozdziela zaszczyty między bogów. |
+| <a id="st-s5"></a>`s5` | He overcomes his father Cronos by might, drives the <ins>Titans</ins><sup>→ greek/titans</sup> from heaven and shares out the honours of the gods. | Siłą pokonuje swego ojca Kronosa, wypędza <ins>Tytanów</ins><sup>→ greek/titans</sup> z nieba i rozdziela zaszczyty między bogów. |
 
 ### Myth: The birth of Zeus
 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-birth-1"></a>`birth-1` | Cronos swallows each of his children as it is born. | Kronos połyka każde ze swoich dzieci, gdy tylko przyjdzie na świat. |
-| <a id="st-birth-2"></a>`birth-2` | He has learned from Earth and Heaven, the parents of Rhea, that his own son is destined to overcome him. | Od Ziemi i Nieba, rodziców Rei, dowiedział się, że jest mu przeznaczone ulec własnemu synowi. |
+| <a id="st-birth-2"></a>`birth-2` | He has learned from <ins>Earth</ins><sup>→ greek/gaia</sup> and Heaven, the parents of Rhea, that his own son is destined to overcome him. | Od <ins>Ziemi</ins><sup>→ greek/gaia</sup> i Nieba, rodziców Rei, dowiedział się, że jest mu przeznaczone ulec własnemu synowi. |
 | <a id="st-birth-3"></a>`birth-3` | When Rhea is about to bear Zeus, she asks her parents for a plan to hide the birth. | Tuż przed urodzeniem Zeusa Rea prosi rodziców, by obmyślili plan ukrycia narodzin. |
 | <a id="st-birth-4"></a>`birth-4` | They send her to Lyctus in Crete when she is ready to bear Zeus, the youngest of her children. | Wysyłają ją do Lyktos na Krecie, gdy ma już wydać na świat Zeusa, najmłodsze ze swoich dzieci. |
 | <a id="st-birth-5"></a>`birth-5` | Earth receives the child from Rhea and hides him in a cave on Mount Aegeum. | Ziemia przyjmuje od Rei dziecko i ukrywa je w jaskini na górze Ajgajon. |
@@ -126,7 +128,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-titans-1"></a>`titans-1` | Zeus sets free from their bonds the brothers of his father, sons of Heaven. | Zeus uwalnia z więzów braci swego ojca, synów Nieba. |
 | <a id="st-titans-8"></a>`titans-8` | In gratitude they give him thunder, the thunderbolt and lightning. | Z wdzięczności dają mu grom, piorun i błyskawicę. |
-| <a id="st-titans-2"></a>`titans-2` | For ten full years the <ins>Titan</ins><sup>→ glossary:titans</sup> gods fight the gods born of Rhea and Cronos. | Przez dziesięć pełnych lat bogowie <ins>Tytani</ins><sup>→ glossary:titans</sup> walczą z bogami zrodzonymi z Rei i Kronosa. |
+| <a id="st-titans-2"></a>`titans-2` | For ten full years the <ins>Titan</ins><sup>→ greek/titans</sup> gods fight the gods born of Rhea and Cronos. | Przez dziesięć pełnych lat bogowie <ins>Tytani</ins><sup>→ greek/titans</sup> walczą z bogami zrodzonymi z Rei i Kronosa. |
 | <a id="st-titans-9"></a>`titans-9` | Three sons of Earth and Heaven, Cottus, Briareos and Gyes, have a hundred arms each. | Trzej synowie Ziemi i Nieba – Kottos, Briareos i Gyes – mają po sto rąk. |
 | <a id="st-titans-3"></a>`titans-3` | On Earth's advice, Zeus and the other gods born of Rhea bring the three up to the light from beneath the earth. | Za radą Ziemi Zeus i inni bogowie zrodzeni z Rei wyprowadzają wszystkich trzech spod ziemi na światło. |
 | <a id="st-titans-4"></a>`titans-4` | Zeus then holds back his might no longer and comes from heaven and <ins>Olympus</ins><sup>→ glossary:olympus</sup> hurling his lightning. | Wtedy Zeus nie powściąga już swojej mocy i nadchodzi z nieba i <ins>Olimpu</ins><sup>→ glossary:olympus</sup>, miotając błyskawice. |
@@ -150,7 +152,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-prometheus-1"></a>`prometheus-1` | Prometheus, the son of Iapetus, cuts up a great ox and sets out the portions to trick Zeus. | Prometeusz, syn Japeta, dzieli na części wielkiego wołu i rozkłada porcje, chcąc oszukać Zeusa. |
+| <a id="st-prometheus-1"></a>`prometheus-1` | <ins>Prometheus</ins><sup>→ greek/prometheus</sup>, the son of Iapetus, cuts up a great ox and sets out the portions to trick Zeus. | <ins>Prometeusz</ins><sup>→ greek/prometheus</sup>, syn Japeta, dzieli na części wielkiego wołu i rozkłada porcje, chcąc oszukać Zeusa. |
 | <a id="st-prometheus-2"></a>`prometheus-2` | For Zeus he sets out the white bones, covered with shining fat. | Dla Zeusa kładzie białe kości przykryte lśniącym tłuszczem. |
 | <a id="st-prometheus-3"></a>`prometheus-3` | Zeus sees the trick and from that time keeps fire from mortal men. | Zeus dostrzega podstęp i odtąd odmawia śmiertelnym ludziom ognia. |
 | <a id="st-prometheus-4"></a>`prometheus-4` | Prometheus steals fire for men in a hollow fennel stalk. | Prometeusz wykrada ogień dla ludzi w pustej łodydze kopru włoskiego. |
@@ -177,7 +179,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-thetis-6"></a>`thetis-6` | In the <em>Iliad</em>, the Trojans and the Achaeans are two armies at war. | W <em>Iliadzie</em> Trojanie i Achajowie to dwa wojska toczące ze sobą wojnę. |
-| <a id="st-thetis-1"></a>`thetis-1` | Thetis, daughter of the old man of the sea, asks Zeus to give might to the Trojans until the Achaeans honour her son. | Tetyda, córka morskiego starca, prosi Zeusa, by dawał siłę Trojanom, dopóki Achajowie nie okażą czci jej synowi. |
+| <a id="st-thetis-1"></a>`thetis-1` | <ins>Thetis</ins><sup>→ greek/thetis</sup>, daughter of the old man of the sea, asks Zeus to give might to the Trojans until the Achaeans honour her son. | <ins>Tetyda</ins><sup>→ greek/thetis</sup>, córka morskiego starca, prosi Zeusa, by dawał siłę Trojanom, dopóki Achajowie nie okażą czci jej synowi. |
 | <a id="st-thetis-2"></a>`thetis-2` | Zeus sits a long time in silence. | Zeus długo siedzi w milczeniu. |
 | <a id="st-thetis-7"></a>`thetis-7` | He then says that Hera already blames him for helping the Trojans. | Potem mówi, że Hera już teraz zarzuca mu wspieranie Trojan. |
 | <a id="st-thetis-3"></a>`thetis-3` | He says that no word of his can be recalled once he bows his head to it. | Mówi, że nie można cofnąć żadnego jego słowa, które potwierdzi skinieniem głowy. |
@@ -253,8 +255,10 @@ Each citation of the page once, as the English and the Polish page print it.
 | Hesiod, *Theogony* 940–942, trans. Evelyn-White | Hezjod, *Teogonia* 940–942, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 7\.55–57, trans. Evelyn-White | *Hymny homeryckie* 7\.55–57, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 943–944, trans. Evelyn-White | Hezjod, *Teogonia* 943–944, przeł. Evelyn-White (ang.) |
-| Hesiod, *Theogony* 950–953, trans. Evelyn-White | Hezjod, *Teogonia* 950–953, przeł. Evelyn-White (ang.) |
+| Hesiod, *Theogony* 899–906, trans. Evelyn-White | Hezjod, *Teogonia* 899–906, przeł. Evelyn-White (ang.) |
 | Apollodorus, *The Library* 1\.3.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.3.1, przeł. Frazer (ang.) |
+| Hesiod, *Theogony* 52–62, trans. Evelyn-White | Hezjod, *Teogonia* 52–62, przeł. Evelyn-White (ang.) |
+| Hesiod, *Theogony* 950–953, trans. Evelyn-White | Hezjod, *Teogonia* 950–953, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 578–580, trans. Evelyn-White | Hezjod, *Teogonia* 578–580, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 945–946, trans. Evelyn-White | Hezjod, *Teogonia* 945–946, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 1\.571–578, trans. Murray | Homer, *Iliada* 1\.571–578, przeł. Murray (ang.) |
@@ -321,7 +325,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | Homer, *Iliad* 11\.75–83, trans. Murray | Homer, *Iliada* 11\.75–83, przeł. Murray (ang.) |
 | Homer, *Iliad* 5\.753–756, trans. Murray | Homer, *Iliada* 5\.753–756, przeł. Murray (ang.) |
 | Hesiod, *Theogony* 720–721, trans. Evelyn-White | Hezjod, *Teogonia* 720–721, przeł. Evelyn-White (ang.) |
-| Hesiod, *Theogony* 207–210, trans. Evelyn-White | Hezjod, *Teogonia* 207–210, przeł. Evelyn-White (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
@@ -419,7 +422,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
 
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 |   | English | Polish |
 |---|---|---|
@@ -430,20 +433,7 @@ The same in every language: Τάρταρος (`grc`, Ancient Greek).
 |   | English | Polish |
 |---|---|---|
 | <a id="g-tartarus--g1"></a>`g1` | Tartarus lies as far beneath the earth as heaven is above it. | Tartar leży tak głęboko pod ziemią, jak wysoko nad nią jest niebo. |
-| <a id="g-tartarus--g2"></a>`g2` | By the counsel of <ins>Zeus</ins><sup>→ greek/zeus</sup>, the Titan gods are hidden there under misty gloom. | Zgodnie z zamysłem <ins>Zeusa</ins><sup>→ greek/zeus</sup> bogowie Tytani są tam ukryci w mglistym mroku. |
-
-### <a id="g-titans"></a>Titans (`glossary:titans`)
-
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-
-|   | English | Polish |
-|---|---|---|
-| Term | Titans | Tytani |
-
-|   | English | Polish |
-|---|---|---|
-| <a id="g-titans--g1"></a>`g1` | In the <em>Theogony</em>, Heaven calls some of his sons Titans in reproach, saying that they strained and did a fearful deed. | W <em>Teogonii</em> Niebo z wyrzutem nazywa niektórych swoich synów Tytanami, mówiąc, że się wytężyli i dopuścili strasznego czynu. |
-| <a id="g-titans--g2"></a>`g2` | They fight from high Othrys against the gods born of Cronos and Rhea, who fight from Olympus. | Z wysokiego Otrysu toczą walkę przeciw bogom zrodzonym z Kronosa i Rei, którzy walczą z Olimpu. |
+| <a id="g-tartarus--g2"></a>`g2` | By the counsel of <ins>Zeus</ins><sup>→ greek/zeus</sup>, the <ins>Titan</ins><sup>→ greek/titans</sup> gods are hidden there under misty gloom. | Zgodnie z zamysłem <ins>Zeusa</ins><sup>→ greek/zeus</sup> bogowie <ins>Tytani</ins><sup>→ greek/titans</sup> są tam ukryci w mglistym mroku. |
 
 ## <a id="approval"></a>Approval
 
@@ -457,11 +447,10 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/zeus` | `pl` | `sha256:c22cd4f28400e678421cf13e9f72a9bf1d4ccc9647a04795ba74e0ed6a98bb8f` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/zeus` | `pl` | `sha256:e42266b724f4a6cff03071d7cef07d8fb7637eb00c8aebbf50636ca5acba62dc` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:aegis` | `pl` | `sha256:134bcaf207e0c8fc7b79319a0723204b37492bcbc0abf213d62995abe4feda4c`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:olympus` | `pl` | `sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:tartarus` | `pl` | `sha256:3e0ecd5f325c50b1182a5b3e0b438d8c3444baefc05da0c25daa1aaaa3903458`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:titans` | `pl` | `sha256:ef8c944c19fb0c2e42e0c9b408d3fc92d04d751f5b417e12a725dd9ca518dd46`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:tartarus` | `pl` | `sha256:e342722cd74c8100e509f8e154386f266dcdb13c18c9638a9ec5597947791fe7`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:zeus-tetradrachm-cleveland` | `pl` | `sha256:2e5ff5c20dfe0713e6891814e122618588aab8c0e644c7af9afff32538309abd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus pl` prints it from the content file.

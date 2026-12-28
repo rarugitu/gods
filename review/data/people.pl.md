@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:b8a8f7016c387ceb097af0218ad00323a305f1e6c2ae3612f123fd8e12f85124`
+- **Fingerprint of the Polish text:** `sha256:c07923a93ce7edada15c2731586688fa9e215c6e4e9745e82f26023bcd69f177`
 
 ## <a id="contents"></a>Contents
 
@@ -198,7 +198,6 @@ Nothing on this sheet is marked for attention.
 | Person `roman/alcmena` | Alcmena | Alkmena |
 | Person `roman/amphitrite` | Amphitrite | Amfitryta |
 | Person `roman/anchises` | Anchises | Anchizes |
-| Person `roman/ariadne` | Ariadne | Ariadna |
 | Person `roman/atlas` | Atlas | Atlas |
 | Person `roman/attis` | Attis | Attis |
 | Person `roman/autolycus` | Autolycus | Autolykos |
@@ -354,7 +353,6 @@ Nothing on this sheet is marked for attention.
 | Person `egyptian/nefertem` | Nefertem | Nefertem |
 | Person `egyptian/nekhbet` | Nekhbet | Nechbet |
 | Person `egyptian/nun` | Nun | Nun |
-| Person `egyptian/rennutet` | Rennutet | Rennutet |
 | Person `egyptian/satet` | Satet | Satet |
 | Person `egyptian/tefnut` | Tefnut | Tefnut |
 | Person `egyptian/tutu` | Tutu | Tutu |
@@ -395,7 +393,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `data:people` | `pl` | `sha256:b8a8f7016c387ceb097af0218ad00323a305f1e6c2ae3612f123fd8e12f85124` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `data:people` | `pl` | `sha256:c07923a93ce7edada15c2731586688fa9e215c6e4e9745e82f26023bcd69f177` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint data:people pl` prints it from the content file.
 

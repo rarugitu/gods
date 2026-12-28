@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/hod`, [`content/gods/norse/hod.yaml`](../../../content/gods/norse/hod.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 51 (43 sentences, 1 domain, 7 relatives)
 - **Checker's verdicts:** 51 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 1 exempt sentence · 2 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 132; 129 found word for word on the cited scan page, ⚠️ **3 not**
-- **Fingerprint of the English text and its evidence:** `sha256:4d9a7957d56636f59d6758e24a69d030876c2ee21a058be834cb02846d75339f`
+- **Fingerprint of the English text and its evidence:** `sha256:9637d102d1bfdb936403c17cd2f7d1e9bff9eac3bbac0894f56811c328208fdd`
 
 ## <a id="contents"></a>Contents
 
@@ -931,7 +931,7 @@ No citation: the sentence is **exempt**. Reason given: Navigation. The story and
 
 #### <a id="st-hother-baldr-6"></a>`hother-baldr-6`
 
-<strong>On the way back he meets Baldr and stabs him with his sword, and Baldr dies of the wound three days later.</strong>
+<strong>On the way back he meets Baldr and stabs him with his sword, and Baldr dies of the wound.</strong>
 
 - Saxo Grammaticus, *Danish History*, book 3, p. 93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
 
@@ -1083,7 +1083,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 #### <a id="st-v-boe-1"></a>`v-boe-1`
 
-<strong>In Saxo's <em>Danish History</em>, Hother is killed in battle by Boe, Odin's son by Rinda, who dies of his wounds the next day.</strong>
+<strong>In Saxo's <em>Danish History</em>, Hother is killed in battle by Boe, Odin's son by Rinda, who then dies of his wounds.</strong>
 
 - Saxo Grammaticus, *Danish History*, book 3, pp. 99–100, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 235](https://archive.org/details/firstninebooksof00saxouoft/page/n234/mode/1up) (printed 99), [scan page 236](https://archive.org/details/firstninebooksof00saxouoft/page/n235/mode/1up) (printed 100)
 
@@ -1133,7 +1133,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:hod-illustration-toronto`, [`content/images/hod-illustration-toronto.yaml`](../../../content/images/hod-illustration-toronto.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/hod-illustration-toronto.jpg" alt="Book illustration: photograph of a sculpture. A young man with lowered eyelids holds out a bow; a man in a cap behind him guides his arm. Loki and Hodur." width="360">
 
@@ -1180,7 +1180,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/hod` | `en` | `sha256:4d9a7957d56636f59d6758e24a69d030876c2ee21a058be834cb02846d75339f` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `norse/hod` | `en` | `sha256:9637d102d1bfdb936403c17cd2f7d1e9bff9eac3bbac0894f56811c328208fdd` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hod-illustration-toronto` | `en` | `sha256:ce0bd722851993499ce7d2284cd84a5a5cf1de8afaa1be81dbe8deefd492c463` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/hod en` prints it from the content file.

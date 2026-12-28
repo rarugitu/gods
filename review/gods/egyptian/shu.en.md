@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/shu`, [`content/gods/egyptian/shu.yaml`](../../../content/gods/egyptian/shu.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Statements:** 68 (50 sentences, 3 domains, 3 symbols, 11 relatives, 1 cited name form)
-- **Checker's verdicts:** 67 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Statements:** 70 (51 sentences, 3 domains, 3 symbols, 12 relatives, 1 cited name form)
+- **Checker's verdicts:** 69 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 1 exempt sentence · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 144; 144 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:6a4bbf5019d06b92f198a19d66c59407d55274d0c475b4f326d0d805dd6b360b`
+- **Quoted passages:** 148; 148 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:6f736210be0b3a050687af624bf12d3a555902cc6443b17229ebefa6e90c165c`
 
 ## <a id="contents"></a>Contents
 
@@ -131,7 +131,7 @@ Name forms that carry a citation:
 
 ## <a id="sec-symbols"></a>Symbols
 
-#### <a id="st-feather"></a>`feather`
+#### <a id="st-head-feather"></a>`head-feather`
 
 <strong>Symbol: Feather on the head</strong>
 
@@ -406,6 +406,24 @@ Belongs to the variant [`v-osiris`](#var-v-osiris), not to the main version.
   > and Isis, and “Nephthys
 
   ✅ Found word for word on scan page 139.
+
+✅ **Checker: supported** (2026-12-28).
+
+#### <a id="st-min"></a>`min`
+
+<strong>Children: Min<sup>→ egyptian/min</sup> · otherParent: `unknown`</strong>
+
+Belongs to the variant [`v-min`](#var-v-min), not to the main version.
+
+- Müller, *Egyptian Mythology*, p. 139<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 169](https://archive.org/details/themythologyofal12alexuoft/page/n168/mode/1up) (printed 139)
+
+  > regards him as son of the sun (or of Osiris and Isis, or of Shu)
+
+  ✅ Found word for word on scan page 169.
+
+  > whence "Min, fair of face,"
+
+  ✅ Found word for word on scan page 169.
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -765,7 +783,7 @@ Belongs to the variant [`v-osiris`](#var-v-osiris), not to the main version.
 
   ✅ Found word for word on scan page 137.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > <strong>\[T\]he</strong> arms of Shu are under the sky and he raises it.
 
@@ -827,7 +845,7 @@ Belongs to the variant [`v-osiris`](#var-v-osiris), not to the main version.
 
   ✅ Found word for word on scan page 153.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > O my son Shu, I pray thee to set thyself under \[my\] daughter Nut
 
@@ -1007,7 +1025,7 @@ No citation: the sentence is **exempt**. Reason given: It only points to another
 
   ✅ Found word for word on scan page 183.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > I am Shu, who convey breezes, in presence of the Glorious one<strong>,</strong> to the ends of the sky, to the ends of the earth
 
@@ -1101,7 +1119,7 @@ Relatives that belong to this variant: [`atum`](#st-atum).
 
 #### <a id="st-v-atum-1"></a>`v-atum-1`
 
-<strong>In the Pyramid Texts, as Breasted translates them, Shu comes forth from the god Atum.</strong>
+<strong>In the Pyramid Texts, as Breasted translates them, Shu comes forth from the god <ins>Atum</ins><sup>→ egyptian/atum</sup>.</strong>
 
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 114<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 138](https://archive.org/details/developmentofrel00brea/page/n137/mode/1up) (printed 114)
 
@@ -1212,6 +1230,30 @@ Relatives that belong to this variant: [`osiris`](#st-osiris), [`isis`](#st-isis
   > and Set, ‘and Isis, and “Nephthys
 
   ✅ Found word for word on scan page 139.
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="var-v-min"></a>Variant `v-min`: Father of Min
+
+Differs from [`geb`](#st-geb) (Relatives): Children: Geb<sup>→ egyptian/geb</sup> · otherParent: `tefnut-consort`
+
+Main version: rank 21 (`legends-of-the-gods`). This variant: rank 33 (`mueller`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`min`](#st-min).
+
+#### <a id="st-v-min-1"></a>`v-min-1`
+
+<strong>One version that Müller gives makes the god <ins>Min</ins><sup>→ egyptian/min</sup> a son of Shu.</strong>
+
+- Müller, *Egyptian Mythology*, p. 139<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 169](https://archive.org/details/themythologyofal12alexuoft/page/n168/mode/1up) (printed 139)
+
+  > regards him as son of the sun (or of Osiris and Isis, or of Shu)
+
+  ✅ Found word for word on scan page 169.
+
+  > whence "Min, fair of face,"
+
+  ✅ Found word for word on scan page 169.
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1353,7 +1395,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:shu-amulet-met`, [`content/images/shu-amulet-met.yaml`](../../../content/images/shu-amulet-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/shu-amulet-met.jpg" alt="Pale blue faience amulet of Shu: a man with a long wig and a narrow beard kneels on one knee, arms raised beside the disk on his head." width="360">
 
@@ -1392,7 +1434,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/shu` | `en` | `sha256:6a4bbf5019d06b92f198a19d66c59407d55274d0c475b4f326d0d805dd6b360b` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `egyptian/shu` | `en` | `sha256:6f736210be0b3a050687af624bf12d3a555902cc6443b17229ebefa6e90c165c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:shu-amulet-met` | `en` | `sha256:7f81f46024fa34ac5f5659520d3fc4148726f0fe9cf243e019f8cf71c58a6734` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/shu en` prints it from the content file.

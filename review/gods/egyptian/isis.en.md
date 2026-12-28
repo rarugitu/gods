@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/isis`, [`content/gods/egyptian/isis.yaml`](../../../content/gods/egyptian/isis.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 83 (57 sentences, 5 domains, 5 symbols, 15 relatives, 1 cited name form)
-- **Checker's verdicts:** 82 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 84 (57 sentences, 5 domains, 5 symbols, 16 relatives, 1 cited name form)
+- **Checker's verdicts:** 83 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 265; 265 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:a81a37a3b9796bee7c5425eb2593e875f76fb16fad72ca6a3e1b9a99b62a0eb2`
+- **Quoted passages:** 267; 267 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:8b63178472c9c93498b92a0ceb22ebf50ae8cc6832101066f74c52837cfdd62a`
 
 ## <a id="contents"></a>Contents
 
@@ -42,8 +42,8 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`scorpions-2`](#st-scorpions-2)<br>Myth: The seven scorpions | The god <ins>Thoth</ins><sup>→ egyptian/thoth</sup> advises her to hide with her son, who is to sit on his father’s throne. | **Flag, answered** (checker, 2026-12-25): Thoth comes in here for the first time without a word on who he is (guide, section 3). Recommended: “The god Thoth advises her to hide …”; the cited lines say “the god Thoth, the great god”. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`stung-1`](#st-stung-1)<br>Myth: Horus is stung | On the same stele Isis tells that she gave birth to Horus in a nest of papyrus plants and hid him in fear. | **Flag, answered** (checker, 2026-12-25): The first sentence of a block names the book (guide, section 4.6). “Also” leans on the block before, and a reader who comes to this heading does not see whose story it is. Recommended: “On the same stele Isis tells that she has given birth to Horus in a nest of papyrus plants and hidden him in fear.”, with the citation of edition-notes, legends-of-the-gods p. lxxiv, that scorpions-1 has. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`name-5`](#st-name-5)<br>Myth: The hidden name of Ra | Isis asks Ra for his name, and he lists his works. | **Flag, answered** (checker, 2026-12-25): The order is not that of the source. The promise that the poison will come out (p. 53) follows the list of Ra's works (p. 51); before the list Isis only asks for the name, “for he who is able to pronounce his name liveth” (p. 51). Recommended: name-5 “Isis asks Ra for his name, and he answers with a list of his works.” (p. 51), and name-6 “She replies that his name was not among them, and that the poison will leave him if he tells it.” (p. 53). **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`v-shu-1`](#st-v-shu-1)<br>Variant: Daughter of Shu and Tefnut | Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut. | **Flag, answered** (checker, 2026-12-25): “The same creation story” points to nothing: the page has not spoken of a creation story, and a variant names its source (guide, section 7). Recommended: “Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.” The two passages cited carry it. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`v-titans-1`](#st-v-titans-1)<br>Variant: A medicine for Horus | Diodorus, a Greek writer, says that the <ins>Titans</ins><sup>→ glossary:titans</sup> kill Horus and that Isis raises him with a medicine she has found. | **Flag, answered** (checker, 2026-12-25): The variant stands against stung-8 (Horus lives), and in that Diodorus agrees. What he tells differently is the cure: a medicine of Isis, not the spells of Thoth. Recommended: \`of: stung-7\`. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`v-shu-1`](#st-v-shu-1)<br>Variant: Daughter of Shu and Tefnut | Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut. | **Flag, answered** (checker, 2026-12-25): “The same creation story” points to nothing: the page has not spoken of a creation story, and a variant names its source (guide, section 7). Recommended: “Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.” The two passages cited carry it. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`v-titans-1`](#st-v-titans-1)<br>Variant: A medicine for Horus | Diodorus, a Greek writer, says that the <ins>Titans</ins><sup>→ greek/titans</sup> kill Horus and that Isis raises him with a medicine she has found. | **Flag, answered** (checker, 2026-12-25): The variant stands against stung-8 (Horus lives), and in that Diodorus agrees. What he tells differently is the cure: a medicine of Isis, not the spells of Thoth. Recommended: \`of: stung-7\`. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-7`](#st-worship-7)<br>Worship | In places in the south of Egypt it lasted, he adds, until the beginning of the 5th century AD. | **Flag, answered** (checker, 2026-12-25): The guide writes centuries in figures, “5th century AD” (section 5, Dates), as the page of the Roman Apollo does. Recommended: “In places in the south of Egypt it lasted, he adds, until the beginning of the 5th century AD.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
@@ -306,7 +306,7 @@ Name forms that carry a citation:
 
 #### <a id="st-geb"></a>`geb`
 
-<strong>Parents: Geb<sup>→ egyptian/geb, no page yet</sup></strong>
+<strong>Parents: Geb<sup>→ egyptian/geb</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -326,7 +326,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+<strong>Parents: Nut<sup>→ egyptian/nut</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -346,7 +346,7 @@ Name forms that carry a citation:
 
 #### <a id="st-shu"></a>`shu`
 
-<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
+<strong>Parents: Shu<sup>→ egyptian/shu</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -540,6 +540,22 @@ Belongs to the variant [`v-thoth`](#var-v-thoth), not to the main version.
 
 ✅ **Checker: supported** (2026-12-26).
 
+#### <a id="st-min"></a>`min`
+
+<strong>Children: Min<sup>→ egyptian/min</sup> · otherParent: `osiris-consort`</strong>
+
+- Müller, *Egyptian Mythology*, p. 139<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 169](https://archive.org/details/themythologyofal12alexuoft/page/n168/mode/1up) (printed 139)
+
+  > regards him as son of the sun (or of Osiris and Isis
+
+  ✅ Found word for word on scan page 169.
+
+  > whence "Min, fair of face,"
+
+  ✅ Found word for word on scan page 169.
+
+✅ **Checker: supported** (2026-12-28).
+
 #### <a id="st-four-sons"></a>`four-sons`
 
 <strong>Children: Four sons of Horus<sup>→ glossary:four-sons-of-horus</sup> · otherParent: `horus-consort`</strong>
@@ -616,7 +632,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 #### <a id="st-summary-2"></a>`summary-2`
 
-<strong>She is the daughter of the earth god Geb and the sky goddess Nut.</strong>
+<strong>She is the daughter of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>.</strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -638,7 +654,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 327.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-summary-3"></a>`summary-3`
 
@@ -1588,7 +1604,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 ### <a id="var-v-shu"></a>Variant `v-shu`: Daughter of Shu and Tefnut
 
-Differs from [`summary-2`](#st-summary-2) (Summary): She is the daughter of the earth god Geb and the sky goddess Nut.
+Differs from [`summary-2`](#st-summary-2) (Summary): She is the daughter of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>.
 
 Main version: rank 21 (`legends-of-the-gods`). This variant: rank 21 (`legends-of-the-gods`). Both rest on the same source.
 
@@ -1596,7 +1612,7 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
 #### <a id="st-v-shu-1"></a>`v-shu-1`
 
-<strong>Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.</strong>
+<strong>Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut.</strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -1626,13 +1642,13 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-25): “The same creation story” points to nothing: the page has not spoken of a creation story, and a variant names its source (guide, section 7). Recommended: “Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.” The two passages cited carry it. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
 ### <a id="var-v-thoth"></a>Variant `v-thoth`: Daughter of Thoth
 
-Differs from [`summary-2`](#st-summary-2) (Summary): She is the daughter of the earth god Geb and the sky goddess Nut.
+Differs from [`summary-2`](#st-summary-2) (Summary): She is the daughter of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>.
 
 Main version: rank 21 (`legends-of-the-gods`). This variant: rank 23 (`isis-and-osiris`). ✅ The main version has the higher-ranked source.
 
@@ -1694,7 +1710,7 @@ Main version: rank 21 (`legends-of-the-gods`). This variant: rank 27 (`diodorus`
 
 #### <a id="st-v-titans-1"></a>`v-titans-1`
 
-<strong>Diodorus, a Greek writer, says that the <ins>Titans</ins><sup>→ glossary:titans</sup> kill Horus and that Isis raises him with a medicine she has found.</strong>
+<strong>Diodorus, a Greek writer, says that the <ins>Titans</ins><sup>→ greek/titans</sup> kill Horus and that Isis raises him with a medicine she has found.</strong>
 
 - Diodorus, *Historical Library*, book 1, p. 31, trans. Booth<br>source `diodorus` · rank 27 · group A · volume `diodorus-1` · [scan page 34](https://archive.org/details/historicallibra01bootgoog/page/n33/mode/1up) (printed 32)
 
@@ -1702,7 +1718,7 @@ Main version: rank 21 (`legends-of-the-gods`). This variant: rank 27 (`diodorus`
 
   ✅ Found word for word on scan page 34.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-25): The variant stands against stung-8 (Horus lives), and in that Diodorus agrees. What he tells differently is the cure: a medicine of Isis, not the spells of Thoth. Recommended: \`of: stung-7\`. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
@@ -2048,7 +2064,6 @@ Entries this page links to that are reviewed on another sheet:
 - [`glossary:four-sons-of-horus`](horus.en.md#g-four-sons-of-horus) Four sons of Horus: approved by the checks on 2026-12-25
 - [`glossary:byblos`](anubis.en.md#g-byblos) Byblos: approved by the checks on 2026-12-25
 - [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
-- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -2072,7 +2087,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/isis` | `en` | `sha256:a81a37a3b9796bee7c5425eb2593e875f76fb16fad72ca6a3e1b9a99b62a0eb2` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/isis` | `en` | `sha256:8b63178472c9c93498b92a0ceb22ebf50ae8cc6832101066f74c52837cfdd62a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:sistrum` | `en` | `sha256:feaa2e4da7528649e4426b96e93c02fe2ffcd1d976c208c9825b9178cfcbe9de`<br>recorded with `with: egyptian/isis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:isis-statue-met` | `en` | `sha256:8e3119f72013db01364a64bea43849ad5f1a8c2e7657802db2fa7b7312efe579` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

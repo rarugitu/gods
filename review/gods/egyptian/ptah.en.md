@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/ptah`, [`content/gods/egyptian/ptah.yaml`](../../../content/gods/egyptian/ptah.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 45 (32 sentences, 3 domains, 2 symbols, 8 relatives)
-- **Checker's verdicts:** 45 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 48 (34 sentences, 3 domains, 2 symbols, 9 relatives)
+- **Checker's verdicts:** 48 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 132; 132 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:506962c173ba3230edc89af3de3e76c4c8e1dea8c33ea5859f9dafcc1dc495ac`
+- **Quoted passages:** 139; 139 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:2ce8c02ecf5cf4e8cd7f3f5b1e098ddb736854997cd67a093ac6793f60bc7b32`
 
 ## <a id="contents"></a>Contents
 
@@ -346,6 +346,26 @@ Belongs to the variant [`v-nefertem`](#var-v-nefertem), not to the main version.
 
 ✅ **Checker: supported** (2026-12-26).
 
+#### <a id="st-atum"></a>`atum`
+
+<strong>Children: Atum<sup>→ egyptian/atum</sup> · otherParent: `none`</strong>
+
+Belongs to the variant [`v-atum`](#var-v-atum), not to the main version.
+
+- Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 45<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 69](https://archive.org/details/developmentofrel00brea/page/n68/mode/1up) (printed 45)
+
+  > fashioned all gods, even Atum and his ennead
+
+  ✅ Found word for word on scan page 69.
+
+- Müller, *Egyptian Mythology*, p. 220<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 254](https://archive.org/details/themythologyofal12alexuoft/page/n253/mode/1up) (printed 220)
+
+  > Ptah-Nuu as the father and Ptah-Nekhbet as the mother (!) of Atum
+
+  ✅ Found word for word on scan page 254.
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-summary"></a>Summary
@@ -546,7 +566,7 @@ Belongs to the variant [`v-nefertem`](#var-v-nefertem), not to the main version.
 
 #### <a id="st-heart-4"></a>`heart-4`
 
-<strong>Even the creator god Atum says that Ptah shaped the gods and that all things came from him.</strong>
+<strong>Even the creator god <ins>Atum</ins><sup>→ egyptian/atum</sup> says that Ptah shaped the gods and that all things came from him.</strong>
 
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 45<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 69](https://archive.org/details/developmentofrel00brea/page/n68/mode/1up) (printed 45)
 
@@ -564,7 +584,7 @@ Belongs to the variant [`v-nefertem`](#var-v-nefertem), not to the main version.
 
   ✅ Found word for word on scan page 175.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-heart-5"></a>`heart-5`
 
@@ -866,6 +886,52 @@ Relatives that belong to this variant: [`bastet`](#st-bastet), [`nefertem-bastet
 
 ✅ **Checker: supported** (2026-12-26).
 
+### <a id="var-v-atum"></a>Variant `v-atum`: Maker of Atum
+
+Differs from [`nefertem`](#st-nefertem) (Relatives): Children: Nefertem<sup>→ egyptian/nefertem, no page yet</sup> · otherParent: `sekhmet`
+
+Main version: rank 31 (`gods-of-the-egyptians`). This variant: rank 32 (`breasted`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`atum`](#st-atum).
+
+#### <a id="st-v-atum-1"></a>`v-atum-1`
+
+<strong>The priests of Memphis, Breasted writes, taught that all gods, even Atum, were made by Ptah, their own god.</strong>
+
+- Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 43<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 67](https://archive.org/details/developmentofrel00brea/page/n66/mode/1up) (printed 43)
+
+  > It was the priests of Ptah, the master craftsman of the gods, whose temple was at Memphis
+
+  ✅ Found word for word on scan page 67.
+
+- Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 45<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 69](https://archive.org/details/developmentofrel00brea/page/n68/mode/1up) (printed 45)
+
+  > fashioned all gods, even Atum and his ennead
+
+  ✅ Found word for word on scan page 69.
+
+  > Then Ptah was satisfied, after he had made all things and every divine word
+
+  ✅ Found word for word on scan page 69.
+
+✅ **Checker: supported** (2026-12-28).
+
+#### <a id="st-v-atum-2"></a>`v-atum-2`
+
+<strong>In their text, Müller writes, one form of Ptah is the father of Atum and another is his mother.</strong>
+
+- Müller, *Egyptian Mythology*, p. 220<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 254](https://archive.org/details/themythologyofal12alexuoft/page/n253/mode/1up) (printed 220)
+
+  > Ptah, the local deity of Memphis
+
+  ✅ Found word for word on scan page 254.
+
+  > Ptah-Nuu as the father and Ptah-Nekhbet as the mother (!) of Atum
+
+  ✅ Found word for word on scan page 254.
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-section-worship"></a>Worship
@@ -1130,7 +1196,7 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:apis`](osiris.en.md#g-apis) Apis bull: approved by the checks on 2026-12-25
-- [`glossary:ennead`](osiris.en.md#g-ennead) Ennead: approved by the checks on 2026-12-25
+- [`glossary:ennead`](osiris.en.md#g-ennead) Ennead: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1146,7 +1212,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ptah` | `en` | `sha256:506962c173ba3230edc89af3de3e76c4c8e1dea8c33ea5859f9dafcc1dc495ac` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/ptah` | `en` | `sha256:2ce8c02ecf5cf4e8cd7f3f5b1e098ddb736854997cd67a093ac6793f60bc7b32` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:ptah-statuette-met` | `en` | `sha256:c2acf55f92d107c1ecac18d03d47e3639027730719f436fbd312843de7590c8b` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/ptah en` prints it from the content file.

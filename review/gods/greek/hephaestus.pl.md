@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 50 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:8376a3dbb2c4c997744543d683f06edaf6d68abf846d22caa9f00d56a2957f2c`
+- **Fingerprint of the Polish text:** `sha256:5ffacfe270045e69f4a01323c648d0d7db55a9a7ff76a51ffed622e2668e4bef`
 
 ## <a id="contents"></a>Contents
 
@@ -96,7 +96,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-birth-1"></a>`birth-1` | Very angry and at odds with <ins>Zeus</ins><sup>→ greek/zeus</sup>, her husband, <ins>Hera</ins><sup>→ greek/hera</sup> bears Hephaestus without union with Zeus. | <ins>Hera</ins><sup>→ greek/hera</sup>, bardzo rozgniewana na swojego męża, <ins>Zeusa</ins><sup>→ greek/zeus</sup>, i skłócona z nim, rodzi Hefajstosa, nie łącząc się z Zeusem. |
 | <a id="st-birth-2"></a>`birth-2` | In the <em>Iliad</em>, Hephaestus says that he fell far by the will of his mother, who wished to hide him because he was lame. | W <em>Iliadzie</em> Hefajstos mówi, że spadł daleko – z woli swojej matki, która chciała go ukryć, ponieważ był kulawy. |
-| <a id="st-birth-3"></a>`birth-3` | The goddess Thetis, one of the daughters of the sea, and Eurynome, a daughter of Ocean, took him in, he says. | Mówi, że przygarnęły go bogini Tetyda, jedna z córek morza, i Eurynome, córka Okeanosa. |
+| <a id="st-birth-3"></a>`birth-3` | The goddess <ins>Thetis</ins><sup>→ greek/thetis</sup>, one of the daughters of the sea, and Eurynome, a daughter of Ocean, took him in, he says. | Mówi, że przygarnęły go bogini <ins>Tetyda</ins><sup>→ greek/thetis</sup>, jedna z córek morza, i Eurynome, córka Okeanosa. |
 | <a id="st-birth-4"></a>`birth-4` | For nine years, he says, unknown to other gods and to mortals, he forged brooches and necklaces with them in their cave. | Jak opowiada, przez dziewięć lat bez wiedzy innych bogów i śmiertelnych wykuwał u nich w jaskini zapinki i naszyjniki. |
 | <a id="st-birth-5"></a>`birth-5` | In the <em>Homeric Hymns</em>, Hera says that she cast him out with her own hands, and that he fell into the great sea. | W <em>Hymnach homeryckich</em> Hera mówi, że wyrzuciła go własnymi rękami, a on wpadł do wielkiego morza. |
 | <a id="st-birth-6"></a>`birth-6` | Smith's <em>Dictionary</em> reports accounts in which he punishes his mother with a golden chair and releases her only when <ins>Dionysus</ins><sup>→ greek/dionysus</sup> persuades him. | <em>Słownik</em> Smitha przytacza przekazy, w których karze on matkę złotym krzesłem i uwalnia ją dopiero wtedy, gdy nakłoni go do tego <ins>Dionizos</ins><sup>→ greek/dionysus</sup>. |
@@ -138,7 +138,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-net-1"></a>`net-1` | In the <em>Odyssey</em>, the minstrel Demodocus sings of <ins>Ares</ins><sup>→ greek/ares</sup> and <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>, who lie together secretly in the house of her husband Hephaestus. | W <em>Odysei</em> pieśniarz Demodokos śpiewa o <ins>Aresie</ins><sup>→ greek/ares</sup> i <ins>Afrodycie</ins><sup>→ greek/aphrodite</sup>, którzy potajemnie dzielą łoże w domu jej męża, Hefajstosa. |
-| <a id="st-net-2"></a>`net-2` | Helius, the god of the sun, has seen them and brings Hephaestus the news. | Widział ich Helios, bóg słońca, i przynosi Hefajstosowi tę wieść. |
+| <a id="st-net-2"></a>`net-2` | <ins>Helios</ins><sup>→ greek/helios</sup>, the god of the sun, has seen them and brings Hephaestus the news. | Widział ich <ins>Helios</ins><sup>→ greek/helios</sup>, bóg słońca, i przynosi Hefajstosowi tę wieść. |
 | <a id="st-net-3"></a>`net-3` | Hephaestus forges bonds that cannot be broken and hangs them about his bed, so fine that not even a god can see them. | Hefajstos wykuwa więzy, których nie da się zerwać, i rozwiesza je wokół swojego łoża – tak cienkie, że nawet bóg nie może ich zobaczyć. |
 | <a id="st-net-4"></a>`net-4` | He pretends to leave for Lemnos, and when Ares and Aphrodite lie down, the bonds hold them so that they cannot stir. | Udaje, że wyrusza na Lemnos, a gdy Ares i Afrodyta się kładą, więzy trzymają ich tak, że nie mogą się poruszyć. |
 | <a id="st-net-5"></a>`net-5` | Hephaestus calls the gods to look, and says that Aphrodite scorns him because he is lame. | Hefajstos wzywa bogów, by popatrzyli, i mówi, że Afrodyta gardzi nim, ponieważ jest kulawy. |
@@ -153,7 +153,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-crafts-1"></a>`crafts-1` | In the <em>Homeric Hymns</em>, Hephaestus and <ins>Athena</ins><sup>→ greek/athena</sup> teach crafts to people, who before then lived in caves like wild beasts. | W <em>Hymnach homeryckich</em> Hefajstos i <ins>Atena</ins><sup>→ greek/athena</sup> uczą rzemiosł ludzi, którzy przedtem żyli w jaskiniach jak dzikie zwierzęta. |
 | <a id="st-crafts-2"></a>`crafts-2` | According to Smith's <em>Dictionary</em>, the two gods had temples and festivals in common at Athens. | Według <em>Słownika</em> Smitha oboje bogowie mieli w Atenach wspólne świątynie i święta. |
 | <a id="st-crafts-3"></a>`crafts-3` | Zeus has him shape a maiden, Pandora, out of earth as an evil for men; the story is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Zeus każe mu ulepić z ziemi dziewczynę, Pandorę, jako zło dla ludzi; można o tym przeczytać na stronie <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
-| <a id="st-crafts-4"></a>`crafts-4` | In Apollodorus, Zeus also orders him to nail Prometheus, who has given men fire, to Mount Caucasus. | U Apollodorosa Zeus każe mu też przybić do góry Kaukaz Prometeusza, który dał ludziom ogień. |
+| <a id="st-crafts-4"></a>`crafts-4` | In Apollodorus, Zeus also orders him to nail <ins>Prometheus</ins><sup>→ greek/prometheus</sup>, who has given men fire, to Mount Caucasus. | U Apollodorosa Zeus każe mu też przybić do góry Kaukaz <ins>Prometeusza</ins><sup>→ greek/prometheus</sup>, który dał ludziom ogień. |
 | <a id="st-crafts-5"></a>`crafts-5` | Some, Apollodorus says, call Erichthonius, a king of Athens, a son of Hephaestus and Atthis, others of Hephaestus and <ins>Athena</ins><sup>→ greek/athena</sup>. | Niektórzy, mówi Apollodoros, nazywają Erichtoniosa, króla Aten, synem Hefajstosa i Attydy, a inni synem Hefajstosa i <ins>Ateny</ins><sup>→ greek/athena</sup>. |
 | <a id="st-crafts-6"></a>`crafts-6` | In the second story, Athena refuses Hephaestus, and the child comes out of the ground. | W drugiej opowieści Atena odtrąca Hefajstosa, a dziecko wychodzi z ziemi. |
 
@@ -321,7 +321,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-achilles"></a>Achilles (`glossary:achilles`)
 
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 |   | English | Polish |
 |---|---|---|
@@ -329,7 +329,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 |   | English | Polish |
 |---|---|---|
-| <a id="g-achilles--g1"></a>`g1` | Achilles is the son of Peleus, a mortal, and the sea goddess Thetis. | Achilles jest synem Peleusa, śmiertelnika, i morskiej bogini Tetydy. |
+| <a id="g-achilles--g1"></a>`g1` | Achilles is the son of Peleus, a mortal, and the sea goddess <ins>Thetis</ins><sup>→ greek/thetis</sup>. | Achilles jest synem Peleusa, śmiertelnika, i morskiej bogini <ins>Tetydy</ins><sup>→ greek/thetis</sup>. |
 | <a id="g-achilles--g2"></a>`g2` | He fights for the Achaeans in the war against <ins>Troy</ins><sup>→ glossary:troy</sup>, and the <em>Iliad</em> sings of his wrath. | Walczy po stronie Achajów w wojnie z <ins>Troją</ins><sup>→ glossary:troy</sup>, a <em>Iliada</em> opiewa jego gniew. |
 | <a id="g-achilles--g3"></a>`g3` | In Apollodorus, Paris, a son of the Trojan king Priam, and <ins>Apollo</ins><sup>→ greek/apollo</sup> shoot him in the ankle with an arrow. | U Apollodorosa Parys, syn trojańskiego króla Priama, i <ins>Apollo</ins><sup>→ greek/apollo</sup> trafiają go strzałą w kostkę. |
 
@@ -345,8 +345,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hephaestus` | `pl` | `sha256:8376a3dbb2c4c997744543d683f06edaf6d68abf846d22caa9f00d56a2957f2c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `glossary:achilles` | `pl` | `sha256:2ee13bf792ccf9bd09104254fd58cb6c32ccfeeacecfc028fb0a00729c49e57e`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hephaestus` | `pl` | `sha256:5ffacfe270045e69f4a01323c648d0d7db55a9a7ff76a51ffed622e2668e4bef` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:achilles` | `pl` | `sha256:f0545a6031c7a1cd13ef9c31a7dbd49886e83cf5582785ceab6f37ea6a4a30b0`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hephaestus-etching-met` | `pl` | `sha256:bdd117d7fc56b3d62063bcac209138c5bdfdaef3ebd78cd9229c91ece9ac5e26` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hephaestus pl` prints it from the content file.

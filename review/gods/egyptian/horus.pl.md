@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](horus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/horus`, [`content/gods/egyptian/horus.yaml`](../../../content/gods/egyptian/horus.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 64 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:57e60718418897c406b8bd9a0ab259c1438e48eb497dc83c2220eb5006e1b654`
+- **Fingerprint of the Polish text:** `sha256:3c9e667341c179cbe57d6483eae2fd65842610af76bc23d86ef342f0aafe0b8c`
 
 ## <a id="contents"></a>Contents
 
@@ -120,7 +120,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-suit-2"></a>`suit-2` | Horus pulls the crown from his mother’s head, as told on the page of <ins>Isis</ins><sup>→ egyptian/isis</sup>. | Horus ściąga matce koronę z głowy, o czym można przeczytać na stronie <ins>Izydy</ins><sup>→ egyptian/isis</sup>. |
 | <a id="st-suit-3"></a>`suit-3` | Set then goes to law against Horus and accuses him of being born out of wedlock. | Potem Set wytacza Horusowi sprawę i zarzuca mu, że urodził się poza małżeństwem. |
 | <a id="st-suit-4"></a>`suit-4` | <ins>Thoth</ins><sup>→ egyptian/thoth</sup> speaks for the defence, and the gods judge Horus to be a lawful son. | <ins>Thot</ins><sup>→ egyptian/thoth</sup> występuje jako obrońca, a bogowie uznają Horusa za prawowitego syna. |
-| <a id="st-suit-5"></a>`suit-5` | In an Egyptian text quoted by Breasted, the earth god Geb makes Set king of Upper Egypt and Horus king of Lower Egypt. | W egipskim tekście przytoczonym przez Breasteda bóg ziemi Geb czyni Seta królem Górnego Egiptu, a Horusa królem Dolnego Egiptu. |
+| <a id="st-suit-5"></a>`suit-5` | In an Egyptian text quoted by Breasted, the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> makes Set king of Upper Egypt and Horus king of Lower Egypt. | W egipskim tekście przytoczonym przez Breasteda bóg ziemi <ins>Geb</ins><sup>→ egyptian/geb</sup> czyni Seta królem Górnego Egiptu, a Horusa królem Dolnego Egiptu. |
 | <a id="st-suit-6"></a>`suit-6` | Then it seems wrong to Geb that the two shares are equal. | Potem Gebowi wydaje się niesłuszne, że oba udziały są równe. |
 | <a id="st-suit-7"></a>`suit-7` | He gives his heritage to Horus, the son of his first-born son, and Horus unites the land. | Oddaje swoje dziedzictwo Horusowi, synowi swojego pierworodnego syna, a Horus jednoczy kraj. |
 
@@ -398,7 +398,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/horus` | `pl` | `sha256:57e60718418897c406b8bd9a0ab259c1438e48eb497dc83c2220eb5006e1b654` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/horus` | `pl` | `sha256:3c9e667341c179cbe57d6483eae2fd65842610af76bc23d86ef342f0aafe0b8c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:abydos` | `pl` | `sha256:4d7ac3a9f916335a6e2a66f5995f9370196a7065e5c6004d356beb0215df2d5e`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:eye-of-horus` | `pl` | `sha256:1c74301faad4ad1e28bb9c132dd4b70c2520c881c00740b5d07e3b3182da07e1`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:four-sons-of-horus` | `pl` | `sha256:8d031c82a3079aeebb3cd01e7d3e40ee78e811c582706e5885a3f6dee9c8a9aa`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

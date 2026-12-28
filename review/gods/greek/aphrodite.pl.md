@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](aphrodite.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/aphrodite`, [`content/gods/greek/aphrodite.yaml`](../../../content/gods/greek/aphrodite.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 63 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:aed56bba4482637b2518e5f3672c34fa525ceb7d4c26ad75c0a3b5b6d7c2a3dd`
+- **Fingerprint of the Polish text:** `sha256:0cea111b2bd7236a4b33957f8f84cf83b6c4dc96956cb367c8952ca31651ee4d`
 
 ## <a id="contents"></a>Contents
 
@@ -94,7 +94,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-birth-1"></a>`birth-1` | In the <em>Theogony</em>, Cronos cuts off the members of his father Heaven with a sickle and throws them into the sea. | W <em>Teogonii</em> Kronos odcina sierpem członki swojego ojca, Nieba, i wrzuca je do morza. |
+| <a id="st-birth-1"></a>`birth-1` | In the <em>Theogony</em>, <ins>Cronos</ins><sup>→ greek/cronos</sup> cuts off the members of his father Heaven with a sickle and throws them into the sea. | W <em>Teogonii</em> <ins>Kronos</ins><sup>→ greek/cronos</sup> odcina sierpem członki swojego ojca, Nieba, i wrzuca je do morza. |
 | <a id="st-birth-2"></a>`birth-2` | White foam spreads around the immortal flesh, and in the foam a maiden grows. | Wokół nieśmiertelnego ciała rozchodzi się biała piana, a w tej pianie rośnie dziewczyna. |
 | <a id="st-birth-3"></a>`birth-3` | She first draws near the island of Cythera and then steps ashore on Cyprus, where grass grows up beneath her feet. | Najpierw zbliża się do wyspy Cytera, a potem wychodzi na brzeg Cypru, gdzie pod jej stopami wyrasta trawa. |
 | <a id="st-birth-4"></a>`birth-4` | Gods and people call her Aphrodite, Hesiod explains, because she grew amid the foam, and Cytherea because she reached Cythera. | Bogowie i ludzie, wyjaśnia Hezjod, nazywają ją Afrodytą, ponieważ wyrosła wśród piany, a Cytereą, ponieważ dotarła do Cytery. |
@@ -148,7 +148,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-adonis-1"></a>`adonis-1` | Apollodorus repeats a story of the poet Panyasis about Smyrna, an Assyrian king's daughter who does not honour Aphrodite. | Apollodoros powtarza opowieść poety Panyasisa o Smyrnie, córce asyryjskiego króla, która nie oddaje czci Afrodycie. |
 | <a id="st-adonis-2"></a>`adonis-2` | Through the wrath of the goddess, Smyrna conceives a passion for her own father and shares his bed without his knowledge. | Gniew bogini sprawia, że Smyrna zaczyna pałać namiętnością do własnego ojca i dzieli z nim łoże bez jego wiedzy. |
 | <a id="st-adonis-3"></a>`adonis-3` | When he finds out, he pursues her with a sword, and the gods turn her into a myrrh tree, from which Adonis is born. | Gdy ojciec to odkrywa, ściga ją z mieczem, a bogowie zamieniają ją w drzewo mirrowe, z którego rodzi się Adonis. |
-| <a id="st-adonis-4"></a>`adonis-4` | Because the child is beautiful, Aphrodite hides him in a chest and entrusts him to Persephone, whom <ins>Hades</ins><sup>→ greek/hades</sup> once carried off. | Ponieważ dziecko jest piękne, Afrodyta ukrywa je w skrzyni i powierza Persefonie, którą niegdyś porwał <ins>Hades</ins><sup>→ greek/hades</sup>. |
+| <a id="st-adonis-4"></a>`adonis-4` | Because the child is beautiful, Aphrodite hides him in a chest and entrusts him to <ins>Persephone</ins><sup>→ greek/persephone</sup>, whom <ins>Hades</ins><sup>→ greek/hades</sup> once carried off. | Ponieważ dziecko jest piękne, Afrodyta ukrywa je w skrzyni i powierza <ins>Persefonie</ins><sup>→ greek/persephone</sup>, którą niegdyś porwał <ins>Hades</ins><sup>→ greek/hades</sup>. |
 | <a id="st-adonis-5"></a>`adonis-5` | Persephone will not give him back, and the case comes before Zeus. | Persefona nie chce oddać Adonisa i sprawa trafia przed Zeusa. |
 | <a id="st-adonis-6"></a>`adonis-6` | He divides the year into three parts: Adonis is to spend one with Persephone, one with Aphrodite and one by himself. | Dzieli on rok na trzy części: jedną Adonis ma spędzać z Persefoną, jedną z Afrodytą, a jedną sam. |
 | <a id="st-adonis-7"></a>`adonis-7` | Adonis gives his own share to Aphrodite too, but later a boar kills him while he is hunting. | Adonis oddaje Afrodycie także swoją własną część, ale później, podczas polowania, zabija go dzik. |
@@ -374,7 +374,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/aphrodite` | `pl` | `sha256:aed56bba4482637b2518e5f3672c34fa525ceb7d4c26ad75c0a3b5b6d7c2a3dd` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/aphrodite` | `pl` | `sha256:0cea111b2bd7236a4b33957f8f84cf83b6c4dc96956cb367c8952ca31651ee4d` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:aeneas` | `pl` | `sha256:97ce76ba38cd5304201d19cec617aceeb45c52e8903bbeaa6e7793a4cfbdd612`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:cadmus` | `pl` | `sha256:43c6a59b4e47cd0b05c831e0002170b68f2fd7680e0926a6b511ece537aeffb0`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:diomedes` | `pl` | `sha256:8b8eb2b6dedfb0b91e1bcced7af4b658d1a2870f60f8ca6aa25c1ef1a320582d`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

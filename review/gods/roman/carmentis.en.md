@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/carmentis`, [`content/gods/roman/carmentis.yaml`](../../../content/gods/roman/carmentis.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 35 (27 sentences, 3 domains, 3 relatives, 2 cited name forms)
 - **Checker's verdicts:** 33 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -156,8 +156,6 @@ Name forms that carry a citation:
 
 <strong>Unions: Mercury<sup>→ roman/mercury</sup></strong>
 
-The page of the relative does not record this. Reason given: The page of Mercury was approved before this page was written.
-
 - Virgil, *Aeneid* 8\.138–139, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 83](https://archive.org/details/virgil0002hrus/page/n82/mode/1up) (printed 71)
 
   > Your sire is Mercury, whom fair Maia conceived and bore on Cyllene’s cold peak
@@ -191,8 +189,6 @@ The page of the relative does not record this. Reason given: The page of Mercury
 #### <a id="st-child-evander"></a>`child-evander`
 
 <strong>Children: Evander<sup>→ glossary:evander</sup> · otherParent: `consort-mercury`</strong>
-
-The page of the relative does not record this. Reason given: The page of Mercury was approved before this page was written.
 
 - Virgil, *Aeneid* 8\.333–336, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 95](https://archive.org/details/virgil0002hrus/page/n94/mode/1up) (printed 83)
 
@@ -362,7 +358,7 @@ The page of the relative does not record this. Reason given: The page of Mercury
 
   ✅ Found word for word on scan page 71.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Every land is to the brave his country, as to the fish the sea, as to the bird <strong>whatever</strong> place stands open in the void world.
 
@@ -830,7 +826,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:carmentis-woodcut-seville`, [`content/images/carmentis-woodcut-seville.yaml`](../../../content/images/carmentis-woodcut-seville.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/carmentis-woodcut-seville.jpg" alt="Printed book page with two woodcut medallions above the text: a woman with long, curling hair and a young man face each other. Nicostrata, called Carmentis, and Evander." width="360">
 

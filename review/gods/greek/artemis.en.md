@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/artemis`, [`content/gods/greek/artemis.yaml`](../../../content/gods/greek/artemis.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 63 (51 sentences, 4 domains, 3 symbols, 5 relatives)
 - **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 146; 146 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:8000e37c3310f42088ab7a90a6d6887b79f2074a7f02eb307ff8ca444c69b3f0`
+- **Fingerprint of the English text and its evidence:** `sha256:35ad960e4d3e53f207aa87d7074fa05a094fa91cc7420da1b73d50fb1535f6d7`
 
 ## <a id="contents"></a>Contents
 
@@ -188,7 +188,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-leto"></a>`parent-leto`
 
-<strong>Parents: Leto<sup>→ greek/leto, no page yet</sup></strong>
+<strong>Parents: Leto<sup>→ greek/leto</sup></strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -244,7 +244,7 @@ The page of the relative does not record this. Reason given: One line of Smith's
 
 #### <a id="st-s1"></a>`s1`
 
-<strong>Artemis is a daughter of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess Leto and the sister of <ins>Apollo</ins><sup>→ greek/apollo</sup>.</strong>
+<strong>Artemis is a daughter of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess <ins>Leto</ins><sup>→ greek/leto</sup> and the sister of <ins>Apollo</ins><sup>→ greek/apollo</sup>.</strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -262,7 +262,7 @@ The page of the relative does not record this. Reason given: One line of Smith's
 
   ✅ Found word for word on scan page 387.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s2"></a>`s2`
 
@@ -430,7 +430,7 @@ The page of the relative does not record this. Reason given: One line of Smith's
 
 #### <a id="st-huntress-6"></a>`huntress-6`
 
-<strong>Afterwards she hangs up her bow in her brother's house at <ins>Delphi</ins><sup>→ glossary:delphi</sup> and leads the dance of the Muses and the Graces, daughters of Zeus.</strong>
+<strong>Afterwards she hangs up her bow in her brother's house at <ins>Delphi</ins><sup>→ glossary:delphi</sup> and leads the dance of the <ins>Muses</ins><sup>→ greek/muses</sup> and the Graces, daughters of Zeus.</strong>
 
 - Hesiod, *Theogony* 907–917, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -452,7 +452,7 @@ The page of the relative does not record this. Reason given: One line of Smith's
 
   ✅ Found word for word on scan page 509.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-huntress-7"></a>`huntress-7`
 
@@ -734,7 +734,7 @@ The page of the relative does not record this. Reason given: One line of Smith's
 
 #### <a id="st-hunters-1"></a>`hunters-1`
 
-<strong>In the <em>Odyssey</em>, the goddess Calypso complains that the gods begrudged Dawn her love for the mortal Orion.</strong>
+<strong>In the <em>Odyssey</em>, the goddess Calypso complains that the gods begrudged <ins>Dawn</ins><sup>→ greek/eos</sup> her love for the mortal Orion.</strong>
 
 - Homer, *Odyssey* 5\.116–124, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 203](https://archive.org/details/odyssey01home/page/n200/mode/1up) (printed 179)
 
@@ -750,7 +750,7 @@ The page of the relative does not record this. Reason given: One line of Smith's
 
   ✅ Found word for word on scan page 203.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-hunters-2"></a>`hunters-2`
 
@@ -1120,7 +1120,7 @@ The page of the relative does not record this. Reason given: One line of Smith's
 
 ### <a id="var-v-demeter"></a>Variant `v-demeter`: Demeter as the mother of Artemis
 
-Differs from [`parent-leto`](#st-parent-leto) (Relatives): Parents: Leto<sup>→ greek/leto, no page yet</sup>
+Differs from [`parent-leto`](#st-parent-leto) (Relatives): Parents: Leto<sup>→ greek/leto</sup>
 
 Main version: rank 1 (`hesiod`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
@@ -1299,9 +1299,9 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:delos`](apollo.en.md#g-delos) Delos: approved by the checks on 2026-12-24
+- [`glossary:delos`](apollo.en.md#g-delos) Delos: approved by the checks on 2026-12-28
 - [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 - [`glossary:semele`](dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-26
@@ -1332,7 +1332,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/artemis` | `en` | `sha256:8000e37c3310f42088ab7a90a6d6887b79f2074a7f02eb307ff8ca444c69b3f0` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/artemis` | `en` | `sha256:35ad960e4d3e53f207aa87d7074fa05a094fa91cc7420da1b73d50fb1535f6d7` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:artemis-statuette-met` | `en` | `sha256:bd60c9ea53ba7d8203d14186dcd95668e78e97f3f715c0b93e871ff9b4a19376` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/artemis en` prints it from the content file.

@@ -8,10 +8,10 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Sentences:** 40 · **texts without a Polish form:** 0
+- **Sentences:** 41 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:fa903169435a699caef97e11c1c09cb676641126a467f10210045c20d8406e6e`
+- **Fingerprint of the Polish text:** `sha256:aadfbf79d02ef3f0d3eb45906ebcad035bc22abd595728adb9546de1ebc72370`
 
 ## <a id="contents"></a>Contents
 
@@ -37,7 +37,6 @@ Nothing on this sheet is marked for attention.
 | Symbol `ichneumon` | Ichneumon | ichneumon |
 | Relative `ptah` | Ptah | Ptah |
 | Relative `iusaaset` | Iusaaset | Iusaaset |
-| Relative `rennutet` | Rennutet | Rennutet |
 | Relative `shu` | Shu | Szu |
 | Relative `tefnut` | Tefnut | Tefnut |
 | Title of the myth `beginning` | Alone in the first waters | Sam w pierwotnych wodach |
@@ -117,6 +116,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-questions-5"></a>`questions-5` | In Naville’s translation the answer goes on: the speaker will deface all he has done, and the earth will become water again. | W przekładzie Naville’a odpowiedź ma dalszy ciąg: mówiący zniszczy wszystko, co uczynił, a ziemia znów stanie się wodą. |
 | <a id="st-questions-6"></a>`questions-6` | The speaker will remain with <ins>Osiris</ins><sup>→ egyptian/osiris</sup> and take the form of a serpent that no man will know and no god will see. | Mówiący pozostanie z <ins>Ozyrysem</ins><sup>→ egyptian/osiris</sup> i przybierze postać węża, którego żaden człowiek nie pozna i żaden bóg nie zobaczy. |
 | <a id="st-questions-7"></a>`questions-7` | This seems to be only a threat of the sun god under his name of Atum, the scholar Müller writes. | Wydaje się, pisze uczony Müller, że to tylko groźba boga słońca pod imieniem Atum. |
+| <a id="st-questions-8"></a>`questions-8` | In another chapter of the <em>Book of the Dead</em>, Budge’s translation makes the goddess Rennutet the first-born of Atum, while in Naville’s she conceived him. | W innym rozdziale <em>Księgi Umarłych</em> przekład Budge’a czyni boginię Rennutet pierworodną Atuma, a w przekładzie Naville’a to ona go poczęła. |
 
 ### Variant: Father of Shu and Tefnut
 
@@ -179,7 +179,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | Müller, *Egyptian Mythology*, p. 220 | Müller, *Egyptian Mythology*, s. 220 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 354 | Budge, *The Gods of the Egyptians, t. 1*, s. 354 |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 88 | Budge, *The Gods of the Egyptians, t. 2*, s. 88 |
-| *The Book of the Dead*, ch. 170, p. 579, trans. Budge | *Księga Umarłych*, rozdz. 170, s. 579, przeł. Budge (ang.) |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 77 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 77 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 76 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 76 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 42 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 42 |
@@ -195,6 +194,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead*, ch. 175, p. 598, trans. Budge | *Księga Umarłych*, rozdz. 175, s. 598, przeł. Budge (ang.) |
 | *The Egyptian Book of the Dead*, ch. 175, p. 357, trans. Naville | *Egipska Księga Umarłych*, rozdz. 175, s. 357, przeł. Naville (ang.) |
 | Müller, *Egyptian Mythology*, pp. 72–73 | Müller, *Egyptian Mythology*, s. 72–73 |
+| *The Book of the Dead*, ch. 170, p. 579, trans. Budge | *Księga Umarłych*, rozdz. 170, s. 579, przeł. Budge (ang.) |
+| *The Egyptian Book of the Dead*, ch. 170, p. 346, trans. Naville | *Egipska Księga Umarłych*, rozdz. 170, s. 346, przeł. Naville (ang.) |
 | *Legends of the Gods (Budge)*, p. lviii | *Legends of the Gods (Budge)*, s. lviii |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 43 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 43 |
 | Müller, *Egyptian Mythology*, pp. 27–28 | Müller, *Egyptian Mythology*, s. 27–28 |
@@ -264,7 +265,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/atum` | `pl` | `sha256:fa903169435a699caef97e11c1c09cb676641126a467f10210045c20d8406e6e` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `egyptian/atum` | `pl` | `sha256:aadfbf79d02ef3f0d3eb45906ebcad035bc22abd595728adb9546de1ebc72370` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:atum-stela-met` | `pl` | `sha256:8f90d146934c96e60c68cfa3d4ab4c56faaaab468b867e66cc13de02760ba6d1` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/atum pl` prints it from the content file.
