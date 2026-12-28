@@ -804,7 +804,7 @@ myths:
       - id: clothes-5
         text:
           en: Hercules pushes him out of the bed, and all who see him laugh.
-          pl: "Herkules wypycha go z łoża, a wszyscy, którzy widzą Fauna, śmieją się."
+          pl: "Herkules wypycha Fauna z łoża, a wszyscy, którzy go widzą, śmieją się."
         cites:
           - source: fasti
             passage: 2.349–356
@@ -845,7 +845,7 @@ variants:
       - id: v-fauna-sister-1
         text:
           en: Smith writes that the goddess Bona Dea, herself called Fauna, is also described as his sister.
-          pl: "Smith pisze, że bogini Bona Dea, sama zwana Fauną, bywa też opisywana jako siostra Fauna."
+          pl: "Smith pisze, że bogini Bona Dea, sama zwana Fauną, bywa też opisywana jako siostra boga Fauna."
         cites:
           - source: smith
             passage: Bona Dea
@@ -986,8 +986,8 @@ sections:
             answer: "The sentence says “the island in the Tiber”, as recommended (standing rule of the owner, 2026-12-24)."
       - id: festivals-2
         text:
-          en: At the Lupercalia, on 15 February, the Luperci ran naked in his rites.
-          pl: "W Luperkalia, 15 lutego, luperkowie biegali nago podczas jego obrzędów."
+          en: At the Lupercalia, on 15 February, the priests called Luperci ran naked in his rites.
+          pl: "W Luperkalia, 15 lutego, kapłani zwani luperkami biegali nago podczas jego obrzędów."
         cites:
           - source: fasti
             passage: 2.267–284
@@ -1010,14 +1010,21 @@ sections:
             pages: [61]
             quotes:
               - text: "the merry festival of the Lupercalia"
+          - source: edition-notes
+            work: aeneid-2
+            passage: p. 533
+            volume: aeneid-2
+            pages: [545]
+            quotes:
+              - text: "Luperci, priests of Lupercus or Pan"
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:b3449eba45acd417
+          fingerprint: sha256:5a321969215b8be4
       - id: festivals-5
         text:
           en: Ovid elsewhere gives them loin-cloths.
-          pl: "W innym miejscu luperkowie noszą u Owidiusza przepaski na biodrach."
+          pl: "W innym miejscu u Owidiusza luperkowie noszą przepaski na biodrach."
         cites:
           - source: fasti
             passage: 5.101–102
@@ -1069,9 +1076,17 @@ sections:
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:c85ad97f86d39dc91c9ec4d0787e09073475508a833bf5e307dd572c89a4e773
+    fingerprint: sha256:6d82e21e19d62574b9d80f1d8b436323c41edcc1f1720017636be0a212d53348
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:38dc190f5a985da25d4760e4b9aff6217e88506c608f03b1b68371bb1abba2ae
+    of: sha256:1f85810c3e1cbbc877f6e40d661690b18354924d4a36eba87d9e322edc32ce4d
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:c85ad97f86d39dc91c9ec4d0787e09073475508a833bf5e307dd572c89a4e773
+    fingerprint: sha256:6d82e21e19d62574b9d80f1d8b436323c41edcc1f1720017636be0a212d53348
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:38dc190f5a985da25d4760e4b9aff6217e88506c608f03b1b68371bb1abba2ae
