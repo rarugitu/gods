@@ -11,6 +11,8 @@ search:
   - how: "Supplement of 2026-12-23, after the draft and its check: added th8a, th9a–th9e, th44a, th45a, th47a, th48a, th74a and wd10a (lines that do not name Zeus but bear on his story: the children of Earth and Heaven, the name Titans, the three hundred-armed sons, the birth of Aphrodite, Hephaestus as the Lame One, the reign of Cronos); widened th29 and th55; added to the notes the nearest line that names Zeus. For th74a the Greek of Theogony 571, 579 and 945 was read on the page images of scan pages 176 and 204"
   - how: "Looked for and not found in the two poems: a bird called Zeus's own (the only eagle is the one he sets on Prometheus, Theogony 521–525; Pegasus, a horse, carries his thunder, 284–286); a common name for Cottus, Briareos and Gyes; a line that says Obriareus and Briareos are one; a line that names Cronos or any other figure a Titan; a father or mother of Aphrodite"
   - how: "Line numbers: the English page takes the lines of the Greek page it faces, and the tool places an address on the page only. Within a page the lines were set by the numbers the Greek page prints at every fifth line, read in the stored text of the Greek pages where the recognition kept them, and by the order of the sentences. No page image was looked at in the first harvest"
+  - how: >-
+      Supplement of 2026-12-28 (audit P2.4): passages that the page now cites and that this file did not hold, read in the stored text at the address the page gives (th4a).
 coverage: full
 unread: ""
 
@@ -80,6 +82,20 @@ passages:
         page: 139
     names: [Zeus, the father of gods and men]
     note: "The sentence runs over the page break; the two quotes are its two parts."
+
+  - id: th4a
+    work: theogony
+    passage: "52"
+    volume: hesiod-hymns
+    pages: [139]
+    topics: [children, names]
+    says: >-
+      The Olympian Muses are daughters of Zeus the aegis-holder.
+    quotes:
+      - text: "Muses, daughters of Zeus the aegis-holder"
+        page: 139
+    names: [Olympian Muses, Zeus the aegis-holder]
+    note: "The end of the sentence of 50–52, in which the Muses gladden the heart of Zeus within Olympus. The next lines (th5) give their mother."
 
   - id: th5
     work: theogony

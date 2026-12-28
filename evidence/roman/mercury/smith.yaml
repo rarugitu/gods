@@ -8,6 +8,8 @@ search:
   - how: "Read in part, around the name: Hermes (the sentences on the Romans), Laetorius (No. 1), Priscus (Servilius Priscus Structus, No. 1), Mamilia Gens"
   - how: "Read and left out: statues of Mercury, the coin of the Mamilii (Mercury as ancestor of Ulysses), Greek stories told with the name Mercury (Baucis), and the Greek part of Hermes, which stands in evidence/greek/hermes/smith.yaml"
   - how: "The page image of smith-2, scan page 1060 (the article Mercurius), was looked at and agrees with the quotes"
+  - how: >-
+      Supplement of 2026-12-28 (audit P2.4): passages that the page now cites and that this file did not hold, read in the stored text at the address the page gives (camenae-1).
 coverage: partial
 unread: >-
   The hits in articles about persons and works of art were seen only as
@@ -181,6 +183,28 @@ passages:
     names: ["Larunda", "Lara", "Juno", "Jupiter", "Juturna", "Mercury", "Lares"]
     note: >-
       Refs as printed: Ov. Fast. ii. 599; Auson. Monosyll. de Diis, 9.
+
+  - id: camenae-1
+    passage: "Camenae"
+    volume: smith-1
+    pages: [607]
+    topics: [consorts, children, myth]
+    story: evander-comes-to-latium
+    says: >-
+      The traditions that give the Roman worship of Carmenta or Carmentis a
+      Greek origin make her the mother of Evander, the Arcadian, by Hermes.
+      She tried to persuade her son to kill Hermes, and then fled with him to
+      Italy.
+    quotes:
+      - text: "The third was Carmenta or Carmentis"
+        page: 607
+      - text: "she was the mother of Evander, the Arcadian, by Hermes"
+        page: 607
+      - text: "she fled with him to Italy"
+        page: 607
+    names: ["Carmenta", "Carmentis", "Evander", "Hermes"]
+    note: >-
+      Smith prints Hermes, not Mercury. Ref as printed: Dionys. i. 31, &c.
 
 silent:
   - topic: siblings

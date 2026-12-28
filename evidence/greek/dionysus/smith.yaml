@@ -10,11 +10,14 @@ search:
   - how: "node tools/sources/find.ts greek/dionysus --source smith --content text: 413 hits (410 sure, 3 to read)"
   - how: "The article Dionysus (smith-1, scan pages 1064–1067) was read whole. The index of passages lacks some headwords, so articles were also found by searching the stored text of the three volumes for 'surname' and 'epithet' near the name of the god"
   - how: "Other articles were read whole or in the part that concerns him, and used only where they say something the article Dionysus does not"
+  - how: >-
+      Supplement of 2026-12-28 (audit P2.4): passages that the page now cites and that this file did not hold, read in the stored text at the address the page gives (liber-1).
 coverage: partial
 unread: >-
   Most of the hits in articles on heroes, places, artists and writers were
   seen only as a line in the search; Liber and the worship of Bacchus at Rome
-  belong to the Roman pages and were not harvested. Many by-names have
+  belong to the Roman pages and were not harvested, except that the two gods
+  were regarded as one (liber-1). Many by-names have
   articles that are not in the index of passages, so they cannot be cited and
   were left out: Acratophorus, Acroreites, Aegobolus, Agrionius, Amphietes,
   Brisaeus, Bromius, Dendrites, Eubuleus, Iacchus, Intonsus, Isodaetes, Lampter,
@@ -952,6 +955,24 @@ passages:
         page: 533
     names: [Praxiteles, Elis, Dionysus]
     note: "Signed P. S., not L. S. Refs: Paus. vi. 26. § 1; Callistratus, Ecphr. 8; Plin. H. N. xxxiv. 8. s. 19. § 10. Stored \"Faun's skin\" may be a misprint for fawn's."
+
+  - id: liber-1
+    passage: "Liber"
+    volume: smith-2
+    pages: [790]
+    topics: [names]
+    says: >-
+      The Roman poets often give the name Liber, or Liber pater, to the Greek
+      Bacchus or Dionysus, who was therefore regarded as identical with the
+      Italian Liber. Cicero distinguishes Dionysus, the Greek Liber, from the
+      Liber whom the early Italians worshipped together with Ceres and Libera.
+    quotes:
+      - text: "is fre- quently applied by the Roman poets to the Greek Bacchus or Dionysus, who was accordingly regarded as identical with the Italian Liber"
+        page: 790
+      - text: "the Liber who was worshipped by the early Ita- lians in conjunction with Ceres and Libera"
+        page: 790
+    names: [Liber, Liber pater, Bacchus, Dionysus, Ceres, Libera]
+    note: "Smith says that Cicero distinguishes the two \"very justly\". Ref: Cic. de Nat. Deor. ii. 24."
 
 silent:
   - topic: siblings

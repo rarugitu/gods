@@ -8,11 +8,11 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 8 | 17 | `siblings`, `consorts`, `worship`, `festivals` |
+| 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 10 | 19 | `siblings`, `consorts`, `worship`, `festivals` |
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 15 | 31 | `siblings` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 15 | 31 | `siblings`, `birth`, `festivals` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 1 | 1 | – |
-| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 9 | 16 | `siblings`, `birth`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 2 | 3 | – |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 10 | 19 | `siblings`, `birth`, `appearance` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 5 | `names`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
@@ -116,6 +116,7 @@ Silent:
 - `metamorphoses#b11-303` `11.303–315`: Phoebus and the son of Maia see Chione at the same time and both desire her. Mercury does not wait: he touches her face with the wand that brings…
 - `edition-notes#me-p441` `metamorphoses-2 p. 441`: Autolycus is a son of Mercury and Chione.
 - `smith#larunda-1` `Larunda`: The nymph Larunda, or Lara, told Juno of Jupiter's love for Juturna. Jupiter took her tongue from her and had Mercury lead her to the lower world. On…
+- `smith#camenae-1` `Camenae`: The traditions that give the Roman worship of Carmenta or Carmentis a Greek origin make her the mother of Evander, the Arcadian, by Hermes. She tried…
 
 Silent:
 
@@ -130,6 +131,7 @@ Silent:
 - `metamorphoses#b13-146` `13.146–147`: Ulysses boasts that on his mother's side he descends from Cyllenius.
 - `edition-notes#me-p441` `metamorphoses-2 p. 441`: Autolycus is a son of Mercury and Chione.
 - `smith#larunda-1` `Larunda`: The nymph Larunda, or Lara, told Juno of Jupiter's love for Juturna. Jupiter took her tongue from her and had Mercury lead her to the lower world. On…
+- `smith#camenae-1` `Camenae`: The traditions that give the Roman worship of Carmenta or Carmentis a Greek origin make her the mother of Evander, the Arcadian, by Hermes. She tried…
 
 ### `birth`
 
@@ -143,7 +145,7 @@ Silent:
 
 ### `myth`
 
-23 passages in 14 stories: under "By story" below.
+24 passages in 15 stories: under "By story" below.
 
 ### `worship`
 
@@ -194,7 +196,10 @@ Silent:
 
 ### `other`
 
+- `aeneid#b8-308` `8.308–313`: After the rites the old king walks back to the city with Aeneas and his son at his side. Aeneas admires what he sees and asks about the men of old.…
+- `aeneid#b8-333` `8.333–336`: Evander tells Aeneas that Fortune and Fate, the dread warnings of his mother, the nymph Carmentis, and the word of Apollo brought him to this land, an…
 - `fasti#b5-693` `5.693–698`: The poet says that he has a better prayer. He asks when the sun enters the sign of the Twins, and the god tells him the day and the story.
+- `edition-notes#me-p455` `metamorphoses-2 p. 455`: Evander is a son of Carmentis. He left Pallantium in Arcadia before the Trojan war and founded the city of Pallanteum in Latium.
 - `smith#mercurius-5` `Mercurius`: In later times the Romans identified Mercury with the Greek Hermes and gave him all of Hermes' attributes and myths. The Fetiales, however, never…
 
 ## By story
@@ -221,6 +226,10 @@ Silent:
 ### `europa`
 
 - `metamorphoses#b2-833` `2.833–845`: Mercury flies up to heaven. His father calls him aside and, hiding that he is in love, sends him to Sidon to drive the king's cattle down to the…
+
+### `evander-comes-to-latium`
+
+- `smith#camenae-1` `Camenae`: The traditions that give the Roman worship of Carmenta or Carmentis a Greek origin make her the mother of Evander, the Arcadian, by Hermes. She tried…
 
 ### `herse-and-agraulos`
 
