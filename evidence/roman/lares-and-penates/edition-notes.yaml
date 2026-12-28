@@ -1,0 +1,78 @@
+god: roman/lares-and-penates
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts roman/lares-and-penates --content
+      notes for aeneid, fasti, livy and metamorphoses, and the places
+      the harvesters of these sources and of hyginus reported; every
+      entry kept was read whole in the stored text
+coverage: partial
+unread: >-
+  The footnotes on the text pages have no address in edition-notes and are
+  not recorded. Read there: Foster on Livy 1.29.4 (livy-1, scan page 144:
+  each family had its lar, a special deity who protected the household,
+  and its penates, guardians of the penus, the family store of
+  provisions); Fairclough on Aeneid 3.12 (aeneid-1, scan page 375: some
+  see two sets of gods, the Penates and the great gods; Varro identified
+  them) and 8.543 (aeneid-2, scan page 109: the Lar as the tutelary spirit
+  of the dwelling). Frazer's page heads ("The Mother of the Lares", "The
+  Guardian Lares") and dated headings have no address either. The rest of
+  each index was not read.
+
+passages:
+  - id: ae-p531
+    work: aeneid-2
+    passage: "p. 531"
+    volume: aeneid-2
+    pages: [543]
+    topics: [names, domains]
+    says: >-
+      The Lar is the tutelary deity of the hearth.
+    quotes:
+      - text: "Lar, the tutelar deity of the hearth"
+        page: 543
+    names: [Lar]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They explain the
+      Lar in the singular at aeneid#b5-743, #b8-542 and #b9-257.
+  - id: ae-p540
+    work: aeneid-2
+    passage: "p. 540"
+    volume: aeneid-2
+    pages: [552]
+    topics: [names, domains]
+    says: >-
+      The Penates are household gods, or gods of the state considered
+      as a household. The word is often used in the sense of home.
+    quotes:
+      - text: "household gods, or gods of the state con- sidered as a household"
+        page: 552
+      - text: "used in the sense of home"
+        page: 552
+    names: [Penates]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They give the
+      name for the household gods of the translation, for example
+      aeneid#b1-68, #b1-378, #b2-293, #b3-11 and #b8-678.
+  - id: me-p481
+    work: metamorphoses-2
+    passage: "p. 481"
+    volume: metamorphoses-2
+    pages: [491]
+    topics: [names, domains, worship]
+    says: >-
+      The Penates are old Latin guardian deities of the household.
+      Their images were kept in the central part of the house. The
+      word is used more commonly for the house or home itself.
+    quotes:
+      - text: "old Latin guardian deities of the household whose images were kept within the central part of the house"
+        page: 491
+      - text: "for the house or home itself"
+        page: 491
+    names: [Penates]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They refer to
+      3.539 and 15.864 among other lines (metamorphoses#b3-538,
+      #b15-861).

@@ -1,0 +1,230 @@
+god: roman/cybele
+source: aeneid
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/cybele --source aeneid --content text: 22 hits, all read in context; footnotes left out"
+  - how: "The facing Latin was searched for Cybele, Cybebe, Cybelus, Berecyntia, genetrix, Mater, Dindyma and Idaeus"
+  - how: "10.156–158 (lions and Mount Ida as the figurehead of the ship of Aeneas) does not name her, only the footnote does, so it is not harvested"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-788
+    passage: "2.785–789"
+    volume: aeneid-1
+    pages: [373]
+    topics: [myth, names]
+    story: fall-of-troy
+    says: >-
+      The ghost of Creusa tells Aeneas that she will not be a slave of the
+      Greeks: the mighty mother of the gods keeps her on the shores of Troy.
+    quotes:
+      - text: "mother of the gods ^ holds me on these shores"
+        page: 373
+    names: ["mother of the gods"]
+    note: >-
+      Creusa, the wife of Aeneas, speaks. The poem does not name the
+      goddess; the footnote does ("i.e. Cybele"). The sign ^ in the quote is
+      the mark of that footnote.
+  - id: b3-111
+    passage: "3.104–113"
+    volume: aeneid-1
+    pages: [381, 383]
+    topics: [names, symbols, worship]
+    says: >-
+      Anchises recalls that the first forefather of the Trojans came from
+      Crete, where there is a Mount Ida. From there came the Mother who
+      haunts Cybele, the cymbals of the Corybants and the grove of Ida, the
+      faithful silence of her mysteries, and the yoked lions that draw the
+      lady's chariot.
+    quotes:
+      - text: "In mid- ocean lies Crete, the island of great Jove, where is Mount Ida"
+        page: 381
+      - text: "Hence came the Mother who haunts Cybele, the Corybantian cymbals and the grove of Ida ; hence came the faithful silence of her mysteries, and yoked lions passed under our lady's chariot"
+        page: 383
+    names: ["the Mother who haunts Cybele"]
+    note: >-
+      Anchises speaks. Cybele is here the name of the mountain; the goddess
+      is "the Mother" and "our lady".
+  - id: b6-784
+    passage: "6.784–787"
+    volume: aeneid-1
+    pages: [587]
+    topics: [appearance, children, symbols, names]
+    says: >-
+      Rome, blessed in her men, is likened to the Berecyntian Mother, who
+      rides in her chariot through the cities of Phrygia with a crown of
+      towers, glad in her children the gods, and embraces a hundred
+      grandchildren, all of them dwellers in heaven.
+    quotes:
+      - text: "even as the Berecyntian Mother,^ turret-crowned, rides in her car through the Phrygian cities, glad in her offspring of gods.and clasping a hundred of her children's children"
+        page: 587
+    names: ["Berecyntian Mother"]
+    note: >-
+      Anchises speaks to Aeneas in the lower world. "gods.and" stands so in
+      the stored text; ^ is the mark of a footnote.
+  - id: b7-139
+    passage: "7.135–140"
+    volume: aeneid-2
+    pages: [25]
+    topics: [worship, names]
+    says: >-
+      On reaching Latium Aeneas prays to the genius of the place, to Earth,
+      the nymphs and rivers, to Night, then to Jove of Ida and the Phrygian
+      Mother, and to his own parents.
+    quotes:
+      - text: "and to Jove of Ida and the Phrygian Mother, each in order"
+        page: 25
+    names: ["Phrygian Mother"]
+  - id: b9-80
+    passage: "9.80–92"
+    volume: aeneid-2
+    pages: [129, 131]
+    topics: [myth, children, worship, names]
+    story: fire-of-the-ships
+    says: >-
+      When Aeneas built his fleet on Phrygian Ida, the Mother of gods, the
+      Berecyntian queen, spoke to her son Jupiter. On the mountain top she
+      had a beloved grove of pine, fir and maple where men brought her
+      offerings; she had gladly given its trees to Aeneas for his ships. Now
+      she asks that no voyage and no storm may ever overcome them.
+    quotes:
+      - text: "the very Mother of gods, ’tis said, the Berecyntian queen, thus spake to"
+        page: 129
+      - text: "Grant, O son, to my prayer, what thy dear mother asks of thee"
+        page: 131
+      - text: "A grove I had upon the mountain’s crest, whither men brought me offerings,—a pine-forest beloved for many years"
+        page: 131
+      - text: "I gave gladly to the Dardan youth"
+        page: 131
+    names: ["Mother of gods", "Berecyntian queen"]
+    note: >-
+      Jove is named at the top of scan page 131.
+  - id: b9-93
+    passage: "9.93–106"
+    volume: aeneid-2
+    pages: [131]
+    topics: [myth, children]
+    story: fire-of-the-ships
+    says: >-
+      Jupiter answers his mother that ships made by mortal hands cannot be
+      immortal. But he promises that those which reach Italy and bring
+      Aeneas to the fields of Laurentum will lose their mortal shape and
+      become goddesses of the sea. He swears it by the Styx.
+    quotes:
+      - text: "O mother, whither dost thou summon fate"
+        page: 131
+      - text: "from all that have escaped the waves, and borne the Dardan chief to the fields of Laurentum, will I take away their mortal shape, and bid them be goddesses of the great sea"
+        page: 131
+    names: ["mother"]
+    note: >-
+      "Her son, who sways the starry world" is Jupiter ("mighty Jove",
+      9.83). The mother is the Berecyntian queen of 9.82 (scan page 129).
+  - id: b9-107
+    passage: "9.107–122"
+    volume: aeneid-2
+    pages: [131, 133]
+    topics: [myth, domains]
+    story: fire-of-the-ships
+    says: >-
+      When Turnus sets out to burn the ships, the Mother keeps the torches
+      from her sacred ships. A strange light shines, a great cloud runs
+      across the sky from the east with the choirs of Ida, and an awful
+      voice bids the ships go free as goddesses of the sea. Each breaks its
+      cable, dives like a dolphin and rises again as a maiden.
+    quotes:
+      - text: "Turnus’ outrage warned the Mother to ward off the brands from her sacred ships"
+        page: 131
+      - text: "Go ye free; go, goddesses of ocean; the Mother bids it"
+        page: 133
+      - text: "then as maiden forms—O wondrous portent !—they emerge in like number and bear out to sea"
+        page: 133
+    names: ["the Mother"]
+    note: >-
+      The footnote says that the choirs of Ida are Cybele's attendants.
+  - id: b9-617
+    passage: "9.614–620"
+    volume: aeneid-2
+    pages: [167]
+    topics: [worship, symbols, names]
+    says: >-
+      A Rutulian mocks the Trojans as Phrygian women: let them go over the
+      heights of Dindymus, where the double pipe plays, where the timbrels
+      and the Berecynthian boxwood flute of the mother of Ida call them, and
+      leave arms to men.
+    quotes:
+      - text: "go ye over the heights of Dindymus, where to accustomed ears the pipe utters music from double mouths! The timbrels call you, and the Berecynthian boxwood of the mother of Ida"
+        page: 167
+    names: ["the mother of Ida"]
+    note: >-
+      Numanus, called Remulus, speaks (9.592–597, scan page 165). It is an
+      enemy's taunt.
+  - id: b10-219
+    passage: "10.219–235"
+    volume: aeneid-2
+    pages: [199]
+    topics: [myth, names]
+    story: fire-of-the-ships
+    says: >-
+      The former ships, now nymphs of the sea by the command of gracious
+      Cybele, swim to meet Aeneas and tell him that his camp is besieged.
+      They were pines from the sacred crest of Ida; the Great Mother pitied
+      them and gave them this shape when the Rutulian drove them with fire
+      and sword.
+    quotes:
+      - text: "the nymphs whom gracious Cybele had bidden be deities of the sea, and turn from ships to nymphs"
+        page: 199
+      - text: "We—pines of Ida, from her sacred crest, now nymphs of the sea—are thy fleet"
+        page: 199
+      - text: "This new shape the Great Mother gave us in pity, and granted us to be goddesses"
+        page: 199
+    names: [Cybele, "the Great Mother"]
+    note: >-
+      The nymph Cymodocea speaks from 10.228 on. This is the one place where
+      the English lines of the poem give the goddess the name Cybele; the
+      Latin has "Cybebe".
+  - id: b10-252
+    passage: "10.250–255"
+    volume: aeneid-2
+    pages: [201]
+    topics: [worship, symbols, names]
+    says: >-
+      Aeneas prays to the gracious lady of Ida, mother of the gods, to whom
+      Dindymus is dear, and tower-crowned cities, and lions coupled to her
+      rein: may she lead him in the fight and stand by her Phrygians.
+    quotes:
+      - text: "Gracious lady of Ida, mother of the gods, to whom Dindymus is dear, and tower-crowned cities, and lions coupled to thy rein"
+        page: 201
+      - text: "be thou now my leader in the fight"
+        page: 201
+    names: ["lady of Ida", "mother of the gods"]
+  - id: b11-768
+    passage: "11.768–777"
+    volume: aeneid-2
+    pages: [299]
+    topics: [worship]
+    says: >-
+      Chloreus, sacred to Cybelus and once a priest, shines on the
+      battlefield in Phrygian armour, gold, purple and saffron. Camilla
+      hunts him for his splendid arms.
+    quotes:
+      - text: "Chloreus, sacred to Cybelus,? and once a priest, glittered resplendent afar in Phrygian armour"
+        page: 299
+    names: [Cybelus]
+    note: >-
+      The footnote says that Cybelus, the mountain, stands here for the
+      deity worshipped on it. "?" in the quote is a misread footnote mark.
+
+silent:
+  - topic: parents
+    how: "No hit names her father or mother."
+  - topic: siblings
+    how: "No hit names any."
+  - topic: consorts
+    how: "No hit names a husband or lover; Attis is not named."
+  - topic: birth
+    how: "No hit tells of it."
+  - topic: festivals
+    how: "No hit names a feast day."

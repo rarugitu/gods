@@ -1,0 +1,135 @@
+god: roman/quirinus
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts roman/quirinus --content notes for
+      aeneid, fasti, livy and metamorphoses, and the places the
+      harvesters of these sources and of hyginus reported; every entry
+      kept was read whole in the stored text
+coverage: partial
+unread: >-
+  The footnotes on the text pages have no address in edition-notes and are
+  not recorded. Read there: Fairclough on Aeneid 1.292 (aeneid-1, scan
+  page 287), 6.859 (scan page 593) and 7.187 (aeneid-2, scan page 27:
+  Quirinus, that is Romulus, was Rome's first augur and carried the curved
+  staff and the sacred shield); Foster on Livy 1.27.7 (livy-1, scan page
+  139: the Salii whom Tullus vowed were associated with Quirinus); Frazer
+  on Fasti 2 (fasti-1, scan page 117). Frazer's page head "Romulus as
+  Quirinus" and his dated headings have no address either. The rest of
+  each index was not read.
+
+passages:
+  - id: ae-p543
+    work: aeneid-2
+    passage: "p. 543"
+    volume: aeneid-2
+    pages: [555]
+    topics: [names]
+    says: >-
+      Quirinus is the name given to Romulus once he was made a god.
+      The adjective Quirinalis means "of Quirinus".
+    quotes:
+      - text: "Quirinus, the name given to the deified Romulus"
+        page: 555
+      - text: "Quirinalis, adj. of Quirinus"
+        page: 555
+    names: [Quirinus, Romulus, Quirinalis]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They carry the
+      equation for aeneid 1.292 (aeneid#b1-292) and 6.859
+      (aeneid#b6-859), and explain the Quirinal staff and robe of
+      7.187 and 7.612 (aeneid#b7-187, aeneid#b7-612). The references
+      after the headword are damaged in the stored text.
+  - id: me-p488
+    work: metamorphoses-2
+    passage: "p. 488"
+    volume: metamorphoses-2
+    pages: [498]
+    topics: [names, parents, worship]
+    says: >-
+      Quirinus is the name under which the Romans worshipped Romulus
+      after he was made a god. He is the son of Mars. The people of
+      Quirinus are the Romans, and the hill of Quirinus is the
+      Quirinal Hill.
+    quotes:
+      - text: "the name under which the Romans worshipped the deified Romulus"
+        page: 498
+      - text: "the son of Mars"
+        page: 498
+      - text: "collis Quirini — the Quirinal Hill"
+        page: 498
+    names: [Quirinus, Romulus, Mars]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They carry
+      the equation for metamorphoses#b14-829, #b14-846 and #b15-862,
+      and explain "the people of Quirinus" at 15.756, the like
+      of metamorphoses#b15-571.
+      The headword is stored as "QurRinvs".
+  - id: me-p489
+    work: metamorphoses-2
+    passage: "p. 489"
+    volume: metamorphoses-2
+    pages: [499]
+    topics: [names, parents, myth]
+    story: deification-of-romulus
+    says: >-
+      Romulus is the son of Mars and of Ilia. He fights against the
+      Sabines, and at the wish of Mars he is received into the company
+      of the gods. The entry sends the reader on to Quirinus. The
+      hills of Romulus are the Quirinal Hill.
+    quotes:
+      - text: "Romulus, son of Mars"
+        page: 499
+      - text: "and of Ilia"
+        page: 499
+      - text: "at the instance of Mars he is received into the company of the gods"
+        page: 499
+      - text: "colles, the Quirinal Hil"
+        page: 499
+    names: [Romulus, Mars, Ilia, Quirinus]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They retell
+      Metamorphoses 14.799–828 (metamorphoses#b14-799 to #b14-816) and
+      explain "the hill of Romulus" in metamorphoses#b14-846. "Hil" is
+      stored for "Hill".
+  - id: me-p459
+    work: metamorphoses-2
+    passage: "p. 459"
+    volume: metamorphoses-2
+    pages: [469]
+    topics: [consorts, myth]
+    story: deification-of-romulus
+    says: >-
+      Hersilia is the wife of Romulus. After his death Iris reunited
+      her with her husband, now a god, and she received the name Hora.
+    quotes:
+      - text: "Hersilia, the wife of Romulus"
+        page: 469
+      - text: "she was reunited to her deified husband by Iris, and received the name of Hora"
+        page: 469
+    names: [Hersilia, Romulus, Iris, Hora]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They retell
+      metamorphoses#b14-829 and #b14-846.
+  - id: li-p211
+    work: livy-1
+    passage: "p. 211"
+    volume: livy-1
+    pages: [251]
+    topics: [other]
+    says: >-
+      The ancient summary of Livy's first book counts among its matter
+      that Romulus and Remus were born to Mars by the daughter of
+      Numitor, that Romulus founded the city, and that he was deified.
+    quotes:
+      - text: "Remus born to Mars by the daughter of Numitor"
+        page: 251
+      - text: "Romu- lus deified"
+        page: 251
+    names: [Romulus, Remus, Mars, Numitor]
+    note: >-
+      The words of an ancient summary printed after book 1, not Livy's
+      own and not the translator's. Livy tells it at 1.16
+      (livy#l1-16-1 to #l1-16-5). Quirinus is not named.

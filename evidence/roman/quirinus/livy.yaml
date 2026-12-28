@@ -1,0 +1,170 @@
+god: roman/quirinus
+source: livy
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/quirinus --source livy --content text: 5 hits, all read in context. Quirinus is named once in Livy's own text (1.20.2) and once in a footnote; Janus Quirinus (1.32.10) is Janus; god's son (1.16.3 and 1.40.3) is said of Romulus"
+  - how: "Livy never says that the deified Romulus is Quirinus. The passages on how Romulus became a god are kept for a page that has this from another source (Aeneid 1.292 with the translator's footnote and index); each note says so"
+  - how: "Not harvested here: the birth, youth and reign of Romulus (1.3.10–1.15), which name no god but Mars, Jupiter and Neptune"
+  - how: "Book 1 was not read through again for this page: the pages with the hits and the passages below were read, the rest was only searched"
+  - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md: book 1); it was not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-7-15
+    work: history
+    passage: "1.7.15"
+    volume: livy-1
+    pages: [71]
+    topics: [other]
+    says: >-
+      The rite of Hercules was the only foreign one that Romulus took over;
+      even then he honoured the immortality won by worth to which his own
+      destiny was leading him.
+    quotes:
+      - text: "honouring even then the immortality won by worth to which his own destiny was leading him"
+        page: 71
+    names: [Romulus]
+    note: >-
+      Of Romulus; Quirinus is not named.
+  - id: l1-15-6
+    work: history
+    passage: "1.15.6"
+    volume: livy-1
+    pages: [97]
+    topics: [other]
+    says: >-
+      Nothing that Romulus did at home and in the field is incompatible with
+      the belief in his divine origin and in the divinity ascribed to him
+      after his death.
+    quotes:
+      - text: "the belief in his divine origin and the divinity which was ascribed to the king after his death"
+        page: 97
+    names: [Romulus]
+    note: >-
+      Of Romulus; Quirinus is not named.
+  - id: l1-16-1
+    work: history
+    passage: "1.16.1–2"
+    volume: livy-1
+    pages: [97, 99]
+    topics: [myth]
+    story: deification-of-romulus
+    says: >-
+      While Romulus was reviewing the army on the Campus Martius near the
+      swamp of Capra, a storm with loud thunder wrapped him in a cloud so
+      thick that the assembly could not see him, and from then on he was no
+      more on earth. The senators who had stood beside him said that he had
+      been carried up on high in the blast.
+    quotes:
+      - text: "enveloped him in a cloud so thick as to hide him from the sight of the assembly ; and from that moment Romulus was no more on earth"
+        page: 97
+      - text: "that he had been caught up on high in the blast"
+        page: 99
+    names: [Romulus]
+    note: >-
+      Of Romulus; Quirinus is not named.
+  - id: l1-16-3
+    work: history
+    passage: "1.16.3"
+    volume: livy-1
+    pages: [99]
+    topics: [myth, parents, worship]
+    story: deification-of-romulus
+    says: >-
+      A few men begin, and then all hail Romulus as a god and a god's son,
+      King and Father of the Roman City, and pray that he will graciously
+      protect his children for ever.
+    quotes:
+      - text: "they all with one accord hailed Romulus as a god and a god's son, the King and Father of the Roman City, and with prayers besought his favour that he would graciously be pleased forever to protect his children"
+        page: 99
+    names: [Romulus]
+    note: >-
+      Of Romulus; Quirinus is not named.
+  - id: l1-16-4
+    work: history
+    passage: "1.16.4"
+    volume: livy-1
+    pages: [99]
+    topics: [myth, variant]
+    story: deification-of-romulus
+    says: >-
+      Some secretly claimed that the senators had torn the king to pieces
+      with their own hands. This rumour spread too, but the other story
+      prevailed because men admired the hero and were in panic.
+    quotes:
+      - text: "the king had been rent in pieces by the hands of the senators"
+        page: 99
+    names: [Romulus]
+    note: >-
+      Disagrees with 1.16.1–3, where Romulus is carried up to heaven.
+      Quirinus is not named.
+  - id: l1-16-5
+    work: history
+    passage: "1.16.5–8"
+    volume: livy-1
+    pages: [99, 101]
+    topics: [myth, domains]
+    story: deification-of-romulus
+    says: >-
+      Proculus Julius tells the assembly that Romulus came down from the sky
+      at dawn and spoke to him: Rome shall be the capital of the world by
+      the will of Heaven; let the Romans cherish the art of war and teach
+      their children that no human strength can resist Roman arms. Then he
+      departed on high. The belief in his immortality eased the people's
+      grief.
+    quotes:
+      - text: "the Father of this City, Romulus, descended suddenly from the sky at dawn this morning and appeared to me"
+        page: 99
+      - text: "declare to the Romans the will of Heaven that my Rome shall be the capital of the world ; so let them cherish the art of war"
+        page: 99
+      - text: "was quieted by the assurance of"
+        page: 101
+    names: [Romulus]
+    note: >-
+      Proculus speaks. Livy calls it the shrewd device of one man. Quirinus
+      is not named.
+  - id: l1-20-2
+    work: history
+    passage: "1.20.2"
+    volume: livy-1
+    pages: [111]
+    topics: [worship]
+    says: >-
+      King Numa appoints a flamen as perpetual priest of Jupiter and adds
+      two more flamens, one for Mars and the other for Quirinus.
+    quotes:
+      - text: "To him he added two other flamens, one for Mars, the other for Quirinus"
+        page: 111
+    names: [Quirinus, Mars, Jupiter]
+    note: >-
+      "Him" is the flamen of Jupiter.
+  - id: l1-40-3
+    work: history
+    passage: "1.40.3"
+    volume: livy-1
+    pages: [181]
+    topics: [parents, other]
+    says: >-
+      The sons of King Ancus are angry that a slave should rule where, a
+      hundred years before, Romulus, a god's son and himself a god, reigned
+      as long as he remained on earth.
+    quotes:
+      - text: "Romulus, a god's son and himself a god, had borne sway, so long as he re- mained on earth"
+        page: 181
+    names: [Romulus]
+    note: >-
+      The thought of the sons of Ancus. Quirinus is not named.
+
+silent:
+  - topic: names
+    how: "The one passage that names Quirinus does not explain the name."
+  - topic: symbols
+    how: "Nothing."
+  - topic: consorts
+    how: "Nothing in the passages on the god; Hersilia in 1.11.2 is the wife of the king and was not read for this page."
+  - topic: festivals
+    how: "No feast of Quirinus is named."
+  - topic: appearance
+    how: "Romulus appears to Proculus without being described."

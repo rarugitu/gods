@@ -1,0 +1,154 @@
+god: roman/anna-perenna
+source: aeneid
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/anna-perenna --source aeneid --content text: 7 hits, all to be read (ambiguous), all read in context: each is Anna, the sister of Dido, a mortal woman"
+  - how: "Virgil never calls her Perenna, never makes her a goddess and does not tell what became of her after Dido's death. This file holds what he says of Dido's sister, for a page that gets the connection from another source"
+  - how: "In book 4 the scan pages 423, 425, 427, 451, 453, 455, 463, 465, 467 and 469 were read whole; the places where she is only my sister were read with them"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b4-8
+    passage: "4.8–9"
+    volume: aeneid-1
+    pages: [423]
+    topics: [siblings, myth]
+    story: aeneas-and-dido
+    says: >-
+      Dido, in love with Aeneas and full of fears, opens her heart to her
+      sister Anna, the sharer of her heart.
+    quotes:
+      - text: "she thus speaks to her sister, sharer of her heart"
+        page: 423
+      - text: "Anna, my sister, what dreams thrill me with fears"
+        page: 423
+    names: [Anna]
+    note: >-
+      Dido is "the queen" on this page.
+  - id: b4-31
+    passage: "4.31–55"
+    volume: aeneid-1
+    pages: [425, 427]
+    topics: [myth]
+    story: aeneas-and-dido
+    says: >-
+      Anna, to whom Dido is dearer than the light, counsels her not to waste
+      her youth alone: Carthage has enemies on every side, the gods and Juno
+      have sent the Trojan ships, and with such a marriage the city will
+      rise high. Her words fan Dido's love into flame and loosen the bonds
+      of shame.
+    quotes:
+      - text: "O dearer to thy sister than the light, wilt thou, lonely and sad, pine away all thy youth long"
+        page: 425
+      - text: "What a city thou Avilt see rise here, my sister, what a realm, by reason of such wedlock"
+        page: 425
+      - text: "With these words she fanned into flame the queen's love-enkindled heart"
+        page: 427
+    names: [Anna]
+    note: >-
+      "Avilt" is stored for "wilt".
+  - id: b4-416
+    passage: "4.416–438"
+    volume: aeneid-1
+    pages: [451]
+    topics: [myth]
+    story: aeneas-and-dido
+    says: >-
+      When Aeneas makes ready to leave, Dido sends Anna to him to beg for a
+      little time, for Anna alone he made his friend and trusted with his
+      secret thoughts. Anna carries the tearful prayers to him again and
+      again, in vain.
+    quotes:
+      - text: "for thee alone that traitor"
+        page: 451
+      - text: "to thee he confided even his secret thoughts, alone thou knowest the hour for easy access to him"
+        page: 451
+      - text: "such the tearful pleas the unhappy sister bears again and again"
+        page: 451
+    names: [Anna]
+    note: >-
+      Dido speaks in 4.416–436. The words "made his friend" stand on the
+      next line, after the first quote.
+  - id: b4-478
+    passage: "4.478–503"
+    volume: aeneid-1
+    pages: [455]
+    topics: [myth]
+    story: aeneas-and-dido
+    says: >-
+      Dido deceives Anna: she pretends that a priestess has shown her a
+      magic rite to win Aeneas back or free herself, and has her raise a
+      pyre in secret in the inner court. Anna does not suspect that the
+      strange rites hide her sister's death, and does as she is told.
+    quotes:
+      - text: "Do thou secretly raise up a pyre in the inner court under the sky"
+        page: 455
+      - text: "Yet Anna thinks not that her sister veils her death under these strange rites"
+        page: 455
+    names: [Anna]
+    note: >-
+      Dido speaks up to 4.498.
+  - id: b4-634
+    passage: "4.634–640"
+    volume: aeneid-1
+    pages: [465]
+    topics: [myth]
+    story: aeneas-and-dido
+    says: >-
+      Before she kills herself Dido sends the old nurse to fetch Anna: she
+      is to wash in river water and bring the victims for the rite.
+    quotes:
+      - text: "Dear nurse, fetch me Anna my sister hither"
+        page: 465
+      - text: "Bid her hasten to sprinkle her bod}^ with river-water"
+        page: 465
+    names: [Anna]
+    note: >-
+      The nurse is Barce, nurse of Dido's dead husband Sychaeus. "bod}^" is
+      stored for "body".
+  - id: b4-672
+    passage: "4.672–687"
+    volume: aeneid-1
+    pages: [467, 469]
+    topics: [myth]
+    story: aeneas-and-dido
+    says: >-
+      Anna rushes through the crowd to her dying sister, tearing her face
+      and beating her breast. She reproaches her for the deceit, for not
+      calling her to share her death, and mourns that she built the pyre
+      with her own hands. She climbs the pyre, holds Dido in her arms and
+      dries the blood with her robe.
+    quotes:
+      - text: "tearing her face with her nails, and beating her breast with her fists, as she called on the dying woman by name"
+        page: 467
+      - text: "Thou shouldst have called me to share thy doom"
+        page: 469
+      - text: "Thou hast destroyed thyself and me, O sister"
+        page: 469
+      - text: "throwing her arms round her dying sister, sobbed and clasped her to her bosom"
+        page: 469
+    names: ["sister"]
+    note: >-
+      Anna is not named in these lines; she is the sister of 4.634. Nothing
+      more is told of her in the poem.
+
+silent:
+  - topic: names
+    how: "The name Perenna does not occur."
+  - topic: domains
+    how: "She is a mortal in this poem."
+  - topic: worship
+    how: "She is a mortal in this poem."
+  - topic: festivals
+    how: "She is a mortal in this poem."
+  - topic: consorts
+    how: "None named."
+  - topic: children
+    how: "None named."
+  - topic: birth
+    how: "Nothing."
+  - topic: appearance
+    how: "She is not described."

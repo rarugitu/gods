@@ -1,0 +1,91 @@
+god: roman/liber
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts roman/liber --source hyginus
+      --content text: 57 hits, the same as for greek/dionysus
+  - how: >-
+      The fables were found through
+      evidence/greek/dionysus/hyginus.yaml; read again here: fables 2,
+      167, 179, 191, 224 and 225. Kept: the two passages with a Roman
+      trait
+  - how: >-
+      The whole volume was searched for Liber, Libera, Lares, Penates,
+      Cybele, Idaea, Carmenta, Aesculapius, Asclepius, Faunus, Flora,
+      Quirinus, Fortuna and Anna
+coverage: partial
+unread: >-
+  The Greek fables with a hit were not all read again here;
+  evidence/greek/dionysus/hyginus.yaml has them. They were left out on
+  purpose.
+
+passages:
+  - id: f224
+    work: fabulae
+    passage: "224 p. 131–132"
+    volume: hyginus
+    pages: [193, 194]
+    topics: [names, parents, consorts, other]
+    says: >-
+      In the list of those who from mortals became immortal: Liber,
+      son of Jupiter and Semele, and Ariadne, daughter of Minos and
+      Pasiphae, whom father Liber called Libera.
+    quotes:
+      - text: "Liber lovis et Semelae filius"
+        page: 193
+      - text: "Liber pater Lìberam appellavit Minois et Pasiphaes"
+        page: 194
+    names: [Liber, Iovis, Semelae, Ariadnen, Liberam, Minois, Pasiphaes]
+    note: >-
+      The entry on Ariadne is marked as corrupt and bracketed by the
+      editor.
+
+  - id: f2
+    work: fabulae
+    passage: "2 p. 38–39"
+    volume: hyginus
+    pages: [100, 101]
+    topics: [myth]
+    story: athamas-and-ino
+    says: >-
+      Ino, the nurse of father Liber, threw herself into the sea with
+      her son Melicertes. Liber wished her to be called Leucothea;
+      "we", the text says, call her Mater Matuta, and Melicertes, the
+      god Palaemon, we call Portunus.
+    quotes:
+      - text: "Liber pater ei caliginem iniecit et Ino suam nutricem eripuit"
+        page: 100
+      - text: "Leucotheam voluit appellali, nos matrem Matutam"
+        page: 101
+    names: [Liber, Ino, Melicerte, Leucotheam, matrem Matutam, Palaemonem, Portunum]
+    note: >-
+      The end of the fable is bracketed by the editor. The Roman trait
+      is the names of Mater Matuta and Portunus, not of Liber.
+
+silent:
+  - topic: domains
+    how: >-
+      The gift of the vine and of wine (fables 129, 130) is told as a
+      Greek story and stands in greek/dionysus.
+  - topic: symbols
+    how: >-
+      As above.
+  - topic: worship
+    how: >-
+      The first image of father Liber (fable 225) is set up by a
+      Greek, Eleuther.
+  - topic: festivals
+    how: >-
+      No Roman festival; no word beginning Liberali- was seen.
+  - topic: appearance
+    how: >-
+      Nothing in the passages read.

@@ -1,0 +1,223 @@
+god: roman/aesculapius
+source: metamorphoses
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/aesculapius --source metamorphoses --content text: 8 hits (5 sure, 3 to read), all read in context"
+  - how: "The god is not named in the text: he was found through the by-names in the name map, through the index (\"Aesculapius\") and through the Latin side, searched for Coronides, Phoebeius, Epidaurius and Apollineus"
+  - how: "The birth (2.542–654) and the voyage to Rome (15.622–745) were read whole"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-596
+    passage: "2.596–630"
+    volume: metamorphoses-1
+    pages: [121, 123, 125]
+    topics: [birth, parents, myth]
+    story: coronis
+    says: >-
+      Phoebus kills Coronis with an arrow because she lay with a youth
+      of Thessaly. Dying, she tells him that two will die in one. When
+      her pyre burns he cannot bear that his own son should perish too:
+      he takes the unborn child from the womb and the flames and carries
+      him to the cave of Chiron.
+    quotes:
+      - text: "now two of us shall die in one"
+        page: 123
+      - text: "He snatched the unborn child from his mother’s womb and from the devouring flames, and bore him for safe keeping to the cave of two-formed Chiron"
+        page: 125
+    names: [Coronis, Phoebus, Chiron]
+    note: >-
+      The poet speaks. The scene is Greek. The child is not named.
+  - id: b2-633
+    passage: "2.633–648"
+    volume: metamorphoses-1
+    pages: [125]
+    topics: [domains, myth, names]
+    story: death-of-asclepius
+    says: >-
+      Ocyrhoe, daughter of Chiron, prophesies over the child: he will
+      bring health to the whole world and be allowed to give the dead
+      their life back; but when he has dared it once against the will of
+      the gods, his grandfather's lightning will stop him. From a god he
+      will become a corpse, and from a corpse a god again.
+    quotes:
+      - text: "O child, health-bringer to the whole world, speed thy growth. Often shall mortal bodies owe their lives to thee"
+        page: 125
+      - text: "from power to give life a second time thou shalt be stayed by thy grandsire’s lightning"
+        page: 125
+      - text: "from this corpse shalt thou again become a god and twice renew thy fates"
+        page: 125
+    names: [Ocyrhoé, Centaur]
+    note: >-
+      Ocyrhoe speaks. The grandfather is Jove, who is not named here.
+  - id: b15-531
+    passage: "15.531–546"
+    volume: metamorphoses-2
+    pages: [413]
+    topics: [myth, domains]
+    story: death-of-hippolytus
+    says: >-
+      Hippolytus, torn apart by his horses, went down to the dead and
+      would be there still if Apollo's son had not given him back his
+      life with strong herbs, against the will of Dis. Cynthia then hid
+      him in her grove, where he lives as Virbius.
+    quotes:
+      - text: "not Apollo’s son by his potent remedies given me back my life"
+        page: 413
+      - text: "by the help of strong herbs and medicinal aid, though 'twas against the will of Dis"
+        page: 413
+    names: ["Apollo’s son", Dis, Hippolytus, Virbius]
+    note: >-
+      Hippolytus speaks to Egeria. The place where he tells it is the
+      grove of Aricia in Latium (15.488, scan page 409).
+  - id: b15-622
+    passage: "15.622–640"
+    volume: metamorphoses-2
+    pages: [419, 421]
+    topics: [myth, parents]
+    story: aesculapius-in-rome
+    says: >-
+      A plague lies on Latium, and no healer can help. The Romans ask
+      the oracle of Phoebus at Delphi. The shrine shakes, and the god
+      answers that they need not Apollo but Apollo's son, and should
+      seek him nearer home.
+    quotes:
+      - text: "whence did the island bathed by the deep Tiber bring Coronis' son"
+        page: 419
+      - text: "In olden time a deadly pestilence had corrupted Latium's air"
+        page: 419
+      - text: "Nor have you any need of Apollo to abate your troubles, but of Apollo’s son"
+        page: 421
+    names: [Coronis, Latium, Delphi, Apollo]
+    note: >-
+      The poet speaks, of Rome. The name Aesculapius stands only in a
+      footnote of the editor.
+  - id: b15-641
+    passage: "15.641–652"
+    volume: metamorphoses-2
+    pages: [421]
+    topics: [myth, worship]
+    story: aesculapius-in-rome
+    says: >-
+      The senate sends a ship to Epidaurus to ask for the god. The Greek
+      elders cannot agree, and most of them wish to keep him and the
+      source of their wealth.
+    quotes:
+      - text: "sent an embassy by ship to seek out the eoast of Epidaurus"
+        page: 421
+      - text: "the many advised to keep their god and not let go the source of their own wealth nor deliver up their deity"
+        page: 421
+    names: [Epidaurus]
+    note: >-
+      The poet speaks.
+  - id: b15-653
+    passage: "15.653–664"
+    volume: metamorphoses-2
+    pages: [421]
+    topics: [myth, appearance, symbols]
+    story: aesculapius-in-rome
+    says: >-
+      In the night the healing god stands before the Roman envoy's bed,
+      as he looks in his temple: a rustic staff in his left hand, his
+      right hand stroking a long beard. He will come, he says, changed
+      into the serpent that winds about his staff, but larger.
+    quotes:
+      - text: "even as he is wont to appear in his own temple, holding his rustic staff in his left hand and with his right stroking his flowing beard"
+        page: 421
+      - text: "Only look upon this serpent which twines about my staff"
+        page: 421
+      - text: "I shall change myself to this, but shall be larger"
+        page: 421
+    names: ["health-giving god"]
+    note: >-
+      The poet speaks, and the god.
+  - id: b15-665
+    passage: "15.665–693"
+    volume: metamorphoses-2
+    pages: [423]
+    topics: [myth, worship, appearance]
+    story: aesculapius-in-rome
+    says: >-
+      In his temple the golden god appears as a serpent with a high
+      crest; statue, altars and roof shake, and the priest bids all be
+      silent. He nods to the Romans, looks back at his old altars,
+      glides through the city over scattered flowers to the harbour and
+      goes on board.
+    quotes:
+      - text: "the golden god, in the form of a serpent with high crest, uttered hissing warnings of his presence"
+        page: 423
+      - text: "The god! behold the god! Think holy thoughts and stand in reverent silence"
+        page: 423
+      - text: "he took his place within the Ausonian ship"
+        page: 423
+    names: [Romans, Ausonian]
+    note: >-
+      The poet speaks. The scene is Epidaurus.
+  - id: b15-694
+    passage: "15.694–728"
+    volume: metamorphoses-2
+    pages: [425, 427]
+    topics: [myth, parents]
+    story: aesculapius-in-rome
+    says: >-
+      The ship sinks deeper under the weight of the god, and the Romans
+      sail after sacrificing a bull. On the sixth morning they reach
+      Italy and follow the coast. At Antium, in a rough sea, the serpent
+      goes into his father's temple on the shore as a guest, then comes
+      back and goes on to the mouth of the Tiber.
+    quotes:
+      - text: "the keel was forced deep down by the god's weight"
+        page: 425
+      - text: "ing he reached Italy"
+        page: 425
+      - text: "his father's temple set on the tawny strand"
+        page: 427
+      - text: "the Epidaurian god left his paternal altars"
+        page: 427
+    names: [Epidaurian god, Antium, Tiber]
+    note: >-
+      The poet speaks. The father is Apollo.
+  - id: b15-729
+    passage: "15.729–744"
+    volume: metamorphoses-2
+    pages: [427]
+    topics: [myth, worship, domains]
+    story: aesculapius-in-rome
+    says: >-
+      All the people come to meet him with incense and sacrifice on both
+      banks. In Rome the serpent looks from the mast for a home and
+      chooses the place where the river parts around the Island. There
+      he lands, takes his heavenly form again, ends the plague and
+      brings health to the city.
+    quotes:
+      - text: "forming the place called the Island"
+        page: 427
+      - text: "the serpent-son of Phoebus disembarked from the Latian ship and, resuming his heavenly form, put an end to the people's woes and came to them as healthbringer to their city"
+        page: 427
+    names: [Rome, Island, Phoebus]
+    note: >-
+      The poet speaks.
+  - id: b15-745
+    passage: "15.745"
+    volume: metamorphoses-2
+    pages: [427]
+    topics: [worship]
+    says: >-
+      He came to the shrines of Rome as a god from a foreign land.
+    quotes:
+      - text: "he came to our shrines as a god from a foreign land; but Caesar is god in his own city"
+        page: 427
+    names: [Caesar]
+    note: >-
+      The poet speaks, of Rome.
+
+silent:
+  - topic: consorts
+    how: "No hit."
+  - topic: children
+    how: "No hit names a child."
+  - topic: festivals
+    how: "No hit."

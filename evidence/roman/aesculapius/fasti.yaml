@@ -1,0 +1,115 @@
+god: roman/aesculapius
+source: fasti
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/aesculapius --source fasti --content text: 4 hits (4 sure, 0 to read). Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for the ten Roman pages of phase 3"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-289
+    passage: "1.289–294"
+    volume: fasti-1
+    pages: [57, 59]
+    topics: [worship, festivals, parents]
+    says: >-
+      On the first day of January the senate dedicated two temples. The island
+      between the parted waters of the river received the son whom the nymph
+      Coronis bore to Phoebus, and Jupiter has a share of the place: the
+      temples of the grandsire and the grandson stand joined together.
+    quotes:
+      - text: "On this day the senate dedicated two temples"
+        page: 57
+      - text: "received him whom the nymph Coronis bore to Phoebus"
+        page: 57
+      - text: "One place found room for both, and the temples of the mighty grandsire and the grandson are joined together"
+        page: 59
+    names: [Coronis, Phoebus, Jupiter]
+    note: >-
+      Aesculapius is not named, and the Latin of the poem never names him; the
+      son of Coronis is "Coronides" at 6.746 (scan page 389). "This day" is
+      the Calends of January, of which Janus has spoken till now (1.175, scan
+      page 51).
+  - id: b6-733
+    passage: "6.733–736"
+    volume: fasti-1
+    pages: [389]
+    topics: [myth, symbols, appearance]
+    story: death-of-asclepius
+    says: >-
+      On a night in June a young man rises over the horizon who was blasted by
+      the bolts of his grandsire. He stretches out his hands, entwined with
+      twin snakes.
+    quotes:
+      - text: "there rises above the horizon the young man blasted by the bolts of his grandsire and stretches out his hands, entwined with twin snakes"
+        page: 389
+    names: []
+    note: >-
+      He is a constellation; the page gives it no name. The tale that follows
+      shows who he is: the son of Coronis (6.746). The poem only counts on
+      from the days before; the editor's heading gives the 21st, damaged in
+      the stored text.
+  - id: b6-745
+    passage: "6.745–756"
+    volume: fasti-1
+    pages: [389]
+    topics: [myth, domains, symbols]
+    story: death-of-hippolytus
+    says: >-
+      Hippolytus was dragged to death by his horses, to Diana's anger. The son
+      of Coronis told her not to grieve: he would bring the pious youth back
+      to life unhurt by his art of healing. From an ivory casket he took the
+      herbs that had once helped the ghost of Glaucus, where one snake was
+      healed by another; he touched the breast three times and spoke healing
+      words three times. Hippolytus lifted his head. Diana hid him in her
+      wood, and he became Virbius of the Arician lake.
+    quotes:
+      - text: "said the son of Coronis, “ for I will restore the pious youth to life all unscathed, and to my leechcraft gloomy fate shall yield"
+        page: 389
+      - text: "Thrice he touched the youth’s breast, thrice he spoke healing words"
+        page: 389
+    names: [son of Coronis, Hippolytus, Diana, Dictynna, Glaucus, Virbius]
+    note: >-
+      In Latin 6.751 the healer of Glaucus is "augur", the seer.
+  - id: b6-757
+    passage: "6.757–762"
+    volume: fasti-1
+    pages: [389, 391]
+    topics: [myth, domains, parents]
+    story: death-of-asclepius
+    says: >-
+      Clymenus and Clotho were aggrieved, he that the rights of his kingdom
+      were infringed, she that a broken thread of life was spun again.
+      Jupiter, fearing the example, threw a thunderbolt at him whose art was
+      too strong. Phoebus complained; but Aesculapius is a god, and his
+      grandfather himself did for the sake of Phoebus what he forbids to
+      others.
+    quotes:
+      - text: "the Arician Lake. But Clymenus and"
+        page: 389
+      - text: "Clotho grieved, she that life’s broken thread should be respun, he that his kingdom’s rights should be infringed"
+        page: 391
+      - text: "Jupiter aimed a thunderbolt at him who knew the resources of a too potent art"
+        page: 391
+      - text: "But Aesculapius is a god"
+        page: 391
+    names: [Aesculapius, Jupiter, Phoebus, Clymenus, Clotho]
+    note: >-
+      The poet speaks to Phoebus. The name Aesculapius is the translator's
+      addition; the Latin of 6.761 has only "deus est", "he is a god".
+      Clymenus has a kingdom of the dead in the sense of the lines; the page
+      does not explain the name.
+
+silent:
+  - topic: names
+    how: "He is \"the son of Coronis\" (6.746). The name Aesculapius (6.761, scan page 391) is the translator's; the Latin has only \"deus est\", he is a god. Nothing explains the name."
+  - topic: siblings
+    how: "No line gives him a brother or a sister."
+  - topic: consorts
+    how: "No line names a wife."
+  - topic: children
+    how: "No line names a child."

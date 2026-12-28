@@ -1,0 +1,161 @@
+god: roman/faunus
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts roman/faunus --content notes for
+      aeneid, fasti, livy and metamorphoses, and the places the
+      harvesters of these sources and of hyginus reported; every entry
+      kept was read whole in the stored text
+  - how: >-
+      The index entries on Inuus, Castrum Inui, Lupercal, Luperci and
+      Picus in Fairclough, and Frazer's preface to the Fasti (scan
+      pages 13 to 17), were read for the feast
+coverage: partial
+unread: >-
+  The footnotes on the text pages have no address in edition-notes and are
+  not recorded. Read there: Fairclough on Aeneid 12.164 (aeneid-2, scan
+  page 323: Latinus came from the Sun through Circe, mother of Faunus).
+  Frazer's page heads ("Faunus and Omphale", scan page 113) and dated
+  headings have no address either. No editor's note that was read says
+  that Faunus is Inuus, or names Faunus as the god of the Lupercalia. The
+  rest of each index was not read.
+
+passages:
+  - id: ae-p526
+    work: aeneid-2
+    passage: "p. 526"
+    volume: aeneid-2
+    pages: [538]
+    topics: [names, parents, children]
+    says: >-
+      Faunus is the son of Picus and the father of Latinus. He is also
+      identified with the Greek Pan and, in the plural, with the
+      Satyrs.
+    quotes:
+      - text: "Faunus, son of Picus, and father of Latinus"
+        page: 538
+      - text: "also identified with the Greek Pan, and (in plur.) with the Satyrs"
+        page: 538
+    names: [Faunus, Picus, Latinus, Pan]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They carry the
+      equation of Faunus and Pan that the poets do not make outright:
+      aeneid#b8-342, fasti#b2-269, livy#l1-5-1.
+  - id: ae-p530
+    work: aeneid-2
+    passage: "p. 530"
+    volume: aeneid-2
+    pages: [542]
+    topics: [names]
+    says: >-
+      Inuus is a name of the god Pan.
+    quotes:
+      - text: "Inuus, a name of the god Pan"
+        page: 542
+    names: [Inuus, Pan]
+    note: >-
+      Fairclough's words, in the index to his Virgil. The entry goes
+      on to Castrum Inui, the Fort of Inuus, a town in Latium (p.
+      519). It supports livy#l1-5-1, where the Romans call Lycaean Pan
+      Inuus. It does not name Faunus: that he is Inuus follows only by
+      way of Pan (p. 526).
+  - id: ae-p533
+    work: aeneid-2
+    passage: "p. 533"
+    volume: aeneid-2
+    pages: [545]
+    topics: [worship, names]
+    says: >-
+      The Lupercal is a grotto on the Palatine, sacred to Lupercus or
+      Pan. The Luperci are the priests of Lupercus or Pan.
+    quotes:
+      - text: "Lupercal, a grotto on the Palatine, sacred to Lupercus or Pan"
+        page: 545
+      - text: "Luperci, priests of Lupercus or Pan"
+        page: 545
+    names: [Lupercal, Lupercus, Pan, Luperci]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They explain
+      aeneid#b8-342. Faunus is not named; in fasti#b2-267 and
+      fasti#b5-101 the rites of the Luperci are his. "VII. 343" is
+      stored for the line 8.343.
+  - id: ae-p541
+    work: aeneid-2
+    passage: "p. 541"
+    volume: aeneid-2
+    pages: [553]
+    topics: [parents]
+    says: >-
+      Picus is the son of Saturn and the father of Faunus. Circe
+      changed him into a woodpecker.
+    quotes:
+      - text: "Picus, son of Saturn and father of Faunus"
+        page: 553
+      - text: "he was changed by Circe into a wood-pecker"
+        page: 553
+    names: [Picus, Saturn, Faunus, Circe]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They explain
+      aeneid#b7-45.
+  - id: me-p456
+    work: metamorphoses-2
+    passage: "p. 456"
+    volume: metamorphoses-2
+    pages: [466]
+    topics: [names, domains, children]
+    says: >-
+      Three uses of the name: an ancient king of Latium, father of
+      Acis and of Latinus; a sylvan deity of flocks and fields,
+      identified with the Greek Pan; and in the plural demigods,
+      generally ranked with the satyrs.
+    quotes:
+      - text: "an ancient king of Latium, father of Acis"
+        page: 466
+      - text: "deity of flocks and fields, identi- fied with the Greek Pan"
+        page: 466
+      - text: "in plural, demi-gods generally ranked with satyrs"
+        page: 466
+    names: [Faunus, Acis, Latinus, Pan]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. The god is
+      given for Metamorphoses 6.329 (metamorphoses#b6-329), the king
+      for 13.750 and 14.449 (metamorphoses#b13-750, #b14-448), the
+      plural for 1.193 and 6.392. Fairclough
+      (aeneid-2 p. 526) keeps the king and the god under one heading.
+  - id: me-p432
+    work: metamorphoses-2
+    passage: "p. 432"
+    volume: metamorphoses-2
+    pages: [442]
+    topics: [children, consorts]
+    says: >-
+      Acis is the son of Faunus and Symaethis.
+    quotes:
+      - text: "Acis, son of Faunus and Symaethis"
+        page: 442
+    names: [Acis, Faunus, Symaethis]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They explain
+      metamorphoses#b13-750.
+  - id: fa-pxi
+    work: fasti-1
+    passage: "p. xi"
+    volume: fasti-1
+    pages: [17]
+    topics: [festivals, worship]
+    says: >-
+      At the Lupercalia women were thought to conceive children when
+      they were struck with strips of goatskin.
+    quotes:
+      - text: "ceremonies of the Lupercalia, at which women were thought to conceive offspring by being struck with strips of goatskin"
+        page: 17
+    names: [Lupercalia]
+    note: >-
+      Frazer's words, in the preface to his Fasti. They say that the
+      blows of fasti#b2-425 and #b2-429, where neither the feast nor
+      the Luperci are named, belong to the Lupercalia: his footnote
+      gives Fasti 2.427 (read from the page image; damaged in the stored text).
+      Faunus is not named. His comparison with rites in Africa is left
+      out.

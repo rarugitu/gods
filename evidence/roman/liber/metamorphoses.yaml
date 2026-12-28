@@ -1,0 +1,219 @@
+god: roman/liber
+source: metamorphoses
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/liber --source metamorphoses --content text: 52 hits (52 sure, 0 to read), all seen in the list of hits with a line of context; the pages of the kept passages were read whole"
+  - how: "The Latin side of every opening was searched for Liber. The translation prints \"Liber\" in the text only three times (3.520, 3.636, 4.17) and Bacchus or another name elsewhere; the Latin has Liber also at 3.528, 6.125, 7.295, 7.360, 8.177, 11.105 and 13.650"
+  - how: "The Greek myths of the god in books 3 and 4 (Semele, Pentheus, the Tyrrhenian sailors, the daughters of Minyas) are not harvested in this file: they belong to greek/dionysus. No hit tells of a cult at Rome or in Italy, and neither the Liberalia nor Libera is named; the feast at 4.4 is a Greek one. Kept are the names, the looks and the places where the Latin says Liber"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: partial
+unread: "The passages on Semele, Pentheus, the sailors and the daughters of Minyas (3.259–315, 3.528–733, 4.31–415) were seen in the search, but not harvested: they are Greek matter without a word on the Italian god."
+
+passages:
+  - id: b3-519
+    passage: "3.519–525"
+    volume: metamorphoses-1
+    pages: [181]
+    topics: [names, parents, worship]
+    says: >-
+      Tiresias foretells to Pentheus that the new god Liber, son of
+      Semele, will come, and that he will be torn to pieces if he does
+      not honour him.
+    quotes:
+      - text: "the new god shall come hither, Liber, son of Semele"
+        page: 181
+    names: [Liber, Semele]
+    note: >-
+      Tiresias speaks at Greek Thebes. The story of Pentheus belongs to
+      the Greek Dionysus.
+  - id: b4-4
+    passage: "4.4–17"
+    volume: metamorphoses-1
+    pages: [199]
+    topics: [festivals, worship, names]
+    says: >-
+      At a feast of Bacchus in Thebes the servants are free from work,
+      and the women put on skins, loosen their hair, wear garlands and
+      carry the vine-wreathed thyrsus. They burn incense and call the
+      god by many names, among them Bromius, Lyaeus, Nyseus, Lenaeus,
+      planter of the joy-giving vine, Iacchus, Euhan and Liber.
+    quotes:
+      - text: "planter of the joy-giving vine"
+        page: 199
+      - text: "all the many names besides by which thou art known, O Liber"
+        page: 199
+      - text: "throughout the towns of Greece"
+        page: 199
+    names: [Bacchus, Bromius, Lyaeus, Iacchus, Liber]
+    note: >-
+      The poet speaks to the god. It is a Greek feast and, as the text
+      says, a list of names used in the towns of Greece, though Liber is
+      a Latin name.
+  - id: b4-17
+    passage: "4.17–30"
+    volume: metamorphoses-1
+    pages: [199, 201]
+    topics: [appearance, symbols, domains]
+    says: >-
+      The god has unending youth and is the loveliest in heaven, with
+      the face of a girl when he stands without horns. The East is his
+      as far as the Ganges. Lynxes draw his car, and bacchant women,
+      satyrs and a drunken old man on an ass follow him, with drums,
+      cymbals and flutes.
+    quotes:
+      - text: "thine is unending youth, eternal boyhood; thou art the most lovely in the lofty sky; thy face is virgin-seeming, if without horns thou stand before us"
+        page: 201
+      - text: "Lynxes, with bright reins harnessed, draw thy car"
+        page: 201
+    names: []
+    note: >-
+      The poet speaks to the god, in the same hymn. The old man is not
+      named here.
+  - id: b6-125
+    passage: "6.125"
+    volume: metamorphoses-1
+    pages: [317]
+    topics: [consorts, symbols]
+    says: >-
+      Arachne weaves how Bacchus deceived Erigone with a false bunch of
+      grapes.
+    quotes:
+      - text: "how Bacchus deceived Erigone with the false bunch of grapes"
+        page: 317
+    names: [Bacchus, Erigone]
+    note: >-
+      A picture in Arachne's web. The Latin has Liber.
+  - id: b7-294
+    passage: "7.294–296"
+    volume: metamorphoses-1
+    pages: [383]
+    topics: [other]
+    says: >-
+      The god sees from heaven how Medea has made old Aeson young, and
+      gets the same gift from her for his own nurses.
+    quotes:
+      - text: "Bacchus had witnessed this marvel from his station in the sky, and learning from this that his own nurses might be restored to their youthful years, he obtained this boon from the Colchian woman"
+        page: 383
+    names: [Bacchus]
+    note: >-
+      The poet speaks. The Latin has Liber.
+  - id: b7-359
+    passage: "7.359–360"
+    volume: metamorphoses-1
+    pages: [387, 389]
+    topics: [children]
+    says: >-
+      In a grove on Ida the god changed a bullock into the shape of a
+      stag, to hide his son's theft.
+    quotes:
+      - text: "where Bacchus, to conceal his son's theft, changed the bullock into the seeming form of"
+        page: 387
+    names: [Bacchus]
+    note: >-
+      An item in the list of places over which Medea flies. The son is
+      not named. The Latin has Liber; "a stag" stands at the top of scan
+      page 389.
+  - id: b8-176
+    passage: "8.176–182"
+    volume: metamorphoses-1
+    pages: [439]
+    topics: [myth, consorts, symbols]
+    story: ariadne-and-bacchus
+    says: >-
+      On the shore of Dia the god brings love and help to Ariadne, whom
+      Theseus has left. He throws her crown up to the sky, where its
+      gems turn into fires between the Kneeler and the Serpent-holder.
+    quotes:
+      - text: "To her, deserted and bewailing bitterly, Bacchus brought love and help"
+        page: 439
+      - text: "he sent the crown she wore up tothe skies"
+        page: 439
+    names: [Bacchus, Ariadne, Dia]
+    note: >-
+      The poet speaks. The Latin has Liber. The scene is Greek.
+  - id: b11-85
+    passage: "11.85–105"
+    volume: metamorphoses-2
+    pages: [137]
+    topics: [myth, worship]
+    story: midas
+    says: >-
+      Peasants bring the captive Silenus to King Midas, who had learnt
+      the rites of Bacchus from Orpheus. Midas feasts him ten days and
+      gives him back to the god, his foster-child, who grants him a
+      wish. Midas asks that all he touches should turn to gold; the god
+      grants it and is sorry that he did not ask for something better.
+    quotes:
+      - text: "Thracian Orpheus had taught the rites of Bacchus"
+        page: 137
+      - text: "Grant that whatsoever I may touch with my body may be turned to yellow gold"
+        page: 137
+      - text: "Bacchus granted his prayer and gave him the baleful gift, grieving the while that he had not asked better"
+        page: 137
+    names: [Midas, Silenus, Bacchus]
+    note: >-
+      The poet speaks. The scene is Phrygia and Lydia. At 11.104 the
+      Latin has Liber.
+  - id: b11-106
+    passage: "11.106–145"
+    volume: metamorphoses-2
+    pages: [137, 139, 141]
+    topics: [myth]
+    story: midas
+    says: >-
+      Bread, meat and wine turn to gold at his touch, and Midas, hungry
+      and thirsty, begs the god for mercy. Bacchus takes the gift back
+      and sends him to wash in the source of the stream by Sardis, whose
+      fields are yellow with gold to this day.
+    quotes:
+      - text: "Oh, pardon me, Lenaeus, father! Ihave sinned"
+        page: 139
+      - text: "The gods are kind: Bacchus restored him to his former condition when he confessed his fault"
+        page: 139
+      - text: "The power of the golden touch imbued the water and passed from the man’s body into the stream"
+        page: 141
+    names: [Lenaeus, Bacchus]
+    note: >-
+      The poet speaks. The scene is Lydia.
+  - id: b13-650
+    passage: "13.650–674"
+    volume: metamorphoses-2
+    pages: [285, 287]
+    topics: [myth, domains]
+    story: daughters-of-anius
+    says: >-
+      The god gave the daughters of Anius, king of Delos, the power to
+      turn all they touched into corn, wine and oil. Agamemnon seized
+      them to feed his army; as they were being bound they cried to
+      father Bacchus, and he changed them into white doves.
+    quotes:
+      - text: "to my daughters Bacchus gave other gifts"
+        page: 285
+      - text: "at my daughters' touch all things were turned to corn and wine and the oil of grey-green Minerva"
+        page: 285
+      - text: "O father Bacchus, help!"
+        page: 287
+      - text: "covered with plumage, they were changed to snowwhite doves"
+        page: 287
+    names: [Bacchus, Agamemnon]
+    note: >-
+      Anius tells it to Anchises and Aeneas on Delos. The Latin has
+      Liber at 13.650.
+  - id: b15-413
+    passage: "15.413–415"
+    volume: metamorphoses-2
+    pages: [405]
+    topics: [symbols, domains]
+    says: >-
+      Conquered India gave Bacchus of the vine-clusters some lynxes.
+    quotes:
+      - text: "Conquered India gave to cluster-crowned Bacchus some lynxes as a present"
+        page: 405
+    names: [Bacchus, India]
+    note: >-
+      Pythagoras speaks at Croton.
+
+silent:
+  - topic: birth
+    how: "The birth from Semele and the thigh of Jove (3.259–315) is Greek matter and was not harvested here."

@@ -1,0 +1,70 @@
+god: roman/faunus
+source: livy
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/faunus --source livy --content text: 2 hits (Lycaean Pan, Inuus), in one sentence, read in context"
+  - how: "The English and Latin pages of book 1 were searched for Faunus, Inuus, Pan and the Lupercal: the name Faunus does not occur"
+  - how: "Book 1 was not read through again for this page: the pages with the hits and the passages below were read, the rest was only searched"
+  - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md: book 1); it was not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-5-1
+    work: history
+    passage: "1.5.1–2"
+    volume: livy-1
+    pages: [61]
+    topics: [worship, festivals, names]
+    says: >-
+      The Palatine is said to have been the scene of the merry festival of
+      the Lupercalia, still kept in Livy's day, even before Rome was
+      founded. Evander, an Arcadian, brought the yearly rite from Arcadia:
+      youths ran about naked in playful sport in honour of Lycaean Pan, whom
+      the Romans later called Inuus.
+    quotes:
+      - text: "the Palatine was even then the scene of the merry festival of the Lupercalia which we have to-day"
+        page: 61
+      - text: "is said to have established the yearly rite, derived from Arcadia, that youths should run naked about in playful sport, doing honour to Lycaean Pan, whom the Romans afterwards called Inuus"
+        page: 61
+    names: ["Lycaean Pan", Inuus]
+    note: >-
+      Livy does not name Faunus, and does not say that Pan or Inuus is
+      Faunus. "Even then" is the youth of Romulus and Remus.
+  - id: l1-5-3
+    work: history
+    passage: "1.5.3"
+    volume: livy-1
+    pages: [61]
+    topics: [myth, festivals]
+    story: birth-of-romulus-and-remus
+    says: >-
+      While the young men were busy with this rite, robbers angry at the
+      loss of their plunder lay in wait for them. Romulus defended himself;
+      Remus was captured and handed over to King Amulius.
+    quotes:
+      - text: "When the young men were occupied in this celebration, the rite being generally known, some robbers who had been angered by the loss of their plunder laid an ambush for them"
+        page: 61
+    names: [Romulus, Remus]
+    note: >-
+      The rite is the Lupercalia of 1.5.1–2 (same page). No god acts in the
+      story.
+
+silent:
+  - topic: domains
+    how: "The one passage says nothing of it."
+  - topic: symbols
+    how: "The one passage says nothing of it."
+  - topic: parents
+    how: "The one passage says nothing of it."
+  - topic: siblings
+    how: "The one passage says nothing of it."
+  - topic: consorts
+    how: "The one passage says nothing of it."
+  - topic: children
+    how: "The one passage says nothing of it."
+  - topic: birth
+    how: "The one passage says nothing of it."
+  - topic: appearance
+    how: "The one passage says nothing of it."

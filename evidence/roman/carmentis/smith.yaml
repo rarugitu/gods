@@ -1,0 +1,181 @@
+god: roman/carmentis
+source: smith
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/carmentis --source smith --content text --count: 45 hits (13 sure, 32 to read). All were listed with a line before and after"
+  - how: "Read whole: Camenae, Antevorta, Postverta, Evander, Aegeria, Tacita. The headwords Carmenta, Porrima, Prorsa and Nicostrate only refer to them"
+  - how: "Read and left out: Egeria and Tacita, who are other Camenae; the name Camenae for the Muses in the Roman poets"
+coverage: partial
+unread: "The hits of Camenae in the articles on the Muses and on Naevius, and of the name Nicostrate for other women, were seen only as single lines. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at."
+
+passages:
+  - id: carmentis-1
+    passage: "Camenae"
+    volume: smith-1
+    pages: [607]
+    topics: [names, domains]
+    says: >-
+      The Camenae were prophetic nymphs of ancient Italy. Their name is
+      connected with carmen, an oracle or prophecy, whence also the forms
+      Casmenae, Carmenae and Carmentis. Carmenta or Carmentis was one of them,
+      a prophetic and healing divinity.
+    quotes:
+      - text: "prophetic nymphs, and they belonged to the religion of ancient Italy"
+        page: 607
+      - text: "a prophetic and healing divinity"
+        page: 607
+    names: ["Camenae", "Casmenae", "Carmenae", "Carmenta", "Carmentis"]
+    note: >-
+      Smith has no article Carmenta: the entry only refers to Camenae (volume
+      1, scan page 631). The other Camenae he names are Antevorta, Postvorta
+      and Egeria.
+
+  - id: carmentis-2
+    passage: "Camenae"
+    volume: smith-1
+    pages: [607]
+    topics: [worship, festivals]
+    says: >-
+      She had a temple at the foot of the Capitoline hill and altars near the
+      porta Carmentalis. Her festival was the Carmentalia.
+    quotes:
+      - text: "who had a temple at the foot of the Capitoline hill, and altars near the porta Carmentalis"
+        page: 607
+    names: ["Carmenta", "Carmentalia"]
+    note: >-
+      The festival is only named, with a reference to another dictionary.
+
+  - id: carmentis-3
+    passage: "Camenae"
+    volume: smith-1
+    pages: [607]
+    topics: [names]
+    says: >-
+      The traditions that gave her worship a Greek origin say that her first
+      name was Nicostrate and that she was called Carmentis from her prophetic
+      powers.
+    quotes:
+      - text: "her original name was Nicostrate, and that she was called Carmentis from her prophetic powers"
+        page: 607
+    names: ["Nicostrate", "Carmentis"]
+    note: >-
+      The article Evander (volume 2, scan page 73) has Themis or Nicostrata,
+      in Roman traditions Carmenta or Tiburtis. Refs as printed: Serv. ad Aen.
+      viii. 51, 336; Dionys. i. 15, 32.
+
+  - id: carmentis-4
+    passage: "Camenae"
+    volume: smith-1
+    pages: [607]
+    topics: [consorts, children, myth]
+    story: evander-comes-to-latium
+    says: >-
+      In these traditions she was the mother of Evander, the Arcadian, by
+      Hermes. She tried to persuade her son to kill Hermes, and then fled with
+      him to Italy, where she gave oracles to the people and to Heracles.
+    quotes:
+      - text: "she was the mother of Evander, the Arcadian, by Hermes"
+        page: 607
+      - text: "she fled with him to Italy, where she gave oracles to the people and to Heracles"
+        page: 607
+    names: ["Evander", "Hermes", "Heracles"]
+    note: >-
+      In the article Evander (volume 2, scan page 73) Servius relates that
+      Evander had killed his father at his mother's instigation. Ref as
+      printed: Dionys. i. 31.
+
+  - id: carmentis-5
+    passage: "Camenae"
+    volume: smith-1
+    pages: [607]
+    topics: [other]
+    says: >-
+      She was put to death by her son at the age of 110 years and then
+      obtained divine honours.
+    quotes:
+      - text: "She was put to death by her son at the age of 110 years, and then obtained divine honours"
+        page: 607
+    names: ["Carmentis", "Evander"]
+    note: >-
+      Ref as printed: Dionys. i. 31, &c., for the whole account.
+
+  - id: carmentis-6
+    passage: "Camenae"
+    volume: smith-1
+    pages: [607]
+    topics: [myth]
+    story: invention-of-letters
+    says: >-
+      Hyginus relates that she changed the fifteen characters of the Greek
+      alphabet, which Evander had brought to Latium, into Roman ones.
+    quotes:
+      - text: "she changed the fifteen characters of the Greek alphabet, which Evander introduced into Latium, into Roman ones"
+        page: 607
+    names: ["Evander"]
+    note: >-
+      Ref as printed: Hyginus, Fab. 277.
+
+  - id: carmentis-7
+    passage: "Evander"
+    volume: smith-2
+    pages: [73]
+    topics: [parents]
+    says: >-
+      The mother of Evander, Carmenta to the Romans, was an Arcadian nymph, a
+      daughter of Ladon.
+    quotes:
+      - text: "an Arcadian nymph, a daughter of Ladon"
+        page: 73
+      - text: "tra- ditions Carmenta or Tiburtis"
+        page: 73
+    names: ["Evander", "Ladon", "Carmenta", "Tiburtis", "Nicostrata"]
+    note: >-
+      Refs as printed: Paus. viii. 43. § 2; Plut. Quaest. Rom. 53; Dionys. A.
+      R. i. 31; Serv. ad Aen. viii. 336.
+
+  - id: carmentis-8
+    passage: "Antevorta"
+    volume: smith-1
+    pages: [201]
+    topics: [siblings, domains, names]
+    says: >-
+      Antevorta, also called Porrima or Prorsa, and Postvorta are described as
+      two sisters or companions of Carmenta. Smith holds that they were at
+      first two attributes of the one goddess: her knowledge of the future and
+      of the past.
+    quotes:
+      - text: "two sisters or companions of the Roman goddess Carmenta"
+        page: 201
+      - text: "they were only two attributes of the one goddess Carmenta"
+        page: 201
+    names: ["Antevorta", "Porrima", "Prorsa", "Postvorta", "Carmenta"]
+    note: >-
+      The article Postverta (volume 3, scan page 522) says the same: Postvorta
+      is she who turns back and looks at the past. Refs as printed: Ov. Fast.
+      i. 633; Gell. xvi. 16; Macrob. Sat. i. 7.
+
+  - id: carmentis-9
+    passage: "Antevorta"
+    volume: smith-1
+    pages: [201]
+    topics: [domains, worship]
+    says: >-
+      After Varro, Antevorta and Postvorta, whom some called two Carmentae,
+      had two altars at Rome, and pregnant women invoked them to avert the
+      dangers of childbirth.
+    quotes:
+      - text: "they had two altars at Rome, they were invoked by pregnant women, to avert the dangers of child-birth"
+        page: 201
+    names: ["Antevorta", "Postvorta"]
+    note: >-
+      Said of the two companions, not of Carmenta herself. The altars are
+      given on Varro's word (ap. Gell. l. c.).
+
+silent:
+  - topic: symbols
+    how: "Not told in the articles that were read"
+  - topic: birth
+    how: "Not told in the articles that were read"
+  - topic: appearance
+    how: "Not told in the articles that were read"

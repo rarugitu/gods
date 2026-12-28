@@ -1,0 +1,326 @@
+god: roman/flora
+source: fasti
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/flora --source fasti --content text: 11 hits (11 sure, 0 to read). Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for the ten Roman pages of phase 3"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
+coverage: full
+unread: ""
+
+passages:
+  - id: b4-943
+    passage: "4.943–948"
+    volume: fasti-1
+    pages: [283]
+    topics: [festivals, appearance]
+    says: >-
+      Towards the end of April comes a goddess decked with garlands of a
+      thousand varied flowers, and the stage has its customary licence of
+      mirth. The rites of Flora extend into the Calends of May.
+    quotes:
+      - text: "with garlands of a thousand varied flowers, and the"
+        page: 283
+      - text: "The rites of Flora also extend into the Calends of May"
+        page: 283
+    names: [Flora]
+    note: >-
+      The dawn of the lines is the third after the day of Mildew, which leaves
+      six days of April (4.901, scan page 279): the 28th. The editor's heading
+      is damaged. The first quote begins after "a goddess decked", where a
+      line number of the page stands. Phoebus, Vesta and Caesar in the next
+      lines belong to another feast.
+  - id: b5-183
+    passage: "5.183–190"
+    volume: fasti-1
+    pages: [299]
+    topics: [names, festivals, domains]
+    says: >-
+      The poet calls on the Mother of Flowers, to be honoured with merry
+      games. Last month he put off her part. She begins in April and passes
+      into the time of May, so either month suits her praise; the circus and
+      the theatres fall in this month.
+    quotes:
+      - text: "Come, Mother of Flowers, that we may honour thee with merry games"
+        page: 299
+      - text: "Thou dost begin in April and passest into the time of May"
+        page: 299
+    names: [Mother of Flowers]
+    note: >-
+      Flora is named at 5.195 (same page).
+  - id: b5-195
+    passage: "5.195–200"
+    volume: fasti-1
+    pages: [299]
+    topics: [names, appearance]
+    says: >-
+      She who is now called Flora was once Chloris; a Greek letter of the name
+      was corrupted in Latin. She was a nymph of the happy fields where
+      fortunate men lived of old. She is too modest to describe her beauty. As
+      she speaks, her lips breathe spring roses.
+    quotes:
+      - text: "her lips breathed vernal roses"
+        page: 299
+      - text: "now am called Flora was formerly Chloris: a Greek letter of my name is corrupted in the Latin speech"
+        page: 299
+      - text: "a nymph of the happy fields where, as you have heard, dwelt fortunate men of old"
+        page: 299
+    names: [Flora, Chloris]
+    note: >-
+      The goddess speaks here and in all the following passages, unless a note
+      says otherwise.
+  - id: b5-201
+    passage: "5.201–206"
+    volume: fasti-1
+    pages: [299]
+    topics: [myth, consorts]
+    story: flora-and-zephyr
+    says: >-
+      In spring Zephyr saw her as she roamed. She fled, but he was stronger;
+      his brother Boreas had given him the right of rape by carrying off the
+      prize from the house of Erechtheus. He made amends by making her his
+      bride, and she has no complaint of her marriage.
+    quotes:
+      - text: "Zephyr caught sight of me; I retired; he pursued and I fled; but he was the stronger"
+        page: 299
+      - text: "giving me the name of bride, and in my marriage-bed I have naught to complain of"
+        page: 299
+    names: [Zephyr, Boreas, Erechtheus]
+    note: ""
+  - id: b5-207
+    passage: "5.207–212"
+    volume: fasti-1
+    pages: [299, 301]
+    topics: [domains, symbols]
+    says: >-
+      She enjoys perpetual spring. In the fields of her dowry she has a
+      fruitful garden with a breeze and a spring of water. Her husband filled
+      it with noble flowers and told her to be queen of flowers.
+    quotes:
+      - text: "I enjoy perpetual spring"
+        page: 299
+      - text: "This garden my husband filled with noble flowers and said, ‘ Goddess, be queen of flowers"
+        page: 301
+    names: []
+    note: >-
+      The husband is Zephyr (5.201–206, scan page 299).
+  - id: b5-213
+    passage: "5.213–220"
+    volume: fasti-1
+    pages: [301]
+    topics: [other]
+    says: >-
+      The colours in her garden cannot be counted. When the dew is off, the
+      Hours in dappled clothes gather her gifts in light baskets, and the
+      Graces twine wreaths for their hair.
+    quotes:
+      - text: "Hours assemble, clad in dappled weeds, and cull my gifts in light baskets. Straightway the Graces draw near"
+        page: 301
+    names: [Hours, Graces]
+    note: ""
+  - id: b5-221
+    passage: "5.221–228"
+    volume: fasti-1
+    pages: [301]
+    topics: [myth, domains]
+    story: flora-makes-the-flowers
+    says: >-
+      She was the first to scatter new seeds among the peoples; before that
+      the earth had only one colour. She was the first to make a flower out of
+      Therapnaean blood, with a lament written on its petals. Narcissus too is
+      in her gardens, and beauty springs by her art from the wounds of Crocus,
+      Attis and the son of Cinyras.
+    quotes:
+      - text: "the first to scatter new seeds among the countless peoples"
+        page: 301
+      - text: "the first to make a flower out of Therapnaean blood, and on its petals the lament remains inscribed"
+        page: 301
+      - text: "Crocus, and Attis, and the son of Cinyras, from whose wounds by my art doth beauty spring"
+        page: 301
+    names: [Narcissus, Crocus, Attis, son of Cinyras]
+    note: >-
+      The page does not name the one of the Therapnaean blood.
+  - id: b5-229
+    passage: "5.229–244"
+    volume: fasti-1
+    pages: [301, 303]
+    topics: [myth]
+    story: birth-of-mars
+    says: >-
+      Mars too was born by her contrivance, and she prays that Jupiter may
+      never know it. Juno, grieved that Minerva was born without a mother, was
+      on her way to complain to Ocean and stopped at Flora's door. She wanted
+      to become a mother without a husband.
+    quotes:
+      - text: "Mars, too, was brought to the birth by my contrivance"
+        page: 301
+      - text: "tired by the journey, she halted at my door"
+        page: 301
+      - text: "becoming a mother without a husband"
+        page: 303
+    names: [Mars, Juno, Jupiter, Minerva, Ocean]
+    note: ""
+  - id: b5-245
+    passage: "5.245–260"
+    volume: fasti-1
+    pages: [303]
+    topics: [myth, worship]
+    story: birth-of-mars
+    says: >-
+      Three times she wished to promise help and was silent for fear of
+      Jupiter. When Juno swore by the Stygian water to keep the secret, Flora
+      plucked a flower from the fields of Olenus, the only one of its kind,
+      and touched her; Juno conceived. Mars was born in Thrace, and in thanks
+      he gave Flora a place in the city of Romulus.
+    quotes:
+      - text: "a flower that was sent me from the fields of Olenus. It is the only flower of the kind in my garden"
+        page: 303
+      - text: "touched Juno, and she conceived when it touched her bosom"
+        page: 303
+      - text: "have a place in the city of Romulus"
+        page: 303
+    names: [Juno, Mars, Jupiter, Olenus, Romulus]
+    note: ""
+  - id: b5-261
+    passage: "5.261–274"
+    volume: fasti-1
+    pages: [303, 305]
+    topics: [domains]
+    says: >-
+      She is not only queen of garlands; her power reaches the tilled fields.
+      Crops, vines, olives and fruit depend on their blossoming; if the
+      blossom is nipped, vetches, beans and lentils wither. Honey is her gift,
+      for she calls the bees to the violet, the clover and the thyme. She
+      works in the same way when spirits run riot in youth and bodies are
+      strong.
+    quotes:
+      - text: "my divinity has to do also with the tilled fields"
+        page: 303
+      - text: "Honey is my gift"
+        page: 303
+      - text: "when in youthful years spirits run riot and bodies are robust"
+        page: 305
+    names: []
+    note: >-
+      The Latin prints the last two lines (5.273–274, on youth) in brackets.
+  - id: b5-277
+    passage: "5.277–294"
+    volume: fasti-1
+    pages: [305]
+    topics: [festivals, worship]
+    says: >-
+      The origin of her games: rich men had long grazed the public pastures
+      without penalty. The plebeian aediles, the Publicii, brought them before
+      the people, and they were fined. Part of the fine was given to Flora,
+      and new games were founded; with another part the Publician road up the
+      slope was built.
+    quotes:
+      - text: "Such licence was brought to the notice of the plebeian aediles, the Publicii"
+        page: 305
+      - text: "Part of the fine was given to me; and the winners of the suit instituted new games with great applause"
+        page: 305
+    names: [Publicii, Publician road]
+    note: ""
+  - id: b5-295
+    passage: "5.295–330"
+    volume: fasti-1
+    pages: [305, 307]
+    topics: [festivals, worship, domains]
+    says: >-
+      The games were not yearly at first. The senate neglected her; in her
+      gloom she gave up her office, and the lilies fell, the violets withered,
+      and olive blossom, crops and vines were spoiled by wind, hail and rain.
+      She was not cruel, but did not care to keep off the harm. The senate
+      then voted her a yearly festival if the year should be fruitful, and the
+      consuls Laenas and Postumius held the games.
+    quotes:
+      - text: "I had thought that the shows were annual; the goddess denied it"
+        page: 305
+      - text: "I myself was once neglected by the Roman senate"
+        page: 307
+      - text: "In my gloom I relinquished my office"
+        page: 307
+      - text: "The senate assembled and voted an annual festival to my divinity if the year should prove fruitful"
+        page: 307
+      - text: "The consuls Laenas and Postumius celebrated the games"
+        page: 307
+    names: [Laenas, Postumius, Zephyr]
+    note: >-
+      No year is given.
+  - id: b5-331
+    passage: "5.331–354"
+    volume: fasti-1
+    pages: [307, 309]
+    topics: [festivals, worship, domains]
+    says: >-
+      Why are her games more wanton and their jests freer? Her divinity is not
+      strict and her gifts suit pleasure: drinkers wear garlands and the table
+      is covered with roses. A light stage fits her; she is not a goddess of
+      tragedy. A crowd of prostitutes attends, because she wants her rites
+      open to the common people and warns us to use life's flower while it
+      blooms.
+    quotes:
+      - text: "these games are marked by greater"
+        page: 307
+      - text: "A rakish stage fits Flora well"
+        page: 309
+      - text: "she wishes her rites to be open to the common herd; and she warns us to use life’s flower, while it still blooms"
+        page: 309
+    names: [Flora, Bacchus, Ariadne]
+    note: >-
+      The poet gives these reasons himself.
+  - id: b5-355
+    passage: "5.355–360"
+    volume: fasti-1
+    pages: [309]
+    topics: [festivals, appearance]
+    says: >-
+      White robes are given out at the festival of Ceres, but Flora is dressed
+      in many colours, because flowers have every hue and shape. She nods, and
+      flowers fall from her hair.
+    quotes:
+      - text: "whereas white robes are given out at the festival of Ceres, Flora is neatly clad in attire of many colours"
+        page: 309
+    names: [Flora, Ceres]
+    note: >-
+      The poet suggests the reason and the goddess nods assent.
+  - id: b5-361
+    passage: "5.361–368"
+    volume: fasti-1
+    pages: [309, 311]
+    topics: [festivals]
+    says: >-
+      Three reasons for the lights at her festival: the fields glow with
+      purple flowers; flowers and flames are both bright; the licence of the
+      night suits her revels. The third is nearest the truth.
+    quotes:
+      - text: "There yet remained the lights"
+        page: 309
+      - text: "because nocturnal licence befits my revels. The third reason comes nearest the truth"
+        page: 311
+    names: []
+    note: ""
+  - id: b5-369
+    passage: "5.369–378"
+    volume: fasti-1
+    pages: [311]
+    topics: [festivals, domains]
+    says: >-
+      At her games shy hares and roes are caught in nets instead of Libyan
+      lionesses, because her province is not the woods but gardens and fields,
+      where no fierce beast may come. She vanished, and a fragrance stayed
+      behind.
+    quotes:
+      - text: "her province was not woods, but gardens and fields, where no fierce beast may come"
+        page: 311
+      - text: "A fragrance lingered; you could know a goddess had been there"
+        page: 311
+    names: []
+    note: >-
+      The animals stand in the question that the poet asks.
+
+silent:
+  - topic: children
+    how: "No line names a child. She says that Mars was born by her contrivance, but Juno is his mother (5.229–258)."

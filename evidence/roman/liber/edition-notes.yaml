@@ -1,0 +1,113 @@
+god: roman/liber
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts roman/liber --content notes for
+      aeneid, fasti, livy and metamorphoses, and the places the
+      harvesters of these sources and of hyginus reported; every entry
+      kept was read whole in the stored text
+coverage: partial
+unread: >-
+  The footnotes on the text pages have no address in edition-notes and are
+  not recorded. Read there: Miller on Metamorphoses 4.17 (metamorphoses-1,
+  scan page 199: Liber either from liber, "the free", or from libo, he to
+  whom libations of wine are poured); Fairclough on Aeneid 4.302 and 4.469
+  (aeneid-1, scan pages 443 and 453). Frazer's page heads ("Ariadne as
+  Libera") and dated headings (17 March) have no address either. Of the
+  many entries on Bacchus in Miller's index only those on his names were
+  read whole, with the opening of the entry Bacchus; the by-names of the
+  list at Metamorphoses 4.11–15 other than Lyaeus are Greek and were left
+  out. The rest of each index was not read.
+
+passages:
+  - id: me-p467
+    work: metamorphoses-2
+    passage: "p. 467"
+    volume: metamorphoses-2
+    pages: [477]
+    topics: [names, domains]
+    says: >-
+      Liber is an old Italian god who presided over planting and
+      fruitfulness; later he was identified with the Greek Bacchus.
+    quotes:
+      - text: "Liber, an old Italian god who pre- sided over planting and fructi- fication; afterwards identified with the Greek Bacchus"
+        page: 477
+    names: [Liber, Bacchus]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They carry
+      the equation of Liber and Bacchus for all the places where the
+      Latin has Liber and the English Bacchus (metamorphoses#b6-125,
+      #b7-294, #b7-359, #b8-176, #b13-650).
+  - id: me-p467-lyaeus
+    work: metamorphoses-2
+    passage: "p. 467"
+    volume: metamorphoses-2
+    pages: [477]
+    topics: [names]
+    says: >-
+      Lyaeus, a by-name of Bacchus, means the deliverer from care.
+    quotes:
+      - text: "the deliverer from care"
+        page: 477
+      - text: "an epithet of Bacchus"
+        page: 477
+    names: [Lyaeus, Bacchus]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They explain
+      the name Lyaeus in aeneid#b4-58 and fasti#b1-393 as well as at
+      Metamorphoses 4.11 (metamorphoses#b4-4).
+  - id: ae-p532
+    work: aeneid-2
+    passage: "p. 532"
+    volume: aeneid-2
+    pages: [544]
+    topics: [names, symbols]
+    says: >-
+      Liber is the same as Bacchus. Lenaeus means "of the wine-press",
+      "of Bacchus".
+    quotes:
+      - text: "Liber, the same as Bacchus"
+        page: 544
+      - text: "Lenaeus, adj. of the wine-press, of Bacchus"
+        page: 544
+    names: [Liber, Bacchus, Lenaeus]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They say who
+      triumphant Liber is (aeneid#b6-804) and what the Lenaean
+      offering is (aeneid#b4-206).
+  - id: ae-p533
+    work: aeneid-2
+    passage: "p. 533"
+    volume: aeneid-2
+    pages: [545]
+    topics: [names]
+    says: >-
+      Lyaeus is the same as Bacchus.
+    quotes:
+      - text: "subst. same as Bacchus"
+        page: 545
+    names: [Lyaeus, Bacchus]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They name the
+      father Lyaeus of aeneid#b4-58.
+  - id: ae-p517
+    work: aeneid-2
+    passage: "p. 517"
+    volume: aeneid-2
+    pages: [529]
+    topics: [parents, domains]
+    says: >-
+      Bacchus is the son of Jupiter and Semele, god of wine and of
+      poets. The name also stands for the vine and for wine.
+    quotes:
+      - text: "Bacchus, son of Jupiter and Semele, god of wine and of poets"
+        page: 529
+      - text: "used figuratively of the vine and of wine"
+        page: 529
+    names: [Bacchus, Jupiter, Semele]
+    note: >-
+      Fairclough's words, in the index to his Virgil. The Aeneid
+      itself is silent on his parents. The figurative use explains the
+      wine of aeneid#b8-180.

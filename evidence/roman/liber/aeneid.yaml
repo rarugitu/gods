@@ -1,0 +1,220 @@
+god: roman/liber
+source: aeneid
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/liber --source aeneid --content text: 17 hits, all read in context; four are footnotes, the rest are kept"
+  - how: "The facing Latin was searched for Bacchus, Lyaeus, Lenaeus, Liber and Thyias: at 1.215, 1.686, 3.354, 5.77 and 7.725 it uses the god's name for wine or vines, and the translation prints only wine or wine-rich"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-734
+    passage: "1.731–735"
+    volume: aeneid-1
+    pages: [317]
+    topics: [domains, worship]
+    says: >-
+      At the feast for the Trojans Dido prays that Bacchus, giver of joy,
+      and bounteous Juno may be near.
+    quotes:
+      - text: "May Bacchus, giver of joy, be near, and bounteous Juno"
+        page: 317
+    names: [Bacchus]
+    note: >-
+      Dido speaks in Carthage.
+  - id: b3-125
+    passage: "3.124–127"
+    volume: aeneid-1
+    pages: [383]
+    topics: [worship]
+    says: >-
+      On the way from Delos to Crete the Trojans pass Naxos, where Bacchic
+      revels are held on the heights.
+    quotes:
+      - text: "past Naxos with its Bacchic revels on the heights"
+        page: 383
+    names: [Bacchic]
+    note: >-
+      Aeneas tells it. The god himself is not named.
+  - id: b4-58
+    passage: "4.56–59"
+    volume: aeneid-1
+    pages: [427]
+    topics: [worship, names]
+    says: >-
+      Dido and her sister sacrifice chosen sheep to Ceres the law-giver, to
+      Phoebus and to father Lyaeus, and above all to Juno, who guards
+      marriage.
+    quotes:
+      - text: "duly they slay chosen sheep to Ceres the law-giver, to Phoebus and father Lyaeus, before all to Juno"
+        page: 427
+    names: ["father Lyaeus"]
+    note: >-
+      The page does not say that Lyaeus is Bacchus; the translator's index
+      does (volume 2, scan page 545).
+  - id: b4-206
+    passage: "4.206–207"
+    volume: aeneid-1
+    pages: [435]
+    topics: [worship, names]
+    says: >-
+      King Iarbas tells Jupiter that the Moors, feasting on embroidered
+      couches, now pour a Lenaean offering to him.
+    quotes:
+      - text: "the Moorish race, feasting on embroidered couches, pour a Lenaean offering"
+        page: 435
+    names: [Lenaean]
+    note: >-
+      Iarbas speaks to Jupiter. The word is explained only in the index: of
+      the wine-press, of Bacchus (volume 2, scan page 544). The offering is
+      to Jupiter.
+  - id: b4-300
+    passage: "4.300–303"
+    volume: aeneid-1
+    pages: [443]
+    topics: [worship, symbols]
+    says: >-
+      Dido rages through the city like a Thyiad who is roused by the shaken
+      emblems when she hears the Bacchic cry: the revels of every second
+      year set her on fire, and Cithaeron calls her at night with its noise.
+    quotes:
+      - text: "raves through the city, like some Thyiad startled by the shaken emblems, what time, hearing the Bacchic cry, the biennial revels fire her and at night Cithaeron summons her with its din"
+        page: 443
+    names: [Bacchic, Thyiad]
+    note: >-
+      A simile, set in Greece. The footnote names Thebes.
+  - id: b6-517
+    passage: "6.517–519"
+    volume: aeneid-1
+    pages: [569]
+    topics: [worship]
+    says: >-
+      On Troy's last night Helen feigned a solemn dance and led the Phrygian
+      women round the city, shrieking in their Bacchic rites; she held a
+      great torch and with it called the Greeks.
+    quotes:
+      - text: "shrieking in their Bacchic rites ; she herself in the midst held a mighty torch"
+        page: 569
+    names: [Bacchic]
+    note: >-
+      Deiphobus tells it to Aeneas in the lower world. Helen is meant; she
+      is not named in these lines.
+  - id: b6-804
+    passage: "6.804–805"
+    volume: aeneid-1
+    pages: [589]
+    topics: [symbols, appearance, names]
+    says: >-
+      Even triumphant Liber, who guides his chariot with reins of vine
+      leaves and drives his tigers down from the high top of Nysa, did not
+      cross so much of the earth as Augustus will rule.
+    quotes:
+      - text: "guides iiis car with vine-leaf reins, triimiphant Liber, driving his tigers down from Nysa's lofty crest"
+        page: 589
+    names: [Liber]
+    note: >-
+      Anchises speaks. The comparison opens at 6.801 with Alcides
+      (Hercules). The stored text is damaged: "iiis" is "his", "triimiphant"
+      is "triumphant". This is the only place where the poem has the name
+      Liber.
+  - id: b7-385
+    passage: "7.385–391"
+    volume: aeneid-2
+    pages: [41, 43]
+    topics: [myth, symbols, worship]
+    story: war-in-latium
+    says: >-
+      Queen Amata, driven mad by the Fury, feigns the spirit of Bacchus and
+      hides her daughter in the mountains to keep her from the Trojan
+      marriage. She cries to Bacchus that he alone is worthy of the girl:
+      for him she takes up the thyrsus, honours him in the dance and lets
+      her sacred hair grow.
+    quotes:
+      - text: "feigning the spirit of Bacchus, essaying a greater sin and launching a"
+        page: 41
+      - text: "“ Evoe Bacchus!” she shrieks"
+        page: 43
+      - text: "For thee, in truth, she takes up the waving thyrsus, to thee she pays honour in the dance, for thee she grows her sacred tresses"
+        page: 43
+    names: [Bacchus]
+    note: >-
+      The Fury is Allecto (7.405, scan page 43). The rites are feigned, and
+      in Latium.
+  - id: b7-392
+    passage: "7.392–405"
+    volume: aeneid-2
+    pages: [43]
+    topics: [myth, worship, symbols]
+    story: war-in-latium
+    says: >-
+      The mothers of Latium leave their homes and follow Amata with bare
+      necks and loose hair, shrieking, dressed in fawn-skins and carrying
+      spears bound with vine. The queen lifts a blazing pine torch and calls
+      on them to loosen their hair and join the revels. The Fury drives her
+      with the Bacchic goad.
+    quotes:
+      - text: "while some fill the sky with tremulous shrieks and, clad in fawn-skins, carry vine-bound spears"
+        page: 43
+      - text: "doff the fillets from your hair, join the revels with me"
+        page: 43
+      - text: "Allecto drives her far and wide with Bacchic goad"
+        page: 43
+    names: [Bacchic]
+  - id: b7-580
+    passage: "7.580–582"
+    volume: aeneid-2
+    pages: [55]
+    topics: [myth]
+    story: war-in-latium
+    says: >-
+      The men whose mothers, frenzied by Bacchus, dance through the pathless
+      woods gather and call for war.
+    quotes:
+      - text: "they, whose mothers, frenzied by Bacchus, tread the pathless woods in dancing bands"
+        page: 55
+    names: [Bacchus]
+  - id: b8-180
+    passage: "8.179–181"
+    volume: aeneid-2
+    pages: [85]
+    topics: [domains]
+    says: >-
+      At Evander's sacrifice the young men bring roast meat, bread, the gift
+      of Ceres, and serve the wine of Bacchus.
+    quotes:
+      - text: "pile on baskets the gifts of Ceres, fashioned well, and serve the wine of Bacchus"
+        page: 85
+    names: [Bacchus]
+    note: >-
+      The Latin has only the god's name, for wine.
+  - id: b11-736
+    passage: "11.736–737"
+    volume: aeneid-2
+    pages: [297]
+    topics: [worship]
+    says: >-
+      Tarchon mocks his Etruscans: they are not slow when the curved flute
+      calls them to the Bacchic dance.
+    quotes:
+      - text: "when the curved flute proclaims the Bacchie dance"
+        page: 297
+    names: [Bacchic]
+    note: >-
+      Tarchon, leader of the Etruscans, speaks. "Bacchie" is stored for
+      "Bacchic".
+
+silent:
+  - topic: parents
+    how: "No line of the poem names his father or mother; the index does (volume 2, scan page 529)."
+  - topic: siblings
+    how: "None named."
+  - topic: consorts
+    how: "None named; Libera and Ariadne are not mentioned with him."
+  - topic: children
+    how: "None named."
+  - topic: birth
+    how: "Nothing."
+  - topic: festivals
+    how: "The biennial revels on Cithaeron (4.302) are Greek; no Roman feast is named."

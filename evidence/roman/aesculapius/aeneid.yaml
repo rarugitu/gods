@@ -1,0 +1,54 @@
+god: roman/aesculapius
+source: aeneid
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/aesculapius --source aeneid --content text: 2 hits, all read in context; one is the footnote that names him"
+  - how: "Read around it: scan pages 67 and 69 (Virbius and Hippolytus) whole. The facing Latin was searched for Phoebigena, Paeonius and Paeon: 12.401 (a physician girt in Paeonian fashion, scan page 339) says nothing of him"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b7-765
+    passage: "7.765–773"
+    volume: aeneid-2
+    pages: [69]
+    topics: [myth, parents, domains]
+    story: death-of-asclepius
+    says: >-
+      Hippolytus, killed through his stepmother's guile and torn apart by
+      his horses, came back to life by healing herbs and the love of Diana.
+      The almighty Father was angry that a mortal should rise from the
+      shades. With his thunderbolt he hurled down to the Styx the finder of
+      such healing craft, the Phoebus-born.
+    quotes:
+      - text: "came again to the starry firmament and heaven’s upper air, recalled by the Healer’s herbs and Diana’s love"
+        page: 69
+      - text: "Then the Father omnipotent, wroth that any mortal should rise from the nether shades to the light of life, himself with his thunder hurled down to the Stygian waters the finder of such healing-craft, the Phoebus-born"
+        page: 69
+    names: ["the Phoebus-born"]
+    note: >-
+      The poem does not name him. The footnote on the page does:
+      "Aesculapius, son of Apollo (the Healer)". Hippolytus then lives on as
+      Virbius in the grove of Egeria (7.774–777, same page).
+
+silent:
+  - topic: names
+    how: "The poem gives only the by-name the Phoebus-born."
+  - topic: symbols
+    how: "Only the healing herbs; no staff or snake."
+  - topic: siblings
+    how: "None named."
+  - topic: consorts
+    how: "None named."
+  - topic: children
+    how: "None named in the poem; the index calls Machaon his son (volume 2, scan page 545)."
+  - topic: birth
+    how: "Nothing but that Phoebus is his father."
+  - topic: worship
+    how: "No temple or rite of his is named."
+  - topic: festivals
+    how: "Nothing."
+  - topic: appearance
+    how: "Nothing."

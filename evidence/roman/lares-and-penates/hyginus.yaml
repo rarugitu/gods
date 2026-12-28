@@ -1,0 +1,76 @@
+god: roman/lares-and-penates
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts roman/lares-and-penates --source
+      hyginus --content text: 2 hits, all read in context (both in one
+      sentence and its apparatus)
+  - how: >-
+      The whole volume was searched for Liber, Libera, Lares, Penates,
+      Cybele, Idaea, Carmenta, Aesculapius, Asclepius, Faunus, Flora,
+      Quirinus, Fortuna and Anna
+coverage: full
+unread: ""
+
+passages:
+  - id: f139
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [names, myth, appearance]
+    story: birth-of-zeus
+    says: >-
+      So that the crying of the child Jupiter should not be heard, his
+      nurse Amalthea called boys together, gave them small bronze
+      shields and spears and told them to go round the tree making a
+      clatter. In Greek they are called Curetes; others call them
+      Corybantes; these, however, are called Lares.
+    quotes:
+      - text: "impuberes convocavit eisque clipeola aenea et hastas"
+        page: 79
+      - text: "qui Graece Curetes sunt appellati ; alii Corybantes dicuntur, hi autem Lares appellantur"
+        page: 79
+    names: [Iovem, Amalthea, Curetes, Corybantes, Lares]
+    note: >-
+      A doubtful witness: the passage gives the name Lares to the
+      Greek Curetes and says nothing of gods of the house or the
+      crossroads. Who "these" (hi) are is not clear.
+
+silent:
+  - topic: domains
+    how: >-
+      The one passage does not say it.
+  - topic: symbols
+    how: >-
+      The one passage does not say it.
+  - topic: parents
+    how: >-
+      The one passage does not say it.
+  - topic: siblings
+    how: >-
+      The one passage does not say it.
+  - topic: consorts
+    how: >-
+      The one passage does not say it.
+  - topic: children
+    how: >-
+      The one passage does not say it.
+  - topic: birth
+    how: >-
+      The one passage does not say it.
+  - topic: worship
+    how: >-
+      The one passage does not say it.
+  - topic: festivals
+    how: >-
+      The one passage does not say it.

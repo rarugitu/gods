@@ -1,0 +1,409 @@
+god: roman/lares-and-penates
+source: aeneid
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/lares-and-penates --source aeneid --content text: 25 hits, all read in context; footnotes and repetitions left out"
+  - how: "The facing Latin pages of the poem were searched for Penates, Penatis, Penatibus and Lar in all its cases, and each place was compared with the English: the translation prints the name only at 3.12, 3.148 and 8.679 (Penates) and 5.744, 8.543 and 9.259 (Lar); elsewhere it says household gods, hearth-gods, home-gods, gods, or home"
+  - how: "Read and left out as bare mentions: 2.320 and 8.11 (vanquished gods), 3.603 (gods of Ilium), 5.632 (household gods), 3.15 (the allied gods of Thrace); and 1.527, 4.21, 8.123 and 11.264, where the Latin Penates is a house"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-5
+    passage: "1.5–7"
+    volume: aeneid-1
+    pages: [267]
+    topics: [myth, worship]
+    story: wanderings-of-aeneas
+    says: >-
+      The poem's opening: after much suffering in war Aeneas is to build a
+      city and bring his gods to Latium; from this come the Latin race, the
+      lords of Alba and the walls of Rome.
+    quotes:
+      - text: "enduring in war also, till he should build a city and bring his gods to Latium"
+        page: 267
+    names: ["his gods"]
+    note: >-
+      The gods are not named here. At 1.68 and 2.293, where the same gods
+      are carried to Italy, the facing Latin has the name Penates.
+  - id: b1-68
+    passage: "1.65–69"
+    volume: aeneid-1
+    pages: [271, 273]
+    topics: [myth]
+    story: wanderings-of-aeneas
+    says: >-
+      Juno tells Aeolus that a people hateful to her is sailing the Tyrrhene
+      sea and carrying Ilium's vanquished gods into Italy.
+    quotes:
+      - text: "sails the Tyrrhene sea, carrying into Italy Ilium's"
+        page: 271
+      - text: "vanquished gods. Hurl fury into thy winds"
+        page: 273
+    names: ["vanquished gods"]
+    note: >-
+      Juno speaks. The facing Latin (scan page 270, line 68) has "victosque
+      Penatis".
+  - id: b1-378
+    passage: "1.378–379"
+    volume: aeneid-1
+    pages: [293]
+    topics: [myth]
+    story: wanderings-of-aeneas
+    says: >-
+      Aeneas says who he is: he carries with him in his fleet his household
+      gods, snatched from the foe.
+    quotes:
+      - text: "I am Aeneas the good, who carry with me in my fleet my house- hold gods, snatched from the foe"
+        page: 293
+    names: ["household gods"]
+    note: >-
+      Aeneas speaks to his mother Venus, whom he does not recognise. The
+      facing Latin has "raptos qui ex hoste Penatis".
+  - id: b1-703
+    passage: "1.703–704"
+    volume: aeneid-1
+    pages: [315]
+    topics: [worship]
+    says: >-
+      In Dido's palace fifty serving-maids have the task of setting out the
+      feast and honouring the hearth-gods with fire.
+    quotes:
+      - text: "There are fifty serving-maids within, whose task it is to set out the feast in long array and honour the hearth-gods with fire"
+        page: 315
+    names: ["hearth-gods"]
+    note: >-
+      The house is in Carthage, not in Italy. The facing Latin has "flammis
+      adolere Penatis".
+  - id: b2-293
+    passage: "2.293–297"
+    volume: aeneid-1
+    pages: [341]
+    topics: [myth, worship]
+    story: fall-of-troy
+    says: >-
+      In a dream Hector tells Aeneas that Troy commits to him her holy
+      things and household gods: he is to take them as companions of his
+      fortunes and find for them the mighty city that he will at last
+      establish after wandering over the sea. From the inner shrine Hector
+      brings out the fillets, Vesta and the fire.
+    quotes:
+      - text: "Troy commits to thee her holy things and household gods ; take them to share thy fortunes"
+        page: 341
+      - text: "which, when thou hast wandered over the deep, thou shalt at last establish"
+        page: 341
+    names: ["household gods"]
+    note: >-
+      Hector speaks in the dream (2.270–297); Aeneas tells it. The facing
+      Latin has "suosque tibi commendat Troia Penatis".
+  - id: b2-512
+    passage: "2.512–517"
+    volume: aeneid-1
+    pages: [355]
+    topics: [myth, worship, symbols]
+    story: fall-of-troy
+    says: >-
+      In the midst of Priam's house, under the open sky, stands a huge
+      altar, and an old laurel leans over it and clasps the household gods
+      in its shade. There Hecuba and her daughters crouch in vain, holding
+      the images of the gods, while Troy is taken.
+    quotes:
+      - text: "hard by an ancient laurel, leaning against the altar and clasp- ing the household gods in its shade"
+        page: 355
+      - text: "clasping the images of the gods"
+        page: 355
+    names: ["household gods"]
+    note: >-
+      Aeneas tells it. These are the gods of Priam's house in Troy; the
+      facing Latin has "umbra complexa Penatis".
+  - id: b2-717
+    passage: "2.717–720"
+    volume: aeneid-1
+    pages: [369]
+    topics: [myth, worship]
+    story: fall-of-troy
+    says: >-
+      Leaving Troy, Aeneas asks his father to take the sacred things and
+      their country's household gods in his hand: for himself, fresh from
+      battle and bloodshed, it would be a sin to touch them until he has
+      washed in a running stream.
+    quotes:
+      - text: "Father, do thou take in thv hand the sacred things and our country's house- hold gods"
+        page: 369
+      - text: "it were sin to handle them, until I have washed me in a running stream"
+        page: 369
+    names: ["household gods"]
+    note: >-
+      Aeneas speaks to Anchises. "thv" is a recognition error for "thy".
+  - id: b2-747
+    passage: "2.747–748"
+    volume: aeneid-1
+    pages: [371]
+    topics: [myth]
+    story: fall-of-troy
+    says: >-
+      Before he goes back into the burning city for his wife, Aeneas puts
+      Ascanius, Anchises and the household gods of Troy in the charge of his
+      companions and hides them in a winding valley.
+    quotes:
+      - text: "Ascanius, my father Anchises, and the house- hold gods of Troy I put in charge of my fellows and hid them in a winding vale"
+        page: 371
+    names: ["household gods of Troy"]
+    note: >-
+      Aeneas tells it.
+  - id: b3-11
+    passage: "3.10–12"
+    volume: aeneid-1
+    pages: [375]
+    topics: [myth, names]
+    story: wanderings-of-aeneas
+    says: >-
+      Aeneas goes out upon the sea as an exile with his companions, his son
+      and the great gods of the Penates.
+    quotes:
+      - text: "An exile, I fare forth upon the deep, with my comrades and son, and the great gods of the Penates"
+        page: 375
+    names: ["the great gods of the Penates"]
+    note: >-
+      The Latin has "Penatibus et magnis dis"; the footnote says that some
+      see two sets of gods here.
+  - id: b3-148
+    passage: "3.147–153"
+    volume: aeneid-1
+    pages: [385]
+    topics: [myth, appearance]
+    story: wanderings-of-aeneas
+    says: >-
+      In Crete, during a plague, the sacred images of the gods, the Phrygian
+      Penates that Aeneas carried from burning Troy, seem to stand before
+      him at night in the full light of the moon. They speak and take away
+      his cares.
+    quotes:
+      - text: "The sacred images of the gods, the Phrygian Penates, whom I had borne with me from Troy out of the midst of the burning city, seemed as I lay in slumber to stand before my eyes"
+        page: 385
+      - text: "where the full moon streamed through the inset windows"
+        page: 385
+    names: ["Phrygian Penates"]
+    note: >-
+      Aeneas tells it. The plague: 3.137–142 (scan pages 383 and 385).
+  - id: b3-154
+    passage: "3.154–171"
+    volume: aeneid-1
+    pages: [385, 387]
+    topics: [myth, domains]
+    story: wanderings-of-aeneas
+    says: >-
+      The Penates say that Apollo sends them. They followed Aeneas when Troy
+      burned and crossed the sea under him; they will raise his descendants
+      to the stars and give their city empire. He must leave Crete: their
+      true home is Hesperia, now called Italy, from which Dardanus and
+      Iasius came.
+    quotes:
+      - text: "under thee we traversed on ships the swelling sea ; we, too, shall exalt to heaven thy sons that are to be, and give empire to their city"
+        page: 385
+      - text: "This is our abiding home ; hence are Dardanus sprung and father lasius"
+        page: 385
+    names: ["Phrygian Penates"]
+    note: >-
+      The Penates speak; they are named at 3.148 (same page). "lasius" is
+      stored for "Iasius".
+  - id: b3-172
+    passage: "3.172–178"
+    volume: aeneid-1
+    pages: [387]
+    topics: [myth, appearance, worship]
+    story: wanderings-of-aeneas
+    says: >-
+      Aeneas is awed by the vision and the voice of the gods. It was no mere
+      dream: he seemed to know their looks, their filleted hair and their
+      living faces. He rises, prays with upturned hands and offers pure
+      gifts upon the hearth.
+    quotes:
+      - text: "openly I seemed to know their looks, their filleted hair, and their living faces"
+        page: 387
+      - text: "offer pure gifts upon the hearth"
+        page: 387
+    names: ["gods"]
+    note: >-
+      The gods are the Phrygian Penates of 3.148 (scan page 385).
+  - id: b4-598
+    passage: "4.597–599"
+    volume: aeneid-1
+    pages: [463]
+    topics: [myth]
+    story: aeneas-and-dido
+    says: >-
+      Dido, deserted, mocks the faith of the man who, they say, carries
+      about with him his country's home-gods and bore his old father on his
+      shoulders.
+    quotes:
+      - text: "this is the pledge and faith of him who, they say, carries about with him his country's home-gods"
+        page: 463
+    names: ["home-gods"]
+    note: >-
+      Dido speaks to herself. The facing Latin has "patrios … Penatis".
+  - id: b5-62
+    passage: "5.61–63"
+    volume: aeneid-1
+    pages: [477]
+    topics: [worship]
+    says: >-
+      Before the games for his dead father in Sicily Aeneas bids his men
+      summon to the feast both their own hearth-gods and those whom their
+      host Acestes worships.
+    quotes:
+      - text: "summon to the feast both your own hearth- gods and those whom our host Acestes worships"
+        page: 477
+    names: ["hearth-gods"]
+    note: >-
+      Aeneas speaks. The facing Latin has "adhibete Penatis et patrios
+      epulis et quos colit hospes Acestes".
+  - id: b5-743
+    passage: "5.743–745"
+    volume: aeneid-1
+    pages: [521]
+    topics: [worship]
+    says: >-
+      In the night, after his father's shade has left him, Aeneas wakes the
+      slumbering fire and with holy meal and a full censer worships the Lar
+      of Troy and the shrine of hoary Vesta.
+    quotes:
+      - text: "with holy meal and full censer humbly worships the Lar of Troy and the shrine of hoary Vesta"
+        page: 521
+    names: ["the Lar of Troy"]
+    note: >-
+      The Lar, in the singular. The scene is in Sicily.
+  - id: b6-66
+    passage: "6.65–68"
+    volume: aeneid-1
+    pages: [537]
+    topics: [myth]
+    story: wanderings-of-aeneas
+    says: >-
+      Aeneas prays to the Sibyl that the Trojans may rest in Latium, with
+      the wandering gods and storm-tossed powers of Troy.
+    quotes:
+      - text: "that the Teucrians may rest in Latium, with the wandering gods and storm- tossed powers of Troy"
+        page: 537
+    names: ["wandering gods", "powers of Troy"]
+    note: >-
+      Aeneas speaks. Neither the English nor the Latin names the Penates;
+      the gods of Troy that he carries are named at 3.12 and 3.148.
+  - id: b7-120
+    passage: "7.120–122"
+    volume: aeneid-2
+    pages: [23]
+    topics: [myth]
+    story: wanderings-of-aeneas
+    says: >-
+      When the sign has been fulfilled that tells Aeneas he has reached his
+      journey's end, he greets the land and the faithful gods of Troy: here
+      is their home, here their country.
+    quotes:
+      - text: "hail to you, ye faithful gods of Troy! Here is our home, here our country"
+        page: 23
+    names: ["faithful gods of Troy"]
+    note: >-
+      Aeneas speaks at the mouth of the Tiber. The sign is that they eat
+      their tables (7.112–129). The facing Latin has "fidi Troiae …
+      penates".
+  - id: b8-39
+    passage: "8.36–39"
+    volume: aeneid-2
+    pages: [75]
+    topics: [myth]
+    story: war-in-latium
+    says: >-
+      The river god Tiberinus tells Aeneas in a dream that on Latin soil his
+      home is sure and his gods are sure.
+    quotes:
+      - text: "here thy home is sure—draw not back—and sure are thy gods"
+        page: 75
+    names: ["thy gods"]
+    note: >-
+      Tiberinus speaks. The facing Latin has "certi … Penates".
+  - id: b8-542
+    passage: "8.541–545"
+    volume: aeneid-2
+    pages: [109]
+    topics: [worship]
+    says: >-
+      On the morning after his arrival at Evander's house Aeneas rekindles
+      the fire on the altar of Hercules and gladly approaches the Lar of
+      yesterday and the lowly household gods. Evander and the Trojans
+      sacrifice chosen ewes.
+    quotes:
+      - text: "gladly draws nigh the Lar of yester- day"
+        page: 109
+      - text: "and the lowly household gods. Alike Evander, and alike the warriors of Troy, offer up ewes duly chosen"
+        page: 109
+    names: ["the Lar of yesterday", "household gods"]
+    note: >-
+      The footnote explains "yesterday": Aeneas is taken to have sacrificed
+      to the Lar of the house on the day he came. The facing Latin has
+      "hesternumque Larem parvosque Penatis".
+  - id: b8-678
+    passage: "8.678–681"
+    volume: aeneid-2
+    pages: [119]
+    topics: [worship, other]
+    says: >-
+      On the shield of Aeneas Augustus Caesar leads the Italians into the
+      battle of Actium with the senate, the people and the great gods of the
+      Penates.
+    quotes:
+      - text: "Augustus Caesar, leading Italians to strife, with peers and people, and the great gods of the Penates"
+        page: 119
+    names: ["the great gods of the Penates"]
+    note: >-
+      A picture on the shield that Vulcan made. "Peers" is the translator's
+      word for the senators (Latin "patribus").
+  - id: b9-257
+    passage: "9.257–261"
+    volume: aeneid-2
+    pages: [143]
+    topics: [worship]
+    says: >-
+      Ascanius adjures Nisus and Euryalus by the great gods of the house, by
+      the Lar of Assaracus and by the shrine of hoary Vesta to bring his
+      father back.
+    quotes:
+      - text: "by the great gods of the house, by the Lar of Assaracus, and by hoary Vesta’s shrine"
+        page: 143
+    names: ["the great gods of the house", "the Lar of Assaracus"]
+    note: >-
+      Ascanius speaks. The facing Latin has "magnos … Penatis". Assaracus is
+      an ancestor of the Trojan house (1.284, scan page 287).
+  - id: b12-192
+    passage: "12.192–194"
+    volume: aeneid-2
+    pages: [325]
+    topics: [worship, myth]
+    story: war-in-latium
+    says: >-
+      In his oath before the duel with Turnus Aeneas promises that, if he
+      wins, he will give the Latins gods and their rites; Latinus shall keep
+      the sword and the command.
+    quotes:
+      - text: "Gods and their rites I will give; let Latinus, as my sire, keep the sword"
+        page: 325
+    names: [Gods]
+    note: >-
+      Aeneas speaks. The Penates are not named; the gods he brings to Latium
+      are those of 1.5–7.
+
+silent:
+  - topic: parents
+    how: "No passage names a father or mother of the Lares or the Penates."
+  - topic: siblings
+    how: "No passage names any."
+  - topic: consorts
+    how: "No passage names any."
+  - topic: children
+    how: "No passage names any."
+  - topic: birth
+    how: "No passage tells of it."
+  - topic: festivals
+    how: "No feast day of the Lares or Penates is named."

@@ -1,0 +1,199 @@
+god: roman/fortuna
+source: smith
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/fortuna --source smith --content text --count: 65 hits (0 sure, 65 to read). All were listed with a line before and after"
+  - how: "Read whole: Fortuna, Tyche, Praenestina, Primigenia, Redux, Automatia"
+  - how: "Read in part, around the name: Tullius (Servius Tullius), Coriolanus, Salus, Equester, Pudicitia, Maximus (the temple of Fors Fortuna built by Carvilius), Catulus (Fortuna hujusce diei), Tuditanus"
+  - how: "Read and left out: temples vowed by generals (Fortuna equestris, Fors Fortuna, hujusce diei, Primigenia), which are named without anything on the goddess; Greek statues of Tyche"
+coverage: partial
+unread: "The other hits were seen only in the lines around the name. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at."
+
+passages:
+  - id: fortuna-1
+    passage: "Fortuna"
+    volume: smith-2
+    pages: [194]
+    topics: [domains]
+    says: >-
+      Fortuna was the goddess of chance or good luck, worshipped in Greece and
+      Italy and above all at Rome, where she was considered the steady goddess
+      of good luck, success and every kind of prosperity.
+    quotes:
+      - text: "the goddess of chance or good luck"
+        page: 194
+      - text: "considered as the steady goddess of good luck, success, and every kind of prosperity"
+        page: 194
+    names: ["Fortuna"]
+
+  - id: fortuna-2
+    passage: "Fortuna"
+    volume: smith-2
+    pages: [194]
+    topics: [symbols, other]
+    says: >-
+      Plutarch tells that on entering Rome she put off her wings and shoes and
+      threw away the globe, because she meant to stay among the Romans for
+      good.
+    quotes:
+      - text: "on entering Rome she put off her wings and shoes, and threw away the globe"
+        page: 194
+    names: ["Fortuna"]
+    note: >-
+      A figure of speech for the confidence of the Romans rather than a myth.
+      Ref as printed: Plutarch, de Fortitud. Rom. 4 (the article Tyche cites
+      De Fort. Rom. 4).
+
+  - id: fortuna-3
+    passage: "Fortuna"
+    volume: smith-2
+    pages: [194]
+    topics: [worship]
+    says: >-
+      Her worship is traced to the reigns of Ancus Martius and Servius
+      Tullius. Servius is said to have built her two temples, one in the forum
+      boarium and one on the banks of the Tiber.
+    quotes:
+      - text: "and the latter is said to have built two temples to her"
+        page: 194
+      - text: "the other on the banks of the Tiber"
+        page: 194
+    names: ["Ancus Martius", "Servius"]
+    note: >-
+      Refs as printed: Plut. l. c. 5, 10; Dionys. iv. 27; Liv. x. 46; Ov.
+      Fast. vi. 570.
+
+  - id: fortuna-4
+    passage: "Fortuna"
+    volume: smith-2
+    pages: [194, 195]
+    topics: [names]
+    says: >-
+      She had many surnames, such as publica, privata, muliebris, regina,
+      conservatrix, primigenia and virilis. They express kinds of good luck or
+      the persons to whom she granted it.
+    quotes:
+      - text: "with a variety of surnames and epithets"
+        page: 194
+      - text: "Her surnames, in general, express either particular kinds of good luck or the per- sons or classes of persons to whom she granted it"
+        page: 195
+    names: ["Fortuna", "muliebris", "virilis"]
+    note: >-
+      Several of the surnames are damaged in the stored text ("publicuy",
+      "co7iservatria; primige7iia"), and were read from it, not from the page
+      image. Two more surnames have articles: Redux, who leads the traveller
+      safely home (volume 3, scan page 654), and Equestris (volume 2, scan
+      page 56).
+
+  - id: fortuna-5
+    passage: "Fortuna"
+    volume: smith-2
+    pages: [194, 195]
+    topics: [worship]
+    says: >-
+      Fortuna Virginensis was worshipped by newly-married women, who dedicated
+      their maiden garments and girdle in her temple. To Fortuna Virilis women
+      prayed that she might preserve their charms, so that they could please
+      their husbands.
+    quotes:
+      - text: "Fortuna Virginensis was worshipped by newly- married women, who dedicated their maiden gar- ments and girdle in her temple"
+        page: 194
+      - text: "she might pre- serve their charms, and thus enable them to please their husbands"
+        page: 195
+    names: ["Fortuna Virginensis", "Fortuna Virilis"]
+    note: >-
+      Refs as printed: Arnob. ii. 67; Augustin. de Civ. Dei, iv. 11; Ovid,
+      Fast. iv. 145.
+
+  - id: fortuna-6
+    passage: "Fortuna"
+    volume: smith-2
+    pages: [195]
+    topics: [worship, domains]
+    says: >-
+      Her worship was of great importance also at Antium and Praeneste, where
+      her oracles, the sortes, were very famous. At Praeneste and on the
+      Quirinal in Rome she was worshipped as Primigenia.
+    quotes:
+      - text: "at Antium and Praeneste, where her sortes or oracles were very celebrated"
+        page: 195
+    names: ["Antium", "Praeneste", "Primigenia"]
+    note: >-
+      The second sentence is from the article Primigenia (volume 3, scan page
+      535; refs as printed: Cic. de Div. ii. 41; Liv. xxxiv. 53).
+
+  - id: fortuna-7
+    passage: "Fortuna"
+    volume: smith-2
+    pages: [194]
+    topics: [names, worship, myth]
+    story: coriolanus
+    says: >-
+      The surname muliebris, of the women, is said to have arisen when the
+      entreaties of the women kept Coriolanus from destroying Rome.
+    quotes:
+      - text: "said to have originated at the time when Coriolanus was prevented by the en- treaties of the women from destroying Rome"
+        page: 194
+    names: ["muliebris", "Coriolanus"]
+    note: >-
+      The article Coriolanus (volume 1, scan page 871) adds that a temple was
+      dedicated to Fortuna Muliebris on the spot where he gave way to his
+      mother's words, and that Valeria was its first priestess. That page
+      cannot be cited: the passage index ends the article on scan page 870.
+      Ref as printed: Plut. l. c. (de Fortitud. Rom.).
+
+  - id: fortuna-8
+    passage: "Tullius"
+    volume: smith-3
+    pages: [1196]
+    topics: [consorts, myth]
+    story: fortuna-and-servius-tullius
+    says: >-
+      King Servius Tullius was a favourite of the goddess Fortune, who visited
+      him secretly in his chamber as his spouse. After his death his statue
+      stood in her temple and was not hurt when the temple burned down.
+    quotes:
+      - text: "she used to visit him secretly in his chamber as his spouse"
+        page: 1196
+      - text: "his statue was placed in her temple, and remained unhurt"
+        page: 1196
+    names: ["Servius Tullius", "Fortune"]
+    note: >-
+      Refs as printed: Ov. Fast. vi. 573, 625; Val. Max. i. 8. § 11.
+
+  - id: fortuna-9
+    passage: "Tyche"
+    volume: smith-3
+    pages: [1206]
+    topics: [parents, symbols, other]
+    says: >-
+      Smith calls the Greek Tyche the Fortuna of the Romans. In Pindar she is
+      a daughter of Zeus the Liberator. The rudder shows her as the one who
+      guides the affairs of the world, the ball the unsteadiness of fortune,
+      and Plutos or the horn of Amalthea its plentiful gifts.
+    quotes:
+      - text: "the Fortuna of the Romans, is called by Pindar"
+        page: 1206
+      - text: "the divinity guiding and conducting the affairs of the world"
+        page: 1206
+      - text: "with a ball she represents the varying unsteadiness of fortune"
+        page: 1206
+    names: ["Tyche", "Fortuna", "Zeus", "Plutos", "Amalthea"]
+    note: >-
+      Said of the Greek goddess. For Rome the article Salus (volume 3, scan
+      page 714) says that Salus was represented like Fortuna, with a rudder
+      and a globe at her feet. Refs as printed: Pind. Ol. xii.; Paus. vii. 26.
+      § 3; Artemid. ii. 37.
+
+silent:
+  - topic: siblings
+    how: "Not told in the articles that were read"
+  - topic: children
+    how: "Not told in the articles that were read"
+  - topic: birth
+    how: "Not told in the articles that were read"
+  - topic: festivals
+    how: "No festival of hers is named in the articles that were read"
+  - topic: appearance
+    how: "Not told in the articles that were read"

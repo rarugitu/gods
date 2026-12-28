@@ -1,0 +1,131 @@
+god: roman/aesculapius
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/aesculapius --source bulfinch --content text: 12 hits, all read in context. The name is stored as '^sculapius' and the like"
+  - how: "Left out: Ocyroe's prophecy over the child (16 p. 177) and the healing of Hippolytus with Diana's help (20 p. 212), as Ovid and Virgil tell them; Machaon as his son in the retelling of the Iliad (27 p. 297)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b16-177a
+    passage: "16 p. 177"
+    volume: bulfinch
+    pages: [189]
+    topics: [parents, birth]
+    says: >-
+      Apollo gave his infant son Aesculapius into the care of the centaur
+      Chiron.
+    quotes:
+      - text: "the infant -^sculapius was intrusted to his charge, by Apollo, his father"
+        page: 189
+    names: ["Aesculapius", "Apollo", "Chiron"]
+    note: >-
+      'His charge' is Chiron's, named earlier in the paragraph. A mother is
+      not named.
+
+  - id: b16-177b
+    passage: "16 p. 177"
+    volume: bulfinch
+    pages: [189]
+    topics: [domains, myth]
+    story: death-of-asclepius
+    says: >-
+      Grown up, Aesculapius became a famous physician and once brought a dead
+      man back to life. Pluto resented it. At his request Jupiter killed
+      Aesculapius with lightning, but after his death received him among the
+      gods.
+    quotes:
+      - text: "became a renowned physician, and even in one instance succeeded in restoring the dead to life. Pluto resented this, and Jupiter, at his request, struck the bold physician with lightning, and killed him, but after his death received him into the number of the gods"
+        page: 189
+    names: ["Aesculapius", "Pluto", "Jupiter"]
+
+  - id: b23-246
+    passage: "23 p. 246–247"
+    volume: bulfinch
+    pages: [258, 259]
+    topics: [myth, domains]
+    story: death-of-asclepius
+    says: >-
+      Apollo had given his son the skill to heal. When Aesculapius raised the
+      dead, Pluto took alarm and got Jupiter to launch a thunderbolt at him.
+      Apollo took revenge on the Cyclopes who had made the bolt, and had to
+      serve a mortal for a year.
+    quotes:
+      - text: "was endowed by his father with such skill in the healing art that he even re- stored the dead to life"
+        page: 258
+      - text: "Apollo was indignant at the destruction of his son, and wreaked his vengeance on the innocent workmen who had made the thunderbolt. These were the Cyclopes"
+        page: 259
+    names: ["Aesculapius", "Apollo", "Pluto", "Jupiter", "Cyclopes"]
+
+  - id: b34-397a
+    passage: "34 p. 397"
+    volume: bulfinch
+    pages: [409]
+    topics: [worship]
+    says: >-
+      There were many oracles of Aesculapius. The most famous was at
+      Epidaurus. The sick slept in the temple there to get answers and recover
+      their health.
+    quotes:
+      - text: "the most celebrated one was at Epidaurus. Here the sick sought responses and the recovery of their health by sleep- ing in the temple."
+        page: 409
+    names: ["Aesculapius", "Epidaurus"]
+    note: >-
+      Bulfinch compares the cure with 'Animal Magnetism or Mesmerism'.
+
+  - id: b34-397b
+    passage: "34 p. 397"
+    volume: bulfinch
+    pages: [409]
+    topics: [symbols]
+    says: >-
+      Snakes were sacred to Aesculapius, probably because people believed that
+      they can renew their youth by changing their skin.
+    quotes:
+      - text: "Serpents were sacred to iEsculapius, probably because of a superstition that those animals have a faculty of re- newing their youth by a change of skin."
+        page: 409
+    names: ["Aesculapius"]
+    note: >-
+      The reason is Bulfinch's guess.
+
+  - id: b34-397c
+    passage: "34 p. 397"
+    volume: bulfinch
+    pages: [409]
+    topics: [worship, myth, appearance]
+    story: aesculapius-in-rome
+    says: >-
+      In a time of great sickness the Romans sent to the temple of Epidaurus
+      for the god's help. He went back with the ship in the form of a snake.
+      In the Tiber the snake left the ship and took possession of an island,
+      where a temple was built to him.
+    quotes:
+      - text: "accompanied it in the form of a serpent"
+        page: 409
+      - text: "took possession of an island in the river, and a temple was there erected to his honor"
+        page: 409
+    names: ["Aesculapius", "Epidaurus", "Rome", "Tiber"]
+
+  - id: b22-239
+    passage: "22 p. 239"
+    volume: bulfinch
+    pages: [251]
+    topics: [names]
+    says: >-
+      Paeon is a name both of Apollo and of Aesculapius.
+    quotes:
+      - text: "is a name both of Apollo and ^sculapius"
+        page: 251
+    names: ["Paeon", "Apollo", "Aesculapius"]
+    note: >-
+      The stored text misreads 'Pæon' as 'Pajon'.
+
+silent:
+  - topic: siblings
+    how: "Every hit was read in context; none tells it."
+  - topic: consorts
+    how: "Every hit was read in context; none tells it."
+  - topic: festivals
+    how: "Every hit was read in context; none tells it."

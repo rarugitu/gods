@@ -1,0 +1,280 @@
+god: roman/lares-and-penates
+source: fasti
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/lares-and-penates --source fasti --content text: 17 hits (14 sure, 3 to read). Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for the ten Roman pages of phase 3"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
+  - how: "The Penates are never named in the translation; the Latin word stands at 6.529 and 6.603 and means a home. The three passages on the gods whom Aeneas brought from Troy are kept with a note that says so"
+  - how: "Left out: 1.478 (Evander forsakes \"the god of his Parrhasian home\", Latin \"larem\"), 6.95 (\"a common home\", Latin \"lare communi\"), the festival of the dead before the Feralia (2.533–570), where no Lar is named"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-135
+    passage: "1.135–136"
+    volume: fasti-1
+    pages: [49]
+    topics: [domains]
+    says: >-
+      Every door has two fronts, of which one faces the people and the other
+      the house-god.
+    quotes:
+      - text: "whereof one faces the people and the other the"
+        page: 49
+    names: [house-god]
+    note: >-
+      Janus speaks. After the quote stands "house-god", at a new line; the
+      Latin has "larem", the Lar.
+  - id: b2-571
+    passage: "2.571–582"
+    volume: fasti-1
+    pages: [129]
+    topics: [worship, other]
+    says: >-
+      On the Feralia an old woman among girls performs rites for Tacita, the
+      Silent Goddess: with three fingers she puts three lumps of incense under
+      the threshold, binds threads with lead, turns seven black beans in her
+      mouth and roasts the head of a small fish. She says that they have bound
+      hostile tongues.
+    quotes:
+      - text: "performs rites in honour of Tacita"
+        page: 129
+      - text: "she puts three lumps of incense under the threshold"
+        page: 129
+      - text: "We have bound fast hostile tongues and unfriendly mouths"
+        page: 129
+    names: [Tacita, Silent Goddess]
+    note: >-
+      Tacita is not a Lar. The poet asks next "Who is the goddess Muta" and
+      answers with the tale of Lara, the mother of the Lares (2.583–616, scan
+      pages 129 and 131). The Feralia is the last day for the dead in February
+      (2.567–570); the editor's heading spans the 18th to the 21st in damaged
+      figures.
+  - id: b2-583
+    passage: "2.583–606"
+    volume: fasti-1
+    pages: [129, 131]
+    topics: [myth, parents]
+    story: juturna
+    says: >-
+      Who is the goddess Muta? Jupiter, in love with Juturna, asked the nymphs
+      of Latium to stop her when she fled from him. One of them was the Naiad
+      Lara, whose old name was the first syllable said twice, given her for
+      her failing. Her father Almo had often told her to hold her tongue. She
+      warned her sister Juturna and told Juno.
+    quotes:
+      - text: "Hear what I learned from old men gone in years"
+        page: 129
+      - text: "chanced there was a Naiad nymph, Lara by name; but her old name was the first syllable repeated twice, and that was given her to mark her failing"
+        page: 131
+      - text: "Your husband,” quoth she, “is in love with the Naiad Juturna"
+        page: 131
+    names: [Muta, Lara, Almo, Juturna, Jupiter, Juno]
+    note: >-
+      Lara is the mother of the Lares (2.615–616, scan page 131). Almo calls
+      her "My daughter".
+  - id: b2-607
+    passage: "2.607–616"
+    volume: fasti-1
+    pages: [131]
+    topics: [myth, parents, birth, domains, siblings]
+    story: juturna
+    says: >-
+      Jupiter tore out Lara's tongue and told Mercury to take her to the dead.
+      In a grove on the way she pleased the god; he would have used force, and
+      she, unable to speak, pleaded in vain with a look. She became pregnant
+      and bore twins, who guard the cross-roads and always keep watch in the
+      city: the Lares.
+    quotes:
+      - text: "He would have used force; for want of words she pleaded with a look"
+        page: 131
+      - text: "She went with child, and bore twins, who guard the cross-roads and ever keep watch in our city: they are the Lares"
+        page: 131
+    names: [Lares, Mercury, Jupiter, Lara]
+    note: >-
+      Mercury is "her divine conductor". The English "would have used force"
+      stands for Latin "vim parat", "he prepares force".
+  - id: b2-617
+    passage: "2.617–638"
+    volume: fasti-1
+    pages: [131, 133]
+    topics: [festivals, worship, appearance]
+    says: >-
+      The day after the Feralia is the Caristia, named from dear (cari)
+      kinsfolk. A crowd of relations comes to the family gods; nobody who has
+      wronged his kin may come. The good are to give incense to the family
+      gods and to offer food, so that the Lares in their girt-up robes may eat
+      from the platter set before them. At night they pour out wine with a
+      prayer.
+    quotes:
+      - text: "The next day received its name of Caristia from dear"
+        page: 131
+      - text: "Give incense to the family gods, ye virtuous ones"
+        page: 133
+      - text: "offer food, that the Lares, in their girt-up robes, may feed at the platter presented to them as a pledge of the homage"
+        page: 133
+    names: [Lares, family gods, Caristia, Concord]
+    note: >-
+      The month is February; the editor's heading gives the 22nd. For "family
+      gods" the Latin has "socios ... deos" (2.618) and "dis generis" (2.631).
+      The words of the prayer greet the company and Caesar, not the Lares.
+  - id: b4-801
+    passage: "4.801–806"
+    volume: fasti-1
+    pages: [273]
+    topics: [festivals, other]
+    says: >-
+      One reason for leaping through the flames at the Parilia: when Rome was
+      founded, the household gods were ordered to be moved to the new houses.
+      The country people set fire to the cottages they were leaving, and they
+      and their cattle leaped through the flames.
+    quotes:
+      - text: "when Rome was founded, orders were given to transfer the household gods to the new houses"
+        page: 273
+      - text: "they and their cattle leaped through the flames"
+        page: 273
+    names: [household gods]
+    note: >-
+      The Latin has "Lares" (4.802). The Parilia is on the birthday of Rome
+      (4.806); the editor's heading gives 21 April (scan page 267). The poet
+      asks whether this reason is nearer the truth than the others.
+  - id: b5-129
+    passage: "5.129–132"
+    volume: fasti-1
+    pages: [295]
+    topics: [worship, festivals]
+    says: >-
+      On the Calends of May an altar to the Guardian Lares was founded, with
+      small images of the gods. Curius had vowed them, but time has worn them
+      away.
+    quotes:
+      - text: "The Calends of May witnessed the foundation of an altar to the Guardian Lares, together with small images of the gods"
+        page: 295
+    names: [Guardian Lares, Curius]
+    note: >-
+      The Latin has "Praestitibus ... Laribus".
+  - id: b5-133
+    passage: "5.133–136"
+    volume: fasti-1
+    pages: [295]
+    topics: [names, domains]
+    says: >-
+      They have their by-name because they guard all things by their eyes.
+      They also stand for the people, preside over the city walls, are present
+      and bring aid.
+    quotes:
+      - text: "all things by their eyes. They also stand for us, and preside over the city walls, and they are present and bring us aid"
+        page: 295
+    names: []
+    note: >-
+      The Guardian Lares are named at 5.129 (same page). The Latin plays on
+      "praestant ... stant ... praesunt ... praesentes". Before the quote
+      stands "they guard", with a line number after it.
+  - id: b5-137
+    passage: "5.137–142"
+    volume: fasti-1
+    pages: [295]
+    topics: [symbols, domains]
+    says: >-
+      A dog carved from the same stone used to stand at their feet. Both the
+      dog and the Lar guard the house and are faithful to the master; both
+      love cross-roads; both chase thieves, and both are wakeful.
+    quotes:
+      - text: "But a dog, carved out of the same stone, used to stand before their feet"
+        page: 295
+      - text: "cross-roads are dear to the god, cross-roads are dear to dogs: the Lar and Diana’s pack give chase to thieves"
+        page: 295
+    names: [Lar, Lares, Diana]
+    note: ""
+  - id: b5-143
+    passage: "5.143–146"
+    volume: fasti-1
+    pages: [295]
+    topics: [worship, appearance]
+    says: >-
+      The poet looked for the images of the twin gods, but age had made them
+      decay. The city has a thousand Lares and the Genius of the chief, who
+      gave them to the people; the parishes worship the three divinities.
+    quotes:
+      - text: "I sought for the images of the twin gods, but by the force of yearlong time they had decayed"
+        page: 295
+      - text: "thousand Lares, and the Genius of the chief, who handed them over to the public; the parishes worship the three divinities"
+        page: 295
+    names: [Lares, Genius]
+    note: >-
+      The chief is not named (Latin "ducis"); the poet breaks off, because
+      "the month of August has a rightful claim to that subject" (5.147–148).
+  - id: b6-791
+    passage: "6.791–792"
+    volume: fasti-1
+    pages: [393]
+    topics: [worship, festivals]
+    says: >-
+      The Lares were given a sanctuary at the place where deft hands twine
+      many wreaths.
+    quotes:
+      - text: "Next morn the Lares were given a sanctuary on the spot where many a wreath is twined by deft hands"
+        page: 393
+    names: [Lares]
+    note: >-
+      The editor's heading gives 27 June; the verse only counts on from the
+      solstice day before (6.785–790).
+  - id: b1-527
+    passage: "1.527–530"
+    volume: fasti-1
+    pages: [73]
+    topics: [other, worship]
+    says: >-
+      Carmentis foretells that Aeneas will bring his sacred burden and his
+      father. She asks Vesta to admit the gods of Ilium: one day the same hand
+      will guard them and the world.
+    quotes:
+      - text: "Anon pious Aeneas shall hither bring his sacred burden, and, burden no whit less sacred, his own sire"
+        page: 73
+      - text: "the same hand shall guard you and the world"
+        page: 73
+    names: [Aeneas, Vesta]
+    note: >-
+      The poem does not call these gods Penates or Lares. Between the quotes
+      the stored text has "Vesta, admit the gods of lium!" (for Ilium; Latin
+      "Iliacos ... deos").
+  - id: b3-423
+    passage: "3.423–428"
+    volume: fasti-1
+    pages: [181]
+    topics: [worship, other]
+    says: >-
+      The poet addresses the gods of ancient Troy, the prize whose weight
+      saved Aeneas from the foe: a priest of the line of Aeneas now tends the
+      gods of his kin beside the fire of Vesta.
+    quotes:
+      - text: "Ye gods of ancient Troy, ye worthiest prize to him who bore ye, ye whose weight did save Aeneas from the"
+        page: 181
+      - text: "a priest of the line of Aeneas handles your kindred divinities"
+        page: 181
+    names: [Aeneas, Vesta]
+    note: >-
+      The poem does not call these gods Penates. The priest is Caesar, made
+      pontiff on the sixth of March (3.415–420, same page).
+  - id: b4-77
+    passage: "4.77–78"
+    volume: fasti-1
+    pages: [221]
+    topics: [other]
+    says: >-
+      Aeneas brought his gods from the flames of Ilium into Italy.
+    quotes:
+      - text: "Aeneas from the flames of Ilium brought his gods into our land"
+        page: 221
+    names: [Aeneas, Ilium]
+    note: >-
+      The poem does not call these gods Penates.
+
+silent:
+  - topic: consorts
+    how: "No line gives the Lares wives."
+  - topic: children
+    how: "No line names a child of theirs."

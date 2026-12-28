@@ -1,0 +1,130 @@
+god: roman/quirinus
+source: aeneid
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/quirinus --source aeneid --content text: 6 hits, all read in context; two are footnotes"
+  - how: "The facing Latin was searched for Quirinus, Quirinalis and Romulus. The places for Romulus are 1.276, 6.778, 6.876, 8.342, 8.638 and 8.654. Only the two that speak of his birth and of his place in heaven are kept; the rest are bare mentions of the king"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-273
+    passage: "1.273–277"
+    volume: aeneid-1
+    pages: [287]
+    topics: [parents, birth, myth]
+    story: jupiters-prophecy-of-rome
+    says: >-
+      Jupiter foretells that the priestess Ilia will bear twin sons to Mars.
+      Romulus, proud in the tawny hide of the she-wolf that nursed him, will
+      take up the line, found the walls of Mars and call the people Romans
+      after his own name.
+    quotes:
+      - text: "Ilia^ a royal priestess, shall bear to Mars her twin"
+        page: 287
+      - text: "Romulus, proud in the tawny hide of the she-wolf, his"
+        page: 287
+      - text: "and call the people Romans after his own name"
+        page: 287
+    names: [Romulus, Mars, Ilia]
+    note: >-
+      Jupiter speaks to Venus. The lines name Romulus, not Quirinus; that
+      the two are one is said by the footnote to 1.292 on the same page.
+  - id: b1-292
+    passage: "1.291–293"
+    volume: aeneid-1
+    pages: [287]
+    topics: [siblings, domains, myth]
+    story: jupiters-prophecy-of-rome
+    says: >-
+      Jupiter foretells that when wars cease and the rough ages soften,
+      hoary Faith and Vesta, and Quirinus with his brother Remus, will give
+      laws.
+    quotes:
+      - text: "hoary Faith and Vesta, Quirinus with his brother Remus"
+        page: 287
+    names: [Quirinus, Remus]
+    note: >-
+      Jupiter speaks to Venus. The footnote: "i.e. Romulus (Quirinus) will
+      be at peace with Remus. Civil wars will cease."
+  - id: b6-777
+    passage: "6.777–780"
+    volume: aeneid-1
+    pages: [587]
+    topics: [parents, appearance, other]
+    says: >-
+      Among the souls of Romans yet to be born Anchises shows Romulus, a
+      child of Mars, whose mother Ilia will bear him of the blood of
+      Assaracus. Twin plumes stand on his crest, and his father already
+      marks him with his own token for the world above.
+    quotes:
+      - text: "a child of Mars shall join his grand- sire, even Romulus, whom his mother Ilia shall bear of the blood of Assaracus"
+        page: 587
+      - text: "the twin plumes stand upon his crest,^ and how his father himself by his own token even now marks him for the world above"
+        page: 587
+    names: [Romulus, Mars, Ilia]
+    note: >-
+      Anchises speaks. The lines name Romulus, not Quirinus. The footnotes
+      refer the twin plumes to the helmet of Mars and explain "the world
+      above" as the earth.
+  - id: b6-859
+    passage: "6.855–859"
+    volume: aeneid-1
+    pages: [593]
+    topics: [worship]
+    says: >-
+      Anchises shows Marcellus, who will be the third to hang up captured
+      arms to father Quirinus.
+    quotes:
+      - text: "a third time hang up the captured arms to father Quirinus"
+        page: 593
+    names: ["father Quirinus"]
+    note: >-
+      The arms are the spoils taken when a general kills the enemy's general
+      (footnote). Livy has such spoils dedicated to Jupiter Feretrius
+      (1.10), not to Quirinus.
+  - id: b7-187
+    passage: "7.187–188"
+    volume: aeneid-2
+    pages: [27]
+    topics: [symbols]
+    says: >-
+      In the old palace of the Latin kings the image of Picus holds the
+      Quirinal staff, wears a short robe and bears the sacred shield in his
+      left hand.
+    quotes:
+      - text: "holding the Quirinal staff! and girt with short robe, his left hand bearing the sacred shield"
+        page: 27
+    names: ["Quirinal staff"]
+    note: >-
+      The staff is Picus's here. The footnote explains the word: Quirinus
+      was the first augur and carried the curved staff. "!" in the quote is
+      a misread footnote mark.
+  - id: b7-612
+    passage: "7.611–615"
+    volume: aeneid-2
+    pages: [57]
+    topics: [symbols, worship]
+    says: >-
+      When the senate has decided on war, the consul opens the gates of War
+      with his own hand, dressed in the Quirinal robe and the Gabine
+      cincture.
+    quotes:
+      - text: "the Consul, arrayed in Quirinal robe 4 and Gabine cincture, with his own hand unbars the grating portals"
+        page: 57
+    names: ["Quirinal robe"]
+    note: >-
+      The poet speaks of a custom of Latium, Alba and Rome (7.601–603). "4"
+      in the quote is the mark of a footnote.
+
+silent:
+  - topic: names
+    how: "No line of the poem explains the name; only footnotes and the index say that Quirinus is Romulus."
+  - topic: consorts
+    how: "No hit names a wife."
+  - topic: children
+    how: "No hit names a child of his."
+  - topic: festivals
+    how: "No hit names a feast."
