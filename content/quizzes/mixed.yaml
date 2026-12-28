@@ -1,0 +1,523 @@
+# The quiz across mythologies. Every question needs more than one mythology:
+# a counterpart that a listed book names, a domain, a symbol or a deed.
+id: mixed
+questions:
+  - id: amun-greek-name
+    about: [egyptian/amun]
+    level: easy
+    text:
+      en: By the name of which of their own gods did the Greeks call the Egyptian Amun?
+    options:
+      - id: hermes
+        text: { en: Hermes }
+      - id: apollo
+        text: { en: Apollo }
+      - id: zeus
+        right: true
+        text: { en: Zeus }
+      - id: hephaestus
+        text: { en: Hephaestus }
+    explanation:
+      en: The Greeks called Amun, the king of the Egyptian gods, [[greek/zeus|Zeus]].
+    from:
+      - page: egyptian/amun
+        statement: summary-6
+      - page: egyptian/amun
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dc0e646def390c08
+
+  - id: norse-huntress-like-artemis
+    about: [norse/skadi, greek/artemis]
+    level: easy
+    text:
+      en: Which Norse goddess hunts with a bow, like the Greek Artemis?
+    options:
+      - id: skadi
+        right: true
+        text: { en: Skadi }
+      - id: idun
+        text: { en: Idun }
+      - id: frigg
+        text: { en: Frigg }
+      - id: freyja
+        text: { en: Freyja }
+    explanation:
+      en: "[[norse/skadi|Skadi]], the ski-goddess, hunts wild animals with her bow; [[greek/artemis|Artemis]] is an archer and a huntress with golden arrows."
+    from:
+      - page: norse/skadi
+        statement: s2
+      - page: greek/artemis
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4f24978d399725b7
+
+  - id: mars-besides-war
+    about: [roman/mars, greek/ares]
+    level: easy
+    text:
+      en: The Greek Ares and the Roman Mars are both gods of war. What did Mars protect as well, according to Smith's *Dictionary*?
+    options:
+      - id: trade
+        text: { en: Trade }
+      - id: farming
+        right: true
+        text: { en: Farming }
+      - id: hearth
+        text: { en: The hearth }
+      - id: doors
+        text: { en: Doors and gates }
+    explanation:
+      en: Smith writes that [[roman/mars|Mars]] also protected farming and that only Jupiter was honoured more at Rome.
+    from:
+      - page: roman/mars
+        statement: s3
+      - page: roman/mars
+        statement: s1
+      - page: greek/ares
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1f240ef9ee4e82ce
+
+  - id: nine-mothers
+    about: [norse/heimdall]
+    level: easy
+    text:
+      en: Which of these gods has nine mothers, who are all sisters?
+    options:
+      - id: hermes
+        text: { en: The Greek Hermes }
+      - id: horus
+        text: { en: The Egyptian Horus }
+      - id: mars
+        text: { en: The Roman Mars }
+      - id: heimdall
+        right: true
+        text: { en: The Norse Heimdall }
+    explanation:
+      en: Nine sisters are the mothers of [[norse/heimdall|Heimdall]], the watchman of the Norse gods.
+    from:
+      - page: norse/heimdall
+        statement: s3
+      - page: norse/heimdall
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2f5ddd2c26efd9ca
+
+  - id: thoth-diana-domain
+    about: [egyptian/thoth, roman/diana]
+    level: easy
+    text:
+      en: Of what is the Egyptian Thoth the god and the Roman Diana the goddess?
+    options:
+      - id: hunting
+        text: { en: Hunting }
+      - id: moon
+        right: true
+        text: { en: The moon }
+      - id: writing
+        text: { en: Writing }
+      - id: sea
+        text: { en: The sea }
+    explanation:
+      en: "[[egyptian/thoth|Thoth]] is the god of the moon, of wisdom and of writing, and [[roman/diana|Diana]] is the goddess of hunting and the moon."
+    from:
+      - page: egyptian/thoth
+        statement: summary-1
+      - page: roman/diana
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7b4d930770089ef1
+
+  - id: no-greek-god-like-him
+    about: [roman/janus]
+    level: easy
+    text:
+      en: Of which Roman god does Ovid say that Greece has no god like him?
+    options:
+      - id: vulcan
+        text: { en: Vulcan }
+      - id: saturn
+        text: { en: Saturn }
+      - id: mercury
+        text: { en: Mercury }
+      - id: janus
+        right: true
+        text: { en: Janus }
+    explanation:
+      en: Ovid says it of [[roman/janus|Janus]], the two-headed Roman god of beginnings, doors and gates.
+    from:
+      - page: roman/janus
+        statement: s2
+      - page: roman/janus
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a9b6a4101d4cd9cb
+
+  - id: bird-of-odin-and-apollo
+    about: [norse/odin, roman/apollo]
+    level: medium
+    text:
+      en: Which bird is linked with both the Norse Odin and the Roman Apollo?
+    options:
+      - id: raven
+        right: true
+        text: { en: The raven }
+      - id: owl
+        text: { en: The owl }
+      - id: dove
+        text: { en: The dove }
+      - id: peacock
+        text: { en: The peacock }
+    explanation:
+      en: Two ravens tell [[norse/odin|Odin]] all that they see and hear, and in Ovid a raven betrays Coronis, whom [[roman/apollo|Apollo]] loves.
+    from:
+      - page: norse/odin
+        statement: ravens
+      - page: norse/odin
+        statement: hall-7
+      - page: roman/apollo
+        statement: raven
+      - page: roman/apollo
+        statement: shared-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:066dc8e878813d94
+
+  - id: goddesses-seeking-a-husband
+    about: [egyptian/isis, norse/freyja]
+    level: medium
+    text:
+      en: Which two goddesses each go in search of the husband they have lost?
+    options:
+      - id: isis-demeter
+        text: { en: Isis and Demeter }
+      - id: demeter-ceres
+        text: { en: Demeter and Ceres }
+      - id: isis-freyja
+        right: true
+        text: { en: Isis and Freyja }
+      - id: freyja-ceres
+        text: { en: Freyja and Ceres }
+    explanation:
+      en: "[[egyptian/isis|Isis]] searches for the chest with the body of Osiris, and [[norse/freyja|Freyja]] for Od, who has gone far away; [[greek/demeter|Demeter]] and [[roman/ceres|Ceres]] look for a daughter."
+    from:
+      - page: egyptian/isis
+        statement: summary-3
+      - page: egyptian/isis
+        statement: summary-4
+      - page: norse/freyja
+        statement: s4
+      - page: norse/freyja
+        statement: od-4
+      - page: greek/demeter
+        statement: search-3
+      - page: roman/ceres
+        statement: cyane-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f909beb40e7aeb41
+
+  - id: god-and-enemy-serpent
+    about: [egyptian/ra]
+    level: medium
+    text:
+      en: In which of these pairs is the serpent the enemy of the god?
+    options:
+      - id: thor-python
+        text: { en: Thor and Python }
+      - id: ra-apep
+        right: true
+        text: { en: Ra and Apep }
+      - id: apollo-midgard-serpent
+        text: { en: Apollo and the Midgard serpent }
+    explanation:
+      en: Apep is the enemy of the sun god [[egyptian/ra|Ra]]. The Midgard serpent fights [[norse/thor|Thor]] at the end of the world, and in Apollodorus the snake Python is killed by [[greek/apollo|Apollo]].
+    from:
+      - page: egyptian/ra
+        statement: voyage-4
+      - page: norse/thor
+        statement: s6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:54d3005764e63c3a
+
+  - id: egyptian-god-of-thunder
+    about: [egyptian/set]
+    level: medium
+    text:
+      en: Zeus and Thor are gods of thunder. Which Egyptian god let loose the storm clouds and the thunder, according to a spell of the *Book of the Dead*?
+    options:
+      - id: amun
+        text: { en: Amun }
+      - id: osiris
+        text: { en: Osiris }
+      - id: set
+        right: true
+        text: { en: Set }
+      - id: thoth
+        text: { en: Thoth }
+    explanation:
+      en: The speaker of the spell says that he is [[egyptian/set|Set]], who let loose the storm clouds and the thunder.
+    from:
+      - page: egyptian/set
+        statement: helper-2
+      - page: egyptian/set
+        statement: summary-1
+      - page: greek/zeus
+        statement: domain:thunder
+      - page: norse/thor
+        statement: domain:thunder
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:065c5dd02ecf3033
+
+  - id: loss-of-odin-and-horus
+    about: [norse/odin, egyptian/horus]
+    level: medium
+    text:
+      en: What does the Norse Odin give for a drink from a well of wisdom, and the Egyptian Horus lose in a battle with Set?
+    options:
+      - id: hand
+        text: { en: A hand }
+      - id: sword
+        text: { en: A sword }
+      - id: hammer
+        text: { en: A hammer }
+      - id: eye
+        right: true
+        text: { en: An eye }
+    explanation:
+      en: "[[norse/odin|Odin]] gives one of his eyes at the well of Mimir. [[egyptian/horus|Horus]] loses an eye to Set, and Thoth heals it."
+    from:
+      - page: norse/odin
+        statement: wisdom-1
+      - page: egyptian/horus
+        statement: eye-5
+      - page: egyptian/horus
+        statement: eye-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9357aaa44c6c59a4
+
+  - id: demeter-comes-to-rome
+    about: [roman/ceres]
+    level: medium
+    text:
+      en: According to Smith's *Dictionary*, from where did the Romans receive the worship of the Greek Demeter, whom they named Ceres?
+    options:
+      - id: sicily
+        right: true
+        text: { en: From Sicily }
+      - id: delphi
+        text: { en: From Delphi }
+      - id: eleusis
+        text: { en: From Eleusis }
+      - id: troy
+        text: { en: From Troy }
+    explanation:
+      en: Smith writes that the worship of [[greek/demeter|Demeter]] came to the Romans from Sicily and that they gave her the name of [[roman/ceres|Ceres]].
+    from:
+      - page: roman/ceres
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:47b588586835af44
+
+  - id: osiris-in-herodotus
+    about: [egyptian/osiris]
+    level: hard
+    text:
+      en: Which Greek god is the Egyptian Osiris, according to Herodotus?
+    options:
+      - id: hades
+        text: { en: Hades }
+      - id: dionysus
+        right: true
+        text: { en: Dionysus }
+      - id: apollo
+        text: { en: Apollo }
+      - id: hermes
+        text: { en: Hermes }
+    explanation:
+      en: Herodotus gives [[greek/dionysus|Dionysus]] as the Greek name of [[egyptian/osiris|Osiris]]; Plutarch says that the Greeks call him [[greek/hades|Hades]].
+    from:
+      - page: egyptian/osiris
+        statement: worship-2
+    follows:
+      source: herodotus
+      words: { en: according to Herodotus }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1d1175fc6876d77f
+
+  - id: hathor-and-nephthys-in-greek
+    about: [egyptian/hathor, egyptian/nephthys]
+    level: hard
+    text:
+      en: The Greeks, Budge writes, identified Hathor with one of their goddesses, and Plutarch reports that people gave Nephthys the name of the same goddess. Who is she?
+    options:
+      - id: artemis
+        text: { en: Artemis }
+      - id: demeter
+        text: { en: Demeter }
+      - id: aphrodite
+        right: true
+        text: { en: Aphrodite }
+    explanation:
+      en: Both [[egyptian/hathor|Hathor]] and [[egyptian/nephthys|Nephthys]] are linked in this way with [[greek/aphrodite|Aphrodite]].
+    from:
+      - page: egyptian/hathor
+        statement: worship-5
+      - page: egyptian/nephthys
+        statement: worship-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c0afef8725ce0da5
+
+  - id: animal-of-set-and-vesta
+    about: [egyptian/set, roman/vesta]
+    level: hard
+    text:
+      en: Which animal is linked with both the Egyptian Set and the Roman Vesta?
+    options:
+      - id: crocodile
+        text: { en: The crocodile }
+      - id: wolf
+        text: { en: The wolf }
+      - id: cat
+        text: { en: The cat }
+      - id: ass
+        right: true
+        text: { en: The ass }
+    explanation:
+      en: The Egyptians stamped a tied ass, an animal thought to resemble [[egyptian/set|Set]], on cakes for certain feasts; in Ovid an ass brays at night and wakes [[roman/vesta|Vesta]].
+    from:
+      - page: egyptian/set
+        statement: ass
+      - page: egyptian/set
+        statement: festivals-3
+      - page: roman/vesta
+        statement: ass
+      - page: roman/vesta
+        statement: ass-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ab3bed0d96832e82
+
+  - id: origin-of-people
+    about: [egyptian/ra, page:intro-norse]
+    level: hard
+    text:
+      en: In the *Prose Edda*, Odin and his brothers make the first people from two trees. From what do people spring in the Egyptian *Book of Knowing the Evolutions of Ra*?
+    options:
+      - id: tears
+        right: true
+        text: { en: The tears of a god }
+      - id: foam
+        text: { en: The foam of the sea }
+      - id: giant
+        text: { en: The body of a giant }
+      - id: mud
+        text: { en: A figure of mud }
+    explanation:
+      en: In the Egyptian text the creator weeps, and men and women spring from his tears. In the Norse book the man Ask and the woman Embla are made of two trees that the brothers find by the sea.
+    from:
+      - page: egyptian/ra
+        statement: creation-1
+      - page: egyptian/ra
+        statement: creation-6
+      - page: page:intro-norse
+        statement: begin-5
+      - page: page:intro-norse
+        statement: begin-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1cc5f86ae797b826
+
+  - id: over-the-sea
+    about: [roman/mercury, norse/loki]
+    level: hard
+    text:
+      en: What do both the Roman Mercury and the Norse Loki have that carries them over the sea?
+    options:
+      - id: ship
+        text: { en: A folding ship }
+      - id: shoes
+        right: true
+        text: { en: A pair of shoes }
+      - id: boar
+        text: { en: A golden boar }
+      - id: horse
+        text: { en: An eight-footed horse }
+    explanation:
+      en: In the *Aeneid*, [[roman/mercury|Mercury]] ties on golden shoes that carry him over sea and land, and [[norse/loki|Loki]] has shoes for air and sea.
+    from:
+      - page: roman/mercury
+        statement: errand-3
+      - page: norse/loki
+        statement: shoes
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1b492b72cc911ccb
+
+  - id: proserpine-in-saxo
+    about: [norse/hel, roman/ceres]
+    level: hard
+    text:
+      en: In Saxo's *Danish History*, Proserpine, whom Roman myth calls the daughter of Ceres, appears to the wounded Baldr. Which Norse goddess is she, according to the translator Elton?
+    options:
+      - id: freyja
+        text: { en: Freyja }
+      - id: frigg
+        text: { en: Frigg }
+      - id: hel
+        right: true
+        text: { en: Hel }
+      - id: idun
+        text: { en: Idun }
+    explanation:
+      en: Elton explains that Proserpine is [[norse/hel|Hel]]. In Ovid, Proserpina, the daughter of [[roman/ceres|Ceres]], is carried off by the ruler of the underworld.
+    from:
+      - page: norse/hel
+        statement: kings-4
+      - page: norse/hel
+        statement: kings-5
+      - page: roman/ceres
+        statement: cyane-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:695fe557700dd4df
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4

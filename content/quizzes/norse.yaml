@@ -1,0 +1,1011 @@
+# Quiz questions on Norse mythology, drawn from the pages in content/gods/norse/.
+id: norse
+pantheon: norse
+questions:
+  - id: odin-animals-that-report
+    about: [norse/odin]
+    level: easy
+    text:
+      en: "Which animals tell Odin all that they see and hear?"
+    options:
+      - id: wolves
+        text: { en: "Two wolves" }
+      - id: cats
+        text: { en: "Two cats" }
+      - id: ravens
+        right: true
+        text: { en: "Two ravens" }
+      - id: goats
+        text: { en: "Two goats" }
+    explanation:
+      en: "The ravens Hugin and Munin fly over the earth each day and tell [[norse/odin|Odin]] what they see and hear."
+    from:
+      - page: norse/odin
+        statement: ravens
+      - page: norse/odin
+        statement: hall-7
+      - page: norse/odin
+        statement: hall-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3f28b0155eef8891
+
+  - id: thor-disguise
+    about: [norse/thor]
+    level: easy
+    text:
+      en: "As what does Thor dress to win back his stolen hammer?"
+    options:
+      - id: bride
+        right: true
+        text: { en: "A bride" }
+      - id: ferryman
+        text: { en: "A ferryman" }
+      - id: servant
+        text: { en: "A servant" }
+      - id: king
+        text: { en: "A king" }
+    explanation:
+      en: "[[norse/thor|Thor]] goes to the giants dressed as a bride and wins back his hammer, [[glossary:mjolnir|Mjolnir]]."
+    from:
+      - page: norse/thor
+        statement: s5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0093a35b0d63d87a
+
+  - id: loki-daughter
+    about: [norse/hel]
+    level: easy
+    text:
+      en: "Who is a daughter of Loki?"
+    options:
+      - id: skadi
+        text: { en: "Skadi" }
+      - id: hel
+        right: true
+        text: { en: "Hel" }
+      - id: gerd
+        text: { en: "Gerd" }
+      - id: freyja
+        text: { en: "Freyja" }
+    explanation:
+      en: "[[norse/hel|Hel]], the goddess of the dead, is a daughter of Loki and the giantess Angrboda."
+    from:
+      - page: norse/hel
+        statement: s2
+      - page: norse/hel
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2d16f4fe9e3d8276
+
+  - id: brisingamen-owner
+    about: [norse/freyja]
+    level: easy
+    text:
+      en: "Which goddess owns the necklace Brisingamen?"
+    options:
+      - id: frigg
+        text: { en: "Frigg" }
+      - id: idun
+        text: { en: "Idun" }
+      - id: skadi
+        text: { en: "Skadi" }
+      - id: freyja
+        right: true
+        text: { en: "Freyja" }
+    explanation:
+      en: "[[glossary:brisingamen|Brisingamen]], the necklace of the Brisings, belongs to [[norse/freyja|Freyja]]."
+    from:
+      - page: norse/freyja
+        statement: s5
+      - page: norse/freyja
+        statement: necklace-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e3239e105e63dd5a
+
+  - id: heimdall-guards
+    about: [norse/heimdall]
+    level: easy
+    text:
+      en: "What does Heimdall guard against the giants?"
+    options:
+      - id: bifrost
+        right: true
+        text: { en: "The bridge Bifrost" }
+      - id: gjoll
+        text: { en: "The bridge over the Gjoll" }
+      - id: mead
+        text: { en: "The mead of poetry" }
+      - id: gate
+        text: { en: "The gate of Hel" }
+    explanation:
+      en: "[[norse/heimdall|Heimdall]], the watchman of the gods, guards the rainbow bridge [[glossary:bifrost|Bifrost]] at the end of heaven."
+    from:
+      - page: norse/heimdall
+        statement: s2
+      - page: norse/heimdall
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:78b2b4c4503cb142
+
+  - id: idun-keeps
+    about: [norse/idun]
+    level: easy
+    text:
+      en: "What does Idun keep for the gods, so that they become young again?"
+    options:
+      - id: nuts
+        text: { en: "Nuts" }
+      - id: honey
+        text: { en: "Honey" }
+      - id: apples
+        right: true
+        text: { en: "Apples" }
+      - id: mead
+        text: { en: "Mead" }
+    explanation:
+      en: "[[norse/idun|Idun]] keeps apples in a box; the gods eat them when they grow old, and become young again."
+    from:
+      - page: norse/idun
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7719975f0a01d833
+
+  - id: njord-wind-and-sea
+    about: [norse/njord]
+    level: easy
+    text:
+      en: "Which god rules the course of the wind and calms the fury of the sea?"
+    options:
+      - id: tyr
+        text: { en: "Tyr" }
+      - id: heimdall
+        text: { en: "Heimdall" }
+      - id: freyr
+        text: { en: "Freyr" }
+      - id: njord
+        right: true
+        text: { en: "Njord" }
+    explanation:
+      en: "[[norse/njord|Njord]] rules the course of the wind and calms the sea, and he prefers to live near it."
+    from:
+      - page: norse/njord
+        statement: s1
+      - page: norse/njord
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0d81168f833d5d0a
+
+  - id: ski-goddess
+    about: [norse/skadi]
+    level: easy
+    text:
+      en: "Who is called the ski-goddess and hunts wild animals with a bow?"
+    options:
+      - id: idun
+        text: { en: "Idun" }
+      - id: skadi
+        right: true
+        text: { en: "Skadi" }
+      - id: frigg
+        text: { en: "Frigg" }
+      - id: freyja
+        text: { en: "Freyja" }
+    explanation:
+      en: "[[norse/skadi|Skadi]] lives in the mountains, where she often goes on skis with her bow."
+    from:
+      - page: norse/skadi
+        statement: s2
+      - page: norse/skadi
+        statement: marriage-7
+      - page: norse/skadi
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:01814950010c6d10
+
+  - id: wolf-pledge
+    about: [norse/tyr]
+    level: easy
+    text:
+      en: "Which god lays his hand in the mouth of the wolf Fenrir as a pledge?"
+    options:
+      - id: thor
+        text: { en: "Thor" }
+      - id: odin
+        text: { en: "Odin" }
+      - id: tyr
+        right: true
+        text: { en: "Tyr" }
+      - id: bragi
+        text: { en: "Bragi" }
+    explanation:
+      en: "[[norse/tyr|Tyr]] gives this pledge when the gods bind [[glossary:fenrir|Fenrir]], and he loses the hand."
+    from:
+      - page: norse/tyr
+        statement: s2
+      - page: norse/tyr
+        statement: hand-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fcde2f4454f9ec10
+
+  - id: bragi-domain
+    about: [norse/bragi]
+    level: easy
+    text:
+      en: "What is Bragi the god of?"
+    options:
+      - id: poetry
+        right: true
+        text: { en: "Poetry" }
+      - id: harvest
+        text: { en: "The harvest" }
+      - id: sea
+        text: { en: "The sea" }
+      - id: war
+        text: { en: "War" }
+    explanation:
+      en: "[[norse/bragi|Bragi]] is the god of poetry, famous for his wisdom and his eloquence."
+    from:
+      - page: norse/bragi
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6ed9ba9e2308f0ce
+
+  - id: freyr-gives-away
+    about: [norse/freyr]
+    level: easy
+    text:
+      en: "What does Freyr give away to win Gerd?"
+    options:
+      - id: ship
+        text: { en: "His ship" }
+      - id: sword
+        right: true
+        text: { en: "His sword" }
+      - id: boar
+        text: { en: "His boar" }
+      - id: home
+        text: { en: "His home" }
+    explanation:
+      en: "[[norse/freyr|Freyr]] gives away his sword, which fights by itself, and no longer has it in the last battle."
+    from:
+      - page: norse/freyr
+        statement: s4
+      - page: norse/freyr
+        statement: s5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c04b58c4cee90efb
+
+  - id: plant-too-young
+    about: [norse/baldr]
+    level: easy
+    text:
+      en: "Which plant seems to Frigg too young to swear not to hurt Baldr?"
+    options:
+      - id: ivy
+        text: { en: "The ivy" }
+      - id: oak
+        text: { en: "The oak" }
+      - id: ash
+        text: { en: "The ash" }
+      - id: mistletoe
+        right: true
+        text: { en: "The mistletoe" }
+    explanation:
+      en: "Frigg makes almost everything swear not to hurt [[norse/baldr|Baldr]], but she takes no oath from the mistletoe."
+    from:
+      - page: norse/baldr
+        statement: mistletoe-5
+      - page: norse/baldr
+        statement: s3
+      - page: norse/baldr
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e40b5c90ac49dcd3
+
+  - id: well-of-wisdom
+    about: [norse/odin]
+    level: medium
+    text:
+      en: "At whose well does Odin give one of his eyes for a drink?"
+    options:
+      - id: suttung
+        text: { en: "Suttung's" }
+      - id: mimir
+        right: true
+        text: { en: "Mimir's" }
+      - id: hymir
+        text: { en: "Hymir's" }
+      - id: vafthrudnir
+        text: { en: "Vafthrudnir's" }
+    explanation:
+      en: "The well of [[glossary:mimir|Mimir]] holds knowledge and wisdom, and [[norse/odin|Odin]] gives an eye to drink from it."
+    from:
+      - page: norse/odin
+        statement: wisdom-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1ade010db827158c
+
+  - id: mead-flight
+    about: [norse/odin]
+    level: medium
+    text:
+      en: "In what shape does Odin fly to Asgard with the mead of poetry?"
+    options:
+      - id: falcon
+        text: { en: "As a falcon" }
+      - id: raven
+        text: { en: "As a raven" }
+      - id: eagle
+        right: true
+        text: { en: "As an eagle" }
+      - id: swan
+        text: { en: "As a swan" }
+    explanation:
+      en: "[[norse/odin|Odin]] flies to Asgard as an eagle, spits the mead into jars and gives it to the gods and to people who can make verses."
+    from:
+      - page: norse/odin
+        statement: mead-8
+      - page: norse/odin
+        statement: mead-9
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:34a8b9519f44b8b6
+
+  - id: thor-hymir-gift
+    about: [norse/thor]
+    level: medium
+    text:
+      en: "What does Thor bring the gods from the hall of the giant Hymir?"
+    options:
+      - id: horn
+        text: { en: "A drinking horn" }
+      - id: fetter
+        text: { en: "A fetter" }
+      - id: boar
+        text: { en: "A boar" }
+      - id: kettle
+        right: true
+        text: { en: "A kettle" }
+    explanation:
+      en: "Aegir has to give the gods a feast and needs a kettle for the ale; Hymir lets [[norse/thor|Thor]] have his if he can carry it out."
+    from:
+      - page: norse/thor
+        statement: kettle-1
+      - page: norse/thor
+        statement: kettle-6
+      - page: norse/thor
+        statement: kettle-8
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e1f81ee070207fe3
+
+  - id: loki-hides
+    about: [norse/loki]
+    level: medium
+    text:
+      en: "In the *Poetic Edda*, in what shape does Loki hide from the gods after the feast of Aegir?"
+    options:
+      - id: salmon
+        right: true
+        text: { en: "As a salmon" }
+      - id: falcon
+        text: { en: "As a falcon" }
+      - id: mare
+        text: { en: "As a mare" }
+      - id: seal
+        text: { en: "As a seal" }
+    explanation:
+      en: "[[norse/loki|Loki]] hides in a waterfall in the shape of a salmon, and there the gods catch him."
+    from:
+      - page: norse/loki
+        statement: binding-1
+    follows:
+      source: poetic-edda
+      work: lokasenna
+      words: { en: "In the Poetic Edda" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:443124cf05282ead
+
+  - id: freyja-search
+    about: [norse/freyja]
+    level: medium
+    text:
+      en: "Whom does Freyja travel in search of, changing her name as she goes?"
+    options:
+      - id: ottar
+        text: { en: "Ottar" }
+      - id: od
+        right: true
+        text: { en: "Od" }
+      - id: hnoss
+        text: { en: "Hnoss" }
+      - id: freyr
+        text: { en: "Freyr" }
+    explanation:
+      en: "Od, the husband of [[norse/freyja|Freyja]], has gone far away, and she weeps tears of red gold for him."
+    from:
+      - page: norse/freyja
+        statement: od-4
+      - page: norse/freyja
+        statement: od-3
+      - page: norse/freyja
+        statement: od-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d8af4d78183364a9
+
+  - id: freyr-folds
+    about: [norse/freyr]
+    level: medium
+    text:
+      en: "In the *Prose Edda*, which of his treasures can Freyr fold up and carry in his pocket?"
+    options:
+      - id: sword
+        text: { en: "His sword" }
+      - id: boar
+        text: { en: "His boar" }
+      - id: ship
+        right: true
+        text: { en: "His ship" }
+      - id: chariot
+        text: { en: "His chariot" }
+    explanation:
+      en: "The ship [[glossary:skidbladnir|Skidbladnir]] holds all the gods with their weapons, yet [[norse/freyr|Freyr]] can fold it up."
+    from:
+      - page: norse/freyr
+        statement: treasures-2
+    follows:
+      source: prose-edda
+      work: gylfe
+      words: { en: "In the Prose Edda" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9e8567393e240693
+
+  - id: baldr-messenger
+    about: [norse/baldr]
+    level: medium
+    text:
+      en: "Which brother of Baldr rides to Hel to offer a ransom for him?"
+    options:
+      - id: hermod
+        right: true
+        text: { en: "Hermod" }
+      - id: hod
+        text: { en: "Hod" }
+      - id: thor
+        text: { en: "Thor" }
+      - id: vali
+        text: { en: "Vali" }
+    explanation:
+      en: "Hermod rides for nine nights on [[glossary:sleipnir|Sleipnir]], the horse of Odin, and finds [[norse/baldr|Baldr]] in the hall of Hel."
+    from:
+      - page: norse/baldr
+        statement: ride-1
+      - page: norse/baldr
+        statement: ride-2
+      - page: norse/baldr
+        statement: ride-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e3e75a6db152c2a0
+
+  - id: frigg-wager
+    about: [norse/frigg]
+    level: medium
+    text:
+      en: "About what do Odin and Frigg make a wager?"
+    options:
+      - id: giant
+        text: { en: "Whether a giant is wiser than Odin" }
+      - id: fetter
+        text: { en: "Whether a wolf can break a fetter" }
+      - id: builder
+        text: { en: "Whether a builder can finish in one winter" }
+      - id: king
+        right: true
+        text: { en: "Whether a king is mean to his guests" }
+    explanation:
+      en: "[[norse/frigg|Frigg]] says that King Geirrod tortures guests when he thinks there are too many, and Odin calls this a lie."
+    from:
+      - page: norse/frigg
+        statement: wager-3
+      - page: norse/frigg
+        statement: wager-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:43c73dea44fced08
+
+  - id: seals-contend
+    about: [norse/heimdall]
+    level: medium
+    text:
+      en: "In the German edition of the *Prose Edda*, for what do Heimdall and Loki contend in the shape of seals?"
+    options:
+      - id: ring
+        text: { en: "The ring Draupnir" }
+      - id: necklace
+        right: true
+        text: { en: "The necklace Brisingamen" }
+      - id: horn
+        text: { en: "The horn Gjallarhorn" }
+      - id: spear
+        text: { en: "The spear Gungnir" }
+    explanation:
+      en: "The German edition of the *Prose Edda* tells how [[norse/heimdall|Heimdall]] and Loki contend for [[glossary:brisingamen|Brisingamen]]."
+    from:
+      - page: norse/heimdall
+        statement: enemies-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2a0b992b515b5b3c
+
+  - id: no-tears-for-baldr
+    about: [norse/hel]
+    level: medium
+    text:
+      en: "Which giantess refuses to weep for Baldr?"
+    options:
+      - id: hyrrokkin
+        text: { en: "Hyrrokkin" }
+      - id: angrboda
+        text: { en: "Angrboda" }
+      - id: thok
+        right: true
+        text: { en: "Thok" }
+      - id: gunnlod
+        text: { en: "Gunnlod" }
+    explanation:
+      en: "[[norse/hel|Hel]] will let Baldr go only if all things weep for him; Thok refuses, and so he has to stay."
+    from:
+      - page: norse/hel
+        statement: baldr-5
+      - page: norse/hel
+        statement: baldr-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:904918eab06e160e
+
+  - id: falcon-dress-lender
+    about: [norse/idun]
+    level: medium
+    text:
+      en: "Whose falcon dress does Loki borrow to look for Idun?"
+    options:
+      - id: frigg
+        text: { en: "Frigg's" }
+      - id: skadi
+        text: { en: "Skadi's" }
+      - id: sif
+        text: { en: "Sif's" }
+      - id: freyja
+        right: true
+        text: { en: "Freyja's" }
+    explanation:
+      en: "Loki promises to look for [[norse/idun|Idun]] if [[norse/freyja|Freyja]] lends him her falcon dress."
+    from:
+      - page: norse/idun
+        statement: theft-7
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0b0ab54f27e5c6bc
+
+  - id: skadi-chooses
+    about: [norse/skadi]
+    level: medium
+    text:
+      en: "Which part of the gods may Skadi see when she chooses a husband among them?"
+    options:
+      - id: feet
+        right: true
+        text: { en: "Their feet" }
+      - id: hands
+        text: { en: "Their hands" }
+      - id: eyes
+        text: { en: "Their eyes" }
+      - id: hair
+        text: { en: "Their hair" }
+    explanation:
+      en: "[[norse/skadi|Skadi]] chooses a beautiful pair of feet and speaks of Baldr, but they are the feet of [[norse/njord|Njord]]."
+    from:
+      - page: norse/skadi
+        statement: amends-3
+      - page: norse/skadi
+        statement: amends-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f91f9fda874cdedb
+
+  - id: odin-gift-to-people
+    about: [norse/odin]
+    level: hard
+    text:
+      en: "In the *Poetic Edda*, what does Odin give to Ask and Embla?"
+    options:
+      - id: sense
+        text: { en: "Sense" }
+      - id: heat
+        text: { en: "Heat" }
+      - id: colour
+        text: { en: "Colour" }
+      - id: soul
+        right: true
+        text: { en: "Soul" }
+    explanation:
+      en: "Three gods find the man Ask and the woman Embla; [[norse/odin|Odin]] gives them soul, and the other two give them sense, heat and colour."
+    from:
+      - page: norse/odin
+        statement: world-7
+      - page: norse/odin
+        statement: world-6
+    follows:
+      source: poetic-edda
+      work: voluspo
+      words: { en: "In the Poetic Edda" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:34370f41a25a994d
+
+  - id: utgard-cat
+    about: [norse/thor]
+    level: hard
+    text:
+      en: "What is the cat that Thor tries to lift in the hall of Utgard-Loki?"
+    options:
+      - id: sea
+        text: { en: "The sea" }
+      - id: serpent
+        right: true
+        text: { en: "The Midgard serpent" }
+      - id: age
+        text: { en: "Old age" }
+      - id: king
+        text: { en: "The king himself" }
+    explanation:
+      en: "Utgard-Loki deceives [[norse/thor|Thor]] with illusions: the cat is the [[glossary:midgard-serpent|Midgard serpent]], and the old woman Elli is old age."
+    from:
+      - page: norse/thor
+        statement: utgard-7
+      - page: norse/thor
+        statement: utgard-5
+      - page: norse/thor
+        statement: utgard-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5b4d92c969452e42
+
+  - id: best-treasure
+    about: [norse/loki]
+    level: hard
+    text:
+      en: "Which treasure do the gods judge the best of all in Loki's bet with the dwarf Brokk?"
+    options:
+      - id: hammer
+        right: true
+        text: { en: "The hammer of Thor" }
+      - id: spear
+        text: { en: "The spear of Odin" }
+      - id: ring
+        text: { en: "The ring Draupnir" }
+      - id: ship
+        text: { en: "The ship Skidbladnir" }
+    explanation:
+      en: "The hammer is the work of Brokk's brother Sindri, and so [[norse/loki|Loki]] loses the bet."
+    from:
+      - page: norse/loki
+        statement: treasures-6
+      - page: norse/loki
+        statement: treasures-5
+      - page: norse/loki
+        statement: treasures-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2ce94c5ddd0e0308
+
+  - id: bound-loki-helper
+    about: [norse/loki]
+    level: hard
+    text:
+      en: "Who sits beside the bound Loki and holds a shell under the poison?"
+    options:
+      - id: angrboda
+        text: { en: "Angrboda" }
+      - id: laufey
+        text: { en: "Laufey" }
+      - id: sigyn
+        right: true
+        text: { en: "Sigyn" }
+      - id: skadi
+        text: { en: "Skadi" }
+    explanation:
+      en: "Sigyn is the wife of [[norse/loki|Loki]]; the poison drops on him only when she carries the full shell away."
+    from:
+      - page: norse/loki
+        statement: binding-5
+      - page: norse/loki
+        statement: binding-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:085db61b078019ba
+
+  - id: freyja-rides
+    about: [norse/freyja]
+    level: hard
+    text:
+      en: "Which animal does Freyja ride when she visits the giantess Hyndla?"
+    options:
+      - id: horse
+        text: { en: "A horse" }
+      - id: boar
+        right: true
+        text: { en: "A boar" }
+      - id: wolf
+        text: { en: "A wolf" }
+      - id: stag
+        text: { en: "A stag" }
+    explanation:
+      en: "[[norse/freyja|Freyja]] rides a boar, which Bellows, the translator of the *Poetic Edda*, explains is young Ottar in disguise."
+    from:
+      - page: norse/freyja
+        statement: ottar-4
+      - page: norse/freyja
+        statement: ottar-3
+      - page: norse/freyja
+        statement: ottar-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ed9660dffb7aae1a
+
+  - id: freyr-tooth-gift
+    about: [norse/freyr]
+    level: hard
+    text:
+      en: 'Which home do the gods give Freyr as a "tooth-gift"?'
+    options:
+      - id: folkvang
+        text: { en: "Folkvang" }
+      - id: noatun
+        text: { en: "Noatun" }
+      - id: breidablik
+        text: { en: "Breidablik" }
+      - id: alfheim
+        right: true
+        text: { en: "Alfheim" }
+    explanation:
+      en: "Alfheim is the home of the elves; a tooth-gift, as Bellows explains, is a present to a child that cuts its first tooth."
+    from:
+      - page: norse/freyr
+        statement: kin-4
+      - page: norse/freyr
+        statement: kin-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d8af0d5c67d407bb
+
+  - id: nanna-in-saxo
+    about: [norse/baldr]
+    level: hard
+    text:
+      en: "In Saxo's *Danish History*, whom does Nanna marry?"
+    options:
+      - id: baldr
+        text: { en: "Baldr" }
+      - id: boe
+        text: { en: "Boe" }
+      - id: hother
+        right: true
+        text: { en: "Hother" }
+      - id: gewar
+        text: { en: "Gewar" }
+    explanation:
+      en: "In Saxo, Nanna refuses [[norse/baldr|Baldr]] and marries his rival, Hother; in the *Prose Edda* she is the wife of Baldr."
+    from:
+      - page: norse/baldr
+        statement: v-nanna-1
+      - page: norse/baldr
+        statement: funeral-4
+    follows:
+      source: saxo
+      words: { en: "In Saxo's Danish History" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0a0869223655f513
+
+  - id: frigg-errands
+    about: [norse/frigg]
+    level: hard
+    text:
+      en: "Which goddess runs errands for Frigg on a horse that goes through the air and over the sea?"
+    options:
+      - id: gna
+        right: true
+        text: { en: "Gna" }
+      - id: fulla
+        text: { en: "Fulla" }
+      - id: hlin
+        text: { en: "Hlin" }
+      - id: nanna
+        text: { en: "Nanna" }
+    explanation:
+      en: "Gna runs the errands of [[norse/frigg|Frigg]], while Fulla carries her chest and Hlin guards the people she wants to protect."
+    from:
+      - page: norse/frigg
+        statement: household-4
+      - page: norse/frigg
+        statement: household-2
+      - page: norse/frigg
+        statement: household-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8a0205714ae118f6
+
+  - id: rig-teaches-runes
+    about: [norse/heimdall]
+    level: hard
+    text:
+      en: "To whom does the god Rig teach runes?"
+    options:
+      - id: karl
+        text: { en: "Karl" }
+      - id: thraell
+        text: { en: "Thræll" }
+      - id: jarl
+        right: true
+        text: { en: "Jarl" }
+    explanation:
+      en: "Rig teaches Jarl runes and claims him as his son; in the *Poetic Edda*, the prose before the poem says that Rig is [[norse/heimdall|Heimdall]]."
+    from:
+      - page: norse/heimdall
+        statement: rig-7
+      - page: norse/heimdall
+        statement: rig-4
+      - page: norse/heimdall
+        statement: rig-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:af036639f0bcb45e
+
+  - id: tyr-father
+    about: [norse/tyr]
+    level: hard
+    text:
+      en: "In the *Poetic Edda*, who is the father of Tyr?"
+    options:
+      - id: odin
+        text: { en: "Odin" }
+      - id: hymir
+        right: true
+        text: { en: "Hymir" }
+      - id: farbauti
+        text: { en: "Farbauti" }
+      - id: bur
+        text: { en: "Bur" }
+    explanation:
+      en: "One poem of the *Poetic Edda* makes [[norse/tyr|Tyr]] a son of the giant Hymir; the *Prose Edda* calls him a son of Odin."
+    from:
+      - page: norse/tyr
+        statement: parent-hymir
+      - page: norse/tyr
+        statement: kin-1
+    follows:
+      source: poetic-edda
+      work: hymiskvitha
+      words: { en: "In the Poetic Edda" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3e63d1dcf5dc2937
+
+  - id: exchange-for-njord
+    about: [norse/njord]
+    level: hard
+    text:
+      en: "In the *Prose Edda*, which god do the Vanir receive in return for Njord?"
+    options:
+      - id: honir
+        right: true
+        text: { en: "Honir" }
+      - id: bragi
+        text: { en: "Bragi" }
+      - id: tyr
+        text: { en: "Tyr" }
+      - id: heimdall
+        text: { en: "Heimdall" }
+    explanation:
+      en: "The Vanir give the gods [[norse/njord|Njord]] as a hostage and receive Honir in return."
+    from:
+      - page: norse/njord
+        statement: war-6
+      - page: norse/njord
+        statement: war-5
+    follows:
+      source: prose-edda
+      work: gylfe
+      words: { en: "In the Prose Edda" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e62a12dd5ceeb5a8
+
+  - id: bragi-first-story
+    about: [norse/bragi]
+    level: hard
+    text:
+      en: "Which story does Bragi tell Aegir first?"
+    options:
+      - id: mead
+        text: { en: "How Odin wins the mead of poetry" }
+      - id: hrungnir
+        text: { en: "How Thor fights the giant Hrungnir" }
+      - id: idun
+        right: true
+        text: { en: "How a giant carries off Idun" }
+    explanation:
+      en: "In the *Prose Edda*, [[norse/bragi|Bragi]] begins with the story of [[norse/idun|Idun]]; the mead and the fight with Hrungnir come later."
+    from:
+      - page: norse/bragi
+        statement: teller-3
+      - page: norse/bragi
+        statement: teller-6
+      - page: norse/bragi
+        statement: teller-8
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1df02b7277154468
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:e7bfb4c6cf41aebefd475ea1dbf4e67537969df77531800d02bca29dd30c0827
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:e7bfb4c6cf41aebefd475ea1dbf4e67537969df77531800d02bca29dd30c0827

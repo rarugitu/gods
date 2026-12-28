@@ -1,0 +1,1016 @@
+# Quiz questions on the Greek gods, drawn from the pages in content/gods/greek/.
+id: greek
+pantheon: greek
+questions:
+  - id: zeus-sky
+    about: [greek/zeus]
+    level: easy
+    text:
+      en: "Which god reigns in the sky and holds the lightning?"
+    options:
+      - id: poseidon
+        text: { en: "Poseidon" }
+      - id: zeus
+        right: true
+        text: { en: "Zeus" }
+      - id: apollo
+        text: { en: "Apollo" }
+      - id: hades
+        text: { en: "Hades" }
+    explanation:
+      en: "[[greek/zeus|Zeus]] reigns in the sky and holds the lightning and the thunderbolt. He is the king of the gods."
+    from:
+      - page: greek/zeus
+        statement: s4
+      - page: greek/zeus
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0e10cc23a3fcd3d1
+
+  - id: demeter-goddess-of-grain
+    about: [greek/demeter]
+    level: easy
+    text:
+      en: "Which goddess is the goddess of grain and of the fruits of the earth?"
+    options:
+      - id: artemis
+        text: { en: "Artemis" }
+      - id: hestia
+        text: { en: "Hestia" }
+      - id: hera
+        text: { en: "Hera" }
+      - id: demeter
+        right: true
+        text: { en: "Demeter" }
+    explanation:
+      en: "Hesiod tells the farmer to pray to [[greek/demeter|Demeter]] for heavy grain when he begins to plough."
+    from:
+      - page: greek/demeter
+        statement: s1
+      - page: greek/demeter
+        statement: mysteries-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4ae9e7c80ccfdffb
+
+  - id: poseidon-trident
+    about: [greek/poseidon]
+    level: easy
+    text:
+      en: "Which Greek god has the trident as his symbol?"
+    options:
+      - id: poseidon
+        right: true
+        text: { en: "Poseidon" }
+      - id: hades
+        text: { en: "Hades" }
+      - id: ares
+        text: { en: "Ares" }
+      - id: hephaestus
+        text: { en: "Hephaestus" }
+    explanation:
+      en: "In Apollodorus, the one-eyed Cyclopes give [[greek/poseidon|Poseidon]] his trident in the war with the Titans."
+    from:
+      - page: greek/poseidon
+        statement: trident
+      - page: greek/poseidon
+        statement: titans-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:79ee62454a669791
+
+  - id: hades-guard
+    about: [greek/hades]
+    level: easy
+    text:
+      en: "What guards the house of Hades and lets nobody out again?"
+    options:
+      - id: dragon
+        text: { en: "A dragon" }
+      - id: lion
+        text: { en: "A lion" }
+      - id: hound
+        right: true
+        text: { en: "A hound" }
+      - id: bull
+        text: { en: "A bull" }
+    explanation:
+      en: "The hound at the gates of [[greek/hades|Hades]] fawns on those who go in but devours anyone he catches going out."
+    from:
+      - page: greek/hades
+        statement: s3
+      - page: greek/hades
+        statement: house-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:657f30c4f572c6d2
+
+  - id: apollo-mother
+    about: [greek/apollo]
+    level: easy
+    text:
+      en: "Who is the mother of Apollo?"
+    options:
+      - id: maia
+        text: { en: "Maia" }
+      - id: leto
+        right: true
+        text: { en: "Leto" }
+      - id: hera
+        text: { en: "Hera" }
+      - id: semele
+        text: { en: "Semele" }
+    explanation:
+      en: "Leto bears [[greek/apollo|Apollo]] and his sister [[greek/artemis|Artemis]] to Zeus."
+    from:
+      - page: greek/apollo
+        statement: s1
+      - page: greek/artemis
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e841aef4c7bd60fe
+
+  - id: hestia-goddess-of-hearth
+    about: [greek/hestia]
+    level: easy
+    text:
+      en: "According to Smith's *Dictionary*, which goddess is the goddess of the hearth?"
+    options:
+      - id: hera
+        text: { en: "Hera" }
+      - id: athena
+        text: { en: "Athena" }
+      - id: hestia
+        right: true
+        text: { en: "Hestia" }
+      - id: aphrodite
+        text: { en: "Aphrodite" }
+    explanation:
+      en: "[[greek/hestia|Hestia]] is the goddess of the hearth, or rather of the fire that burns on it."
+    from:
+      - page: greek/hestia
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5389e7cb4e5188ef
+
+  - id: hermes-herald
+    about: [greek/hermes]
+    level: easy
+    text:
+      en: "Which god does Hesiod's *Theogony* call the herald of the gods?"
+    options:
+      - id: hermes
+        right: true
+        text: { en: "Hermes" }
+      - id: dionysus
+        text: { en: "Dionysus" }
+      - id: ares
+        text: { en: "Ares" }
+      - id: apollo
+        text: { en: "Apollo" }
+    explanation:
+      en: "[[greek/hermes|Hermes]], the son of Zeus and the nymph Maia, is the herald of the gods."
+    from:
+      - page: greek/hermes
+        statement: s2
+      - page: greek/hermes
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0eaeb5e99346e6f4
+
+  - id: artemis-huntress
+    about: [greek/artemis]
+    level: easy
+    text:
+      en: "Which goddess do the *Homeric Hymns* praise as a huntress with golden arrows?"
+    options:
+      - id: athena
+        text: { en: "Athena" }
+      - id: demeter
+        text: { en: "Demeter" }
+      - id: aphrodite
+        text: { en: "Aphrodite" }
+      - id: artemis
+        right: true
+        text: { en: "Artemis" }
+    explanation:
+      en: "The hymns praise [[greek/artemis|Artemis]] as a pure maiden, an archer and a huntress. The *Iliad* calls her the queen of the wild beasts."
+    from:
+      - page: greek/artemis
+        statement: s2
+      - page: greek/artemis
+        statement: s3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:05df4d49519e3093
+
+  - id: athena-born-from
+    about: [greek/athena]
+    level: easy
+    text:
+      en: "From which part of the body of Zeus is Athena born?"
+    options:
+      - id: his-thigh
+        text: { en: "His thigh" }
+      - id: his-shoulder
+        text: { en: "His shoulder" }
+      - id: his-head
+        right: true
+        text: { en: "His head" }
+      - id: his-side
+        text: { en: "His side" }
+    explanation:
+      en: "Zeus gives birth to [[greek/athena|Athena]] by way of his head. In Apollodorus, it is [[greek/dionysus|Dionysus]] who is born from his thigh."
+    from:
+      - page: greek/athena
+        statement: s3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3aeed32ba43228ba
+
+  - id: aphrodite-grows-in
+    about: [greek/aphrodite]
+    level: easy
+    text:
+      en: "In Hesiod's *Theogony*, what does Aphrodite grow in before she comes to Cyprus?"
+    options:
+      - id: foam-of-the-sea
+        right: true
+        text: { en: "The foam of the sea" }
+      - id: trunk-of-a-myrrh-tree
+        text: { en: "The trunk of a myrrh tree" }
+      - id: cave-in-the-mountains
+        text: { en: "A cave in the mountains" }
+      - id: field-of-grain
+        text: { en: "A field of grain" }
+    explanation:
+      en: "[[greek/aphrodite|Aphrodite]] grows in the foam of the sea and then comes to Cyprus. In the *Iliad*, she is a daughter of Zeus and the goddess Dione."
+    from:
+      - page: greek/aphrodite
+        statement: s2
+      - page: greek/aphrodite
+        statement: birth-2
+    follows:
+      source: hesiod
+      work: theogony
+      words: { en: "In Hesiod's Theogony" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:080c7a61491eab18
+
+  - id: hephaestus-armour-of-achilles
+    about: [greek/hephaestus]
+    level: easy
+    text:
+      en: "Who forges the armour of Achilles in the *Iliad*?"
+    options:
+      - id: prometheus
+        text: { en: "Prometheus" }
+      - id: hephaestus
+        right: true
+        text: { en: "Hephaestus" }
+      - id: athena
+        text: { en: "Athena" }
+      - id: cyclopes
+        text: { en: "The Cyclopes" }
+    explanation:
+      en: "Thetis asks [[greek/hephaestus|Hephaestus]] for new armour, because that of her son Achilles was lost when the Trojans killed his comrade."
+    from:
+      - page: greek/hephaestus
+        statement: s4
+      - page: greek/hephaestus
+        statement: arms-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fae74c513ac0745e
+
+  - id: dionysus-pirates
+    about: [greek/dionysus]
+    level: easy
+    text:
+      en: "In the *Homeric Hymns*, what do the pirates who have seized Dionysus turn into?"
+    options:
+      - id: snakes
+        text: { en: "Snakes" }
+      - id: fish
+        text: { en: "Fish" }
+      - id: seals
+        text: { en: "Seals" }
+      - id: dolphins
+        right: true
+        text: { en: "Dolphins" }
+    explanation:
+      en: "When [[greek/dionysus|Dionysus]] turns into a lion on board, the sailors leap into the sea and are changed into dolphins."
+    from:
+      - page: greek/dionysus
+        statement: s3
+      - page: greek/dionysus
+        statement: pirates-6
+      - page: greek/dionysus
+        statement: pirates-5
+    follows:
+      source: homeric-hymns
+      words: { en: "In the Homeric Hymns" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:475a3ed8b4b7bc98
+
+  - id: zeus-swallowed-instead
+    about: [greek/zeus]
+    level: medium
+    text:
+      en: "In Hesiod's *Theogony*, what does Cronos swallow in place of the new-born Zeus?"
+    options:
+      - id: foal
+        text: { en: "A foal" }
+      - id: wooden-image
+        text: { en: "A wooden image" }
+      - id: lamb
+        text: { en: "A lamb" }
+      - id: stone
+        right: true
+        text: { en: "A stone" }
+    explanation:
+      en: "Earth gives Cronos a great stone wrapped in swaddling clothes. When [[greek/zeus|Zeus]] later vanquishes him, he brings his children up again, the stone first."
+    from:
+      - page: greek/zeus
+        statement: birth-6
+      - page: greek/zeus
+        statement: birth-7
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b29ff06ec4366e22
+
+  - id: hera-eyes-of-argus
+    about: [greek/hera]
+    level: medium
+    text:
+      en: "According to Smith's *Dictionary*, to the tail of which bird does Hera move the eyes of Argus?"
+    options:
+      - id: cuckoo
+        text: { en: "The cuckoo" }
+      - id: peacock
+        right: true
+        text: { en: "The peacock" }
+      - id: owl
+        text: { en: "The owl" }
+      - id: dove
+        text: { en: "The dove" }
+    explanation:
+      en: "The peacock is the favourite bird of [[greek/hera|Hera]]. Argus the All-seeing had guarded the cow Io for her until Hermes killed him."
+    from:
+      - page: greek/hera
+        statement: io-5
+      - page: greek/hera
+        statement: io-3
+      - page: greek/hera
+        statement: io-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0b71c8f65b54102a
+
+  - id: apollo-birthplace
+    about: [greek/apollo]
+    level: medium
+    text:
+      en: "On which island is Apollo born?"
+    options:
+      - id: crete
+        text: { en: "Crete" }
+      - id: cyprus
+        text: { en: "Cyprus" }
+      - id: delos
+        right: true
+        text: { en: "Delos" }
+      - id: lemnos
+        text: { en: "Lemnos" }
+    explanation:
+      en: "In the *Homeric Hymns*, all other lands and islands tremble and dare not receive [[greek/apollo|Apollo]]. Delos is promised his altar and more honour than any other place."
+    from:
+      - page: greek/apollo
+        statement: birth-2
+      - page: greek/apollo
+        statement: birth-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:484d4f7679646136
+
+  - id: athena-tree
+    about: [greek/athena]
+    level: medium
+    text:
+      en: "Which tree does Athena plant in Attica when Poseidon claims the country too?"
+    options:
+      - id: olive-tree
+        right: true
+        text: { en: "An olive tree" }
+      - id: laurel-tree
+        text: { en: "A laurel tree" }
+      - id: oak-tree
+        text: { en: "An oak tree" }
+      - id: myrtle-tree
+        text: { en: "A myrtle tree" }
+    explanation:
+      en: "King Cecrops testifies that [[greek/athena|Athena]] was the first to plant the olive, and the twelve gods give her the country."
+    from:
+      - page: greek/athena
+        statement: attica-3
+      - page: greek/athena
+        statement: attica-4
+      - page: greek/athena
+        statement: attica-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5b8fb74ab0d659bf
+
+  - id: demeter-persephone-tasted
+    about: [greek/demeter]
+    level: medium
+    text:
+      en: "In the *Homeric Hymn to Demeter*, what has Persephone tasted in the lower world when she comes back to her mother?"
+    options:
+      - id: poppy-seed
+        text: { en: "A poppy seed" }
+      - id: ear-of-grain
+        text: { en: "An ear of grain" }
+      - id: pomegranate-seed
+        right: true
+        text: { en: "A pomegranate seed" }
+      - id: grape
+        text: { en: "A grape" }
+    explanation:
+      en: "Hades gave Persephone the seed. Because she has eaten below, [[greek/demeter|Demeter]] says, she must spend a third part of every year there."
+    from:
+      - page: greek/demeter
+        statement: return-5
+      - page: greek/demeter
+        statement: return-3
+    follows:
+      source: homeric-hymns
+      words: { en: "In the Homeric Hymn to Demeter" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8d095c85939ef203
+
+  - id: athena-cap
+    about: [greek/hades, greek/athena]
+    level: medium
+    text:
+      en: "In the *Iliad*, whose cap does Athena put on so that Ares cannot see her?"
+    options:
+      - id: hermes
+        text: { en: "The cap of Hermes" }
+      - id: hades
+        right: true
+        text: { en: "The cap of Hades" }
+      - id: hephaestus
+        text: { en: "The cap of Hephaestus" }
+    explanation:
+      en: "Whoever wears the cap of [[greek/hades|Hades]] cannot be seen by others. [[greek/athena|Athena]] wears it in the battle against Ares at Troy."
+    from:
+      - page: greek/hades
+        statement: dreaded-5
+      - page: greek/hades
+        statement: dreaded-4
+      - page: greek/athena
+        statement: ares-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:251a335eeb63cb29
+
+  - id: hermes-gift-to-apollo
+    about: [greek/hermes]
+    level: medium
+    text:
+      en: "In the *Homeric Hymns*, what does Hermes give Apollo after their quarrel over the stolen cattle?"
+    options:
+      - id: whip
+        text: { en: "A whip" }
+      - id: shepherd-s-pipe
+        text: { en: "A shepherd's pipe" }
+      - id: golden-staff
+        text: { en: "A golden staff" }
+      - id: lyre
+        right: true
+        text: { en: "A lyre" }
+    explanation:
+      en: "[[greek/hermes|Hermes]] gives Apollo the lyre, and Apollo hands him his whip and makes him keeper of herds. Zeus is glad and makes them both friends."
+    from:
+      - page: greek/hermes
+        statement: gifts-3
+      - page: greek/hermes
+        statement: gifts-4
+    follows:
+      source: homeric-hymns
+      words: { en: "In the Homeric Hymns" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8be16cc028cb3e7c
+
+  - id: ares-wounded-by
+    about: [greek/ares]
+    level: medium
+    text:
+      en: "Which warrior wounds Ares in the *Iliad*, with the help of Athena?"
+    options:
+      - id: diomedes
+        right: true
+        text: { en: "Diomedes" }
+      - id: hector
+        text: { en: "Hector" }
+      - id: achilles
+        text: { en: "Achilles" }
+      - id: odysseus
+        text: { en: "Odysseus" }
+    explanation:
+      en: "Athena, whom [[greek/ares|Ares]] cannot see, drives the spear of Diomedes into him. Zeus answers his complaint angrily, but has him healed."
+    from:
+      - page: greek/ares
+        statement: wound-6
+      - page: greek/ares
+        statement: wound-8
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8f68ed15a302abf6
+
+  - id: aphrodite-promise-to-paris
+    about: [greek/aphrodite]
+    level: medium
+    text:
+      en: "In Apollodorus, what does Aphrodite promise Paris when he judges the beauty of three goddesses?"
+    options:
+      - id: kingdom-over-all-men
+        text: { en: "The kingdom over all men" }
+      - id: hand-of-helen
+        right: true
+        text: { en: "The hand of Helen" }
+      - id: gift-of-prophecy
+        text: { en: "The gift of prophecy" }
+    explanation:
+      en: "Paris decides in favour of [[greek/aphrodite|Aphrodite]] and takes Helen, the wife of King Menelaus, from Sparta to Troy."
+    from:
+      - page: greek/aphrodite
+        statement: paris-2
+      - page: greek/aphrodite
+        statement: paris-1
+      - page: greek/aphrodite
+        statement: paris-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0e72e205464a746c
+
+  - id: hephaestus-falls-on
+    about: [greek/hephaestus]
+    level: medium
+    text:
+      en: "In the *Iliad*, on which island does Hephaestus come down when Zeus hurls him from heaven?"
+    options:
+      - id: naxos
+        text: { en: "Naxos" }
+      - id: cythera
+        text: { en: "Cythera" }
+      - id: lemnos
+        right: true
+        text: { en: "Lemnos" }
+      - id: delos
+        text: { en: "Delos" }
+    explanation:
+      en: "[[greek/hephaestus|Hephaestus]] falls the whole day long and comes down on Lemnos at sunset. There the Sintian folk make haste to tend him."
+    from:
+      - page: greek/hephaestus
+        statement: fall-3
+      - page: greek/hephaestus
+        statement: fall-2
+      - page: greek/hephaestus
+        statement: fall-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7e9606fb79fc6442
+
+  - id: artemis-calydonian-boar
+    about: [greek/artemis]
+    level: medium
+    text:
+      en: "Why does Artemis send a wild boar against Oeneus, the king of Calydon?"
+    options:
+      - id: offerings
+        right: true
+        text: { en: "He has left her out of his offerings" }
+      - id: shooting
+        text: { en: "He has compared his shooting with hers" }
+      - id: mother
+        text: { en: "He has set himself above her mother" }
+      - id: bathing
+        text: { en: "He has seen her bathing" }
+    explanation:
+      en: "Oeneus gives the other gods rich offerings, but [[greek/artemis|Artemis]] no first fruits of his harvest. The boar tears up many tall trees in his orchard."
+    from:
+      - page: greek/artemis
+        statement: s5
+      - page: greek/artemis
+        statement: boar-2
+      - page: greek/artemis
+        statement: boar-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9c6b9e3cfbeb2ff8
+
+  - id: dionysus-wife
+    about: [greek/dionysus]
+    level: medium
+    text:
+      en: "According to Hesiod, whom does Dionysus make his wife?"
+    options:
+      - id: semele
+        text: { en: "Semele" }
+      - id: agave
+        text: { en: "Agave" }
+      - id: ino
+        text: { en: "Ino" }
+      - id: ariadne
+        right: true
+        text: { en: "Ariadne" }
+    explanation:
+      en: "[[greek/dionysus|Dionysus]] makes Ariadne, the daughter of Minos, his wife, and Zeus makes her deathless and unageing."
+    from:
+      - page: greek/dionysus
+        statement: ariadne-1
+    follows:
+      source: hesiod
+      work: theogony
+      words: { en: "According to Hesiod" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:918c3924a01e9acf
+
+  - id: zeus-first-wife
+    about: [greek/zeus]
+    level: hard
+    text:
+      en: "In Hesiod's *Theogony*, who is the first wife of Zeus?"
+    options:
+      - id: hera
+        text: { en: "Hera" }
+      - id: themis
+        text: { en: "Themis" }
+      - id: metis
+        right: true
+        text: { en: "Metis" }
+      - id: leto
+        text: { en: "Leto" }
+    explanation:
+      en: "Metis, the wisest among gods and mortal men, is the first wife of [[greek/zeus|Zeus]]. The last goddess whom he makes his wife is [[greek/hera|Hera]]."
+    from:
+      - page: greek/zeus
+        statement: athena-1
+      - page: greek/hera
+        statement: marriage-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c3b6533724e5265f
+
+  - id: hera-child-without-zeus
+    about: [greek/hera]
+    level: hard
+    text:
+      en: "In Hesiod's *Theogony*, which child does Hera bear in anger, without union with Zeus?"
+    options:
+      - id: hephaestus
+        right: true
+        text: { en: "Hephaestus" }
+      - id: ares
+        text: { en: "Ares" }
+      - id: hebe
+        text: { en: "Hebe" }
+      - id: eileithyia
+        text: { en: "Eileithyia" }
+    explanation:
+      en: "[[greek/hera|Hera]] bears Hephaestus alone, but Hebe, Ares and Eileithyia to Zeus. Elsewhere the same poem calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One."
+    from:
+      - page: greek/hera
+        statement: anger-1
+      - page: greek/hera
+        statement: marriage-6
+      - page: greek/hera
+        statement: v-hephaestus-1
+    follows:
+      source: hesiod
+      work: theogony
+      words: { en: "In Hesiod's Theogony" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4ba8dc3f18d593fd
+
+  - id: poseidon-acropolis
+    about: [greek/poseidon]
+    level: hard
+    text:
+      en: "According to Apollodorus, what does Poseidon bring forth on the acropolis with one blow?"
+    options:
+      - id: horse
+        text: { en: "A horse" }
+      - id: sea
+        right: true
+        text: { en: "A sea" }
+      - id: bull
+        text: { en: "A bull" }
+      - id: mountain
+        text: { en: "A mountain" }
+    explanation:
+      en: "[[greek/poseidon|Poseidon]] brings forth a sea. Smith's *Dictionary* gives as the common tradition that he creates the horse."
+    from:
+      - page: greek/poseidon
+        statement: attica-3
+    follows:
+      source: apollodorus
+      work: library
+      words: { en: "According to Apollodorus" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8405a25bf9b0dff2
+
+  - id: poseidon-phaeacian-ship
+    about: [greek/poseidon]
+    level: hard
+    text:
+      en: "In the *Odyssey*, what does Poseidon do to the ship that has carried Odysseus home to Ithaca?"
+    options:
+      - id: wave
+        text: { en: "He breaks it up with a great wave" }
+      - id: snake
+        text: { en: "He turns its mast into a snake" }
+      - id: mountain
+        text: { en: "He buries it under a mountain" }
+      - id: stone
+        right: true
+        text: { en: "He turns it to stone" }
+    explanation:
+      en: "The ship belongs to the Phaeacians. [[greek/poseidon|Poseidon]] turns it to stone on its way back, on the advice of Zeus."
+    from:
+      - page: greek/poseidon
+        statement: odysseus-6
+      - page: greek/poseidon
+        statement: odysseus-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aef95eafb9b43841
+
+  - id: hades-condition-for-orpheus
+    about: [greek/hades]
+    level: hard
+    text:
+      en: "On what condition does Hades send up Eurydice, the dead wife of Orpheus?"
+    options:
+      - id: weapons
+        text: { en: "Orpheus must come without his weapons" }
+      - id: turning-round
+        right: true
+        text: { en: "Orpheus must not turn round on the way" }
+      - id: silence
+        text: { en: "Orpheus must keep silent about the dead" }
+      - id: every-year
+        text: { en: "Orpheus must send her back every year" }
+    explanation:
+      en: "[[greek/hades|Hades]] forbids Orpheus to turn round before he reaches his own house. Orpheus turns round and sees his wife, and she goes back."
+    from:
+      - page: greek/hades
+        statement: visitors-2
+      - page: greek/hades
+        statement: visitors-1
+      - page: greek/hades
+        statement: visitors-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dc70adb0229be0bc
+
+  - id: demeter-dragon-chariot
+    about: [greek/demeter]
+    level: hard
+    text:
+      en: "In Apollodorus, to whom does Demeter give wheat and a chariot of winged dragons?"
+    options:
+      - id: celeus
+        text: { en: "Celeus" }
+      - id: iasion
+        text: { en: "Iasion" }
+      - id: triptolemus
+        right: true
+        text: { en: "Triptolemus" }
+      - id: demophoon
+        text: { en: "Demophoon" }
+    explanation:
+      en: "Carried through the sky, Triptolemus sows the whole inhabited earth. He is the elder child of Metaneira, whose little son [[greek/demeter|Demeter]] nursed at Eleusis."
+    from:
+      - page: greek/demeter
+        statement: mysteries-4
+      - page: greek/demeter
+        statement: mysteries-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c125d5fb6e442980
+
+  - id: hestia-suitors
+    about: [greek/hestia]
+    level: hard
+    text:
+      en: "Which two gods seek to marry Hestia?"
+    options:
+      - id: zeus-and-hades
+        text: { en: "Zeus and Hades" }
+      - id: ares-and-hermes
+        text: { en: "Ares and Hermes" }
+      - id: hephaestus-and-dionysus
+        text: { en: "Hephaestus and Dionysus" }
+      - id: poseidon-and-apollo
+        right: true
+        text: { en: "Poseidon and Apollo" }
+    explanation:
+      en: "[[greek/hestia|Hestia]] refuses both. Touching the head of Zeus, she swears a great oath to be a maiden all her days."
+    from:
+      - page: greek/hestia
+        statement: oath-2
+      - page: greek/hestia
+        statement: oath-3
+      - page: greek/hestia
+        statement: oath-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b913b9edab27b217
+
+  - id: athena-likeness
+    about: [greek/athena]
+    level: hard
+    text:
+      en: "In the *Odyssey*, in whose likeness does Athena sail with Telemachus, the son of Odysseus?"
+    options:
+      - id: mentor
+        right: true
+        text: { en: "Mentor" }
+      - id: calchas
+        text: { en: "Calchas" }
+      - id: acamas
+        text: { en: "Acamas" }
+      - id: phoenix
+        text: { en: "Phoenix" }
+    explanation:
+      en: "Mentor is a comrade of Odysseus. In his likeness [[greek/athena|Athena]] sails with Telemachus to seek news of his father."
+    from:
+      - page: greek/athena
+        statement: odysseus-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e4304ae9d23d1de8
+
+  - id: apollo-teacher-of-asclepius
+    about: [greek/apollo]
+    level: hard
+    text:
+      en: "In Apollodorus, who teaches Asclepius, the son of Apollo, the art of healing?"
+    options:
+      - id: pan
+        text: { en: "Pan" }
+      - id: chiron
+        right: true
+        text: { en: "Chiron" }
+      - id: themis
+        text: { en: "Themis" }
+      - id: paeeon
+        text: { en: "Paeeon" }
+    explanation:
+      en: "[[greek/apollo|Apollo]] brings the child to the centaur Chiron, who teaches him healing. Later Asclepius even raises the dead."
+    from:
+      - page: greek/apollo
+        statement: asclepius-4
+      - page: greek/apollo
+        statement: asclepius-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f55577c65c037463
+
+  - id: ares-bound-in
+    about: [greek/ares]
+    level: hard
+    text:
+      en: "In the *Iliad*, in what do Otus and Ephialtes keep Ares bound?"
+    options:
+      - id: golden-chair
+        text: { en: "In a golden chair" }
+      - id: wooden-chest
+        text: { en: "In a wooden chest" }
+      - id: bronze-jar
+        right: true
+        text: { en: "In a bronze jar" }
+      - id: mountain-cave
+        text: { en: "In a mountain cave" }
+    explanation:
+      en: "[[greek/ares|Ares]] is kept in the jar for 13 months, until the stepmother of the two tells Hermes, who steals him away."
+    from:
+      - page: greek/ares
+        statement: bonds-1
+      - page: greek/ares
+        statement: bonds-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:533d5705b58fcae9
+
+  - id: hephaestus-wife-iliad
+    about: [greek/hephaestus]
+    level: hard
+    text:
+      en: "In the *Iliad*, who is the wife of Hephaestus?"
+    options:
+      - id: aphrodite
+        text: { en: "Aphrodite" }
+      - id: aglaea
+        text: { en: "Aglaea" }
+      - id: thetis
+        text: { en: "Thetis" }
+      - id: charis
+        right: true
+        text: { en: "Charis" }
+    explanation:
+      en: "In the *Iliad*, the wife of [[greek/hephaestus|Hephaestus]] is Charis. Hesiod names Aglaea, the youngest of the Graces, and the *Odyssey* Aphrodite."
+    from:
+      - page: greek/hephaestus
+        statement: v-wife-1
+    follows:
+      source: iliad
+      words: { en: "In the Iliad" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bc423bb3a3ee4461
+
+  - id: dionysus-refuge-in-the-sea
+    about: [greek/dionysus]
+    level: hard
+    text:
+      en: "In the *Iliad*, who receives Dionysus when he flees from Lycurgus into the sea?"
+    options:
+      - id: thetis
+        right: true
+        text: { en: "Thetis" }
+      - id: amphitrite
+        text: { en: "Amphitrite" }
+      - id: eurynome
+        text: { en: "Eurynome" }
+      - id: calypso
+        text: { en: "Calypso" }
+    explanation:
+      en: "Lycurgus strikes the nurses of [[greek/dionysus|Dionysus]] with an ox-goad, and the god flees in dread into the sea, where the sea goddess Thetis receives him."
+    from:
+      - page: greek/dionysus
+        statement: lycurgus-3
+      - page: greek/dionysus
+        statement: lycurgus-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9e0932ab91fe5d18
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65

@@ -1,0 +1,1042 @@
+# Quiz questions on the Roman gods, drawn from the pages in content/gods/roman/.
+id: roman
+pantheon: roman
+questions:
+  - id: janus-two-heads
+    about: [roman/janus]
+    level: easy
+    text:
+      en: "Who is the two-headed Roman god of beginnings?"
+    options:
+      - id: mercury
+        text: { en: "Mercury" }
+      - id: saturn
+        text: { en: "Saturn" }
+      - id: janus
+        right: true
+        text: { en: "Janus" }
+      - id: vulcan
+        text: { en: "Vulcan" }
+    explanation:
+      en: "[[roman/janus|Janus]] is the god of beginnings, doors and gates, and Ovid says that Greece has no god like him."
+    from:
+      - page: roman/janus
+        statement: s1
+      - page: roman/janus
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ac57a9c7c0ad1b16
+
+  - id: juno-sister-and-wife
+    about: [roman/juno]
+    level: easy
+    text:
+      en: "Which goddess is both the sister and the wife of Jupiter?"
+    options:
+      - id: juno
+        right: true
+        text: { en: "Juno" }
+      - id: minerva
+        text: { en: "Minerva" }
+      - id: vesta
+        text: { en: "Vesta" }
+      - id: venus
+        text: { en: "Venus" }
+    explanation:
+      en: "[[roman/juno|Juno]] is a daughter of [[roman/saturn|Saturn]], the queen of the gods, and both sister and wife of Jupiter."
+    from:
+      - page: roman/juno
+        statement: s1
+      - page: roman/juno
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3f63730166b75519
+
+  - id: minerva-goddess-of
+    about: [roman/minerva]
+    level: easy
+    text:
+      en: "What is Minerva the goddess of?"
+    options:
+      - id: hunting-moon
+        text: { en: "Hunting and the moon" }
+      - id: hearth-fire
+        text: { en: "The hearth and its fire" }
+      - id: love-beauty
+        text: { en: "Love and beauty" }
+      - id: crafts-war
+        right: true
+        text: { en: "The crafts and war" }
+    explanation:
+      en: "[[roman/minerva|Minerva]] is a goddess of the crafts and of war, and a daughter of [[roman/jupiter|Jupiter]]."
+    from:
+      - page: roman/minerva
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:19652e9f72356a5d
+
+  - id: neptune-symbol
+    about: [roman/neptune]
+    level: easy
+    text:
+      en: "What is the symbol of Neptune's power?"
+    options:
+      - id: thunderbolt
+        text: { en: "The thunderbolt" }
+      - id: trident
+        right: true
+        text: { en: "The trident" }
+      - id: wand
+        text: { en: "The wand" }
+      - id: sickle
+        text: { en: "The sickle" }
+    explanation:
+      en: "The [[glossary:trident|trident]] is the symbol of the power of [[roman/neptune|Neptune]], the Roman god of the sea."
+    from:
+      - page: roman/neptune
+        statement: s2
+      - page: roman/neptune
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:646909fb4fac842a
+
+  - id: vesta-hearth
+    about: [roman/vesta]
+    level: easy
+    text:
+      en: "Who is the Roman goddess of the hearth?"
+    options:
+      - id: ceres
+        text: { en: "Ceres" }
+      - id: diana
+        text: { en: "Diana" }
+      - id: vesta
+        right: true
+        text: { en: "Vesta" }
+      - id: juno
+        text: { en: "Juno" }
+    explanation:
+      en: "[[roman/vesta|Vesta]] is the goddess of the hearth, and Ovid calls her the Guardian of Fire."
+    from:
+      - page: roman/vesta
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:89a2e69651d89633
+
+  - id: romulus-father
+    about: [roman/mars]
+    level: easy
+    text:
+      en: "In Ovid's *Fasti*, which god is the father of Romulus and Remus?"
+    options:
+      - id: vulcan
+        text: { en: "Vulcan" }
+      - id: mars
+        right: true
+        text: { en: "Mars" }
+      - id: jupiter
+        text: { en: "Jupiter" }
+      - id: neptune
+        text: { en: "Neptune" }
+    explanation:
+      en: "Silvia, a priestess of [[roman/vesta|Vesta]], bears the twins, and [[roman/mars|Mars]] is their father."
+    from:
+      - page: roman/mars
+        statement: child-romulus
+      - page: roman/mars
+        statement: child-remus
+      - page: roman/mars
+        statement: twins-1
+      - page: roman/mars
+        statement: twins-3
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d418d905ca992000
+
+  - id: mercury-task
+    about: [roman/mercury]
+    level: easy
+    text:
+      en: "What is Mercury's task among the gods?"
+    options:
+      - id: messenger
+        right: true
+        text: { en: "He is their messenger" }
+      - id: smith
+        text: { en: "He is their smith" }
+      - id: doorkeeper
+        text: { en: "He is their doorkeeper" }
+      - id: king
+        text: { en: "He is their king" }
+    explanation:
+      en: "[[roman/mercury|Mercury]], a son of [[roman/jupiter|Jupiter]], is the messenger of the gods, and the Roman god of trade and profit."
+    from:
+      - page: roman/mercury
+        statement: s2
+      - page: roman/mercury
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e1e0aaad17199711
+
+  - id: vulcan-wife
+    about: [roman/vulcan]
+    level: easy
+    text:
+      en: "Who is the wife of Vulcan?"
+    options:
+      - id: ceres
+        text: { en: "Ceres" }
+      - id: juno
+        text: { en: "Juno" }
+      - id: vesta
+        text: { en: "Vesta" }
+      - id: venus
+        right: true
+        text: { en: "Venus" }
+    explanation:
+      en: "[[roman/vulcan|Vulcan]], the god of fire and of the smith's craft, is the husband of [[roman/venus|Venus]]."
+    from:
+      - page: roman/vulcan
+        statement: s2
+      - page: roman/vulcan
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0bb76c7538291333
+
+  - id: apollo-twin-sister
+    about: [roman/apollo, roman/diana]
+    level: easy
+    text:
+      en: "Who is the twin sister of Apollo?"
+    options:
+      - id: proserpina
+        text: { en: "Proserpina" }
+      - id: diana
+        right: true
+        text: { en: "Diana" }
+      - id: minerva
+        text: { en: "Minerva" }
+      - id: venus
+        text: { en: "Venus" }
+    explanation:
+      en: "[[roman/apollo|Apollo]] and [[roman/diana|Diana]] are children of [[roman/jupiter|Jupiter]] and the goddess Latona."
+    from:
+      - page: roman/apollo
+        statement: s1
+      - page: roman/diana
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:57334278a730f43b
+
+  - id: saturn-dethroned
+    about: [roman/saturn]
+    level: easy
+    text:
+      en: "Which of his sons drives Saturn from the throne?"
+    options:
+      - id: neptune
+        text: { en: "Neptune" }
+      - id: picus
+        text: { en: "Picus" }
+      - id: jupiter
+        right: true
+        text: { en: "Jupiter" }
+      - id: pluto
+        text: { en: "Pluto" }
+    explanation:
+      en: "[[roman/jupiter|Jupiter]] drives his father [[roman/saturn|Saturn]] from the throne."
+    from:
+      - page: roman/saturn
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:85e6789f0b25a489
+
+  - id: ceres-symbol
+    about: [roman/ceres]
+    level: easy
+    text:
+      en: "Which of these is a symbol of Ceres?"
+    options:
+      - id: grain
+        right: true
+        text: { en: "Ears of grain" }
+      - id: laurel
+        text: { en: "The laurel" }
+      - id: myrtle
+        text: { en: "The myrtle" }
+      - id: olive-tree
+        text: { en: "The olive tree" }
+    explanation:
+      en: "[[roman/ceres|Ceres]] is the Roman goddess of grain, who gives the grain its power to grow."
+    from:
+      - page: roman/ceres
+        statement: grain
+      - page: roman/ceres
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fe5f488ff7edef17
+
+  - id: venus-son
+    about: [roman/venus]
+    level: easy
+    text:
+      en: "Which of these heroes is a son of Venus?"
+    options:
+      - id: achilles
+        text: { en: "Achilles" }
+      - id: hercules
+        text: { en: "Hercules" }
+      - id: perseus
+        text: { en: "Perseus" }
+      - id: aeneas
+        right: true
+        text: { en: "Aeneas" }
+    explanation:
+      en: "Through her son Aeneas, [[roman/venus|Venus]] is an ancestress of [[glossary:romulus|Romulus]], the founder of Rome."
+    from:
+      - page: roman/venus
+        statement: s3
+      - page: roman/venus
+        statement: child-aeneas
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8f9ac2fab7c0dc22
+
+  - id: daphne-tree
+    about: [roman/apollo]
+    level: medium
+    text:
+      en: "Which tree does Daphne become in Ovid's *Metamorphoses*?"
+    options:
+      - id: myrtle
+        text: { en: "A myrtle" }
+      - id: oak
+        text: { en: "An oak" }
+      - id: laurel
+        right: true
+        text: { en: "A laurel" }
+      - id: olive-tree
+        text: { en: "An olive tree" }
+    explanation:
+      en: "Daphne is changed when her strength fails; since she cannot be his wife, [[roman/apollo|Apollo]] says, she shall be his tree."
+    from:
+      - page: roman/apollo
+        statement: daphne-5
+      - page: roman/apollo
+        statement: daphne-6
+    follows:
+      source: metamorphoses
+      words: { en: "in Ovid's Metamorphoses" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ea27c33600c53933
+
+  - id: camilla-river
+    about: [roman/diana]
+    level: medium
+    text:
+      en: "In Virgil's *Aeneid*, how does Metabus get his baby daughter Camilla across a river in flood?"
+    options:
+      - id: shield
+        text: { en: "He floats her over, laid in his shield" }
+      - id: spear
+        right: true
+        text: { en: "He throws her over, tied to his spear" }
+      - id: shoulders
+        text: { en: "He wades over with her on his shoulders" }
+      - id: raft
+        text: { en: "He takes her over on a raft of branches" }
+    explanation:
+      en: "Metabus ties Camilla to his spear, vows her to [[roman/diana|Diana]] and throws the spear across."
+    from:
+      - page: roman/diana
+        statement: camilla-2
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aee4b312df647abe
+
+  - id: janus-hands
+    about: [roman/janus]
+    level: medium
+    text:
+      en: "What does Janus hold in his hands when he appears to the poet Ovid?"
+    options:
+      - id: spear-shield
+        text: { en: "A spear and a shield" }
+      - id: wand-purse
+        text: { en: "A wand and a purse" }
+      - id: sceptre-thunderbolt
+        text: { en: "A sceptre and a thunderbolt" }
+      - id: staff-key
+        right: true
+        text: { en: "A staff and a key" }
+    explanation:
+      en: "The staff and the key are symbols of [[roman/janus|Janus]], who calls himself the porter of heaven in the *Fasti*."
+    from:
+      - page: roman/janus
+        statement: faces-1
+      - page: roman/janus
+        statement: key
+      - page: roman/janus
+        statement: staff
+      - page: roman/janus
+        statement: faces-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8751bc162548ea10
+
+  - id: jupiter-stayer
+    about: [roman/jupiter]
+    level: medium
+    text:
+      en: "What does Romulus beg of Jupiter when he vows him a temple as the Stayer?"
+    options:
+      - id: flight
+        right: true
+        text: { en: "To stop his army's flight" }
+      - id: plague
+        text: { en: "To end a plague in Rome" }
+      - id: flood
+        text: { en: "To hold back the Tiber" }
+      - id: storm
+        text: { en: "To calm a storm at sea" }
+    explanation:
+      en: "The Sabines have put the Romans to flight; after the vow to [[roman/jupiter|Jupiter]] they stand, and the battle is renewed."
+    from:
+      - page: roman/jupiter
+        statement: stayer-2
+      - page: roman/jupiter
+        statement: stayer-1
+      - page: roman/jupiter
+        statement: stayer-3
+      - page: roman/jupiter
+        statement: stayer-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:82395243ef71f478
+
+  - id: twins-bird
+    about: [roman/mars]
+    level: medium
+    text:
+      en: "Which bird brings food to the twins Romulus and Remus?"
+    options:
+      - id: eagle
+        text: { en: "The eagle" }
+      - id: raven
+        text: { en: "The raven" }
+      - id: woodpecker
+        right: true
+        text: { en: "The woodpecker" }
+      - id: dove
+        text: { en: "The dove" }
+    explanation:
+      en: "A she-wolf suckles the twins, and a woodpecker brings them food; both the wolf and the woodpecker are symbols of [[roman/mars|Mars]]."
+    from:
+      - page: roman/mars
+        statement: twins-4
+      - page: roman/mars
+        statement: woodpecker
+      - page: roman/mars
+        statement: wolf
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1e7594cc1ee4ca09
+
+  - id: mercury-mother
+    about: [roman/mercury]
+    level: medium
+    text:
+      en: "Who is the mother of Mercury?"
+    options:
+      - id: latona
+        text: { en: "Latona" }
+      - id: dione
+        text: { en: "Dione" }
+      - id: ceres
+        text: { en: "Ceres" }
+      - id: maia
+        right: true
+        text: { en: "Maia" }
+    explanation:
+      en: "[[roman/mercury|Mercury]] is a son of [[roman/jupiter|Jupiter]] and Maia."
+    from:
+      - page: roman/mercury
+        statement: parent-maia
+      - page: roman/mercury
+        statement: parent-jupiter
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6975126f70c6cc5d
+
+  - id: arachne-fate
+    about: [roman/minerva]
+    level: medium
+    text:
+      en: "What does Minerva turn Arachne into after their contest?"
+    options:
+      - id: owl
+        text: { en: "An owl" }
+      - id: spider
+        right: true
+        text: { en: "A spider" }
+      - id: stone
+        text: { en: "A stone" }
+      - id: spring
+        text: { en: "A spring" }
+    explanation:
+      en: "Arachne has challenged [[roman/minerva|Minerva]] to a contest in weaving, and as a spider she still weaves."
+    from:
+      - page: roman/minerva
+        statement: arachne-8
+      - page: roman/minerva
+        statement: arachne-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:63e746810e29a037
+
+  - id: storm-calmed
+    about: [roman/neptune]
+    level: medium
+    text:
+      en: "In Virgil's *Aeneid*, who calms the storm that scatters the ships of Aeneas?"
+    options:
+      - id: neptune
+        right: true
+        text: { en: "Neptune" }
+      - id: aeolus
+        text: { en: "Aeolus" }
+      - id: jupiter
+        text: { en: "Jupiter" }
+      - id: venus
+        text: { en: "Venus" }
+    explanation:
+      en: "[[roman/juno|Juno]] has Aeolus, the king of the winds, raise the storm, but [[roman/neptune|Neptune]] scolds the winds and calms the waves."
+    from:
+      - page: roman/neptune
+        statement: storm-5
+      - page: roman/neptune
+        statement: storm-1
+      - page: roman/neptune
+        statement: storm-3
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a4ea8a9cef34723f
+
+  - id: saturn-gift-latium
+    about: [roman/saturn]
+    level: medium
+    text:
+      en: "In Virgil's *Aeneid*, what does Saturn give the wild people whom he gathers in Latium?"
+    options:
+      - id: fire
+        text: { en: "Fire" }
+      - id: grain
+        text: { en: "Grain" }
+      - id: ships
+        text: { en: "Ships" }
+      - id: laws
+        right: true
+        text: { en: "Laws" }
+    explanation:
+      en: "The people had lived scattered over the mountains; under [[roman/saturn|Saturn]] they live in peace, and his reign is called a golden age."
+    from:
+      - page: roman/saturn
+        statement: latium-2
+      - page: roman/saturn
+        statement: latium-4
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e6b27f58b9c1ec66
+
+  - id: pygmalion-figure
+    about: [roman/venus]
+    level: medium
+    text:
+      en: "What happens to the ivory figure that Pygmalion loves?"
+    options:
+      - id: life
+        right: true
+        text: { en: "It comes to life" }
+      - id: tree
+        text: { en: "It turns into a tree" }
+      - id: stars
+        text: { en: "It rises to the stars" }
+      - id: flower
+        text: { en: "It becomes a flower" }
+    explanation:
+      en: "Pygmalion prays to [[roman/venus|Venus]] for a wife like his ivory maiden, and under his hands the ivory grows soft and comes to life."
+    from:
+      - page: roman/venus
+        statement: pygmalion-5
+      - page: roman/venus
+        statement: pygmalion-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6d88d0e45f56d9c2
+
+  - id: vesta-woken
+    about: [roman/vesta]
+    level: medium
+    text:
+      en: "Which animal wakes the sleeping Vesta in Ovid's *Fasti*?"
+    options:
+      - id: hound
+        text: { en: "A hound" }
+      - id: wolf
+        text: { en: "A wolf" }
+      - id: ass
+        right: true
+        text: { en: "An ass" }
+      - id: raven
+        text: { en: "A raven" }
+    explanation:
+      en: "The ass brays, and the goddess starts up; in memory of this, Ovid says, [[roman/vesta|Vesta]] adorns the ass with necklaces of loaves."
+    from:
+      - page: roman/vesta
+        statement: ass-4
+      - page: roman/vesta
+        statement: ass-6
+    follows:
+      source: fasti
+      words: { en: "in Ovid's Fasti" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:41095918980a8ad4
+
+  - id: aeneas-shield
+    about: [roman/vulcan]
+    level: medium
+    text:
+      en: "What does Vulcan picture on the shield that he makes for Aeneas?"
+    options:
+      - id: titans
+        text: { en: "The war with the Titans" }
+      - id: rome
+        right: true
+        text: { en: "The coming triumphs of Rome" }
+      - id: troy
+        text: { en: "The fall of the city of Troy" }
+      - id: hercules
+        text: { en: "The labours of Hercules" }
+    explanation:
+      en: "[[roman/vulcan|Vulcan]] pictures the story of Italy and the triumphs of Rome, for he knows the future; Aeneas does not know the deeds that he sees."
+    from:
+      - page: roman/vulcan
+        statement: arms-6
+      - page: roman/vulcan
+        statement: arms-7
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6b8714d4e53b2677
+
+  - id: sibyl-forgets
+    about: [roman/apollo]
+    level: hard
+    text:
+      en: "What does the Sibyl of Cumae forget when Apollo lets her choose a gift?"
+    options:
+      - id: number
+        text: { en: "To say how many years she wants" }
+      - id: temple
+        text: { en: "To promise the god a temple" }
+      - id: heaven
+        text: { en: "To ask for a place in heaven" }
+      - id: youth
+        right: true
+        text: { en: "To ask for lasting youth" }
+    explanation:
+      en: "She asks [[roman/apollo|Apollo]] for as many years as a heap of sand has grains, but age will shrink her to a tiny thing."
+    from:
+      - page: roman/apollo
+        statement: sibyl-3
+      - page: roman/apollo
+        statement: sibyl-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dd693b65b8fcb6df
+
+  - id: proserpina-year
+    about: [roman/ceres]
+    level: hard
+    text:
+      en: "In Ovid's *Metamorphoses*, how much of the year does Proserpina spend with her mother?"
+    options:
+      - id: third
+        text: { en: "A third of the year" }
+      - id: half
+        right: true
+        text: { en: "Half of the year" }
+      - id: two-thirds
+        text: { en: "Two thirds of the year" }
+      - id: quarter
+        text: { en: "A quarter of the year" }
+    explanation:
+      en: "[[roman/jupiter|Jupiter]] divides the year, and Proserpina spends half of it with [[roman/ceres|Ceres]] and half with her husband."
+    from:
+      - page: roman/ceres
+        statement: cyane-8
+    follows:
+      source: metamorphoses
+      words: { en: "In Ovid's Metamorphoses" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5e245c1fd65749a4
+
+  - id: sabine-heifer
+    about: [roman/diana]
+    level: hard
+    text:
+      en: "In Livy's history, how does the priest of Diana in Rome manage to sacrifice the Sabine's heifer himself?"
+    options:
+      - id: wash
+        right: true
+        text: { en: "He sends the Sabine to wash in the river" }
+      - id: buy
+        text: { en: "He buys the heifer from the Sabine" }
+      - id: swap
+        text: { en: "He gives the Sabine another heifer" }
+      - id: refuse
+        text: { en: "He says that Diana refuses the Sabine" }
+    explanation:
+      en: "The priest remembers a prophecy: the state whose citizens sacrifice the heifer to [[roman/diana|Diana]] will be the seat of empire."
+    from:
+      - page: roman/diana
+        statement: heifer-4
+      - page: roman/diana
+        statement: heifer-3
+      - page: roman/diana
+        statement: heifer-2
+    follows:
+      source: livy
+      work: history
+      words: { en: "In Livy's history" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:69b5bd21522c23c8
+
+  - id: janus-sabines
+    about: [roman/janus]
+    level: hard
+    text:
+      en: "In Ovid's *Fasti*, what does Janus use to bar the way to the Sabines?"
+    options:
+      - id: fire
+        text: { en: "A wall of fire" }
+      - id: mist
+        text: { en: "A thick mist" }
+      - id: water
+        right: true
+        text: { en: "Boiling water" }
+      - id: stones
+        text: { en: "Falling stones" }
+    explanation:
+      en: "[[roman/janus|Janus]] puts sulphur into the springs, and the boiling water bars the way; in the *Metamorphoses*, water-nymphs heat the spring instead."
+    from:
+      - page: roman/janus
+        statement: gate-4
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ec1451d1946de72b
+
+  - id: juno-echo
+    about: [roman/juno]
+    level: hard
+    text:
+      en: "What has the nymph Echo done when Juno punishes her?"
+    options:
+      - id: weaving
+        text: { en: "She has claimed to weave better than Juno" }
+      - id: oak
+        text: { en: "She has cut down an oak sacred to Juno" }
+      - id: secret
+        text: { en: "She has revealed a secret of Juno for a gift" }
+      - id: talk
+        right: true
+        text: { en: "She has held Juno up with long talk" }
+    explanation:
+      en: "While Echo kept [[roman/juno|Juno]] talking, other nymphs escaped; from then on Echo can only repeat the last words that she hears."
+    from:
+      - page: roman/juno
+        statement: echo-1
+      - page: roman/juno
+        statement: echo-2
+      - page: roman/juno
+        statement: echo-3
+      - page: roman/juno
+        statement: echo-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:07a313c3c7930712
+
+  - id: juno-yields
+    about: [roman/jupiter, roman/juno]
+    level: hard
+    text:
+      en: "In Virgil's *Aeneid*, what does Juno ask for when she gives up her fight against the Trojans?"
+    options:
+      - id: carthage
+        text: { en: "That Carthage rule over Italy" }
+      - id: latins
+        right: true
+        text: { en: "That the Latins keep their name" }
+      - id: temple
+        text: { en: "That Aeneas build her a temple" }
+      - id: troy
+        text: { en: "That the Trojans go back to Troy" }
+    explanation:
+      en: "[[roman/jupiter|Jupiter]] grants the wish of [[roman/juno|Juno]] and says that he will make both peoples Latins of one language."
+    from:
+      - page: roman/jupiter
+        statement: empire-5
+      - page: roman/jupiter
+        statement: empire-6
+      - page: roman/juno
+        statement: trojans-7
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1db172442abb1ab7
+
+  - id: numa-onion
+    about: [roman/jupiter]
+    level: hard
+    text:
+      en: "What does King Numa offer when Jupiter tells him to cut off a head?"
+    options:
+      - id: fish
+        text: { en: "A fish" }
+      - id: ram
+        text: { en: "A ram" }
+      - id: onion
+        right: true
+        text: { en: "An onion" }
+      - id: grain
+        text: { en: "An ear of grain" }
+    explanation:
+      en: "When [[roman/jupiter|Jupiter]] then demands a life, Numa offers that of a fish, and the god laughs and accepts."
+    from:
+      - page: roman/jupiter
+        statement: shield-4
+      - page: roman/jupiter
+        statement: shield-5
+      - page: roman/jupiter
+        statement: shield-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c7ece8b9d69dc26c
+
+  - id: romulus-as-god
+    about: [roman/mars]
+    level: hard
+    text:
+      en: "What is Romulus called after he has become a god?"
+    options:
+      - id: quirinus
+        right: true
+        text: { en: "Quirinus" }
+      - id: consus
+        text: { en: "Consus" }
+      - id: faunus
+        text: { en: "Faunus" }
+      - id: virbius
+        text: { en: "Virbius" }
+    explanation:
+      en: "[[roman/mars|Mars]] reminds [[roman/jupiter|Jupiter]] of a promise, and Romulus rises to the stars and becomes the god Quirinus."
+    from:
+      - page: roman/mars
+        statement: quirinus-3
+      - page: roman/mars
+        statement: quirinus-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ec5b0015a719baee
+
+  - id: battus-promise
+    about: [roman/mercury]
+    level: hard
+    text:
+      en: "In Ovid's *Metamorphoses*, how does Mercury get old Battus to break his promise of silence?"
+    options:
+      - id: wand
+        text: { en: "He threatens him with his wand" }
+      - id: reward
+        right: true
+        text: { en: "He offers him a cow and a bull" }
+      - id: wine
+        text: { en: "He makes him drunk at a feast" }
+      - id: music
+        text: { en: "He charms him with his music" }
+    explanation:
+      en: "[[roman/mercury|Mercury]] comes back in another shape; Battus tells him where the stolen cattle are and is turned into stone."
+    from:
+      - page: roman/mercury
+        statement: battus-4
+      - page: roman/mercury
+        statement: battus-5
+    follows:
+      source: metamorphoses
+      words: { en: "In Ovid's Metamorphoses" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6f7bbc21c66cd143
+
+  - id: saturn-judge
+    about: [roman/saturn]
+    level: hard
+    text:
+      en: "In the story told by Hyginus, to whom does Saturn award the figure shaped out of mud for as long as it lives?"
+    options:
+      - id: jupiter
+        text: { en: "Jupiter" }
+      - id: earth
+        text: { en: "The Earth" }
+      - id: care
+        right: true
+        text: { en: "Care" }
+    explanation:
+      en: 'Care shaped the figure and Jupiter gave it breath; as judge, [[roman/saturn|Saturn]] also names it {{la|homo}}, "man".'
+    from:
+      - page: roman/saturn
+        statement: care-3
+      - page: roman/saturn
+        statement: care-2
+      - page: roman/saturn
+        statement: care-4
+    follows:
+      source: hyginus
+      work: fabulae
+      words: { en: "In the story told by Hyginus" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0ee5026701d3b273
+
+  - id: venus-foam
+    about: [roman/venus]
+    level: hard
+    text:
+      en: "In Ovid's *Metamorphoses*, what does Venus say that she sprang from?"
+    options:
+      - id: foam
+        right: true
+        text: { en: "The foam of the sea" }
+      - id: head
+        text: { en: "The head of Jupiter" }
+      - id: flame
+        text: { en: "The flame of a hearth" }
+      - id: flower
+        text: { en: "The touch of a flower" }
+    explanation:
+      en: "In the *Aeneid*, [[roman/neptune|Neptune]] also says that [[roman/venus|Venus]] was born from the sea, but Aeneas calls her Dione's daughter."
+    from:
+      - page: roman/venus
+        statement: v-sea-2
+    follows:
+      source: metamorphoses
+      words: { en: "In Ovid's Metamorphoses" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:54cbceb266b36aed
+
+  - id: capitol-siege
+    about: [roman/vesta]
+    level: hard
+    text:
+      en: "In Ovid's *Fasti*, what do the starving Romans throw down on the Gauls from the Capitol?"
+    options:
+      - id: gold
+        text: { en: "Their gold" }
+      - id: shields
+        text: { en: "Their shields" }
+      - id: wine
+        text: { en: "Their wine" }
+      - id: grain
+        right: true
+        text: { en: "Their grain" }
+    explanation:
+      en: "[[roman/jupiter|Jupiter]] has told [[roman/vesta|Vesta]] to make the grain seem plentiful, and the Gauls lose hope of starving out the citadel."
+    from:
+      - page: roman/vesta
+        statement: siege-5
+      - page: roman/vesta
+        statement: siege-3
+      - page: roman/vesta
+        statement: siege-6
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e9f36f1b7eaa2e49
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e

@@ -1,0 +1,1151 @@
+# Quiz on Egyptian mythology. Every question rests on statements of the pages in
+# content/gods/egyptian/; the rules are in docs/CONTENT-GUIDE.md, section 18.
+id: egyptian
+pantheon: egyptian
+
+questions:
+  - id: king-of-the-dead
+    about: [egyptian/osiris]
+    level: easy
+    text:
+      en: Which god is the king of the dead, in whose presence they are judged?
+    options:
+      - id: anubis
+        text:
+          en: Anubis
+      - id: osiris
+        right: true
+        text:
+          en: Osiris
+      - id: ra
+        text:
+          en: Ra
+      - id: thoth
+        text:
+          en: Thoth
+    explanation:
+      en: "[[egyptian/osiris|Osiris]] is the king of the dead, who are judged in his presence."
+    from:
+      - page: egyptian/osiris
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a8b0cf20e165bb86
+
+  - id: jackal-head
+    about: [egyptian/anubis]
+    level: easy
+    text:
+      en: Which god is shown with the head of a jackal?
+    options:
+      - id: horus
+        text:
+          en: Horus
+      - id: thoth
+        text:
+          en: Thoth
+      - id: ptah
+        text:
+          en: Ptah
+      - id: anubis
+        right: true
+        text:
+          en: Anubis
+    explanation:
+      en: "[[egyptian/anubis|Anubis]], a god of the dead, is shown with the head of a jackal."
+    from:
+      - page: egyptian/anubis
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:890a94c05a08e417
+
+  - id: thoth-at-the-judgment
+    about: [egyptian/thoth]
+    level: easy
+    text:
+      en: What does Thoth do at the judgment of the dead?
+    options:
+      - id: writes-result
+        right: true
+        text:
+          en: He writes down the result
+      - id: tests-balance
+        text:
+          en: He tests the balance
+      - id: brings-dead
+        text:
+          en: He brings the dead before the throne
+      - id: devours
+        text:
+          en: He waits to devour the unjust
+    explanation:
+      en: The heart of the dead person is weighed, and [[egyptian/thoth|Thoth]], the scribe of the gods, writes down the result.
+    from:
+      - page: egyptian/thoth
+        statement: summary-4
+      - page: egyptian/thoth
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d35d742cd9151f10
+
+  - id: heart-counterweight
+    about: [egyptian/maat]
+    level: easy
+    text:
+      en: At the judgment of the dead, what is the heart weighed against?
+    options:
+      - id: pen
+        text:
+          en: A reed pen
+      - id: buckle
+        text:
+          en: A carnelian buckle
+      - id: feather
+        right: true
+        text:
+          en: An ostrich feather
+      - id: sistrum
+        text:
+          en: A sacred rattle
+    explanation:
+      en: The heart is weighed against the ostrich feather, the sign of [[egyptian/maat|Maat]].
+    from:
+      - page: egyptian/maat
+        statement: summary-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:99baf67badaea557
+
+  - id: hathor-goddess-of
+    about: [egyptian/hathor]
+    level: easy
+    text:
+      en: What is Hathor the goddess of?
+    options:
+      - id: law-truth
+        text:
+          en: Law and truth
+      - id: love-music
+        right: true
+        text:
+          en: Love and music
+      - id: wisdom-writing
+        text:
+          en: Wisdom and writing
+      - id: thunder-desert
+        text:
+          en: Thunder and the desert
+    explanation:
+      en: "[[egyptian/hathor|Hathor]], the scholars Budge and Müller write, is a goddess of the sky, of love and of music."
+    from:
+      - page: egyptian/hathor
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bb4e34e8061584f7
+
+  - id: wife-of-osiris
+    about: [egyptian/isis]
+    level: easy
+    text:
+      en: Which goddess is both the sister and the wife of Osiris, and the mother of his son Horus?
+    options:
+      - id: nephthys
+        text:
+          en: Nephthys
+      - id: hathor
+        text:
+          en: Hathor
+      - id: isis
+        right: true
+        text:
+          en: Isis
+      - id: maat
+        text:
+          en: Maat
+    explanation:
+      en: Osiris is both brother and husband of [[egyptian/isis|Isis]], and Horus is their son.
+    from:
+      - page: egyptian/isis
+        statement: summary-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:788d43091add8e22
+
+  - id: horus-bird
+    about: [egyptian/horus]
+    level: easy
+    text:
+      en: Which bird is a symbol of Horus?
+    options:
+      - id: hawk
+        right: true
+        text:
+          en: The hawk
+      - id: ibis
+        text:
+          en: The ibis
+      - id: goose
+        text:
+          en: The goose
+      - id: swallow
+        text:
+          en: The swallow
+    explanation:
+      en: "[[egyptian/horus|Horus]], the scholar Müller writes, has the form of a hawk or of a man with a hawk’s head."
+    from:
+      - page: egyptian/horus
+        statement: hawk
+      - page: egyptian/horus
+        statement: worship-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3641108db47ee77c
+
+  - id: sun-boat
+    about: [egyptian/ra]
+    level: easy
+    text:
+      en: Which god crosses the sky in his boat by day and passes through the underworld at night?
+    options:
+      - id: ptah
+        text:
+          en: Ptah
+      - id: osiris
+        text:
+          en: Osiris
+      - id: anubis
+        text:
+          en: Anubis
+      - id: ra
+        right: true
+        text:
+          en: Ra
+    explanation:
+      en: The boat belongs to the sun god [[egyptian/ra|Ra]]; at night, the scholar Budge writes, he passes through the underworld.
+    from:
+      - page: egyptian/ra
+        statement: summary-4
+      - page: egyptian/ra
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d467b86ffa8ff459
+
+  - id: master-craftsman
+    about: [egyptian/ptah]
+    level: easy
+    text:
+      en: Which god of Memphis does the scholar Breasted call the master craftsman of the gods?
+    options:
+      - id: amun
+        text:
+          en: Amun
+      - id: thoth
+        text:
+          en: Thoth
+      - id: ptah
+        right: true
+        text:
+          en: Ptah
+      - id: set
+        text:
+          en: Set
+    explanation:
+      en: "[[egyptian/ptah|Ptah]] is the god of Memphis, and Breasted calls him the master craftsman of the gods."
+    from:
+      - page: egyptian/ptah
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d8b1a4b507883216
+
+  - id: bastet-animal
+    about: [egyptian/bastet]
+    level: easy
+    text:
+      en: Which animal was sacred to Bastet?
+    options:
+      - id: cow
+        text:
+          en: The cow
+      - id: cat
+        right: true
+        text:
+          en: The cat
+      - id: ram
+        text:
+          en: The ram
+      - id: ibis
+        text:
+          en: The ibis
+    explanation:
+      en: The cat was sacred to [[egyptian/bastet|Bastet]], the scholar Budge writes, and was regarded as her incarnation.
+    from:
+      - page: egyptian/bastet
+        statement: nature-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a666416a470cc517
+
+  - id: chest-trap
+    about: [egyptian/set]
+    level: easy
+    text:
+      en: In Plutarch’s story, which god traps his brother Osiris in a chest?
+    options:
+      - id: thoth
+        text:
+          en: Thoth
+      - id: anubis
+        text:
+          en: Anubis
+      - id: ptah
+        text:
+          en: Ptah
+      - id: set
+        right: true
+        text:
+          en: Set
+    explanation:
+      en: "[[egyptian/set|Set]], the brother of Osiris, sets the trap; the Greek writer Plutarch tells the story."
+    from:
+      - page: egyptian/set
+        statement: summary-3
+    follows:
+      source: isis-and-osiris
+      words:
+        en: In Plutarch’s story
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f39d88ca6eca71d5
+
+  - id: city-of-amun
+    about: [egyptian/amun]
+    level: easy
+    text:
+      en: Which city is Amun the god of?
+    options:
+      - id: thebes
+        right: true
+        text:
+          en: Thebes
+      - id: memphis
+        text:
+          en: Memphis
+      - id: bubastis
+        text:
+          en: Bubastis
+      - id: hermopolis
+        text:
+          en: Hermopolis
+    explanation:
+      en: "[[egyptian/amun|Amun]] is the hidden god of Thebes, a city that became the capital of Egypt."
+    from:
+      - page: egyptian/amun
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b320fe4b32bf434c
+
+  - id: chest-promise
+    about: [egyptian/osiris]
+    level: medium
+    text:
+      en: In Plutarch’s story, how is Osiris brought to lie down in the chest?
+    options:
+      - id: treasure
+        text:
+          en: It is said to hide a treasure
+      - id: hiding-place
+        text:
+          en: It is offered as a hiding place
+      - id: whoever-fits
+        right: true
+        text:
+          en: It is promised to whoever fits it
+      - id: bed
+        text:
+          en: It is praised as the finest bed
+    explanation:
+      en: At a banquet the chest is promised to whoever fits it exactly; it has been made to the size of [[egyptian/osiris|Osiris]], and no other guest fits.
+    from:
+      - page: egyptian/osiris
+        statement: chest-4
+      - page: egyptian/osiris
+        statement: chest-5
+      - page: egyptian/osiris
+        statement: chest-3
+    follows:
+      source: isis-and-osiris
+      words:
+        en: In Plutarch’s story
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c065dc5a492e7cd1
+
+  - id: isis-and-the-name
+    about: [egyptian/isis]
+    level: medium
+    text:
+      en: In an Egyptian legend Isis makes a serpent that bites Ra. What does she want to learn from him?
+    options:
+      - id: hidden-name
+        right: true
+        text:
+          en: His hidden name
+      - id: way
+        text:
+          en: The way through the underworld
+      - id: osiris-place
+        text:
+          en: The place where Osiris lies
+      - id: creation
+        text:
+          en: The secret of the creation
+    explanation:
+      en: "[[egyptian/isis|Isis]] wants to become a mighty goddess by learning the name that lies hidden in Ra’s body."
+    from:
+      - page: egyptian/isis
+        statement: name-2
+      - page: egyptian/isis
+        statement: name-3
+      - page: egyptian/isis
+        statement: name-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:861cf014264d780e
+
+  - id: eye-healer
+    about: [egyptian/horus, egyptian/thoth]
+    level: medium
+    text:
+      en: Horus loses an eye in the battle with Set, as Breasted tells it. Who heals the eye?
+    options:
+      - id: isis
+        text:
+          en: Isis
+      - id: thoth
+        right: true
+        text:
+          en: Thoth
+      - id: ra
+        text:
+          en: Ra
+      - id: anubis
+        text:
+          en: Anubis
+    explanation:
+      en: When Set is beaten, [[egyptian/thoth|Thoth]] recovers the eye and heals it, writes the scholar Breasted, who follows the Pyramid Texts.
+    from:
+      - page: egyptian/horus
+        statement: eye-5
+      - page: egyptian/horus
+        statement: eye-6
+      - page: egyptian/thoth
+        statement: healer-4
+    follows:
+      source: breasted
+      words:
+        en: as Breasted tells it
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:03ca7c404a85c0d5
+
+  - id: mother-of-anubis
+    about: [egyptian/anubis, egyptian/nephthys]
+    level: medium
+    text:
+      en: In Plutarch’s story, which goddess is the mother of Anubis?
+    options:
+      - id: isis
+        text:
+          en: Isis
+      - id: nut
+        text:
+          en: Nut
+      - id: hathor
+        text:
+          en: Hathor
+      - id: nephthys
+        right: true
+        text:
+          en: Nephthys
+    explanation:
+      en: Plutarch names [[egyptian/nephthys|Nephthys]] and Osiris as the parents of [[egyptian/anubis|Anubis]], but Isis adopts him.
+    from:
+      - page: egyptian/anubis
+        statement: summary-3
+      - page: egyptian/nephthys
+        statement: summary-4
+    follows:
+      source: isis-and-osiris
+      words:
+        en: In Plutarch’s story
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d3bcc6f965325eee
+
+  - id: husband-of-nephthys
+    about: [egyptian/nephthys]
+    level: medium
+    text:
+      en: To which god is Nephthys married, according to Plutarch?
+    options:
+      - id: set
+        right: true
+        text:
+          en: Set
+      - id: ptah
+        text:
+          en: Ptah
+      - id: thoth
+        text:
+          en: Thoth
+      - id: geb
+        text:
+          en: Geb
+    explanation:
+      en: Plutarch says that [[egyptian/nephthys|Nephthys]] is married to Set, who is also her brother.
+    from:
+      - page: egyptian/nephthys
+        statement: summary-3
+    follows:
+      source: isis-and-osiris
+      words:
+        en: according to Plutarch
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4e9a7875fe7c6046
+
+  - id: wife-of-ptah
+    about: [egyptian/sekhmet, egyptian/ptah]
+    level: medium
+    text:
+      en: Which goddess do the scholars Budge and Müller name as the wife of Ptah?
+    options:
+      - id: hathor
+        text:
+          en: Hathor
+      - id: maat
+        text:
+          en: Maat
+      - id: sekhmet
+        right: true
+        text:
+          en: Sekhmet
+      - id: mut
+        text:
+          en: Mut
+    explanation:
+      en: Budge and Müller name the lioness goddess [[egyptian/sekhmet|Sekhmet]] as the wife of [[egyptian/ptah|Ptah]] and Nefertem as their son.
+    from:
+      - page: egyptian/ptah
+        statement: summary-4
+      - page: egyptian/sekhmet
+        statement: summary-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6e2bb8082fbcd011
+
+  - id: drink-that-saves
+    about: [egyptian/ra]
+    level: medium
+    text:
+      en: In *The Destruction of Mankind*, what does Ra have poured out to protect human beings from the goddess?
+    options:
+      - id: wine
+        text:
+          en: Wine
+      - id: honey
+        text:
+          en: Honey
+      - id: milk
+        text:
+          en: Milk
+      - id: beer
+        right: true
+        text:
+          en: Beer
+    explanation:
+      en: "[[egyptian/ra|Ra]] has beer with crushed mandrakes poured out by night; at dawn the goddess drinks it and pays no more attention to mankind."
+    from:
+      - page: egyptian/ra
+        statement: mankind-6
+      - page: egyptian/ra
+        statement: mankind-7
+      - page: egyptian/ra
+        statement: mankind-8
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:186e9f29d9ad1c85
+
+  - id: ptah-helpers
+    about: [egyptian/ptah]
+    level: medium
+    text:
+      en: Ptah promises a king helpers against an enemy army, Herodotus reports. Which animals come and destroy the enemies’ weapons?
+    options:
+      - id: scorpions
+        text:
+          en: Scorpions
+      - id: mice
+        right: true
+        text:
+          en: Field mice
+      - id: jackals
+        text:
+          en: Jackals
+      - id: crocodiles
+        text:
+          en: Crocodiles
+    explanation:
+      en: Field mice eat the quivers, the bows and the handles of the shields, and the next day the enemies flee; in the temple of [[egyptian/ptah|Ptah]], Herodotus says, the king’s statue holds a mouse.
+    from:
+      - page: egyptian/ptah
+        statement: mice-3
+      - page: egyptian/ptah
+        statement: mice-4
+      - page: egyptian/ptah
+        statement: mice-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8de3115f9db045ae
+
+  - id: amun-disguise
+    about: [egyptian/amun]
+    level: medium
+    text:
+      en: In the story that Herodotus reports, what does Amun put on before he shows himself to the god Heracles?
+    options:
+      - id: ram
+        right: true
+        text:
+          en: The fleece of a ram
+      - id: dog
+        text:
+          en: The skin of a dog
+      - id: ox
+        text:
+          en: The hide of an ox
+      - id: lion
+        text:
+          en: The skin of a lion
+    explanation:
+      en: "[[egyptian/amun|Amun]] does not wish to be seen, so he puts on the fleece of a ram and holds its head in front of him."
+    from:
+      - page: egyptian/amun
+        statement: fleece-2
+      - page: egyptian/amun
+        statement: fleece-3
+      - page: egyptian/amun
+        statement: fleece-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dd09f6901ecb72c6
+
+  - id: sycamore-lady
+    about: [egyptian/hathor]
+    level: medium
+    text:
+      en: Under the sycamore tree of which goddess does a dead man ask to eat in the *Book of the Dead*?
+    options:
+      - id: maat
+        text:
+          en: Maat
+      - id: nephthys
+        text:
+          en: Nephthys
+      - id: hathor
+        right: true
+        text:
+          en: Hathor
+      - id: sekhmet
+        text:
+          en: Sekhmet
+    explanation:
+      en: In one spell a dead man named Nu asks to eat his food under the sycamore tree of his lady [[egyptian/hathor|Hathor]].
+    from:
+      - page: egyptian/hathor
+        statement: west-2
+      - page: egyptian/hathor
+        statement: sycamore
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7a3f7f07481756de
+
+  - id: isis-spares-set
+    about: [egyptian/set]
+    level: medium
+    text:
+      en: In Plutarch’s story Horus defeats Set and Isis receives the prisoner. What does she do with him?
+    options:
+      - id: to-ra
+        text:
+          en: She hands him over to Ra for judgment
+      - id: carry
+        text:
+          en: She makes him carry Osiris on his back
+      - id: shuts-up
+        text:
+          en: She shuts him up in a prison
+      - id: lets-go
+        right: true
+        text:
+          en: She unties him and lets him go
+    explanation:
+      en: Isis unties [[egyptian/set|Set]] and lets him go; other texts tell of other ends.
+    from:
+      - page: egyptian/set
+        statement: war-4
+      - page: egyptian/set
+        statement: war-5
+    follows:
+      source: isis-and-osiris
+      words:
+        en: In Plutarch’s story
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7a4d4f0194e14631
+
+  - id: draughts-player
+    about: [egyptian/thoth]
+    level: medium
+    text:
+      en: In Plutarch’s story Thoth wins five extra days for the year at draughts. Who is his opponent?
+    options:
+      - id: sky
+        text:
+          en: The sky goddess
+      - id: moon
+        right: true
+        text:
+          en: The moon
+      - id: sun
+        text:
+          en: The sun god
+      - id: earth
+        text:
+          en: The earth god
+    explanation:
+      en: "[[egyptian/thoth|Thoth]] wins a part of the moon’s light, and from it he makes five days and adds them to the 360 days of the year."
+    from:
+      - page: egyptian/thoth
+        statement: five-days-3
+      - page: egyptian/thoth
+        statement: five-days-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2cb9c2cb2d77fdae
+
+  - id: father-of-osiris-plutarch
+    about: [egyptian/osiris]
+    level: hard
+    text:
+      en: According to Plutarch, whose son is Osiris?
+    options:
+      - id: ra
+        right: true
+        text:
+          en: The sun god’s
+      - id: geb
+        text:
+          en: The earth god’s
+      - id: shu
+        text:
+          en: The god Shu’s
+      - id: thoth
+        text:
+          en: The god Thoth’s
+    explanation:
+      en: Plutarch makes [[egyptian/osiris|Osiris]] a son of the sun god; in other texts his father is the earth god Geb.
+    from:
+      - page: egyptian/osiris
+        statement: v-ra-2
+    follows:
+      source: isis-and-osiris
+      words:
+        en: According to Plutarch
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1125410c30b15c7c
+
+  - id: isis-new-headdress
+    about: [egyptian/isis]
+    level: hard
+    text:
+      en: In Plutarch’s story Horus pulls the crown from the head of Isis. What does Thoth give her instead?
+    options:
+      - id: feathers
+        text:
+          en: A head-dress of two tall feathers
+      - id: disk
+        text:
+          en: A head-dress with a winged disk
+      - id: horns
+        right: true
+        text:
+          en: A head-dress of cow’s horns
+    explanation:
+      en: Thoth gives [[egyptian/isis|Isis]] a head-dress of cow’s horns in place of the crown.
+    from:
+      - page: egyptian/isis
+        statement: crown-3
+      - page: egyptian/isis
+        statement: crown-4
+    follows:
+      source: isis-and-osiris
+      words:
+        en: In Plutarch’s story
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fd3af15043a5a7e2
+
+  - id: anubis-at-the-door
+    about: [egyptian/anubis]
+    level: hard
+    text:
+      en: In the *Book of the Dead* the scribe Ani enters the hall of right and truth. What must he tell Anubis before he may pass on?
+    options:
+      - id: parents
+        text:
+          en: The names of his father and mother
+      - id: door
+        right: true
+        text:
+          en: The names of the door and its leaves
+      - id: sons
+        text:
+          en: The names of the four sons of Horus
+      - id: kings
+        text:
+          en: The names of the kings of Egypt
+    explanation:
+      en: "[[egyptian/anubis|Anubis]] asks for the name of a door and of its upper and lower leaf; Ani knows them and may pass on."
+    from:
+      - page: egyptian/anubis
+        statement: balance-1
+      - page: egyptian/anubis
+        statement: balance-8
+      - page: egyptian/anubis
+        statement: balance-2
+      - page: egyptian/anubis
+        statement: balance-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:89cfa270402293dd
+
+  - id: bandages-of-osiris
+    about: [egyptian/nephthys]
+    level: hard
+    text:
+      en: In a text that Breasted quotes, what are the bandages of Osiris said to be when he is to rise?
+    options:
+      - id: wings
+        text:
+          en: The wings of Isis
+      - id: rays
+        text:
+          en: The rays of Ra
+      - id: reeds
+        text:
+          en: The reeds of the Nile
+      - id: locks
+        right: true
+        text:
+          en: The locks of Nephthys
+    explanation:
+      en: The text says that his bandages are not bandages but the locks of his sister [[egyptian/nephthys|Nephthys]].
+    from:
+      - page: egyptian/nephthys
+        statement: mourning-6
+      - page: egyptian/nephthys
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:38596de4c0cbaedb
+
+  - id: figure-of-maat
+    about: [egyptian/maat]
+    level: hard
+    text:
+      en: Where did whoever recited *The Destruction of Mankind* have to have a figure of Maat drawn?
+    options:
+      - id: tongue
+        right: true
+        text:
+          en: On his tongue
+      - id: forehead
+        text:
+          en: On his forehead
+      - id: hand
+        text:
+          en: On his right hand
+      - id: chest
+        text:
+          en: On his chest
+    explanation:
+      en: The figure of [[egyptian/maat|Maat]] was drawn on his tongue in green ochre.
+    from:
+      - page: egyptian/maat
+        statement: worship-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ff96a40a4b6ff2fd
+
+  - id: ra-in-the-evening
+    about: [egyptian/ra]
+    level: hard
+    text:
+      en: In an Egyptian legend Ra says that he is a different god at each time of day. Which god is he in the evening?
+    options:
+      - id: khepri
+        text:
+          en: Khepri
+      - id: nun
+        text:
+          en: Nun
+      - id: atum
+        right: true
+        text:
+          en: Atum
+      - id: shu
+        text:
+          en: Shu
+    explanation:
+      en: "[[egyptian/ra|Ra]] says that he is Khepri in the morning, Ra at noon and Atum in the evening."
+    from:
+      - page: egyptian/ra
+        statement: creation-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0ab0a5ede641cfdc
+
+  - id: amun-in-court
+    about: [egyptian/amun]
+    level: hard
+    text:
+      en: In an Egyptian prayer a poor man stands alone in court against a rich opponent. As whom does Amun help him to win?
+    options:
+      - id: king
+        text:
+          en: As the king
+      - id: vizier
+        right: true
+        text:
+          en: As the vizier
+      - id: scribe
+        text:
+          en: As a scribe
+      - id: priest
+        text:
+          en: As a priest
+    explanation:
+      en: "[[egyptian/amun|Amun]] turns himself into the vizier, the king’s minister, so that the poor man may win."
+    from:
+      - page: egyptian/amun
+        statement: painter-6
+      - page: egyptian/amun
+        statement: painter-7
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:77aa27863969b53c
+
+  - id: seven-hathors
+    about: [egyptian/hathor]
+    level: hard
+    text:
+      en: What do the seven Hathors do in the *Tale of the Two Brothers*?
+    options:
+      - id: weep
+        text:
+          en: They weep for Osiris
+      - id: nurse
+        text:
+          en: They nurse the child Horus
+      - id: pull
+        text:
+          en: They pull the boat of the sun
+      - id: foretell
+        right: true
+        text:
+          en: They foretell the future
+    explanation:
+      en: The seven [[egyptian/hathor|Hathors]] act as fairies who foretell the future, the scholar Budge writes; they come to look at the wife of Bata, the younger brother.
+    from:
+      - page: egyptian/hathor
+        statement: seven-1
+      - page: egyptian/hathor
+        statement: seven-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4a53ecc4590c85a9
+
+  - id: sekhmet-against-apep
+    about: [egyptian/sekhmet]
+    level: hard
+    text:
+      en: What does Sekhmet use against the serpent Apep in the *Book of Overthrowing Apep*?
+    options:
+      - id: flame
+        right: true
+        text:
+          en: The flame of her mouth
+      - id: arrows
+        text:
+          en: Arrows and thunderstorms
+      - id: lance
+        text:
+          en: An iron lance
+      - id: chains
+        text:
+          en: Strong chains
+    explanation:
+      en: In this text, which the scholar Budge quotes, [[egyptian/sekhmet|Sekhmet]] burns the serpent with the flame of her mouth.
+    from:
+      - page: egyptian/sekhmet
+        statement: fire-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9019e3fdf9702dbc
+
+  - id: set-and-the-eye
+    about: [egyptian/set]
+    level: hard
+    text:
+      en: In a chapter of the *Book of the Dead*, into which animal does Set turn to strike the eye of Horus?
+    options:
+      - id: serpent
+        text:
+          en: A hissing serpent
+      - id: hippo
+        text:
+          en: A hippopotamus
+      - id: pig
+        right: true
+        text:
+          en: A black pig
+      - id: ass
+        text:
+          en: An ass
+    explanation:
+      en: "[[egyptian/set|Set]] turns into a black pig and aims a blow of fire at the eye of Horus."
+    from:
+      - page: egyptian/set
+        statement: war-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8f5043dea52750d3
+
+  - id: bastet-parents-herodotus
+    about: [egyptian/bastet]
+    level: hard
+    text:
+      en: According to Herodotus, whose child did the Egyptians say that Bastet was?
+    options:
+      - id: geb-nut
+        text:
+          en: The child of Geb and Nut
+      - id: osiris-isis
+        right: true
+        text:
+          en: The child of Osiris and Isis
+      - id: shu-tefnut
+        text:
+          en: The child of Shu and Tefnut
+      - id: ptah-sekhmet
+        text:
+          en: The child of Ptah and Sekhmet
+    explanation:
+      en: Herodotus reports that Egyptians made [[egyptian/bastet|Bastet]] a child of Osiris and Isis; a spell in the *Book of the Dead*, in one translation, calls her the daughter of Ra.
+    from:
+      - page: egyptian/bastet
+        statement: v-parents-1
+      - page: egyptian/bastet
+        statement: summary-3
+    follows:
+      source: herodotus
+      words:
+        en: According to Herodotus
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cd46c24b6240e5ba
+
+  - id: useful-animal
+    about: [egyptian/horus]
+    level: hard
+    text:
+      en: In Plutarch’s story Osiris trains Horus for the fight with Set. Which animal does Horus call the most useful in a fight?
+    options:
+      - id: lion
+        text:
+          en: The lion
+      - id: dog
+        text:
+          en: The dog
+      - id: bull
+        text:
+          en: The bull
+      - id: horse
+        right: true
+        text:
+          en: The horse
+    explanation:
+      en: "[[egyptian/horus|Horus]] names the horse, because it can scatter a fleeing enemy."
+    from:
+      - page: egyptian/horus
+        statement: avenger-2
+      - page: egyptian/horus
+        statement: avenger-4
+      - page: egyptian/horus
+        statement: avenger-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d07929fb63a41ca0
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:21d71846007a87bf0a2637b03e7398051b27531ddcb3b81d173d56ed727e4334
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:21d71846007a87bf0a2637b03e7398051b27531ddcb3b81d173d56ed727e4334
