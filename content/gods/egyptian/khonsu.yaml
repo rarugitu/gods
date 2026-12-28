@@ -7,6 +7,7 @@ pantheon: egyptian
 type: god
 name:
   en: Khonsu
+  pl: Chonsu
 original:
   text: Khensu
   lang: egy-Latn
@@ -158,6 +159,7 @@ symbols:
   - id: moon
     name:
       en: Crescent moon and disk
+      pl: sierp księżyca i tarcza
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -182,6 +184,7 @@ symbols:
   - id: hawk
     name:
       en: Hawk
+      pl: jastrząb
     cites:
       - source: legends-of-the-gods
         passage: "p. 117"
@@ -212,6 +215,7 @@ symbols:
   - id: lock-of-youth
     name:
       en: Lock of youth
+      pl: lok młodości
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -237,6 +241,7 @@ relatives:
     kind: parent
     name:
       en: Amun
+      pl: Amon
     ref: amun
     cites:
       - source: gods-of-the-egyptians
@@ -262,6 +267,7 @@ relatives:
     kind: parent
     name:
       en: Mut
+      pl: Mut
     ref: mut
     cites:
       - source: gods-of-the-egyptians
@@ -287,6 +293,7 @@ relatives:
     kind: parent
     name:
       en: Sobek
+      pl: Sobek
     ref: sobek
     variant: v-sobek
     cites:
@@ -305,6 +312,7 @@ relatives:
     kind: parent
     name:
       en: Hathor
+      pl: Hathor
     ref: hathor
     variant: v-sobek
     oneSided: The page of Hathor was approved before this page was written.
@@ -324,6 +332,7 @@ relatives:
     kind: parent
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     variant: v-osiris
     oneSided: The page of Osiris was approved before this page was written.
@@ -345,6 +354,7 @@ relatives:
     kind: parent
     name:
       en: Isis
+      pl: Izyda
     ref: isis
     variant: v-osiris
     oneSided: The page of Isis was approved before this page was written.
@@ -369,6 +379,7 @@ summary:
   - id: summary-1
     text:
       en: "Khonsu, the scholar Budge writes, is the Egyptian god whom the people of Thebes took for the moon god."
+      pl: "Chonsu, pisze uczony Budge, jest egipskim bogiem, którego mieszkańcy Teb uważali za boga księżyca."
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -385,6 +396,7 @@ summary:
   - id: summary-2
     text:
       en: "There, Budge writes, he stands in a group of three as the son of [[amun|Amun]], the king of the gods, and the goddess Mut."
+      pl: "Tam, pisze Budge, należy do grupy trojga bogów jako syn [[amun|Amona]], króla bogów, i bogini Mut."
     cites:
       - source: edition-notes
         work: mythology-of-all-races-12
@@ -413,7 +425,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:23b825bdd300446b
+      fingerprint: sha256:eefd659d107f8371
     flags:
       - note: "The sentence rests only on group B (Müller and Budge) and names neither (guide, section 5). Recommended: “There, Budge writes, he stands in a group of three as the son of [[amun|Amun]], the king of the gods, and the goddess Mut.” The citations can stay."
         by: checker
@@ -423,6 +435,7 @@ summary:
   - id: summary-3
     text:
       en: "Budge calls him the “traveller”, who journeys through the sky in the form of the moon."
+      pl: "Budge nazywa go „podróżnikiem”, który przemierza niebo pod postacią księżyca."
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -443,6 +456,7 @@ summary:
   - id: summary-4
     text:
       en: "In an Egyptian legend he travels to the land of Bekhten and heals a princess possessed by an evil spirit."
+      pl: "W egipskiej legendzie Chonsu udaje się do krainy Bechten i uzdrawia księżniczkę opętaną przez złego ducha."
     cites:
       - source: legends-of-the-gods
         passage: "p. 111"
@@ -467,10 +481,12 @@ myths:
   - id: bekhten
     title:
       en: The princess of Bekhten
+      pl: Księżniczka z Bechten
     claims:
       - id: bekhten-1
         text:
           en: "In an Egyptian legend a king of Egypt marries the beautiful eldest daughter of the Prince of Bekhten."
+          pl: "W egipskiej legendzie król Egiptu poślubia piękną najstarszą córkę księcia Bechten."
         cites:
           - source: legends-of-the-gods
             passage: "p. 109"
@@ -488,6 +504,7 @@ myths:
       - id: bekhten-2
         text:
           en: "Later her younger sister Bent-Resht falls ill, and an ambassador asks the king to send a man of learning."
+          pl: "Później jej młodsza siostra Bent-Reszt zapada na chorobę, a poseł prosi króla, by przysłał uczonego człowieka."
         cites:
           - source: legends-of-the-gods
             passage: "p. 109–111"
@@ -511,6 +528,7 @@ myths:
       - id: bekhten-3
         text:
           en: "The scribe who is sent finds that an evil spirit possesses her, and the Prince then asks for a god."
+          pl: "Wysłany skryba stwierdza, że księżniczkę opętał zły duch, a wtedy książę prosi o boga."
         cites:
           - source: legends-of-the-gods
             passage: "p. 111–113"
@@ -532,6 +550,7 @@ myths:
       - id: bekhten-4
         text:
           en: "The king prays to the god as Khonsu Nefer-hetep, whose statue is carried to that of a second form, Khonsu Pa-ari-sekher."
+          pl: "Król modli się do boga pod imieniem Chonsu Nefer-hetep, a posąg tego boga zostaje zaniesiony do posągu drugiej postaci, Chonsu Pa-ari-secher."
         cites:
           - source: legends-of-the-gods
             passage: "p. 113"
@@ -554,6 +573,7 @@ myths:
       - id: bekhten-5
         text:
           en: "This second Khonsu is the god who drives away the spirits that attack."
+          pl: "Ten drugi Chonsu to bóg, który odpędza atakujące duchy."
         cites:
           - source: legends-of-the-gods
             passage: "p. 113"
@@ -568,6 +588,7 @@ myths:
       - id: bekhten-6
         text:
           en: "The king asks that he may go to Bekhten, and Nefer-hetep bows his head deeply twice."
+          pl: "Król prosi, by drugi Chonsu mógł udać się do Bechten, a Nefer-hetep dwa razy głęboko skłania głowę."
         cites:
           - source: legends-of-the-gods
             passage: "p. 113"
@@ -585,6 +606,7 @@ myths:
       - id: bekhten-7
         text:
           en: "Then Nefer-hetep passes his protective power into the other Khonsu in a fourfold measure."
+          pl: "Potem Nefer-hetep przekazuje drugiemu Chonsu swoją ochronną moc w poczwórnej mierze."
         cites:
           - source: legends-of-the-gods
             passage: "p. 113–115"
@@ -604,10 +626,12 @@ myths:
   - id: hawk-of-gold
     title:
       en: The golden hawk
+      pl: Złoty jastrząb
     claims:
       - id: gold-1
         text:
           en: "Khonsu sets out in a great boat with five smaller ones, and reaches Bekhten after one year and five months."
+          pl: "Chonsu wyrusza w wielkiej łodzi, z pięcioma mniejszymi, i po roku i pięciu miesiącach dociera do Bechten."
         cites:
           - source: legends-of-the-gods
             passage: "p. 115"
@@ -624,6 +648,7 @@ myths:
       - id: gold-2
         text:
           en: "He works on Bent-Resht with his magical power, and she is healed at once."
+          pl: "Działa na Bent-Reszt swoją magiczną mocą, a księżniczka natychmiast zostaje uzdrowiona."
         cites:
           - source: legends-of-the-gods
             passage: "p. 115"
@@ -641,6 +666,7 @@ myths:
       - id: gold-3
         text:
           en: "The spirit calls itself his servant and says that it will return to the place it came from."
+          pl: "Duch nazywa siebie sługą Chonsu i mówi, że wróci do miejsca, z którego przybył."
         cites:
           - source: legends-of-the-gods
             passage: "p. 115"
@@ -652,6 +678,9 @@ myths:
                 shown:
                   en:
                     text: "O great god, who dost drive away the spirits which attack! Bekhten is thy city, the people thereof, both men and women, are thy servants, and I myself am thy servant."
+                  pl:
+                    text: "O wielki boże, który odpędzasz atakujące duchy! Bechten jest twoim miastem, jego mieszkańcy, mężczyźni i kobiety, są twoimi sługami i ja sam jestem twoim sługą."
+                    ours: true
               - text: "depart unto the place whence I came"
         check:
           verdict: supported
@@ -660,6 +689,7 @@ myths:
       - id: gold-4
         text:
           en: "At its wish the Prince holds a festival for the god and the spirit, and the spirit departs in peace."
+          pl: "Na jego życzenie książę urządza święto dla boga i ducha, a duch odchodzi w pokoju."
         cites:
           - source: legends-of-the-gods
             passage: "p. 117"
@@ -676,6 +706,7 @@ myths:
       - id: gold-5
         text:
           en: "The Prince then decides not to let the god go back to Egypt."
+          pl: "Potem książę postanawia nie pozwolić bogu wrócić do Egiptu."
         cites:
           - source: legends-of-the-gods
             passage: "p. 117"
@@ -691,6 +722,7 @@ myths:
       - id: gold-6
         text:
           en: "After three years and nine months the sleeping Prince sees the god leave his shrine as a golden hawk and fly away to Egypt."
+          pl: "Po trzech latach i dziewięciu miesiącach śpiący książę widzi, jak bóg opuszcza swoją kaplicę pod postacią złotego jastrzębia i odlatuje do Egiptu."
         cites:
           - source: legends-of-the-gods
             passage: "p. 117"
@@ -702,6 +734,9 @@ myths:
                 shown:
                   en:
                     text: "[T]he Prince of Bekhten [...] saw this god come forth outside his shrine (now he was in the form of a golden hawk), and he flew up into the heavens and departed to Egypt"
+                  pl:
+                    text: "Książę Bechten [...] ujrzał, jak ten bóg wychodzi ze swojej kaplicy (był teraz pod postacią złotego jastrzębia), wzlatuje w niebiosa i odchodzi do Egiptu"
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -709,6 +744,7 @@ myths:
       - id: gold-7
         text:
           en: "He sends the god’s image home with many gifts, and in Thebes Khonsu places them all before Nefer-hetep."
+          pl: "Książę odsyła wizerunek boga do domu z wieloma darami, a w Tebach Chonsu składa je wszystkie przed bogiem Nefer-hetep."
         cites:
           - source: legends-of-the-gods
             passage: "p. 119"
@@ -726,10 +762,12 @@ myths:
   - id: traveller
     title:
       en: The traveller in the sky
+      pl: Podróżnik na niebie
     claims:
       - id: traveller-1
         text:
           en: "In a spell for a cat stung by a scorpion, Khonsu travels over the Two Lands, that is, Egypt, by day and by night."
+          pl: "W zaklęciu dla kota, którego użądlił skorpion, Chonsu dniem i nocą przemierza Oba Kraje, czyli Egipt."
         cites:
           - source: legends-of-the-gods
             passage: "p. 145"
@@ -758,6 +796,7 @@ myths:
       - id: traveller-2
         text:
           en: "Budge explains that he is the messenger of the gods and crosses the sky in the form of the moon."
+          pl: "Budge wyjaśnia, że Chonsu jest posłańcem bogów i przemierza niebo pod postacią księżyca."
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -773,6 +812,7 @@ myths:
       - id: traveller-3
         text:
           en: "His name, Budge writes after the scholar Brugsch, comes from a word that means “to travel, to move about, to run”."
+          pl: "Jego imię, pisze Budge za uczonym Brugschem, pochodzi od słowa, które znaczy „podróżować, przemieszczać się, biec”."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -789,6 +829,7 @@ myths:
       - id: traveller-4
         text:
           en: "The scholar Müller writes that it seems to mean “the Roamer, the Wanderer”, perhaps the reason why the Greeks identified him with Heracles."
+          pl: "Uczony Müller pisze, że imię to zdaje się znaczyć „Włóczęga, Wędrowiec” i że być może dlatego Grecy utożsamiali Chonsu z Heraklesem."
         cites:
           - source: mueller
             passage: "p. 34"
@@ -798,13 +839,13 @@ myths:
               - text: "also Khons(u)"
               - text: 'His name seems to mean "the Roamer, the Wanderer," and it was perhaps for this reason that the Greeks identified him with Herakles'
         check:
-          verdict: partly
-          note: "“Takes it to mean” is stronger than the passage, which says that the name only “seems to mean” this. The rest is carried."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:f331aa1ae991e799
+          fingerprint: sha256:4622d806a30c0ac0
       - id: traveller-5
         text:
           en: "Inscriptions on his temple at Thebes, Budge writes, call him the “moon by night” and liken him as the new moon to a mighty bull."
+          pl: "Inskrypcje w świątyni Chonsu w Tebach, pisze Budge, nazywają go „księżycem w nocy”, a jako księżyc w nowiu przyrównują go do potężnego byka."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -816,17 +857,18 @@ myths:
               - text: '" moon by night "'
               - text: "new moon he is likened to a mighty, or fiery bull"
         check:
-          verdict: partly
-          note: "The passage speaks of inscriptions “on the temple”, not in it, and it likens the god himself, “as the new moon”, to a mighty or fiery bull; it does not compare the new moon to a bull."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:668d1202d7ecb041
+          fingerprint: sha256:34f6d298c7a4de50
   - id: giver
     title:
       en: God of growth and love
+      pl: Bóg wzrostu i miłości
     claims:
       - id: giver-1
         text:
           en: "As “the Babe”, Budge writes, Khonsu makes the light of the crescent moon shine upon the earth."
+          pl: "Jako „Niemowlę”, pisze Budge, Chonsu sprawia, że na ziemię pada światło sierpa księżyca."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -845,6 +887,7 @@ myths:
       - id: giver-2
         text:
           en: "Through him women conceive, cattle become fertile and the germ grows in the egg."
+          pl: "Za jego sprawą kobiety poczynają, bydło staje się płodne, a w jaju rośnie zarodek."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -861,6 +904,7 @@ myths:
       - id: giver-3
         text:
           en: "As Khonsu Nefer-hetep, Budge adds, he makes plants grow and fruit ripen, and he is the god of love to men and women."
+          pl: "Jako Chonsu Nefer-hetep, dodaje Budge, sprawia, że rośliny rosną, a owoce dojrzewają, i jest bogiem miłości dla mężczyzn i kobiet."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -878,6 +922,7 @@ myths:
       - id: giver-4
         text:
           en: "This Khonsu was thought to have absolute power over the evil spirits that bring sickness, madness and death."
+          pl: "Wierzono, że ten Chonsu ma absolutną władzę nad złymi duchami, które sprowadzają chorobę, szaleństwo i śmierć."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -895,10 +940,12 @@ myths:
   - id: dead
     title:
       en: Khonsu and the dead
+      pl: Chonsu i zmarli
     claims:
       - id: dead-1
         text:
           en: "A text about the dead King Unas, Budge writes, tells how he hunts the gods and eats them."
+          pl: "Tekst o zmarłym królu Unisie, pisze Budge, opowiada, jak król poluje na bogów i ich zjada."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -924,6 +971,7 @@ myths:
       - id: dead-2
         text:
           en: "In it Khonsu is the messenger whom the king sends out to meet the gods, and he kills them for the king."
+          pl: "Chonsu jest w nim posłańcem, którego król wysyła naprzeciw bogom i który zabija ich dla króla."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -941,6 +989,7 @@ myths:
       - id: dead-3
         text:
           en: "In the *Book of the Dead* a dead man, changed into a Bennu bird, calls himself Khonsu, who drives back all that oppose him."
+          pl: "W *Księdze Umarłych* pewien zmarły, przemieniony w ptaka Bennu, nazywa siebie bogiem Chonsu, który odpiera wszystko, co mu się sprzeciwia."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -961,6 +1010,7 @@ myths:
       - id: dead-4
         text:
           en: "In the early copies of this chapter, the translator Renouf notes, the name Khonsu has its original sense, “the chaser”."
+          pl: "We wczesnych odpisach tego rozdziału, odnotowuje tłumacz Renouf, imię Chonsu ma swoje pierwotne znaczenie: „ścigający”."
         cites:
           - source: edition-notes
             work: book-of-the-dead-renouf
@@ -974,7 +1024,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:82f851f33379fd5e
+          fingerprint: sha256:aacd8153887873d0
         flags:
           - note: "“The word” has nothing to refer to: no word was spoken of before, and the reader has to guess that the name Khonsu is meant. Recommended: “In the early copies of this chapter, the translator Renouf notes, the name Khonsu has its original sense, “the chaser”.”"
             by: checker
@@ -986,10 +1036,12 @@ variants:
     of: summary-2
     title:
       en: Son of Sobek and Hathor
+      pl: Syn Sobka i Hathor
     claims:
       - id: v-sobek-1
         text:
           en: "At Ombos, Müller writes, Khonsu appears as the son of [[sobek|Sobek]], who had become a sun god, and of [[hathor|Hathor]], the sky."
+          pl: "W Ombos, pisze Müller, Chonsu występuje jako syn [[sobek|Sobka]], który stał się bogiem słońca, i [[hathor|Hathor]], czyli nieba."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -1006,10 +1058,12 @@ variants:
     of: summary-2
     title:
       en: Son of Osiris and Isis
+      pl: Syn Ozyrysa i Izydy
     claims:
       - id: v-osiris-1
         text:
           en: "As a god identified with [[horus|Horus]], Budge writes, Khonsu became the son of [[osiris|Osiris]] and of one of the forms of [[isis|Isis]]."
+          pl: "Jako bóg utożsamiany z [[horus|Horusem]], pisze Budge, Chonsu stał się synem [[osiris|Ozyrysa]] i jednej z postaci [[isis|Izydy]]."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1029,11 +1083,13 @@ variants:
     of: summary-2
     title:
       en: Son of Bastet
+      pl: Syn Bastet
     noRelative: Bastet stands here for Mut, with whom she was identified at Thebes, and the father is still Amun; it is no other family.
     claims:
       - id: v-bastet-1
         text:
           en: "At Thebes, Budge writes, [[bastet|Bastet]] was identified with Mut, and Khonsu is called her son too."
+          pl: "W Tebach, pisze Budge, [[bastet|Bastet]] utożsamiano z Mut, a Chonsu nazywany jest także synem Bastet."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1055,10 +1111,12 @@ variants:
     of: worship-5
     title:
       en: A youth with a side-lock
+      pl: Młodzieniec z lokiem z boku głowy
     claims:
       - id: v-youth-1
         text:
           en: "Müller writes that he usually has a human form with a side-lock, a sign of youth, and only later sometimes a hawk’s head."
+          pl: "Müller pisze, że Chonsu ma zwykle ludzką postać z lokiem z boku głowy, oznaką młodości, a dopiero później niekiedy głowę jastrzębia."
         cites:
           - source: mueller
             passage: "p. 34"
@@ -1077,6 +1135,7 @@ sections:
       - id: worship-1
         text:
           en: "The chief centre of his worship in later times, Budge writes, was Thebes, where King Rameses III built him a temple."
+          pl: "Głównym ośrodkiem jego kultu w późniejszych czasach, pisze Budge, były Teby, gdzie król Ramzes III zbudował mu świątynię."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1093,6 +1152,7 @@ sections:
       - id: worship-2
         text:
           en: "The legend of Bekhten, Budge explains, was written for the priests of his temple there, who wished to magnify their god."
+          pl: "Legendę o Bechten, wyjaśnia Budge, napisano dla kapłanów świątyni Chonsu w Tebach, którzy pragnęli wywyższyć swojego boga."
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -1109,10 +1169,11 @@ sections:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:9e4e1860487c595e
+          fingerprint: sha256:ca189568db75fd65
       - id: worship-3
         text:
           en: "Sacred dog-headed apes, Budge writes, were kept in many temples of moon gods, such as his at Thebes."
+          pl: "Święte małpy z głową psa, pisze Budge, trzymano w wielu świątyniach bogów księżyca, na przykład w świątyni Chonsu w Tebach."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1127,7 +1188,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:d4613858cd2f0a24
+          fingerprint: sha256:9f96c5fc1069805d
         flags:
           - note: "The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended: “Sacred dog-headed apes, Budge writes, were kept in many temples of moon gods, such as his at Thebes.”"
             by: checker
@@ -1137,6 +1198,7 @@ sections:
       - id: worship-4
         text:
           en: "At Hermopolis, Budge writes, he was in late times wholly identified with [[thoth|Thoth]], who is also a moon god."
+          pl: "W Hermopolis, pisze Budge, w późnych czasach całkowicie utożsamiano Chonsu z [[thoth|Thotem]], który także jest bogiem księżyca."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1160,6 +1222,7 @@ sections:
       - id: worship-5
         text:
           en: "On the monuments, Budge writes, he usually has a man’s body and a hawk’s head, and may wear the disk and crescent of the moon."
+          pl: "Na zabytkach, pisze Budge, Chonsu ma zwykle ciało mężczyzny i głowę jastrzębia, a może też nosić tarczę i sierp księżyca."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1171,10 +1234,9 @@ sections:
               - text: "he has usually the body of a man with the head of a hawk"
               - text: "He wears on his head the lunar disk in a crescent"
         check:
-          verdict: partly
-          note: "The passage gives the disk and crescent as one of three headdresses (“or the solar disk with a uraeus, or the solar disk with the plumes and a uraeus”); the sentence says that he wears it, as if always or usually. The body and the head are carried."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:7178325062c120d4
+          fingerprint: sha256:852b15bbae7cf55e
         flags:
           - note: "The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended, together with the verdict: “On the monuments, Budge writes, he usually has a man’s body and a hawk’s head, and may wear the disk and crescent of the moon.”"
             by: checker
@@ -1186,6 +1248,7 @@ sections:
       - id: festivals-1
         text:
           en: "In a list of the gods of the months that Budge prints, the ninth month of the year belongs to Khonsu."
+          pl: "W spisie bogów miesięcy, który zamieszcza Budge, dziewiąty miesiąc roku należy do Chonsu."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1209,3 +1272,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "The title is now “God of growth and love”, as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:a107e9a07fb2125e2e3783cc973c072d4a670777dbd16ebd6360057ab1b34f08
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:7952676057b6a2acdab4fb2f8ce81c5b6a01ad0ca0690cd86fa775af1a96075c
+    of: sha256:1ed4f474bd7c290b42ceecc18d9733a864369bf9af309f0aecb1581bda8cce01
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:a107e9a07fb2125e2e3783cc973c072d4a670777dbd16ebd6360057ab1b34f08
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:7952676057b6a2acdab4fb2f8ce81c5b6a01ad0ca0690cd86fa775af1a96075c

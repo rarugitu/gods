@@ -4,6 +4,7 @@ pantheon: egyptian
 type: god
 name:
   en: Geb
+  pl: Geb
 original:
   text: Seb
   lang: egy-Latn
@@ -150,6 +151,7 @@ symbols:
   - id: goose
     name:
       en: Goose
+      pl: gęś
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -172,6 +174,7 @@ symbols:
   - id: snake
     name:
       en: Snake
+      pl: wąż
     cites:
       - source: legends-of-the-gods
         passage: "p. 31"
@@ -195,6 +198,7 @@ relatives:
     kind: parent
     name:
       en: Shu
+      pl: Szu
     ref: shu
     cites:
       - source: legends-of-the-gods
@@ -219,6 +223,7 @@ relatives:
     kind: parent
     name:
       en: Tefnut
+      pl: Tefnut
     ref: tefnut
     cites:
       - source: legends-of-the-gods
@@ -243,6 +248,7 @@ relatives:
     kind: sibling
     name:
       en: Nut
+      pl: Nut
     ref: nut
     cites:
       - source: legends-of-the-gods
@@ -270,11 +276,12 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:a2625d07733cb8fc
+      fingerprint: sha256:5def095990acf8fc
   - id: nut-consort
     kind: consort
     name:
       en: Nut
+      pl: Nut
     ref: nut
     cites:
       - source: legends-of-the-gods
@@ -307,6 +314,7 @@ relatives:
     kind: child
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     otherParent: nut-consort
     cites:
@@ -333,6 +341,7 @@ relatives:
     kind: child
     name:
       en: Horus the Elder
+      pl: Horus Starszy
     ref: horus-the-elder
     otherParent: nut-consort
     cites:
@@ -354,7 +363,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:2b726619bd1fc430
+      fingerprint: sha256:60e00688800f8d36
     flags:
       - note: "The second citation (Budge, vol. 1, p. 467) says that Plutarch declared this Horus a son of Kronos and Rhea; but in Plutarch 12, as Mead translates it and as the variant “Father of only two of the five” on this page tells, his father is Helios. The page thus cites against itself. Recommended: replace this citation with Budge, The Gods of the Egyptians, vol. 2, p. 109 (scan page 175), where Heru-ur is born second among the five children of Nut, and keep the note of p. xx, which names Geb as the father."
         by: checker
@@ -365,6 +374,7 @@ relatives:
     kind: child
     name:
       en: Set
+      pl: Set
     ref: set
     otherParent: nut-consort
     cites:
@@ -384,6 +394,7 @@ relatives:
     kind: child
     name:
       en: Isis
+      pl: Izyda
     ref: isis
     otherParent: nut-consort
     cites:
@@ -403,6 +414,7 @@ relatives:
     kind: child
     name:
       en: Nephthys
+      pl: Neftyda
     ref: nephthys
     otherParent: nut-consort
     cites:
@@ -422,6 +434,7 @@ relatives:
     kind: child
     name:
       en: Ra
+      pl: Ra
     ref: ra
     variant: v-sun
     oneSided: The page of Ra was approved before this page was written.
@@ -451,6 +464,7 @@ relatives:
     kind: counterpart
     name:
       en: Cronos
+      pl: Kronos
     ref: greek/cronos
     oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
@@ -471,6 +485,7 @@ summary:
   - id: summary-1
     text:
       en: "Geb is the Egyptian god of the earth, and the serpents that live in it are his."
+      pl: "Geb jest egipskim bogiem ziemi, a węże, które w niej żyją, należą do niego."
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -497,6 +512,7 @@ summary:
   - id: summary-2
     text:
       en: "He is a son of [[shu|Shu]], the god of the air, and of the goddess Tefnut."
+      pl: "Jest synem [[shu|Szu]], boga powietrza, i bogini Tefnut."
     cites:
       - source: legends-of-the-gods
         passage: "p. 7"
@@ -519,6 +535,7 @@ summary:
   - id: summary-3
     text:
       en: "[[nut|Nut]], the goddess of the sky, is both his sister and his wife."
+      pl: "[[nut|Nut]], bogini nieba, jest zarazem jego siostrą i żoną."
     cites:
       - source: legends-of-the-gods
         passage: "p. 7"
@@ -546,7 +563,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:dc1516bfec60cc90
+      fingerprint: sha256:50683518f3495d35
     flags:
       - note: "The sentence rests on group B alone (Budge and Breasted) and names neither, while a higher-ranked text says the same (guide, sections 2 and 5). Recommended: cite Legends of the Gods, p. 7, first (“Tefnut brought forth [Seb and] Nut; and Seb and Nut brought forth Osiris”), keep Breasted p. 11 for “the goddess of the sky”, and do the same for the relative Nut as sister."
         by: checker
@@ -556,6 +573,7 @@ summary:
   - id: summary-4
     text:
       en: "Their children are [[osiris|Osiris]], [[set|Set]], [[isis|Isis]], [[nephthys|Nephthys]] and a form of the god Horus."
+      pl: "Ich dziećmi są [[osiris|Ozyrys]], [[set|Set]], [[isis|Izyda]], [[nephthys|Neftyda]] i jedna z postaci boga Horusa."
     cites:
       - source: legends-of-the-gods
         passage: "p. 7"
@@ -579,6 +597,7 @@ summary:
   - id: summary-5
     text:
       en: "In one Egyptian text Geb gives the rule to his son Osiris, in another he leaves his heritage to [[horus|Horus]], the son of Osiris."
+      pl: "W jednym egipskim tekście Geb oddaje władzę swojemu synowi Ozyrysowi, w innym pozostawia swoje dziedzictwo [[horus|Horusowi]], synowi Ozyrysa."
     cites:
       - source: legends-of-the-gods
         passage: "p. 97–103"
@@ -599,18 +618,19 @@ summary:
           - text: "but Horus is here made the son of Osiris"
           - text: "Then Geb gave his heritage to Horus, this son of his first-born son"
     check:
-      verdict: partly
-      note: "The lines carry two gifts, each from a text of its own: the hymn (pp. 101-103) has Geb command Osiris to guide the lands, the Memphite text (Breasted p. 42) has him give his heritage to Horus. No cited line joins them as “first ... and then”; the order is an inference from two sources, and the second text first makes Set king of half of Egypt."
+      verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:cbba4d5c10d0dea7
+      fingerprint: sha256:4499f2c7722fdce6
 myths:
   - id: sky
     title:
       en: Parted from the sky
+      pl: Oddzielony od nieba
     claims:
       - id: sky-1
         text:
           en: "[[shu|Shu]] and Tefnut, the children of the sun god [[ra|Ra]], have two children of their own, Geb and [[nut|Nut]]."
+          pl: "[[shu|Szu]] i Tefnut, dzieci boga słońca [[ra|Ra]], mają dwoje własnych dzieci, Geba i [[nut|Nut]]."
         cites:
           - source: legends-of-the-gods
             passage: "p. 7"
@@ -636,10 +656,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:5ce68ce1b2a7097f
+          fingerprint: sha256:8a548a98bf6fa231
       - id: sky-2
         text:
           en: "Geb and Nut lie in an embrace, the scholar Budge explains, until Shu comes between them and lifts her up."
+          pl: "Geb i Nut leżą w uścisku, wyjaśnia uczony Budge, dopóki Szu nie wejdzie między nich i nie podniesie bogini."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -655,6 +676,7 @@ myths:
       - id: sky-3
         text:
           en: "So the earth and the sky are formed, as the page of [[shu|Shu]] tells."
+          pl: "Tak powstają ziemia i niebo, o czym można przeczytać na stronie [[shu|Szu]]."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -670,6 +692,7 @@ myths:
       - id: sky-4
         text:
           en: "Egyptian pictures of the scene, he adds, show Geb lying on the ground with one hand stretched out on it and the other towards heaven."
+          pl: "Na egipskich obrazach tej sceny, dodaje Budge, Geb leży na ziemi: jedną rękę ma na niej wyciągniętą, a drugą kieruje ku niebu."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -686,6 +709,7 @@ myths:
       - id: sky-5
         text:
           en: "When the sun sets, Nut leaves the sky, Budge writes, and comes down until she rests on the body of Geb."
+          pl: "Gdy słońce zachodzi, pisze Budge, Nut opuszcza niebo i schodzi w dół, aż spocznie na ciele Geba."
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -701,6 +725,7 @@ myths:
       - id: sky-6
         text:
           en: "An Egyptian story of the creation says that five children are born to Geb and Nut at one birth, one after the other."
+          pl: "Egipska opowieść o stworzeniu świata mówi, że Gebowi i Nut rodzi się przy jednym porodzie pięcioro dzieci, jedno po drugim."
         cites:
           - source: legends-of-the-gods
             passage: "p. 7"
@@ -725,6 +750,7 @@ myths:
       - id: sky-7
         text:
           en: "Plutarch, a Greek writer, tells of a curse that was to keep Nut from giving birth; that story stands on [[nut|her page]]."
+          pl: "Grecki pisarz Plutarch opowiada o klątwie, która miała sprawić, by Nut nie mogła urodzić; tę opowieść można przeczytać na [[nut|jej stronie]]."
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -746,10 +772,12 @@ myths:
   - id: serpents
     title:
       en: The serpents in the earth
+      pl: Węże w ziemi
     claims:
       - id: serpents-1
         text:
           en: "In the Egyptian legend *The Destruction of Mankind* the sun god [[ra|Ra]] is weary of living with human beings and leaves them."
+          pl: "W egipskiej legendzie *Zagłada ludzkości* bóg słońca [[ra|Ra]] jest zmęczony życiem z ludźmi i odchodzi od nich."
         cites:
           - source: legends-of-the-gods
             passage: "p. 23"
@@ -766,13 +794,13 @@ myths:
               - text: "Then said the Majesty of this god, “I am departing"
               - text: "from them (i.e., from men)"
         check:
-          verdict: partly
-          note: "The weariness of living with men is on p. 23. “Leaves them” is not carried: on p. 33 “They shall know that I am removing myself [from them]” speaks of the serpents, for whom Geb is to write, and not of human beings. The words on men stand on p. 27: “I am departing from them (i.e., from men)”."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:dfaba2841a118277
+          fingerprint: sha256:35500c1855b56b33
       - id: serpents-2
         text:
           en: "He tells the god [[thoth|Thoth]] to call Geb, who is to come with the utmost speed."
+          pl: "Mówi bogu [[thoth|Thotowi]], by wezwał Geba, który ma przybyć jak najszybciej."
         cites:
           - source: legends-of-the-gods
             passage: "p. 31"
@@ -789,6 +817,7 @@ myths:
       - id: serpents-3
         text:
           en: "Ra bids him make war on the serpents that are in him, whose magical powers Geb knows."
+          pl: "Ra nakazuje Gebowi wydać wojnę wężom, które w nim są, a których magiczne moce Geb zna."
         cites:
           - source: legends-of-the-gods
             passage: "p. 31"
@@ -806,6 +835,7 @@ myths:
       - id: serpents-4
         text:
           en: "Geb must also go to Nun, the father of Ra, and tell him to keep watch over the serpents in earth and water."
+          pl: "Geb ma też pójść do Nuna, ojca Ra, i powiedzieć mu, by pilnował węży w ziemi i w wodzie."
         cites:
           - source: legends-of-the-gods
             passage: "p. 31"
@@ -822,6 +852,7 @@ myths:
       - id: serpents-5
         text:
           en: "For each nest of his serpents he is to write a warning that they must not harm anything."
+          pl: "Dla każdego gniazda swoich węży ma napisać ostrzeżenie, że nie wolno im niczemu wyrządzać szkody."
         cites:
           - source: legends-of-the-gods
             passage: "p. 33"
@@ -838,6 +869,7 @@ myths:
       - id: serpents-6
         text:
           en: "Because the serpents wish for a father, Ra says, Geb shall be a father to them for ever."
+          pl: "Ponieważ węże pragną mieć ojca, mówi Ra, Geb będzie im ojcem na zawsze."
         cites:
           - source: legends-of-the-gods
             passage: "p. 33"
@@ -848,6 +880,9 @@ myths:
                 shown:
                   en:
                     text: "Since, however, they indeed wish for a father, thou shalt be a father unto them in this land for ever."
+                  pl:
+                    text: "Skoro jednak naprawdę pragną ojca, będziesz im ojcem w tej krainie na zawsze."
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -855,6 +890,7 @@ myths:
       - id: serpents-7
         text:
           en: "Ra promises his own words of power to Osiris, the son of Geb."
+          pl: "Ra obiecuje swoje własne słowa mocy Ozyrysowi, synowi Geba."
         cites:
           - source: legends-of-the-gods
             passage: "p. 31–33"
@@ -876,6 +912,7 @@ myths:
       - id: serpents-8
         text:
           en: "In another text, on an Egyptian stone called the Metternich Stele, [[isis|Isis]] drives out scorpion poison; Geb, it says, gave her his spells against poison."
+          pl: "W innym tekście, na egipskim kamieniu zwanym Stelą Metternicha, [[isis|Izyda]] wypędza jad skorpiona; Geb, mówi tekst, dał jej swoje zaklęcia przeciw jadowi."
         cites:
           - source: legends-of-the-gods
             passage: "p. 163"
@@ -898,14 +935,16 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:e9df380bd704fe0d
+          fingerprint: sha256:d0d8a54b97dc220c
   - id: heir
     title:
       en: The heirs of Geb
+      pl: Dziedzice Geba
     claims:
       - id: heir-1
         text:
           en: "In an Egyptian hymn Geb sees the splendid qualities of his son [[osiris|Osiris]] and commands him to guide the lands."
+          pl: "W egipskim hymnie Geb widzi wspaniałe przymioty swojego syna [[osiris|Ozyrysa]] i nakazuje mu przewodzić krajom."
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -933,6 +972,7 @@ myths:
       - id: heir-2
         text:
           en: "An old text from Memphis, quoted by the scholar Breasted, tells how he settles the conflict between [[horus|Horus]], the son of Osiris, and [[set|Set]]."
+          pl: "Stary tekst z Memfis, który przytacza uczony Breasted, opowiada, jak Geb rozstrzyga spór między [[horus|Horusem]], synem Ozyrysa, a [[set|Setem]]."
         cites:
           - source: breasted
             passage: "p. 41–42"
@@ -958,6 +998,7 @@ myths:
       - id: heir-3
         text:
           en: "Geb gathers the [[glossary:ennead|nine gods]] together and separates the two."
+          pl: "Geb zbiera [[glossary:ennead|dziewięciu bogów]] i rozdziela obu przeciwników."
         cites:
           - source: breasted
             passage: "p. 42"
@@ -974,6 +1015,7 @@ myths:
       - id: heir-4
         text:
           en: "He makes Set king of Upper Egypt, in the place where Set was born."
+          pl: "Seta czyni królem Górnego Egiptu, w miejscu, w którym Set się urodził."
         cites:
           - source: breasted
             passage: "p. 41–42"
@@ -991,6 +1033,7 @@ myths:
       - id: heir-5
         text:
           en: "Horus he makes king of Lower Egypt, in the place where Osiris was drowned."
+          pl: "Horusa czyni królem Dolnego Egiptu, w miejscu, w którym utonął Ozyrys."
         cites:
           - source: breasted
             passage: "p. 42"
@@ -1006,6 +1049,7 @@ myths:
       - id: heir-6
         text:
           en: "Then it seems evil to Geb that Horus has no larger share than Set."
+          pl: "Potem Gebowi wydaje się złe, że Horus nie ma większego udziału niż Set."
         cites:
           - source: breasted
             passage: "p. 42"
@@ -1015,6 +1059,9 @@ myths:
               - text: "It was evil to the heart of Geb, that the portion of Horus was (only) equal to the portion of Set."
                 shown:
                   en: {}
+                  pl:
+                    text: "Złe było dla serca Geba, że udział Horusa był (tylko) równy udziałowi Seta."
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -1022,6 +1069,7 @@ myths:
       - id: heir-7
         text:
           en: "He gives his heritage to Horus, the son of his first-born son, and Horus unites the land."
+          pl: "Oddaje swoje dziedzictwo Horusowi, synowi swojego pierworodnego syna, a Horus jednoczy kraj."
         cites:
           - source: breasted
             passage: "p. 42"
@@ -1036,6 +1084,7 @@ myths:
       - id: heir-8
         text:
           en: "A hymn to Osiris in the *Book of the Dead* also says that the throne of Geb has been awarded to Horus."
+          pl: "Także hymn do Ozyrysa w *Księdze Umarłych* mówi, że tron Geba został przyznany Horusowi."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1054,10 +1103,12 @@ myths:
   - id: dead
     title:
       en: Geb and the dead
+      pl: Geb i zmarli
     claims:
       - id: dead-1
         text:
           en: "In the *Book of the Dead* a dead man prays that Geb may open his blindfolded eyes and let him stretch his bound legs."
+          pl: "W *Księdze Umarłych* pewien zmarły modli się, by Geb otworzył jego przewiązane oczy i pozwolił mu wyprostować spętane nogi."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1076,6 +1127,7 @@ myths:
       - id: dead-2
         text:
           en: "Another spell tells a dead man, Nefer-uben-f, that Geb has opened his blind eyes and given him the power to stretch his legs."
+          pl: "W innym zaklęciu zmarły Nefer-uben-f słyszy, że Geb otworzył jego niewidzące oczy i dał mu moc prostowania nóg."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1098,6 +1150,7 @@ myths:
       - id: dead-3
         text:
           en: "For him [[ra|Ra]] opens the doors of heaven, and Geb unbolts the earth."
+          pl: "Dla niego [[ra|Ra]] otwiera wrota nieba, a Geb odryglowuje ziemię."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1116,6 +1169,7 @@ myths:
       - id: dead-4
         text:
           en: "A dead man named Nu says that his bread is in heaven with Ra and his cakes are on the earth with Geb."
+          pl: "Zmarły imieniem Nu mówi, że jego chleb jest w niebie u Ra, a jego placki są na ziemi u Geba."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1134,6 +1188,7 @@ myths:
       - id: dead-5
         text:
           en: "The slain enemies of Horus, says another spell, shall never come out from under the restraint of Geb."
+          pl: "Zabici wrogowie Horusa, mówi inne zaklęcie, nigdy nie wydostaną się z więzów, w których trzyma ich Geb."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1152,6 +1207,7 @@ myths:
       - id: dead-6
         text:
           en: "In the [[glossary:pyramid-texts|Pyramid Texts]], Breasted writes, Geb leads the dead king through the gates of the sky."
+          pl: "W [[glossary:pyramid-texts|Tekstach Piramid]], pisze Breasted, Geb prowadzi zmarłego króla przez bramy nieba."
         cites:
           - source: breasted
             passage: "p. 117"
@@ -1167,6 +1223,7 @@ myths:
       - id: dead-7
         text:
           en: "In a text written on coffins, which Breasted also quotes, Geb decrees that a man shall have his household with him in the other world."
+          pl: "W tekście zapisywanym na trumnach, który także przytacza Breasted, Geb postanawia, że człowiek ma mieć przy sobie w zaświatach swoich domowników."
         cites:
           - source: breasted
             passage: "p. 280"
@@ -1179,17 +1236,19 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:a981b10e2d5c47e8
+          fingerprint: sha256:02e00cf6de3e50f1
 variants:
   - id: v-plutarch
     of: summary-4
     title:
       en: Father of only two of the five
+      pl: Ojciec tylko dwojga z pięciorga
     noRelative: Nobody is added; the version takes three children from Geb, and their pages or the page of Nut name the other fathers.
     claims:
       - id: v-plutarch-1
         text:
           en: "Plutarch, who calls Geb by the name of the Greek god [[greek/cronos|Cronos]], makes only Set and Nephthys, of the five, his children."
+          pl: "Według Plutarcha, który nadaje Gebowi imię greckiego boga [[greek/cronos|Kronosa]], z pięciorga rodzeństwa dziećmi Geba są tylko Set i Neftyda."
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1212,11 +1271,13 @@ variants:
     of: summary-4
     title:
       en: A creation story without Geb
+      pl: Opowieść o stworzeniu świata bez Geba
     noRelative: Nobody is added; the version leaves Geb out, and the pages of the children carry Shu and Tefnut as parents.
     claims:
       - id: v-shu-1
         text:
           en: "An Egyptian story of the creation survives in two versions; in the second, Shu and Tefnut are themselves the parents of the five gods."
+          pl: "Egipska opowieść o stworzeniu świata zachowała się w dwóch wersjach; w drugiej to Szu i Tefnut są rodzicami pięciorga bogów."
         cites:
           - source: legends-of-the-gods
             passage: "p. 7"
@@ -1236,7 +1297,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:e3b34d38f8cedfd4
+          fingerprint: sha256:1066d41150e92c7d
         flags:
           - note: "“The Egyptian creation story” sounds as if there were only one; the cited pages hold two versions of one story, and sky-6 rightly says “an Egyptian story of the creation”. Recommended, as on the pages of Osiris and Set: “An Egyptian story of the creation survives in two versions; in the second, Shu and Tefnut are themselves the parents of the five gods.”"
             by: checker
@@ -1247,10 +1308,12 @@ variants:
     of: sky-1
     title:
       en: Father of the sun god
+      pl: Ojciec boga słońca
     claims:
       - id: v-sun-1
         text:
           en: "At [[glossary:heliopolis|Heliopolis]], Budge writes, Geb and Nut brought forth a great egg, and from it the sun god sprang as a phoenix."
+          pl: "W [[glossary:heliopolis|Heliopolis]], pisze Budge, Geb i Nut wydali na świat wielkie jajo, z którego wyłonił się bóg słońca pod postacią feniksa."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1269,6 +1332,7 @@ variants:
       - id: v-sun-2
         text:
           en: "Because of this egg, he adds, Geb is sometimes called the “Great Cackler”; the goose was his sacred bird."
+          pl: "Z powodu tego jaja, dodaje Budge, Geb bywa nazywany „Wielkim Gęgaczem”; gęś była jego świętym ptakiem."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1290,10 +1354,12 @@ variants:
     of: heir-3
     title:
       en: Thoth or Geb as the judge
+      pl: Thot albo Geb jako sędzia
     claims:
       - id: v-thoth-1
         text:
           en: "According to later theories, the scholar Müller writes, [[thoth|Thoth]] or Geb decided that Egypt should be divided between Horus and Set."
+          pl: "Według późniejszych teorii, pisze uczony Müller, to [[thoth|Thot]] albo Geb postanowił, że Egipt ma zostać podzielony między Horusa i Seta."
         cites:
           - source: mueller
             passage: "p. 118"
@@ -1318,6 +1384,7 @@ sections:
       - id: worship-1
         text:
           en: "Geb, called father of all gods, Müller writes, seems to have had no temples of his own in the period called the New Empire."
+          pl: "Müller pisze, że Geb, nazywany ojcem wszystkich bogów, w okresie zwanym Nowym Państwem nie miał, jak się zdaje, własnych świątyń."
         cites:
           - source: mueller
             passage: "p. 23"
@@ -1329,7 +1396,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:cc116eb6004613be
+          fingerprint: sha256:cfb94d0463be19d8
         flags:
           - note: "“The New Empire” is a special term without a word of explanation (guide, section 5, Reading level). Recommended: “... no temples of his own in the period called the New Empire.”"
             by: checker
@@ -1339,6 +1406,7 @@ sections:
       - id: worship-2
         text:
           en: "No city or district was set apart for him, according to Budge, and his chief seat appears to have been at [[glossary:heliopolis|Heliopolis]]."
+          pl: "Według Budge’a nie przeznaczono dla niego żadnego miasta ani okręgu, a jego główną siedzibą było, jak się zdaje, [[glossary:heliopolis|Heliopolis]]."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1356,6 +1424,7 @@ sections:
       - id: worship-3
         text:
           en: "An Egyptian inscription lists him among the gods who dwelt in the temple of the god [[khnum|Khnum]] at Elephantine."
+          pl: "Egipska inskrypcja wymienia Geba wśród bogów, którzy mieszkali w świątyni boga [[khnum|Chnuma]] na Elefantynie."
         cites:
           - source: legends-of-the-gods
             passage: "p. 129"
@@ -1368,7 +1437,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:122219a510d95099
+          fingerprint: sha256:6712686864dbf0f8
         flags:
           - note: "Khnum comes in here for the first time without a word on who he is (guide, section 3). Recommended, as on the page of Nut: “the temple of the god Khnum at Elephantine”."
             by: checker
@@ -1378,6 +1447,7 @@ sections:
       - id: worship-4
         text:
           en: "The kings of Egypt, Budge writes, boasted that they had received the heirship of Geb when they sat upon their thrones."
+          pl: "Królowie Egiptu, pisze Budge, szczycili się tym, że objęli dziedzictwo Geba, gdy zasiedli na tronie."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1392,3 +1462,20 @@ sections:
           fingerprint: sha256:10f3bcd8c3624659
 notKnown:
   - festivals
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:7bfab6a19a28b5e07a24f1d278d10c9da40455e8713b2d580211cfaccd17bd31
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:e8a25ae45ccc8d38382ef8b9f26cea53710734abd45ab00e6cbd49b2a1a73a21
+    of: sha256:b73bf33f4d3115997ccf10cdf2c248a6622b2e59c024c621c050972d80e142ee
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:7bfab6a19a28b5e07a24f1d278d10c9da40455e8713b2d580211cfaccd17bd31
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:e8a25ae45ccc8d38382ef8b9f26cea53710734abd45ab00e6cbd49b2a1a73a21

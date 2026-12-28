@@ -5,6 +5,7 @@ pantheon: egyptian
 type: god
 name:
   en: Neith
+  pl: Neit
 original:
   text: Net
   lang: egy-Latn
@@ -135,6 +136,7 @@ symbols:
   - id: arrows
     name:
       en: two arrows
+      pl: dwie strzały
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -156,6 +158,7 @@ symbols:
   - id: shield
     name:
       en: shield
+      pl: tarcza
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -178,6 +181,7 @@ symbols:
   - id: bow
     name:
       en: bow
+      pl: łuk
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -201,6 +205,7 @@ symbols:
   - id: northern-crown
     name:
       en: Crown of the North
+      pl: korona Północy
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -226,6 +231,7 @@ relatives:
     kind: parent
     name:
       en: Ra
+      pl: Ra
     ref: ra
     variant: v-daughter
     oneSided: "The page of Ra was approved before this page was written."
@@ -246,6 +252,7 @@ relatives:
     kind: consort
     name:
       en: Khnum
+      pl: Chnum
     ref: khnum
     cites:
       - source: gods-of-the-egyptians
@@ -264,6 +271,7 @@ relatives:
     kind: consort
     name:
       en: Sobek
+      pl: Sobek
     ref: sobek
     variant: v-sobek
     cites:
@@ -282,6 +290,7 @@ relatives:
     kind: child
     name:
       en: Sobek
+      pl: Sobek
     ref: sobek
     otherParent: unknown
     cites:
@@ -315,6 +324,7 @@ relatives:
     kind: child
     name:
       en: Tutu
+      pl: Tutu
     ref: tutu
     otherParent: khnum
     cites:
@@ -342,6 +352,7 @@ relatives:
     kind: child
     name:
       en: Ra
+      pl: Ra
     ref: ra
     variant: v-ra
     otherParent: none
@@ -371,6 +382,7 @@ relatives:
     kind: child
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     variant: v-osiris
     otherParent: unknown
@@ -391,6 +403,7 @@ relatives:
     kind: child
     name:
       en: Amun
+      pl: Amon
     ref: amun
     variant: v-amun
     otherParent: unknown
@@ -413,6 +426,7 @@ relatives:
     kind: counterpart
     name:
       en: Athena
+      pl: Atena
     ref: greek/athena
     oneSided: "The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it."
     cites:
@@ -442,6 +456,7 @@ summary:
   - id: summary-1
     text:
       en: "Neith, the scholar Budge writes, is one of the oldest goddesses of Egypt and the goddess of hunting and weaving."
+      pl: "Neit, pisze uczony Budge, jest jedną z najstarszych bogiń Egiptu oraz boginią łowów i tkactwa."
     cites:
       - source: edition-notes
         work: book-of-the-dead-1
@@ -465,6 +480,7 @@ summary:
   - id: summary-2
     text:
       en: "Her centre of worship, the scholar Müller writes, was Sais, in the west of the Nile Delta."
+      pl: "Ośrodkiem jej kultu, pisze uczony Müller, było Sais w zachodniej części delty Nilu."
     cites:
       - source: edition-notes
         work: legends-of-the-gods
@@ -487,7 +503,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:a3ed20a29b1798be
+      fingerprint: sha256:1c491faceb4dab50
     flags:
       - note: "The sentence rests on Budge and Müller alone and names neither (guide, sections 4.6 and 5). Recommended: “Her centre of worship, the scholar Müller writes, was Sais, in the west of the Nile Delta.” In crocodiles-3 “the scholar Müller explains” then becomes “Müller explains”."
         by: checker
@@ -497,6 +513,7 @@ summary:
   - id: summary-3
     text:
       en: "Her high priest there says that she bore the sun god [[ra|Ra]] when nothing else had been born, and was never born herself."
+      pl: "Jej tamtejszy arcykapłan mówi, że bogini urodziła boga słońca [[ra|Ra]], gdy nic innego jeszcze się nie narodziło, a sama nigdy się nie narodziła."
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -514,6 +531,7 @@ summary:
   - id: summary-4
     text:
       en: "A text of King Unas, which Budge translates, calls the crocodile god [[sobek|Sobek]] her son."
+      pl: "Tekst króla Unisa, który przekłada Budge, nazywa boga krokodyla [[sobek|Sobka]] synem Neit."
     cites:
       - source: edition-notes
         work: book-of-the-dead-1
@@ -533,7 +551,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:688b9e1bc1643c83
+      fingerprint: sha256:9fdaa9d4e1f299e8
     flags:
       - note: "The sentence rests on group B alone and names nobody, though it is a text of King Unas in the translation of Budge (guide, sections 4.6 and 5). Recommended, as on the page of Sobek: “A text of King Unas, which Budge translates, calls the crocodile god [[sobek|Sobek]] her son.”"
         by: checker
@@ -543,6 +561,7 @@ summary:
   - id: summary-5
     text:
       en: "Greek writers call her [[greek/athena|Athena]]."
+      pl: "Greccy pisarze nazywają ją [[greek/athena|Ateną]]."
     cites:
       - source: isis-and-osiris
         passage: "9"
@@ -573,10 +592,12 @@ myths:
   - id: birth
     title:
       en: Mother of the sun god
+      pl: Matka boga słońca
     claims:
       - id: birth-1
         text:
           en: "An Egyptian text in Budge’s translation calls Neith the great lady who brought forth herself in primeval time and was never created."
+          pl: "Egipski tekst w przekładzie Budge’a nazywa Neit wielką panią, która w pradawnych czasach wydała na świat samą siebie i nigdy nie została stworzona."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -594,6 +615,7 @@ myths:
       - id: birth-2
         text:
           en: "When Cambyses visited Sais after conquering Egypt, Budge reports, her high priest Utchat-Heru told the king about her."
+          pl: "Gdy Kambyzes po podboju Egiptu odwiedził Sais, podaje Budge, arcykapłan bogini, Udżat-Heru, opowiedział o niej królowi."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -610,6 +632,7 @@ myths:
       - id: birth-3
         text:
           en: "Neith, he said, had given birth to Ra, and was the first to give birth to anything."
+          pl: "Neit, mówił, urodziła Ra i była pierwszą, która wydała cokolwiek na świat."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -625,6 +648,7 @@ myths:
       - id: birth-4
         text:
           en: "She had done so when nothing else had been born, and she herself had never been born."
+          pl: "Uczyniła to, gdy nic innego jeszcze się nie narodziło, a sama nigdy się nie narodziła."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -641,6 +665,7 @@ myths:
       - id: birth-5
         text:
           en: "One picture shows her as a cow with 18 stars on one side, and calls her the cow that gave birth to Ra."
+          pl: "Jeden z wizerunków ukazuje ją jako krowę z 18 gwiazdami na jednym boku i nazywa ją krową, która urodziła Ra."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -659,6 +684,7 @@ myths:
       - id: birth-6
         text:
           en: "No details of this birth, Budge adds, have come down to us."
+          pl: "Żadne szczegóły tych narodzin, dodaje Budge, nie dotarły do naszych czasów."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -674,6 +700,7 @@ myths:
       - id: birth-7
         text:
           en: "A hymn in the *Book of the Dead*, however, names the goddess [[nut|Nut]] as the mother of Ra."
+          pl: "Hymn w *Księdze Umarłych* wymienia jednak jako matkę Ra boginię [[nut|Nut]]."
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -687,7 +714,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:9bab31153f1efd2b
+          fingerprint: sha256:a64c3dff81b9070d
         flags:
           - note: "Nut stands here for the first time on the page, and nothing says who she is (guide, section 3). Recommended: “A hymn in the *Book of the Dead*, however, names the goddess [[nut|Nut]] as the mother of Ra.”"
             by: checker
@@ -697,10 +724,12 @@ myths:
   - id: robe
     title:
       en: The robe of the goddess
+      pl: Szata bogini
     claims:
       - id: robe-1
         text:
           en: "Plutarch, a Greek writer, tells of a seated statue at Sais of the goddess whom he calls [[greek/athena|Athena]]."
+          pl: "Grecki pisarz Plutarch opowiada o posągu w Sais, który przedstawia siedzącą boginię, nazywaną przez niego [[greek/athena|Ateną]]."
         cites:
           - source: isis-and-osiris
             passage: "9"
@@ -723,6 +752,7 @@ myths:
       - id: robe-2
         text:
           en: "Its inscription, he writes, declares that she is all that has been, is and shall be, and that no mortal has ever revealed her robe."
+          pl: "Napis na posągu, pisze Plutarch, głosi, że bogini jest wszystkim, co było, jest i będzie, i że żaden śmiertelnik nigdy nie odsłonił jej szaty."
         cites:
           - source: isis-and-osiris
             passage: "9"
@@ -734,6 +764,9 @@ myths:
                 shown:
                   en:
                     text: "I am all that has been and is and shall be, and no mortal has ever re-vealed my robe."
+                  pl:
+                    text: "Jestem wszystkim, co było i jest, i będzie, a mojej szaty nie odsłonił dotąd żaden śmiertelnik."
+                    ours: true
           - source: edition-notes
             work: thrice-greatest-hermes-1
             passage: "p. 273"
@@ -748,6 +781,7 @@ myths:
       - id: robe-3
         text:
           en: "The Egyptians, he adds, think that this goddess is [[isis|Isis]]."
+          pl: "Egipcjanie, dodaje, uważają, że tą boginią jest [[isis|Izyda]]."
         cites:
           - source: isis-and-osiris
             passage: "9"
@@ -762,6 +796,7 @@ myths:
       - id: robe-4
         text:
           en: "Budge quotes an Egyptian prayer in which a dead man says that no one has ever penetrated the cloak that wraps Neith."
+          pl: "Budge przytacza egipską modlitwę, w której zmarły mówi, że nikt nigdy nie przeniknął płaszcza, który spowija Neit."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -780,6 +815,7 @@ myths:
       - id: robe-5
         text:
           en: "He begs the goddess to unloose it for him."
+          pl: "Błaga boginię, by rozwiązała dla niego ten płaszcz."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -796,10 +832,12 @@ myths:
   - id: crocodiles
     title:
       en: Neith as a mother
+      pl: Neit jako matka
     claims:
       - id: crocodiles-1
         text:
           en: "In a text of King Unas, which Budge translates, the king rises like Sobek, the son of Neith."
+          pl: "W tekście króla Unisa, który przekłada Budge, król wznosi się jak Sobek, syn Neit."
         cites:
           - source: edition-notes
             work: book-of-the-dead-1
@@ -823,6 +861,7 @@ myths:
       - id: crocodiles-2
         text:
           en: "In one picture, he writes, two crocodiles suck at her breasts."
+          pl: "Na jednym z wizerunków, pisze Budge, dwa krokodyle ssą piersi bogini."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -839,6 +878,7 @@ myths:
       - id: crocodiles-3
         text:
           en: "She is shown like this, Müller explains, because Sobek, the local god of the Fayum region, was called her son."
+          pl: "Przedstawia się ją w ten sposób, wyjaśnia Müller, ponieważ Sobka, miejscowego boga regionu Fajum, nazywano jej synem."
         cites:
           - source: mueller
             passage: "p. 142"
@@ -850,10 +890,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:f1903f9dcfb89222
+          fingerprint: sha256:0a53e8a779221358
       - id: crocodiles-4
         text:
           en: "In the *Book of the Dead* the scribe Mahu, calling himself Horus, says that the goddess [[sekhmet|Sekhmet]] conceived him and Neith gave birth to him."
+          pl: "W *Księdze Umarłych* skryba Mahu, który nazywa siebie Horusem, mówi, że poczęła go bogini [[sekhmet|Sachmet]], a urodziła go Neit."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -868,7 +909,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:ed9149b2589baec4
+          fingerprint: sha256:3ed375bccb82a2b4
         flags:
           - note: "Sekhmet stands here for the first time on the page, and nothing says who she is (guide, section 3); the cited lines have “the goddess Sekhet”. Recommended: “... says that the goddess [[sekhmet|Sekhmet]] conceived him and Neith gave birth to him.”, with “In the *Book of the Dead* the scribe Mahu, who calls himself Horus,” as it is."
             by: checker
@@ -883,10 +924,12 @@ myths:
   - id: dead
     title:
       en: Neith and the dead
+      pl: Neit i zmarli
     claims:
       - id: dead-1
         text:
           en: "In the [[glossary:pyramid-texts|Pyramid Texts]], as the scholar Breasted translates them, she guards the throne with Isis, [[nephthys|Nephthys]] and the goddess Serket."
+          pl: "W [[glossary:pyramid-texts|Tekstach Piramid]], w przekładzie uczonego Breasteda, Neit strzeże tronu razem z Izydą, [[nephthys|Neftydą]] i boginią Serket."
         cites:
           - source: breasted
             passage: "p. 125"
@@ -902,6 +945,7 @@ myths:
       - id: dead-2
         text:
           en: "With the same three, Budge writes, she helps the [[glossary:four-sons-of-horus|four sons of Horus]] to protect the parts of the body placed in jars."
+          pl: "Razem z tymi trzema boginiami, pisze Budge, Neit pomaga [[glossary:four-sons-of-horus|czterem synom Horusa]] chronić części ciała umieszczone w naczyniach."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -920,6 +964,7 @@ myths:
       - id: dead-3
         text:
           en: "An ancient legend, he reports, says that she dressed [[osiris|Osiris]], a son of Nut, in clothes woven for him by Isis and Nephthys."
+          pl: "Starożytna legenda, podaje Budge, mówi, że Neit ubrała [[osiris|Ozyrysa]], syna Nut, w szaty, które utkały dla niego Izyda i Neftyda."
         cites:
           - source: legends-of-the-gods
             passage: "p. 7"
@@ -943,6 +988,7 @@ myths:
       - id: dead-4
         text:
           en: "The ointments that she mixes for Osiris keep his body from destruction and make it young again."
+          pl: "Maści, które Neit miesza dla Ozyrysa, chronią jego ciało przed zniszczeniem i czynią je znów młodym."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -955,7 +1001,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:0371c6a786692c28
+          fingerprint: sha256:a647942ffb48b218
         flags:
           - note: "The sentence tells of a myth in the past tense (guide, section 5: present for what happens in a myth). Recommended: “The ointments that she mixes for Osiris keep his body from destruction and make it young again.”"
             by: checker
@@ -965,6 +1011,7 @@ myths:
       - id: dead-5
         text:
           en: "Because she had dressed him for the grave, she presided over the chamber where the dead were embalmed and wrapped in linen."
+          pl: "Ponieważ ubrała Ozyrysa do grobu, sprawowała pieczę nad komnatą, w której zmarłych balsamowano i owijano w lniane płótno."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -981,6 +1028,7 @@ myths:
       - id: dead-6
         text:
           en: "In the eleventh hour of Ra’s journey by night, Budge writes, four forms of Neith come into being when they hear his voice."
+          pl: "W jedenastej godzinie nocnej podróży Ra, pisze Budge, cztery postacie Neit zaczynają istnieć, gdy słyszą głos boga."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -999,6 +1047,7 @@ myths:
       - id: dead-7
         text:
           en: "Their duty is to guard the gate of Sais."
+          pl: "Ich zadaniem jest strzec bramy Sais."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1017,10 +1066,12 @@ variants:
     of: birth-7
     title:
       en: Neith as the mother of Ra
+      pl: Neit jako matka Ra
     claims:
       - id: v-ra-1
         text:
           en: "In a note Budge writes that Neith existed of herself and bore her son, the sun god, without union with a god."
+          pl: "W przypisie Budge pisze, że Neit istniała sama z siebie i urodziła syna, boga słońca, bez połączenia się z żadnym bogiem."
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -1038,10 +1089,12 @@ variants:
     of: birth-4
     title:
       en: Daughter of the sun god
+      pl: Córka boga słońca
     claims:
       - id: v-daughter-1
         text:
           en: "From the words on a sarcophagus Budge concludes that in the Fourth Dynasty she was thought to be both mother and daughter of Ra."
+          pl: "Ze słów na pewnym sarkofagu Budge wnioskuje, że za IV dynastii uważano ją zarazem za matkę i za córkę Ra."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1060,10 +1113,12 @@ variants:
     of: dead-3
     title:
       en: Mother of Osiris
+      pl: Matka Ozyrysa
     claims:
       - id: v-osiris-1
         text:
           en: "In late Egyptian texts, Budge writes, she was regarded as a mother of Osiris."
+          pl: "W późnych tekstach egipskich, pisze Budge, boginię uważano za matkę Ozyrysa."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1080,10 +1135,12 @@ variants:
     of: sobek
     title:
       en: Wife of Sobek
+      pl: Żona Sobka
     claims:
       - id: v-sobek-1
         text:
           en: "In a note Müller calls Neith the “wife or mother” of Sobek."
+          pl: "W przypisie Müller nazywa Neit „żoną lub matką” Sobka."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -1095,7 +1152,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:dd832e448fbad9a7
+          fingerprint: sha256:8d5012194ac064ef
         flags:
           - note: "The quoted words hold the spelling “Sobk”, which the page explains nowhere. Recommended, as on the page of Sobek: “In a note Müller calls Neith the “wife or mother” of Sobek.”"
             by: checker
@@ -1106,10 +1163,12 @@ variants:
     of: birth-7
     title:
       en: Mother of Amun-Ra
+      pl: Matka Amona-Ra
     claims:
       - id: v-amun-1
         text:
           en: "In texts quoted by the scholar Brugsch, Budge writes, [[amun|Amun-Ra]], the king of the gods, is her son."
+          pl: "W tekstach, które przytacza uczony Brugsch, pisze Budge, jej synem jest [[amun|Amon-Ra]], król bogów."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1130,6 +1189,7 @@ sections:
       - id: worship-1
         text:
           en: "Her oldest and most famous sanctuary, Budge writes, was at Sais."
+          pl: "Najstarsze i najsłynniejsze sanktuarium Neit, pisze Budge, znajdowało się w Sais."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1139,13 +1199,13 @@ sections:
             quotes:
               - text: "The most ancient and famous sanctuary of Net was at Sais"
         check:
-          verdict: partly
-          note: "Not carried for certain: that the city was also called the House of Neith. The page says “Sais, the capital of the fifth nome of Lower Egypt, which bore the name of Sapi-meht, and which was also called Het Net”; “which” can be the nome, whose name is Sapi on p. 30 of the same book. The rest is carried, but it is the judgement of Budge alone and he is not named (guide, sections 4.6 and 5). Advice: “Her oldest and most famous sanctuary, Budge writes, was at Sais.”, with the quote from p. 451 alone."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:bf7867de4d1f0ca0
+          fingerprint: sha256:324e1ae9d4b50dfa
       - id: worship-2
         text:
           en: "Herodotus writes that King Amasis built a gateway for her temple there, higher and larger than all before it."
+          pl: "Herodot pisze, że król Amazis zbudował dla jej tamtejszej świątyni bramę, wyższą i większą niż wszystkie wcześniejsze."
         cites:
           - source: herodotus
             passage: "2.174–175"
@@ -1167,7 +1227,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:c421d6e03e5da1d6
+          fingerprint: sha256:ea6ad0d871d6d4ff
         flags:
           - note: "The name Amasis comes from a quote out of chapter 2.174, but the citation gives 2.175 alone, where he is only “he”. Recommended: passage “2.174–175”, the scan page as it is."
             by: checker
@@ -1177,6 +1237,7 @@ sections:
       - id: worship-3
         text:
           en: "Amasis also brought there a chamber made of a single stone from the city of Elephantine; 2,000 men needed three years for it."
+          pl: "Amazis sprowadził tam też z miasta Elefantyny komnatę wykonaną z jednego kamienia; 2000 ludzi potrzebowało na to trzech lat."
         cites:
           - source: herodotus
             passage: "2.174–175"
@@ -1189,7 +1250,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:b5ee660e7612fe68
+          fingerprint: sha256:a1f321edc1fd4ca0
         flags:
           - note: "The name Amasis comes from a quote out of chapter 2.174, but the citation gives 2.175 alone. Recommended: passage “2.174–175”, the scan page as it is."
             by: checker
@@ -1204,6 +1265,7 @@ sections:
       - id: worship-4
         text:
           en: "The kings who came from the district of Sais, he writes, were buried inside her temple."
+          pl: "Królów, którzy pochodzili z okręgu Sais, pisze Herodot, chowano wewnątrz świątyni bogini."
         cites:
           - source: herodotus
             passage: "2.169"
@@ -1228,6 +1290,7 @@ sections:
       - id: worship-5
         text:
           en: "In Upper Egypt, Budge writes, she was worshipped chiefly at Esna, and shown with the head of a lioness painted green."
+          pl: "W Górnym Egipcie, pisze Budge, czczono ją głównie w Esnie i przedstawiano z głową lwicy pomalowaną na zielono."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1244,6 +1307,7 @@ sections:
       - id: worship-6
         text:
           en: "A title that she bore there says that she existed before anything else and created what exists."
+          pl: "Tytuł, który tam nosiła, mówi, że istniała przed wszystkim innym i stworzyła to, co istnieje."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1262,6 +1326,7 @@ sections:
       - id: worship-7
         text:
           en: "The people of Esna gave her the ram-headed god [[khnum|Khnum]] as husband, and she became the mother of Tutu, a form of the god [[shu|Shu]]."
+          pl: "Mieszkańcy Esny dali jej za męża [[khnum|Chnuma]], boga z głową barana, a bogini została matką Tutu, będącego postacią boga [[shu|Szu]]."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1275,7 +1340,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:4ee2dfab061a0a00
+          fingerprint: sha256:d1f76d458bf5296a
         flags:
           - note: "Tutu is named without a word on who that is (guide, section 3). Recommended: “The people of Esna gave her the ram-headed god [[khnum|Khnum]] as husband, and she became the mother of Tutu, a form of the god [[shu|Shu]].”, with the quote lengthened to “and the mother of Tutu, a form of the god Shu” (the cited page has it, broken over two lines)."
             by: checker
@@ -1287,6 +1352,7 @@ sections:
       - id: festivals-1
         text:
           en: "Herodotus names the assembly for her at Sais as the third of the solemn assemblies of the Egyptians."
+          pl: "Herodot wymienia zgromadzenie ku jej czci w Sais jako trzecie z uroczystych zgromadzeń Egipcjan."
         cites:
           - source: herodotus
             passage: "2.59"
@@ -1311,6 +1377,7 @@ sections:
       - id: festivals-2
         text:
           en: "On a certain night, he writes, everyone gathered there for the sacrifices lit many lamps around the houses."
+          pl: "W określoną noc, pisze Herodot, wszyscy, którzy zebrali się tam, by złożyć ofiary, zapalali wokół domów wiele lamp."
         cites:
           - source: herodotus
             passage: "2.62"
@@ -1325,6 +1392,7 @@ sections:
       - id: festivals-3
         text:
           en: "The lamps, saucers full of salt and oil, burned all night, and the festival was called the Lighting of Lamps."
+          pl: "Lampy, miseczki pełne soli i oliwy, paliły się przez całą noc, a święto nazywano Zapalaniem Lamp."
         cites:
           - source: herodotus
             passage: "2.62"
@@ -1341,6 +1409,7 @@ sections:
       - id: festivals-4
         text:
           en: "Those who had not come lit lamps too, so that they burned all over Egypt."
+          pl: "Ci, którzy nie przybyli, także zapalali lampy, tak że paliły się one w całym Egipcie."
         cites:
           - source: herodotus
             passage: "2.62"
@@ -1355,6 +1424,7 @@ sections:
       - id: festivals-5
         text:
           en: "On a round lake in her sanctuary, he writes, they showed by night the sufferings of one whom he will not name."
+          pl: "Na okrągłym jeziorze w sanktuarium bogini, pisze Herodot, przedstawiano nocą cierpienia kogoś, czyjego imienia nie chce on wymienić."
         cites:
           - source: herodotus
             passage: "2.170–171"
@@ -1382,6 +1452,7 @@ sections:
       - id: festivals-6
         text:
           en: "Budge thinks that these rites were held each year in memory of the death of Osiris."
+          pl: "Budge uważa, że obrzędy te odprawiano co roku na pamiątkę śmierci Ozyrysa."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1394,3 +1465,20 @@ sections:
           verdict: supported
           date: 2026-12-28
           fingerprint: sha256:cca8200b4569bbbb
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:ec6a8ea67abd10eba13434c072b51295a3d0b6bcad620934a95ecee79d5b5cc7
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:2800e8a66b084c46d552fbbaf71efb4cd27f27026904bfef672ac49b9654ccd4
+    of: sha256:a09a45aee9c584b59a1ec5c748bdc6dcbb90325080f6fd97bb7a2ca24f630d03
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:ec6a8ea67abd10eba13434c072b51295a3d0b6bcad620934a95ecee79d5b5cc7
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:2800e8a66b084c46d552fbbaf71efb4cd27f27026904bfef672ac49b9654ccd4

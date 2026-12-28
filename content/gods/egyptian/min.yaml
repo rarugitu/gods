@@ -5,6 +5,7 @@ pantheon: egyptian
 type: god
 name:
   en: Min
+  pl: Min
 original:
   text: Menu
   lang: egy-Latn
@@ -92,6 +93,7 @@ symbols:
   - id: feathers
     name:
       en: "Two tall feathers"
+      pl: dwa wysokie pióra
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -115,6 +117,7 @@ symbols:
   - id: whip
     name:
       en: "Whip"
+      pl: bicz
     cites:
       - source: mueller
         passage: "p. 138"
@@ -130,6 +133,7 @@ symbols:
   - id: grove
     name:
       en: "Grove of tall trees"
+      pl: gaj wysokich drzew
     cites:
       - source: mueller
         passage: "p. 138"
@@ -150,6 +154,7 @@ symbols:
   - id: bull
     name:
       en: "Bull"
+      pl: byk
     cites:
       - source: mueller
         passage: "p. 139"
@@ -172,6 +177,7 @@ relatives:
     kind: parent
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     oneSided: The page of Osiris was approved before this page was written.
     cites:
@@ -206,6 +212,7 @@ relatives:
     kind: parent
     name:
       en: Isis
+      pl: Izyda
     ref: isis
     oneSided: The page of Isis was approved before this page was written.
     cites:
@@ -224,6 +231,7 @@ relatives:
     kind: parent
     name:
       en: Ra
+      pl: Ra
     ref: ra
     variant: v-ra
     oneSided: The page of Ra was approved before this page was written.
@@ -249,6 +257,7 @@ relatives:
     kind: parent
     name:
       en: Shu
+      pl: Szu
     ref: shu
     variant: v-shu
     oneSided: The page of Shu was approved before this page recorded the relation.
@@ -260,10 +269,15 @@ relatives:
         quotes:
           - text: "regards him as son of the sun (or of Osiris and Isis, or of Shu)"
           - text: 'whence "Min, fair of face,"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e6500cf46ae9a7fc
   - id: usret
     kind: parent
     name:
       en: Usret
+      pl: Usret
     ref: usret
     variant: v-usret
     cites:
@@ -282,6 +296,7 @@ relatives:
     kind: counterpart
     name:
       en: Pan
+      pl: Pan
     ref: greek/pan
     oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
@@ -302,6 +317,7 @@ summary:
   - id: summary-1
     text:
       en: "Min, the scholar Müller writes, is one of the oldest gods of Egypt and was worshipped at many places in Upper Egypt."
+      pl: "Min, pisze uczony Müller, jest jednym z najstarszych bogów Egiptu, a czczono go w wielu miejscach w Górnym Egipcie."
     cites:
       - source: mueller
         passage: "p. 137"
@@ -316,6 +332,7 @@ summary:
   - id: summary-2
     text:
       en: "Another scholar, Budge, calls him the god of the reproductive powers of nature."
+      pl: "Inny uczony, Budge, nazywa go bogiem sił rozrodczych natury."
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -331,6 +348,7 @@ summary:
   - id: summary-3
     text:
       en: "The *Book of the Dead* explains him as [[horus|Horus]], the avenger of his father [[osiris|Osiris]]."
+      pl: "*Księga Umarłych* objaśnia Mina jako [[horus|Horusa]], mściciela swojego ojca [[osiris|Ozyrysa]]."
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -355,6 +373,7 @@ summary:
   - id: summary-4
     text:
       en: "His chief places, Müller writes, were Chemmis and Koptos; at his festivals people of the desert climbed poles in a contest."
+      pl: "Głównymi miejscami jego kultu, pisze Müller, były Chemmis i Koptos; podczas świąt Mina ludzie z pustyni wspinali się w zawodach na słupy."
     cites:
       - source: mueller
         passage: "p. 137–138"
@@ -372,18 +391,19 @@ summary:
           - text: "BARBARIANS OF THE DESERT CLIMB-"
             page: 168
     check:
-      verdict: partly
-      note: "The lines say that the special sites of his cult were at Chemmis and at Koptos. That the two were cities is not in them. Drop 'the cities of'. The rest is carried."
+      verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:6c41621c5373b068
+      fingerprint: sha256:605d563816be4d1d
 myths:
   - id: feathers-of-min
     title:
       en: "The god with two feathers"
+      pl: Bóg z dwoma piórami
     claims:
       - id: feathers-1
         text:
           en: "In the *Book of the Dead* the dead person says that he is the god Min in his coming forth."
+          pl: "W *Księdze Umarłych* zmarły mówi, że jest bogiem Minem w chwili jego wyjścia."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -395,6 +415,9 @@ myths:
                 shown:
                   en:
                     text: "I am the god [Min] in his coming forth; may his two plumes be set upon my head for me"
+                  pl:
+                    text: "Jestem bogiem [Minem] w chwili jego wyjścia; niech jego dwa pióra zostaną umieszczone dla mnie na mojej głowie"
+                    ours: true
           - source: book-of-the-dead
             work: chapters
             passage: "17 p. 96"
@@ -416,6 +439,7 @@ myths:
       - id: feathers-2
         text:
           en: "He asks that the god’s two plumes be set upon his own head."
+          pl: "Prosi, by na jego własnej głowie umieszczono dwa pióra boga."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -431,6 +455,7 @@ myths:
       - id: feathers-3
         text:
           en: "The text then explains that Min is [[horus|Horus]], the avenger of his father, and that his coming forth is his birth."
+          pl: "Tekst objaśnia potem, że Min to [[horus|Horus]], mściciel swojego ojca, a wyjście boga to jego narodziny."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -446,6 +471,7 @@ myths:
       - id: feathers-4
         text:
           en: "The plumes, it says, are [[isis|Isis]] and [[nephthys|Nephthys]], who set themselves on his head as his protectors."
+          pl: "Pióra, mówi tekst, to [[isis|Izyda]] i [[nephthys|Neftyda]], które zajmują miejsce na głowie boga jako jego opiekunki."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -461,6 +487,7 @@ myths:
       - id: feathers-5
         text:
           en: "Others, it adds, take them for two great serpents on the head of the god [[atum|Atum]], or for Min’s own eyes."
+          pl: "Inni, dodaje tekst, uważają pióra za dwa wielkie węże na głowie boga [[atum|Atuma]] albo za oczy samego Mina."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -490,6 +517,7 @@ myths:
       - id: feathers-6
         text:
           en: "The dead man Auf-ankh joins the two names and calls himself Min-Horus, the heir of his father [[osiris|Osiris]]."
+          pl: "Zmarły Auf-anch łączy oba imiona i nazywa siebie Minem-Horusem, dziedzicem swojego ojca [[osiris|Ozyrysa]]."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -512,6 +540,7 @@ myths:
       - id: feathers-7
         text:
           en: "Plutarch, a Greek writer, says that the Egyptians usually call Horus also Min, a name he explains as “being seen”."
+          pl: "Grecki pisarz Plutarch mówi, że Egipcjanie zwykle nazywają Horusa także Minem, a imię to objaśnia jako „widziany”."
         cites:
           - source: isis-and-osiris
             passage: "56"
@@ -526,6 +555,7 @@ myths:
       - id: feathers-8
         text:
           en: "Later, Müller writes, Min was identified with Osiris too, and so was called a god of the harvest."
+          pl: "Później, pisze Müller, Mina utożsamiano także z Ozyrysem i dlatego nazywano go bogiem żniw."
         cites:
           - source: mueller
             passage: "p. 139"
@@ -542,10 +572,12 @@ myths:
   - id: dead
     title:
       en: "Min, the dead and the sick"
+      pl: "Min, zmarli i chorzy"
     claims:
       - id: dead-1
         text:
           en: "In a chapter on the funeral bed, the dead Nefer-uben-f is told that Min of Koptos has set him in order."
+          pl: "W rozdziale o łożu pogrzebowym zmarły Nefer-uben-f słyszy, że Min z Koptos doprowadził go do ładu."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -568,6 +600,7 @@ myths:
       - id: dead-2
         text:
           en: "The gods of the shrine, the text goes on, praise the dead man."
+          pl: "Bogowie sanktuarium, mówi dalej tekst, wysławiają zmarłego."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -583,6 +616,7 @@ myths:
       - id: dead-3
         text:
           en: "At the judgment of the dead, a dead person tells one god, from the temple of Min, that he has not sinned against purity."
+          pl: "Podczas sądu nad zmarłymi pewien zmarły mówi jednemu z bogów, temu ze świątyni Mina, że nie zgrzeszył przeciw czystości."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -608,6 +642,7 @@ myths:
       - id: dead-4
         text:
           en: "An Egyptian spell against poison calls on Min, the lord of Koptos, to give air to the sufferer."
+          pl: "Egipskie zaklęcie przeciw jadowi wzywa Mina, pana Koptos, by dał cierpiącemu powietrze."
         cites:
           - source: legends-of-the-gods
             passage: "p. 169"
@@ -623,6 +658,7 @@ myths:
       - id: dead-5
         text:
           en: "In return, it promises, air shall be given to the god."
+          pl: "W zamian, obiecuje zaklęcie, powietrze zostanie dane bogu."
         cites:
           - source: legends-of-the-gods
             passage: "p. 169"
@@ -637,10 +673,12 @@ myths:
   - id: images
     title:
       en: "Statues and pictures of Min"
+      pl: Posągi i wizerunki Mina
     claims:
       - id: images-1
         text:
           en: "The oldest statues of Min, Müller writes, are prehistoric and show him standing, with a whip in his hanging right hand."
+          pl: "Najstarsze posągi Mina, pisze Müller, pochodzą z czasów prehistorycznych i przedstawiają boga stojącego, z biczem w opuszczonej prawej ręce."
         cites:
           - source: mueller
             passage: "p. 138"
@@ -657,6 +695,7 @@ myths:
       - id: images-2
         text:
           en: "Their backs are decorated with animals of the sea and of the desert."
+          pl: "Plecy tych posągów zdobią zwierzęta morskie i pustynne."
         cites:
           - source: mueller
             passage: "p. 138"
@@ -672,6 +711,7 @@ myths:
       - id: images-3
         text:
           en: "In later pictures he lifts the whip in his right hand and wears high feathers on his head."
+          pl: "Na późniejszych wizerunkach Min wznosi bicz w prawej ręce i nosi na głowie wysokie pióra."
         cites:
           - source: mueller
             passage: "p. 138"
@@ -687,6 +727,7 @@ myths:
       - id: images-4
         text:
           en: "His colour was at first black."
+          pl: "Początkowo miał barwę czarną."
         cites:
           - source: mueller
             passage: "p. 138"
@@ -701,6 +742,7 @@ myths:
       - id: images-5
         text:
           en: "Behind him stands his chapel, or a grove of tall trees, generally three."
+          pl: "Za bogiem stoi jego kaplica albo gaj wysokich drzew, zwykle trzech."
         cites:
           - source: mueller
             passage: "p. 138"
@@ -715,6 +757,7 @@ myths:
       - id: images-6
         text:
           en: "Budge calls him the god of generation, and notes that his pictures generally show this in the form of his body."
+          pl: "Budge nazywa Mina bogiem płodzenia i odnotowuje, że wizerunki boga zwykle pokazują to w kształcie jego ciała."
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -730,6 +773,7 @@ myths:
       - id: images-7
         text:
           en: "The earliest statues of [[amun|Amun]], Müller writes, exactly imitated those of Min, and he takes Amun for a local form of him."
+          pl: "Najdawniejsze posągi [[amun|Amona]], pisze Müller, dokładnie naśladowały posągi Mina, a samego Amona uczony uważa za miejscową postać Mina."
         cites:
           - source: mueller
             passage: "p. 129"
@@ -746,6 +790,7 @@ myths:
       - id: images-8
         text:
           en: "A hymn to Amun-Ra greets “Min-Amon”; this part, Müller explains, was first in praise of Min and describes the ancient statue of Min of Koptos."
+          pl: "Hymn do Amona-Ra pozdrawia „Mina-Amona”; ta część, wyjaśnia Müller, pierwotnie wysławiała Mina i opisuje starożytny posąg Mina z Koptos."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -771,16 +816,22 @@ myths:
                       Fair of face,
                       Lord of the crown,
                       With high feathers!
+                  pl:
+                    text: |-
+                      O pięknym obliczu,
+                      Panie korony,
+                      O wysokich piórach!
+                    ours: true
               - text: "the hymn merely describes the incredibly old statue of the god Min of Koptos"
                 page: 271
         check:
-          verdict: partly
-          note: "Müller says that the hymn describes the incredibly old statue of the god Min of Koptos. He does not say that the statue stood at Koptos. Wanted: his ancient statue, or the ancient statue of Min of Koptos. The rest is carried."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:f596767e4b08eb2b
+          fingerprint: sha256:45f5a939830adb3e
       - id: images-9
         text:
           en: "On a carved stone in the British Museum, Budge writes, he appears beside the goddess Qetesh, who stands on a lion."
+          pl: "Na rzeźbionym kamieniu w Muzeum Brytyjskim, pisze Budge, Min widnieje obok bogini Kadesz, która stoi na lwie."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -798,10 +849,12 @@ myths:
   - id: journey
     title:
       en: "With Osiris through the world"
+      pl: Z Ozyrysem przez świat
     claims:
       - id: journey-1
         text:
           en: "The Greeks, Müller writes, identified Min with their shepherd god [[greek/pan|Pan]]."
+          pl: "Grecy, pisze Müller, utożsamiali Mina ze swoim bogiem pasterzy, [[greek/pan|Panem]]."
         cites:
           - source: mueller
             passage: "p. 139"
@@ -817,6 +870,7 @@ myths:
       - id: journey-2
         text:
           en: "Diodorus, a Greek writer, tells that [[osiris|Osiris]] sets out from Egypt to teach men to plant vines and to sow wheat and barley."
+          pl: "Grecki pisarz Diodor opowiada, że [[osiris|Ozyrys]] wyrusza z Egiptu, by nauczyć ludzi sadzić winorośl oraz siać pszenicę i jęczmień."
         cites:
           - source: diodorus
             passage: "1 p. 23–24"
@@ -836,6 +890,7 @@ myths:
       - id: journey-3
         text:
           en: "Min, for whom Diodorus uses the Greek name, goes with him as a companion."
+          pl: "Min, dla którego Diodor używa greckiego imienia, idzie z Ozyrysem jako towarzysz."
         cites:
           - source: diodorus
             passage: "1 p. 24"
@@ -858,6 +913,7 @@ myths:
       - id: journey-4
         text:
           en: "The Egyptians, he adds, named the city of Chemmis after this god."
+          pl: "Egipcjanie, dodaje Diodor, nazwali miasto Chemmis od imienia tego boga."
         cites:
           - source: diodorus
             passage: "1 p. 24"
@@ -880,11 +936,13 @@ variants:
     of: osiris
     title:
       en: "Child of the White Shat"
+      pl: Dziecko Białego Shat
     noRelative: "The text names an animal that no other listed book explains, not a god of the family."
     claims:
       - id: v-shat-1
         text:
           en: "The spell against poison calls Min the child of the “White Shat” in [[glossary:heliopolis|Heliopolis]]."
+          pl: "Zaklęcie przeciw jadowi nazywa Mina dzieckiem „Białego Shat” z [[glossary:heliopolis|Heliopolis]]."
         cites:
           - source: legends-of-the-gods
             passage: "p. 169"
@@ -895,7 +953,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:5a6b55d0f93c2168
+          fingerprint: sha256:62cb2e42da4bfd49
         flags:
           - note: "In the sentence 'which' stands next to Heliopolis, so that it reads as if Budge took the city for an animal. Recommendation: make two sentences, the first ending with Heliopolis, the second saying that Budge takes the Shat for perhaps an animal like the lynx."
             by: checker
@@ -905,6 +963,7 @@ variants:
       - id: v-shat-2
         text:
           en: "Budge takes this Shat for perhaps an animal like the lynx."
+          pl: "Budge uważa, że ten Shat to być może zwierzę podobne do rysia."
         cites:
           - source: legends-of-the-gods
             passage: "p. 169"
@@ -919,14 +978,20 @@ variants:
             pages: [294]
             quotes:
               - text: "Perhaps an animal of the Lynx class"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8e071eec23259a34
   - id: v-ra
     of: osiris
     title:
       en: "Son of the sun"
+      pl: Syn słońca
     claims:
       - id: v-ra-1
         text:
           en: "Tradition, Müller writes, also regards Min as a son of the sun, the god [[ra|Ra]]."
+          pl: "Tradycja, pisze Müller, uważa Mina także za syna słońca, czyli boga [[ra|Ra]]."
         cites:
           - source: mueller
             passage: "p. 100"
@@ -949,10 +1014,12 @@ variants:
     of: osiris
     title:
       en: "Son of Shu"
+      pl: Syn Szu
     claims:
       - id: v-shu-1
         text:
           en: "Another version in Müller makes Min a son of the god [[shu|Shu]]."
+          pl: "Inna wersja, którą podaje Müller, czyni Mina synem boga [[shu|Szu]]."
         cites:
           - source: mueller
             passage: "p. 139"
@@ -961,14 +1028,20 @@ variants:
             quotes:
               - text: "regards him as son of the sun (or of Osiris and Isis, or of Shu)"
               - text: 'whence "Min, fair of face,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b674dc073a0e1b39
   - id: v-usret
     of: isis
     title:
       en: "Usret as his mother"
+      pl: Usret jako matka Mina
     claims:
       - id: v-usret-1
         text:
           en: "The goddess Usret, Müller notes, is once called “mother of Min”."
+          pl: "Boginię Usret, odnotowuje Müller, nazwano raz „matką Mina”."
         cites:
           - source: mueller
             passage: "p. 151"
@@ -985,11 +1058,13 @@ variants:
     of: feathers-1
     title:
       en: "A form of Amun"
+      pl: Postać Amona
     noRelative: "The version is about the name of the god, not about his family."
     claims:
       - id: v-amun-1
         text:
           en: "The translator Renouf denies that there is such a god as Min, except as a short, perhaps older, way of writing Amun."
+          pl: "Tłumacz Renouf zaprzecza, by istniał taki bóg jak Min, chyba że jako skrócony, być może starszy, zapis imienia Amon."
         cites:
           - source: edition-notes
             work: book-of-the-dead-renouf
@@ -1000,16 +1075,16 @@ variants:
               - text: "is of course the ithyphallic Amon"
               - text: "There is no such god as Min or Mitiu, except as an abbreviated (or perhaps primitive)"
         check:
-          verdict: partly
-          note: "Renouf writes that there is no such god as Min, except as an abbreviated (or perhaps primitive) way of writing Amon. The words 'at all' go beyond his 'except', and the second possibility, that the short form is perhaps the older one, is left out."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:c6fc820791b4cc34
+          fingerprint: sha256:bf5faf979ea57771
 sections:
   - kind: worship
     claims:
       - id: worship-1
         text:
           en: "The chief places of his worship, Müller writes, were Chemmis, today Akhmim, and Koptos, where the most important road to the Red Sea begins."
+          pl: "Głównymi miejscami jego kultu, pisze Müller, były Chemmis, dzisiejszy Achmim, i Koptos, gdzie zaczyna się najważniejsza droga do Morza Czerwonego."
         cites:
           - source: mueller
             passage: "p. 137–138"
@@ -1027,6 +1102,7 @@ sections:
       - id: worship-2
         text:
           en: "He was therefore called patron of the people of the eastern desert, and even of lands farther south, such as Punt, the coast of incense."
+          pl: "Dlatego nazywano go patronem mieszkańców wschodniej pustyni, a nawet krain położonych dalej na południe, takich jak Punt, wybrzeże kadzidła."
         cites:
           - source: mueller
             passage: "p. 138"
@@ -1042,6 +1118,7 @@ sections:
       - id: worship-3
         text:
           en: "His sign, Müller adds, looks somewhat like a thunderbolt or a double harpoon and was widespread in Upper Egypt in prehistoric times."
+          pl: "Jego znak, dodaje Müller, wygląda trochę jak piorun albo podwójny harpun i w czasach prehistorycznych był rozpowszechniony w Górnym Egipcie."
         cites:
           - source: mueller
             passage: "p. 137"
@@ -1056,6 +1133,7 @@ sections:
       - id: worship-4
         text:
           en: "The Egyptians, Diodorus writes, set up images and statues of Min in every temple."
+          pl: "Egipcjanie, pisze Diodor, ustawiali wizerunki i posągi Mina w każdej świątyni."
         cites:
           - source: diodorus
             passage: "1 p. 24"
@@ -1077,6 +1155,7 @@ sections:
       - id: worship-5
         text:
           en: "King Usertsen danced before Min, Budge writes; other kings, too, danced before a god in order to please him."
+          pl: "Król Usertsen tańczył przed Minem, pisze Budge; także inni królowie tańczyli przed którymś z bogów, by sprawić mu przyjemność."
         cites:
           - source: edition-notes
             work: book-of-the-dead-1
@@ -1092,6 +1171,7 @@ sections:
       - id: worship-6
         text:
           en: "His sacred animal, Müller writes, was a bull, perhaps a white one, of which little is known."
+          pl: "Jego świętym zwierzęciem, pisze Müller, był byk, być może biały, o którym niewiele wiadomo."
         cites:
           - source: mueller
             passage: "p. 139"
@@ -1115,6 +1195,7 @@ sections:
       - id: festivals-1
         text:
           en: "People of the desert came to the festivals of Min, Müller writes, for a strange ceremony: a contest in climbing poles."
+          pl: "Na święta Mina, pisze Müller, przybywali ludzie z pustyni, by odprawić osobliwy obrzęd: zawody we wspinaniu się na słupy."
         cites:
           - source: mueller
             passage: "p. 138"
@@ -1131,6 +1212,7 @@ sections:
       - id: festivals-2
         text:
           en: "A picture in his book shows them on the poles in front of the god."
+          pl: "Ilustracja w książce Müllera pokazuje tych ludzi na słupach, przed bogiem."
         cites:
           - source: mueller
             passage: "p. 138"
@@ -1146,6 +1228,7 @@ sections:
       - id: festivals-3
         text:
           en: "Later, he thinks, the rite was understood partly as a pilgrimage to the god’s chapel on a high rock."
+          pl: "Później, sądzi Müller, obrzęd ten rozumiano po części jako pielgrzymkę do kaplicy boga na wysokiej skale."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -1161,6 +1244,7 @@ sections:
       - id: festivals-4
         text:
           en: "Partly, too, it was seen as a symbolic striving for wealth and honour from him."
+          pl: "Po części widziano w nim także symboliczne dążenie do bogactwa i zaszczytów, których udziela bóg."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -1170,13 +1254,13 @@ sections:
             quotes:
               - text: "partly as a symbolic striving after wealth and honour from the divinity"
         check:
-          verdict: partly
-          note: "Müller calls it a symbolic striving after wealth and honour. The word 'symbolic' is missing, and without it the climbers strive for wealth itself."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:175ca5905b513fff
+          fingerprint: sha256:b22f463a87c4ff97
       - id: festivals-5
         text:
           en: "The earliest pictures of the ceremony, he adds, contain no such ideas."
+          pl: "Najdawniejsze wizerunki tego obrzędu, dodaje Müller, nie zawierają takich myśli."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -1193,6 +1277,7 @@ sections:
       - id: festivals-6
         text:
           en: "In a list of the gods of the months that Budge prints, the fifth month belongs to Min."
+          pl: "W spisie bogów miesięcy, który zamieszcza Budge, piąty miesiąc należy do Mina."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1219,3 +1304,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "Accepted as recommended: the nine sentences and the four blocks stay (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:705b3f81c234aa191ecf2de0514c7d13e887195e1e332a161ea8689ec72566bd
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:87a0896468be1d0936d03c28c9c1da6acb314c36721813488234136616f06e63
+    of: sha256:e0812b77077d009e26215902e875d37f70405daabfb4d0d075c10ffab03dc9d6
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:705b3f81c234aa191ecf2de0514c7d13e887195e1e332a161ea8689ec72566bd
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:87a0896468be1d0936d03c28c9c1da6acb314c36721813488234136616f06e63
