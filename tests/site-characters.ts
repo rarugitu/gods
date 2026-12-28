@@ -27,11 +27,13 @@ export function mainNames(): { headings: string[]; originals: string[] } {
     .filter((line) => /^\| `[a-z-]+` \|/.test(line))
     .map((line) => line.split("|").map((cell) => cell.trim()));
   // "Posejdon (Posejdona)" holds the genitive, "Ζεύς (`iliad`)" the source.
+  const name = (cell: string | undefined) =>
+    (cell ?? "").replace(/ *\(.*$/, "");
   const word = (cell: string | undefined) =>
     (cell ?? "").replace(/[ (].*$/, "");
   return {
     headings: [
-      ...new Set(rows.flatMap((cells) => [word(cells[2]), word(cells[3])])),
+      ...new Set(rows.flatMap((cells) => [name(cells[2]), name(cells[3])])),
     ],
     originals: [...new Set(rows.map((cells) => word(cells[4])))],
   };

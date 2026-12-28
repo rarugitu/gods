@@ -212,6 +212,8 @@ export const GLOSSARY_SEGMENT = "glossary";
 export const SOURCES_SEGMENT = "sources";
 /** The same of the page the quizzes start from; each has its page below it. */
 export const QUIZ_SEGMENT = "quiz";
+/** The address of Compare, after the language. */
+export const COMPARE_SEGMENT = "compare";
 
 /**
  * Ids the layout uses in every page (src/layouts/Base.astro). A glossary
@@ -231,6 +233,7 @@ export const OWN_ADDRESSES: ReadonlyMap<string, string> = new Map([
   [BROWSE_SEGMENT, "the list of all gods"],
   [SEARCH_SEGMENT, "the search"],
   [QUIZ_SEGMENT, "the quizzes"],
+  [COMPARE_SEGMENT, "the comparison"],
 ]);
 
 export const DATA_DIR = "data";

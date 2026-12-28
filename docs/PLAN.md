@@ -1,6 +1,6 @@
 # Build plan: Numina, built by AI agents
 
-Status: 2026-12-25. Phase 1 is built (M0 to M6) and has the owner's final yes (decision 10 in section 12); section 6 shows each task's status. Phase 1b, the Egyptian gods, is done and public too. Open: task D1 on 1 January 2027
+Status: 2026-12-28. Phases 1, 1b, 2 and 3 are public: 100 gods and groups, family trees, Compare and five quizzes. Open: the findings of the audit P2.4 are being settled; task P3.7 (questions for the 44 new pages, audit); task D1 on 1 January 2027
 
 This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phases 1 and 1b are planned in detail; phases 2 and 3 are outlined. The plan contains no code.
 

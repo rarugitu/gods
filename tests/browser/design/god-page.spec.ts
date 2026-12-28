@@ -124,7 +124,8 @@ for (const width of [320, 390, 960, 1280]) {
           const lines = new Set(
             [...range.getClientRects()].map((line) => line.top),
           ).size;
-          return lines === 1 &&
+          // "Lares and Penates" may break between its words, no word may.
+          return lines <= name.split(" ").length &&
             text.right <= box.right + 0.5 &&
             text.right <= document.documentElement.clientWidth
             ? []

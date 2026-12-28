@@ -1,6 +1,6 @@
 # Name map
 
-How each of the 100 gods and groups of the site is named in each source: the 56 of phases 1 and 1b, and the 44 of phase 3, whose pages are still to be written. The Harvester uses it to collect every passage about a god: it searches a source for the forms that the map lists for the god, and reads what it finds.
+How each of the 100 gods and groups of the site is named in each source: the 56 of phases 1 and 1b, and the 44 of phase 3. The Harvester uses it to collect every passage about a god: it searches a source for the forms that the map lists for the god, and reads what it finds.
 
 The map records what a book prints, not what a god is usually called. Dmochowski's *Iliada* calls Zeus "Jowisz" on every page; Siemieński's *Odyseja* calls him "Zews" and "Kronion". A form is in the map for a source only when it was found in the stored text of that source and read in context.
 

@@ -1892,7 +1892,14 @@ test("plain pages are checked", () => {
   ]);
 
   // The addresses of the pages the site makes itself.
-  for (const id of ["glossary", "sources", "gods", "search", "quiz"]) {
+  for (const id of [
+    "glossary",
+    "sources",
+    "gods",
+    "search",
+    "quiz",
+    "compare",
+  ]) {
     const own = copyOfSample();
     cpSync(
       join(own, "content/pages/about.yaml"),

@@ -13,6 +13,10 @@
 //                approved introduction to a pantheon that has no public page
 //   sources-unapproved   the same, but the page of the sources is approved in
 //                English only: it is not there, and nothing leads to it
+//   family       public build, released: true, of the fixture with a kind of
+//                union and a list of people nobody has approved: there is a
+//                family tree, and no word of that list is in it
+//   family-draft the draft build of the same: there the tree shows them
 //   draft        draft build of the fixture with one stale approval laid
 //                over it, and that page of the sources: every page, the
 //                banner exactly on the drafts
@@ -74,6 +78,7 @@ import { checkSourcesPage, diedWords } from "./sources-page.ts";
 export const FIXTURE = "tests/fixtures/site-content";
 export const STALE_OVERLAY = "tests/fixtures/site-content-stale";
 export const INTRO_OVERLAY = "tests/fixtures/site-content-intro-only";
+export const FAMILY_OVERLAY = "tests/fixtures/site-content-family";
 /** Where the builds of this check go. The browser tests open `draft`. */
 export const OUT = "dist-check";
 
@@ -348,6 +353,21 @@ const INTRO_ONLY_LINKS = [
   "/en/glossary/",
   "/pl/sources/",
   "/pl/glossary/",
+];
+/**
+ * The fixture with tests/fixtures/site-content-family laid over it: the page
+ * of Testus tells of a parent, so there is a family tree. The list of people
+ * is not approved; it alone tells who the father of Nulla is.
+ */
+const FAMILY_PAGES = [
+  ...RELEASED_PAGES,
+  ...inLanguages(["testian/family-tree/"]),
+].sort();
+const FAMILY_TREE = "testian/family-tree/index.html";
+const UNSEEN_PEOPLE = [
+  "The Unseen Elder",
+  "Niewidziany Starzec",
+  "An invented reason that no page of the site may print",
 ];
 /** Texts of the page of the sources that stand nowhere else in the fixture. */
 const SOURCES_WORDS = [
@@ -825,6 +845,75 @@ async function main(): Promise<number> {
       ).map((path) => `${directory}/404.html has no link to ${path}`),
     );
   }
+
+  // (b2) After the release, with a family tree and an unapproved list of the
+  // people without a page.
+  console.log(
+    "\nPublic build, released: true, with a family tree and a list of people nobody has approved",
+  );
+  const familyRoot = fixtureCopy("family", (root) => {
+    cpSync(FAMILY_OVERLAY, root, { recursive: true });
+  });
+  const familyModel = loadContent(familyRoot);
+  const family = build("family", {
+    released: "true",
+    contentRoot: familyRoot,
+  });
+  findings.group("it builds", built(family));
+  if (family.status === 0) {
+    const directory = family.directory;
+    findings.group("the family tree is there, and names who the page names", [
+      ...sameList("page", filesOf(directory).pages, FAMILY_PAGES),
+      ...["en", "pl"]
+        .map((lang) => join(directory, lang, FAMILY_TREE))
+        .filter(
+          (path) =>
+            !existsSync(path) || !readFileSync(path, "utf8").includes("Nulla"),
+        )
+        .map((path) => `${path} does not name Nulla`),
+    ]);
+    findings.group(
+      "no word of the unapproved list of people is in it",
+      filesWith(directory, UNSEEN_PEOPLE),
+    );
+    findings.group("the generic rules hold", [
+      ...builtProblems(
+        directory,
+        (
+          await checkReleased(
+            directory,
+            familyModel,
+            publicCheckOptions(familyModel),
+          )
+        ).problems,
+      ),
+      ...linksAndRequests(directory),
+    ]);
+  }
+  const familyDraft = build("family-draft", {
+    mode: "draft",
+    contentRoot: familyRoot,
+  });
+  findings.group("the draft build shows them in the tree, as a draft", [
+    ...built(familyDraft),
+    ...(familyDraft.status === 0
+      ? (
+          [
+            ["en", "The Unseen Elder"],
+            ["pl", "Niewidziany Starzec"],
+          ] as const
+        ).flatMap(([lang, words]) => {
+          const path = join(familyDraft.directory, lang, FAMILY_TREE);
+          const source = existsSync(path) ? readFileSync(path, "utf8") : "";
+          return [
+            ...(source.includes(words) ? [] : [`${path} lacks "${words}"`]),
+            ...(draftMarksOf(source).banner
+              ? []
+              : [`${path} carries no draft banner`]),
+          ];
+        })
+      : []),
+  ]);
 
   // (b3) After the release, with a page of the sources that is not approved
   // in every language: its texts are like those of any other page.
