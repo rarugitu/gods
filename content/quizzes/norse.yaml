@@ -1098,20 +1098,496 @@ questions:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:1df02b7277154468
+
+  - id: baldr-slayer
+    about: [norse/hod]
+    level: easy
+    text:
+      en: "Which blind god kills Baldr?"
+      pl: "Który niewidomy bóg zabija Baldura?"
+    options:
+      - id: ull
+        text: { en: "Ull", pl: "Ull" }
+      - id: honir
+        text: { en: "Honir", pl: "Honir" }
+      - id: bragi
+        text: { en: "Bragi", pl: "Bragi" }
+      - id: hod
+        right: true
+        text: { en: "Hod", pl: "Hod" }
+    explanation:
+      en: "[[norse/hod|Hod]] cannot see where his brother Baldr stands, and Loki guides him when he shoots."
+      pl: "[[norse/hod|Hod]] nie widzi, gdzie stoi jego brat Baldur, a gdy strzela, kieruje nim Loki."
+    from:
+      - page: norse/hod
+        statement: name-1
+      - page: norse/hod
+        statement: s3
+      - page: norse/hod
+        statement: shot-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:435698b91eb66986
+
+  - id: fenrir-slayer
+    about: [norse/vidar]
+    level: easy
+    text:
+      en: "Which son of Odin kills the wolf Fenrir to avenge his father?"
+      pl: "Który syn Odyna zabija wilka Fenrira, by pomścić ojca?"
+    options:
+      - id: baldr
+        text: { en: "Baldr", pl: "Baldur" }
+      - id: vidar
+        right: true
+        text: { en: "Vidar", pl: "Widar" }
+      - id: vali
+        text: { en: "Vali", pl: "Wali" }
+      - id: bragi
+        text: { en: "Bragi", pl: "Bragi" }
+    explanation:
+      en: "In the last battle Fenrir swallows Odin, and [[norse/vidar|Vidar]], the silent god, turns on the wolf at once."
+      pl: "W ostatniej bitwie Fenrir połyka Odyna, a [[norse/vidar|Widar]], milczący bóg, natychmiast rzuca się na wilka."
+    from:
+      - page: norse/vidar
+        statement: s1
+      - page: norse/vidar
+        statement: s3
+      - page: norse/vidar
+        statement: revenge-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f1a157892d5aff68
+
+  - id: drink-in-valhalla
+    about: [norse/valkyries]
+    level: easy
+    text:
+      en: "Who carry the drink round in Valhalla, the hall of Odin?"
+      pl: "Kto roznosi napoje w Walhalli, dworze Odyna?"
+    options:
+      - id: valkyries
+        right: true
+        text: { en: "The Valkyries", pl: "Walkirie" }
+      - id: vanir
+        text: { en: "The Vanir", pl: "Wanowie" }
+      - id: daughters-of-aegir
+        text: { en: "The daughters of Aegir", pl: "Córki Aegira" }
+      - id: light-elves
+        text: { en: "The light elves", pl: "Jasne elfy" }
+    explanation:
+      en: "The [[norse/valkyries|Valkyries]] wait at table in [[glossary:valhalla|Valhalla]] and pass the ale-horns; Odin also sends them to every battle."
+      pl: "[[norse/valkyries|Walkirie]] usługują przy stole w [[glossary:valhalla|Walhalli]] i podają rogi z piwem; Odyn posyła je też na każdą bitwę."
+    from:
+      - page: norse/valkyries
+        statement: s3
+      - page: norse/valkyries
+        statement: choosers-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f3774f8527620cdc
+
+  - id: ran-catches
+    about: [norse/aegir-and-ran]
+    level: easy
+    text:
+      en: "With what does Ran catch everyone who dies at sea?"
+      pl: "Czym Ran chwyta każdego, kto ginie na morzu?"
+    options:
+      - id: hook
+        text: { en: "A hook", pl: "Hakiem" }
+      - id: rope
+        text: { en: "A rope", pl: "Liną" }
+      - id: net
+        right: true
+        text: { en: "A net", pl: "Siecią" }
+      - id: chain
+        text: { en: "A chain", pl: "Łańcuchem" }
+    explanation:
+      en: "[[norse/aegir-and-ran|Ran]] is the goddess of the sea and the wife of Aegir; the gods learn of her net at a feast in his hall."
+      pl: "[[norse/aegir-and-ran|Ran]] jest boginią morza i żoną Aegira; bogowie dowiadują się o jej sieci podczas uczty w jego dworze."
+    from:
+      - page: norse/aegir-and-ran
+        statement: s4
+      - page: norse/aegir-and-ran
+        statement: ran-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9d670d9a9b98fd04
+
+  - id: norns-sprinkle-tree
+    about: [norse/norns]
+    level: easy
+    text:
+      en: "With what do the Norns sprinkle the ash Yggdrasil every day?"
+      pl: "Czym Norny codziennie skrapiają jesion Yggdrasil?"
+    options:
+      - id: mead
+        text: { en: "Mead", pl: "Miodem pitnym" }
+      - id: water
+        right: true
+        text: { en: "Water", pl: "Wodą" }
+      - id: milk
+        text: { en: "Milk", pl: "Mlekiem" }
+      - id: ale
+        text: { en: "Ale", pl: "Piwem" }
+    explanation:
+      en: "The [[norse/norns|Norns]] take the water from Urd's well, so that the branches of [[glossary:yggdrasil|Yggdrasil]] do not wither."
+      pl: "[[norse/norns|Norny]] biorą wodę ze studni Urd, aby gałęzie jesionu [[glossary:yggdrasil|Yggdrasil]] nie usychały."
+    from:
+      - page: norse/norns
+        statement: s3
+      - page: norse/norns
+        statement: well-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:52f702c8e6108c33
+
+  - id: gefjon-oxen
+    about: [norse/gefjon]
+    level: medium
+    text:
+      en: "Who are the four oxen with which Gefjon ploughs a piece of land out of Sweden?"
+      pl: "Kim są cztery woły, którymi Gefjon wyoruje ze Szwecji kawał ziemi?"
+    options:
+      - id: brothers
+        text: { en: "Her brothers", pl: "Jej braćmi" }
+      - id: suitors
+        text: { en: "Her suitors", pl: "Jej zalotnikami" }
+      - id: servants
+        text: { en: "Her servants", pl: "Jej sługami" }
+      - id: sons
+        right: true
+        text: { en: "Her sons", pl: "Jej synami" }
+    explanation:
+      en: "[[norse/gefjon|Gefjon]] has the four sons by a giant, and the land that they plough out becomes the Danish island of Seeland."
+      pl: "[[norse/gefjon|Gefjon]] ma tych czterech synów z olbrzymem, a ziemia, którą wyorują, staje się duńską wyspą Zelandią."
+    from:
+      - page: norse/gefjon
+        statement: s2
+      - page: norse/gefjon
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b0f57e3608c124c8
+
+  - id: honir-wins
+    about: [norse/honir]
+    level: medium
+    text:
+      en: "What does Honir win when the earth has risen again after Ragnarok?"
+      pl: "Co zdobywa Honir, gdy po Ragnarok ziemia wynurza się na nowo?"
+    options:
+      - id: wand
+        right: true
+        text: { en: "A wand", pl: "Różdżkę" }
+      - id: hammer
+        text: { en: "A hammer", pl: "Młot" }
+      - id: horn
+        text: { en: "A horn", pl: "Róg" }
+      - id: ring
+        text: { en: "A ring", pl: "Pierścień" }
+    explanation:
+      en: "The wand is prophetic: in the new age, as Bellows explains, [[norse/honir|Honir]] has the gift of foretelling the future."
+      pl: "To prorocza różdżka: w nowej epoce, jak wyjaśnia Bellows, [[norse/honir|Honir]] ma dar przepowiadania przyszłości."
+    from:
+      - page: norse/honir
+        statement: s4
+      - page: norse/honir
+        statement: new-world-4
+      - page: norse/honir
+        statement: new-world-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bf003894a8feef8a
+
+  - id: sign-of-peace
+    about: [norse/vanir]
+    level: medium
+    text:
+      en: "In the *Prose Edda*, what do the gods and the Vanir do as a sign of peace?"
+      pl: "Co w *Eddzie prozaicznej* bogowie i Wanowie robią na znak pokoju?"
+    options:
+      - id: blood
+        text: { en: "They mix their blood", pl: "Mieszają swoją krew" }
+      - id: ring
+        text: { en: "They swear on a ring", pl: "Przysięgają na pierścień" }
+      - id: spit
+        right: true
+        text: { en: "They spit into a jar", pl: "Plują do dzbana" }
+      - id: horn
+        text: { en: "They drink from one horn", pl: "Piją z jednego rogu" }
+    explanation:
+      en: "The gods do not want the sign of their peace with the [[norse/vanir|Vanir]] to be lost, and they shape it into a man, Kvasir, who can answer every question."
+      pl: "Bogowie nie chcą, by znak ich pokoju z [[norse/vanir|Wanami]] przepadł, i tworzą z niego człowieka, Kwasira, który potrafi odpowiedzieć na każde pytanie."
+    from:
+      - page: norse/vanir
+        statement: peace-1
+      - page: norse/vanir
+        statement: peace-2
+      - page: norse/vanir
+        statement: peace-3
+    follows:
+      source: prose-edda
+      work: brage
+      words: { en: "In the Prose Edda", pl: "w Eddzie prozaicznej" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:58b1dd3c484906b4
+
+  - id: sigrdrifa-punished
+    about: [norse/valkyries]
+    level: medium
+    text:
+      en: "Why does Odin put the Valkyrie Sigrdrifa to sleep?"
+      pl: "Dlaczego Odyn pogrąża we śnie walkirię Sigrdrifę?"
+    options:
+      - id: name
+        text:
+          {
+            en: "She gives a silent prince a name",
+            pl: "Bo nadaje imię milczącemu królewiczowi",
+          }
+      - id: king
+        right: true
+        text:
+          {
+            en: "She kills a king he promised victory",
+            pl: "Bo zabija króla, któremu obiecał zwycięstwo",
+          }
+      - id: runes
+        text:
+          {
+            en: "She teaches a warrior the runes",
+            pl: "Bo uczy pewnego wojownika run",
+          }
+      - id: flight
+        text:
+          {
+            en: "She flies away and never returns",
+            pl: "Bo odlatuje i nigdy nie wraca",
+          }
+    explanation:
+      en: "Odin pricks [[norse/valkyries|Sigrdrifa]] with the sleep-thorn, and she sleeps in a tower of shields until the warrior Sigurd wakes her."
+      pl: "Odyn kłuje [[norse/valkyries|Sigrdrifę]] cierniem snu, a walkiria śpi w wieży z tarcz, dopóki nie obudzi jej wojownik Sigurd."
+    from:
+      - page: norse/valkyries
+        statement: s5
+      - page: norse/valkyries
+        statement: sleeper-1
+      - page: norse/valkyries
+        statement: sleeper-2
+      - page: norse/valkyries
+        statement: sleeper-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b8571e15229fa284
+
+  - id: hot-world
+    about: [page:intro-norse]
+    level: medium
+    text:
+      en: "Which of the nine worlds is light and hot?"
+      pl: "Który z dziewięciu światów jest jasny i gorący?"
+    options:
+      - id: niflheim
+        text: { en: "Niflheim", pl: "Niflheim" }
+      - id: jotunheim
+        text: { en: "Jotunheim", pl: "Jotunheim" }
+      - id: vanaheim
+        text: { en: "Vanaheim", pl: "Wanaheim" }
+      - id: muspelheim
+        right: true
+        text: { en: "Muspelheim", pl: "Muspelheim" }
+    explanation:
+      en: "Muspelheim lies in the south, and the giant Surt guards its border with a flaming sword."
+      pl: "Muspelheim leży na południu, a jego granicy strzeże olbrzym Surt z płonącym mieczem."
+    from:
+      - page: page:intro-norse
+        statement: worlds-7
+      - page: page:intro-norse
+        statement: worlds-12
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cee96eb16887190c
+
+  - id: ship-of-ull
+    about: [norse/ull]
+    level: hard
+    text:
+      en: "In the language of poetry, what is called the ship of Ull?"
+      pl: "Co w języku poezji nazywa się statkiem Ulla?"
+    options:
+      - id: shield
+        right: true
+        text: { en: "A shield", pl: "Tarczę" }
+      - id: bow
+        text: { en: "A bow", pl: "Łuk" }
+      - id: ski
+        text: { en: "A ski", pl: "Nartę" }
+      - id: ring
+        text: { en: "A ring", pl: "Pierścień" }
+    explanation:
+      en: "The *Prose Edda* calls [[norse/ull|Ull]] the god of the ski, the bow, the hunt and the shield, and it adds this name for a shield."
+      pl: "*Edda prozaiczna* nazywa [[norse/ull|Ulla]] bogiem nart, łuku, łowów i tarczy i dodaje to określenie tarczy."
+    from:
+      - page: norse/ull
+        statement: archer-3
+      - page: norse/ull
+        statement: archer-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5ce9f5b4208bb426
+
+  - id: olaf-third-gift
+    about: [norse/norns]
+    level: hard
+    text:
+      en: "In Saxo's *Danish History*, what does the third of three maidens give the boy Olaf to spoil her sisters' gifts?"
+      pl: "Co w *Gesta Danorum* Saxo Gramatyka trzecia z trzech panien daje chłopcu imieniem Olaf, by zepsuć dary sióstr?"
+    options:
+      - id: cowardice
+        text: { en: "Cowardice", pl: "Tchórzostwo" }
+      - id: laziness
+        text: { en: "Laziness", pl: "Lenistwo" }
+      - id: meanness
+        right: true
+        text: { en: "Meanness", pl: "Skąpstwo" }
+      - id: cruelty
+        text: { en: "Cruelty", pl: "Okrucieństwo" }
+    explanation:
+      en: "The first maiden gives Olaf beauty and favour, and the second gives him generosity; Elton, the translator, explains that the three are [[norse/norns|Norns]]."
+      pl: "Pierwsza panna obdarza Olafa urodą i przychylnością innych, a druga daje mu hojność; Elton, tłumacz Saxo Gramatyka, wyjaśnia, że te trzy panny to [[norse/norns|Norny]]."
+    from:
+      - page: norse/norns
+        statement: olaf-3
+      - page: norse/norns
+        statement: olaf-4
+      - page: norse/norns
+        statement: olaf-5
+      - page: norse/norns
+        statement: olaf-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4bf0d0fd892f3a83
+
+  - id: goddess-of-oaths
+    about: [norse/asynjur]
+    level: hard
+    text:
+      en: "Which goddess hears the oaths that men and women swear to each other, and punishes those who break them?"
+      pl: "Która bogini słucha przysiąg, jakie składają sobie nawzajem mężczyźni i kobiety, i karze tych, którzy je łamią?"
+    options:
+      - id: lofn
+        text: { en: "Lofn", pl: "Lofn" }
+      - id: var
+        right: true
+        text: { en: "Var", pl: "War" }
+      - id: syn
+        text: { en: "Syn", pl: "Syn" }
+      - id: snotra
+        text: { en: "Snotra", pl: "Snotra" }
+    explanation:
+      en: "Var is the ninth of the 14 goddesses whom the *Prose Edda* lists among the [[norse/asynjur|Asynjur]]."
+      pl: "War jest dziewiątą z 14 bogiń, które *Edda prozaiczna* wylicza wśród [[norse/asynjur|Asyń]]."
+    from:
+      - page: norse/asynjur
+        statement: var-1
+      - page: norse/asynjur
+        statement: var-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fb4a8d2cab6d577a
+
+  - id: help-for-the-gods
+    about: [norse/vidar]
+    level: hard
+    text:
+      en: "According to the *Prose Edda*, what must people throw away if they want to help the gods?"
+      pl: "Co według *Eddy prozaicznej* muszą wyrzucać ludzie, którzy chcą pomóc bogom?"
+    options:
+      - id: wool
+        text: { en: "Scraps of wool", pl: "Kawałki wełny" }
+      - id: wood
+        text: { en: "Scraps of wood", pl: "Kawałki drewna" }
+      - id: bone
+        text: { en: "Scraps of bone", pl: "Kawałki kości" }
+      - id: leather
+        right: true
+        text: { en: "Scraps of leather", pl: "Kawałki skóry" }
+    explanation:
+      en: "The pieces that people cut off for the toes and heels of shoes are the material for the thick shoe of [[norse/vidar|Vidar]]."
+      pl: "Kawałki, które ludzie odcinają przy noskach i piętach butów, to materiał na gruby but [[norse/vidar|Widara]]."
+    from:
+      - page: norse/vidar
+        statement: shoe-3
+      - page: norse/vidar
+        statement: shoe-4
+    follows:
+      source: prose-edda
+      work: gylfe
+      words:
+        { en: "According to the Prose Edda", pl: "według Eddy prozaicznej" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3c1bc466b9ffeb77
+
+  - id: avenger-age
+    about: [norse/hod]
+    level: hard
+    text:
+      en: "In the *Poetic Edda*, how old is Vali when he fights to avenge Baldr?"
+      pl: "Jak długo według *Eddy poetyckiej* żyje już Wali, gdy staje do walki, by pomścić Baldura?"
+    options:
+      - id: nine-nights
+        text: { en: "Nine nights", pl: "Dziewięć nocy" }
+      - id: one-winter
+        text: { en: "One winter", pl: "Jedną zimę" }
+      - id: one-night
+        right: true
+        text: { en: "One night", pl: "Jedną noc" }
+      - id: three-winters
+        text: { en: "Three winters", pl: "Trzy zimy" }
+    explanation:
+      en: "A wise-woman tells Odin of Vali, his son by Rind; another poem adds that the avenger does not wash his hands or comb his hair until he has brought Baldr's foe to the fire."
+      pl: "O Walim, swoim synu, którego matką jest Rind, Odyn dowiaduje się od wieszczki; inna pieśń dodaje, że mściciel nie myje rąk ani nie czesze włosów, dopóki nie odda wroga Baldura ogniowi."
+    from:
+      - page: norse/hod
+        statement: revenge-3
+      - page: norse/hod
+        statement: revenge-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b11825ecb2e6c30d
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:e7bfb4c6cf41aebefd475ea1dbf4e67537969df77531800d02bca29dd30c0827
+    fingerprint: sha256:22cfe58e838b4e59f8dafdd6378acdf76719c2e12de1b180578c37fd985297c1
   pl:
     date: 2026-12-28
-    fingerprint: sha256:1488bd55c2404538ae86f08271498c7e81b7cc18827f77777a3909bc33336378
-    of: sha256:e7bfb4c6cf41aebefd475ea1dbf4e67537969df77531800d02bca29dd30c0827
+    fingerprint: sha256:1841aed9dcbeeacb4383efa6395154fc0390358e8977191f0f5eccd547b61b2a
+    of: sha256:22cfe58e838b4e59f8dafdd6378acdf76719c2e12de1b180578c37fd985297c1
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:e7bfb4c6cf41aebefd475ea1dbf4e67537969df77531800d02bca29dd30c0827
+    fingerprint: sha256:22cfe58e838b4e59f8dafdd6378acdf76719c2e12de1b180578c37fd985297c1
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:1488bd55c2404538ae86f08271498c7e81b7cc18827f77777a3909bc33336378
+    fingerprint: sha256:1841aed9dcbeeacb4383efa6395154fc0390358e8977191f0f5eccd547b61b2a

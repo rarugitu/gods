@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:1488bd55c2404538ae86f08271498c7e81b7cc18827f77777a3909bc33336378`
+- **Fingerprint of the Polish text:** `sha256:1841aed9dcbeeacb4383efa6395154fc0390358e8977191f0f5eccd547b61b2a`
 
 ## <a id="contents"></a>Contents
 
@@ -248,6 +248,98 @@ Nothing on this sheet is marked for attention.
 | Option `hrungnir` | How Thor fights the giant Hrungnir | Jak Thor walczy z olbrzymem Hrungnirem |
 | Option `idun` (right) | How a giant carries off Idun | Jak olbrzym porywa Idun |
 | Explanation | In the <em>Prose Edda</em>, <ins>Bragi</ins><sup>→ norse/bragi</sup> begins with the story of <ins>Idun</ins><sup>→ norse/idun</sup>; the mead and the fight with Hrungnir come later. | W <em>Eddzie prozaicznej</em> <ins>Bragi</ins><sup>→ norse/bragi</sup> zaczyna od historii <ins>Idun</ins><sup>→ norse/idun</sup>; o miodzie i o walce z Hrungnirem opowiada później. |
+| Question `baldr-slayer` | Which blind god kills Baldr? | Który niewidomy bóg zabija Baldura? |
+| Option `ull` | Ull | Ull |
+| Option `honir` | Honir | Honir |
+| Option `bragi` | Bragi | Bragi |
+| Option `hod` (right) | Hod | Hod |
+| Explanation | <ins>Hod</ins><sup>→ norse/hod</sup> cannot see where his brother Baldr stands, and Loki guides him when he shoots. | <ins>Hod</ins><sup>→ norse/hod</sup> nie widzi, gdzie stoi jego brat Baldur, a gdy strzela, kieruje nim Loki. |
+| Question `fenrir-slayer` | Which son of Odin kills the wolf Fenrir to avenge his father? | Który syn Odyna zabija wilka Fenrira, by pomścić ojca? |
+| Option `baldr` | Baldr | Baldur |
+| Option `vidar` (right) | Vidar | Widar |
+| Option `vali` | Vali | Wali |
+| Option `bragi` | Bragi | Bragi |
+| Explanation | In the last battle Fenrir swallows Odin, and <ins>Vidar</ins><sup>→ norse/vidar</sup>, the silent god, turns on the wolf at once. | W ostatniej bitwie Fenrir połyka Odyna, a <ins>Widar</ins><sup>→ norse/vidar</sup>, milczący bóg, natychmiast rzuca się na wilka. |
+| Question `drink-in-valhalla` | Who carry the drink round in Valhalla, the hall of Odin? | Kto roznosi napoje w Walhalli, dworze Odyna? |
+| Option `valkyries` (right) | The Valkyries | Walkirie |
+| Option `vanir` | The Vanir | Wanowie |
+| Option `daughters-of-aegir` | The daughters of Aegir | Córki Aegira |
+| Option `light-elves` | The light elves | Jasne elfy |
+| Explanation | The <ins>Valkyries</ins><sup>→ norse/valkyries</sup> wait at table in <ins>Valhalla</ins><sup>→ glossary:valhalla</sup> and pass the ale-horns; Odin also sends them to every battle. | <ins>Walkirie</ins><sup>→ norse/valkyries</sup> usługują przy stole w <ins>Walhalli</ins><sup>→ glossary:valhalla</sup> i podają rogi z piwem; Odyn posyła je też na każdą bitwę. |
+| Question `ran-catches` | With what does Ran catch everyone who dies at sea? | Czym Ran chwyta każdego, kto ginie na morzu? |
+| Option `hook` | A hook | Hakiem |
+| Option `rope` | A rope | Liną |
+| Option `net` (right) | A net | Siecią |
+| Option `chain` | A chain | Łańcuchem |
+| Explanation | <ins>Ran</ins><sup>→ norse/aegir-and-ran</sup> is the goddess of the sea and the wife of Aegir; the gods learn of her net at a feast in his hall. | <ins>Ran</ins><sup>→ norse/aegir-and-ran</sup> jest boginią morza i żoną Aegira; bogowie dowiadują się o jej sieci podczas uczty w jego dworze. |
+| Question `norns-sprinkle-tree` | With what do the Norns sprinkle the ash Yggdrasil every day? | Czym Norny codziennie skrapiają jesion Yggdrasil? |
+| Option `mead` | Mead | Miodem pitnym |
+| Option `water` (right) | Water | Wodą |
+| Option `milk` | Milk | Mlekiem |
+| Option `ale` | Ale | Piwem |
+| Explanation | The <ins>Norns</ins><sup>→ norse/norns</sup> take the water from Urd's well, so that the branches of <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup> do not wither. | <ins>Norny</ins><sup>→ norse/norns</sup> biorą wodę ze studni Urd, aby gałęzie jesionu <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup> nie usychały. |
+| Question `gefjon-oxen` | Who are the four oxen with which Gefjon ploughs a piece of land out of Sweden? | Kim są cztery woły, którymi Gefjon wyoruje ze Szwecji kawał ziemi? |
+| Option `brothers` | Her brothers | Jej braćmi |
+| Option `suitors` | Her suitors | Jej zalotnikami |
+| Option `servants` | Her servants | Jej sługami |
+| Option `sons` (right) | Her sons | Jej synami |
+| Explanation | <ins>Gefjon</ins><sup>→ norse/gefjon</sup> has the four sons by a giant, and the land that they plough out becomes the Danish island of Seeland. | <ins>Gefjon</ins><sup>→ norse/gefjon</sup> ma tych czterech synów z olbrzymem, a ziemia, którą wyorują, staje się duńską wyspą Zelandią. |
+| Question `honir-wins` | What does Honir win when the earth has risen again after Ragnarok? | Co zdobywa Honir, gdy po Ragnarok ziemia wynurza się na nowo? |
+| Option `wand` (right) | A wand | Różdżkę |
+| Option `hammer` | A hammer | Młot |
+| Option `horn` | A horn | Róg |
+| Option `ring` | A ring | Pierścień |
+| Explanation | The wand is prophetic: in the new age, as Bellows explains, <ins>Honir</ins><sup>→ norse/honir</sup> has the gift of foretelling the future. | To prorocza różdżka: w nowej epoce, jak wyjaśnia Bellows, <ins>Honir</ins><sup>→ norse/honir</sup> ma dar przepowiadania przyszłości. |
+| Question `sign-of-peace` | In the <em>Prose Edda</em>, what do the gods and the Vanir do as a sign of peace? | Co w <em>Eddzie prozaicznej</em> bogowie i Wanowie robią na znak pokoju? |
+| Words that name the source | In the Prose Edda | w Eddzie prozaicznej |
+| Option `blood` | They mix their blood | Mieszają swoją krew |
+| Option `ring` | They swear on a ring | Przysięgają na pierścień |
+| Option `spit` (right) | They spit into a jar | Plują do dzbana |
+| Option `horn` | They drink from one horn | Piją z jednego rogu |
+| Explanation | The gods do not want the sign of their peace with the <ins>Vanir</ins><sup>→ norse/vanir</sup> to be lost, and they shape it into a man, Kvasir, who can answer every question. | Bogowie nie chcą, by znak ich pokoju z <ins>Wanami</ins><sup>→ norse/vanir</sup> przepadł, i tworzą z niego człowieka, Kwasira, który potrafi odpowiedzieć na każde pytanie. |
+| Question `sigrdrifa-punished` | Why does Odin put the Valkyrie Sigrdrifa to sleep? | Dlaczego Odyn pogrąża we śnie walkirię Sigrdrifę? |
+| Option `name` | She gives a silent prince a name | Bo nadaje imię milczącemu królewiczowi |
+| Option `king` (right) | She kills a king he promised victory | Bo zabija króla, któremu obiecał zwycięstwo |
+| Option `runes` | She teaches a warrior the runes | Bo uczy pewnego wojownika run |
+| Option `flight` | She flies away and never returns | Bo odlatuje i nigdy nie wraca |
+| Explanation | Odin pricks <ins>Sigrdrifa</ins><sup>→ norse/valkyries</sup> with the sleep-thorn, and she sleeps in a tower of shields until the warrior Sigurd wakes her. | Odyn kłuje <ins>Sigrdrifę</ins><sup>→ norse/valkyries</sup> cierniem snu, a walkiria śpi w wieży z tarcz, dopóki nie obudzi jej wojownik Sigurd. |
+| Question `hot-world` | Which of the nine worlds is light and hot? | Który z dziewięciu światów jest jasny i gorący? |
+| Option `niflheim` | Niflheim | Niflheim |
+| Option `jotunheim` | Jotunheim | Jotunheim |
+| Option `vanaheim` | Vanaheim | Wanaheim |
+| Option `muspelheim` (right) | Muspelheim | Muspelheim |
+| Explanation | Muspelheim lies in the south, and the giant Surt guards its border with a flaming sword. | Muspelheim leży na południu, a jego granicy strzeże olbrzym Surt z płonącym mieczem. |
+| Question `ship-of-ull` | In the language of poetry, what is called the ship of Ull? | Co w języku poezji nazywa się statkiem Ulla? |
+| Option `shield` (right) | A shield | Tarczę |
+| Option `bow` | A bow | Łuk |
+| Option `ski` | A ski | Nartę |
+| Option `ring` | A ring | Pierścień |
+| Explanation | The <em>Prose Edda</em> calls <ins>Ull</ins><sup>→ norse/ull</sup> the god of the ski, the bow, the hunt and the shield, and it adds this name for a shield. | <em>Edda prozaiczna</em> nazywa <ins>Ulla</ins><sup>→ norse/ull</sup> bogiem nart, łuku, łowów i tarczy i dodaje to określenie tarczy. |
+| Question `olaf-third-gift` | In Saxo's <em>Danish History</em>, what does the third of three maidens give the boy Olaf to spoil her sisters' gifts? | Co w <em>Gesta Danorum</em> Saxo Gramatyka trzecia z trzech panien daje chłopcu imieniem Olaf, by zepsuć dary sióstr? |
+| Option `cowardice` | Cowardice | Tchórzostwo |
+| Option `laziness` | Laziness | Lenistwo |
+| Option `meanness` (right) | Meanness | Skąpstwo |
+| Option `cruelty` | Cruelty | Okrucieństwo |
+| Explanation | The first maiden gives Olaf beauty and favour, and the second gives him generosity; Elton, the translator, explains that the three are <ins>Norns</ins><sup>→ norse/norns</sup>. | Pierwsza panna obdarza Olafa urodą i przychylnością innych, a druga daje mu hojność; Elton, tłumacz Saxo Gramatyka, wyjaśnia, że te trzy panny to <ins>Norny</ins><sup>→ norse/norns</sup>. |
+| Question `goddess-of-oaths` | Which goddess hears the oaths that men and women swear to each other, and punishes those who break them? | Która bogini słucha przysiąg, jakie składają sobie nawzajem mężczyźni i kobiety, i karze tych, którzy je łamią? |
+| Option `lofn` | Lofn | Lofn |
+| Option `var` (right) | Var | War |
+| Option `syn` | Syn | Syn |
+| Option `snotra` | Snotra | Snotra |
+| Explanation | Var is the ninth of the 14 goddesses whom the <em>Prose Edda</em> lists among the <ins>Asynjur</ins><sup>→ norse/asynjur</sup>. | War jest dziewiątą z 14 bogiń, które <em>Edda prozaiczna</em> wylicza wśród <ins>Asyń</ins><sup>→ norse/asynjur</sup>. |
+| Question `help-for-the-gods` | According to the <em>Prose Edda</em>, what must people throw away if they want to help the gods? | Co według <em>Eddy prozaicznej</em> muszą wyrzucać ludzie, którzy chcą pomóc bogom? |
+| Words that name the source | According to the Prose Edda | według Eddy prozaicznej |
+| Option `wool` | Scraps of wool | Kawałki wełny |
+| Option `wood` | Scraps of wood | Kawałki drewna |
+| Option `bone` | Scraps of bone | Kawałki kości |
+| Option `leather` (right) | Scraps of leather | Kawałki skóry |
+| Explanation | The pieces that people cut off for the toes and heels of shoes are the material for the thick shoe of <ins>Vidar</ins><sup>→ norse/vidar</sup>. | Kawałki, które ludzie odcinają przy noskach i piętach butów, to materiał na gruby but <ins>Widara</ins><sup>→ norse/vidar</sup>. |
+| Question `avenger-age` | In the <em>Poetic Edda</em>, how old is Vali when he fights to avenge Baldr? | Jak długo według <em>Eddy poetyckiej</em> żyje już Wali, gdy staje do walki, by pomścić Baldura? |
+| Option `nine-nights` | Nine nights | Dziewięć nocy |
+| Option `one-winter` | One winter | Jedną zimę |
+| Option `one-night` (right) | One night | Jedną noc |
+| Option `three-winters` | Three winters | Trzy zimy |
+| Explanation | A wise-woman tells Odin of Vali, his son by Rind; another poem adds that the avenger does not wash his hands or comb his hair until he has brought Baldr's foe to the fire. | O Walim, swoim synu, którego matką jest Rind, Odyn dowiaduje się od wieszczki; inna pieśń dodaje, że mściciel nie myje rąk ani nie czesze włosów, dopóki nie odda wroga Baldura ogniowi. |
 
 ## <a id="approval"></a>Approval
 
@@ -261,7 +353,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:norse` | `pl` | `sha256:1488bd55c2404538ae86f08271498c7e81b7cc18827f77777a3909bc33336378` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:norse` | `pl` | `sha256:1841aed9dcbeeacb4383efa6395154fc0390358e8977191f0f5eccd547b61b2a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:norse pl` prints it from the content file.
 

@@ -7,14 +7,14 @@ This sheet is the record of the check of the **English** text: every statement w
 - **File:** `quiz:greek`, [`content/quizzes/greek.yaml`](../../content/quizzes/greek.yaml) · quiz · Greek
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Questions:** 36 (12 easy, 12 medium, 12 hard)
-- **The right option stands:** 9 at place 1 · 9 at place 2 · 9 at place 3 · 9 at place 4
+- **Questions:** 57 (19 easy, 19 medium, 19 hard)
+- **The right option stands:** 15 at place 1 · 14 at place 2 · 14 at place 3 · 14 at place 4
 - **Statements:** 0
-- **Checker's verdicts:** 36 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Checker's verdicts:** 57 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 0; 0 found word for word on the cited scan page
-- **Fingerprint of the English text:** `sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65`
+- **Fingerprint of the English text:** `sha256:b4203fd4ccfe10639e3df6b280b9ccce29a6e90146d88ed9017e499390d2171d`
 
 ## <a id="contents"></a>Contents
 
@@ -1696,6 +1696,964 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 ✅ **Checker: supported** (2026-12-28).
 
+### <a id="q-eos-goddess-of-dawn"></a>`eos-goddess-of-dawn`
+
+<strong>Which goddess is the goddess of the dawn?</strong>
+
+- `selene` Selene
+- `hecate` Hecate
+- ✅ **right** `eos` Eos
+- `iris` Iris
+
+**Explanation:** <ins>Eos</ins><sup>→ greek/eos</sup> is the goddess of the dawn. In the <em>Iliad</em>, she goes up to high Olympus to announce the light to Zeus and the other immortals.
+
+Level: easy. About: `greek/eos`.
+
+The right answer rests on:
+
+- [`greek/eos` `s1`](../gods/greek/eos.en.md#st-s1): Eos is the goddess of the dawn, who shines upon all on earth and upon the gods in heaven.
+
+  Hesiod, *Theogony* 371–374, trans. Evelyn-White
+
+  > Eos (Dawn) who shines upon all that are on earth and upon the deathless
+
+  Homer, *Iliad* 2\.48–49, trans. Murray
+
+  > Now the goddess Dawn went up to high Olympus
+
+- [`greek/eos` `light-1`](../gods/greek/eos.en.md#st-light-1): In the <em>Iliad</em>, Eos goes up to high <ins>Olympus</ins><sup>→ glossary:olympus</sup> to announce the light to Zeus and the other immortals.
+
+  Homer, *Iliad* 2\.48–49, trans. Murray
+
+  > Now the goddess Dawn went up to high Olympus, to announce the light to Zeus and the other immortals
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/eos` `v-euryphaessa` (of `parent-theia`): Euryphaessa as the mother
+- `greek/eos` `v-pallas` (of `parent-hyperion`): Pallas as the father
+- `greek/eos` `v-tithonus` (of `child-phaethon`): Tithonus as the son
+- `greek/eos` `v-grasshopper` (of `tithonus-7`): Tithonus becomes an insect
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-prometheus-steals"></a>`prometheus-steals`
+
+<strong>What does Prometheus steal for mortal men after Zeus has refused it to them?</strong>
+
+- ✅ **right** `fire` Fire
+- `grain` Grain
+- `wine` Wine
+- `song` Song
+
+**Explanation:** Zeus will not give fire to mortal men, because he has not forgotten how <ins>Prometheus</ins><sup>→ greek/prometheus</sup> tried to trick him with the portions of an ox.
+
+Level: easy. About: `greek/prometheus`.
+
+The right answer rests on:
+
+- [`greek/prometheus` `s2`](../gods/greek/prometheus.en.md#st-s2): He steals fire for mortal men after <ins>Zeus</ins><sup>→ greek/zeus</sup> has refused it to them.
+
+  Hesiod, *Theogony* 558–569, trans. Evelyn-White
+
+  > But Zeus who drives the clouds was greatly vexed
+
+  > would not give the power of unweatying fire to the Melian
+
+  > race of mortal men who live on the earth. But the noble son of Iapetus outwitted him and stole the far-seen gleam of unwearying fire
+
+  Hesiod, *Works and Days* 47–52, trans. Evelyn-White
+
+  > because Prometheus the crafty deceived him
+
+  > stole again for men from Zeus the counsellor in a hollow fennel-stalk
+
+- [`greek/prometheus` `theft-1`](../gods/greek/prometheus.en.md#st-theft-1): Zeus does not forget the trick, and he will not give fire to mortal men.
+
+  Hesiod, *Theogony* 561–564, trans. Evelyn-White
+
+  > So spake Zeus in anger
+
+  > from that time he was always mindful of the trick, and would not give the power of unweatying fire to the Melian
+
+  > race of mortal men who live on the earth
+
+- [`greek/prometheus` `ox-1`](../gods/greek/prometheus.en.md#st-ox-1): When the gods and mortal men are divided at a place called Mecone, Prometheus cuts up a great ox to trick Zeus.
+
+  Hesiod, *Theogony* 535–537, trans. Evelyn-White
+
+  > when the gods and mortal men were divided at Mecone, even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/prometheus` `v-asia` (of `parent-clymene`): Asia as the mother
+- `greek/prometheus` `v-ovid` (of `men-1`): Two answers in Ovid
+- `greek/prometheus` `v-torch` (of `theft-2`): Fire from the sun
+- `greek/prometheus` `v-tartarus` (of `eagle-1`): Hurled into Tartarus
+- `greek/prometheus` `v-secret` (of `eagle-4`): Freed for a secret
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-helios-daily-drive"></a>`helios-daily-drive`
+
+<strong>Which god drives his chariot and horses across heaven every day?</strong>
+
+- `hades` Hades
+- `poseidon` Poseidon
+- `ares` Ares
+- ✅ **right** `helios` Helios
+
+**Explanation:** <ins>Helios</ins><sup>→ greek/helios</sup> is the god of the sun. At the highest point of heaven he rests, and then he drives his horses down to Ocean.
+
+Level: easy. About: `greek/helios`.
+
+The right answer rests on:
+
+- [`greek/helios` `s3`](../gods/greek/helios.en.md#st-s3): Every day he drives his chariot and horses across heaven and down to Ocean.
+
+  *Homeric Hymns* 31\.7–16, trans. Evelyn-White
+
+  > tireless Helios who is like the deathless gods
+
+  > he rests there upon the highest point of heaven, until he marvellously drives them down again through heaven to Ocean
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Helios
+
+  > The horses and chariot with which Helios makes his daily career
+
+- [`greek/helios` `s1`](../gods/greek/helios.en.md#st-s1): Helios is the god of the sun, who shines upon gods and mortals.
+
+  *Homeric Hymns* 31\.1–9, trans. Evelyn-White
+
+  > tireless Helios who is like the deathless gods
+
+  > As he rides in his chariot, he shines upon men and deathless gods
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Helios
+
+  > that is, the sun, or the god of the sun
+
+- [`greek/helios` `drive-3`](../gods/greek/helios.en.md#st-drive-3): At the highest point of heaven he rests, and then he drives his horses down to Ocean.
+
+  *Homeric Hymns* 31\.15–16, trans. Evelyn-White
+
+  > when he has stayed his golden-yoked chariot and horses, he rests there upon the highest point of heaven, until he marvellously drives them down again through heaven to Ocean
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/helios` `v-euryphaessa` (of `parent-theia`): Euryphaessa as the mother
+- `greek/helios` `v-heliades` (of `child-phaethusa`): Clymene’s daughters
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-muses-singers-on-earth"></a>`muses-singers-on-earth`
+
+<strong>According to Hesiod, through Apollo and which sisters are there singers and harpers on the earth?</strong>
+
+- `hours` The Hours
+- ✅ **right** `muses` The Muses
+- `nereids` The Nereids
+- `graces` The Graces
+
+**Explanation:** Singers and harpers are there through the <ins>Muses</ins><sup>→ greek/muses</sup> and Apollo. The Muses also teach Hesiod himself to sing while he tends his lambs.
+
+Level: easy. About: `greek/muses`.
+
+The right answer rests on:
+
+- [`greek/muses` `s3`](../gods/greek/muses.en.md#st-s3): Through them and Apollo there are singers and harpers on the earth.
+
+  Hesiod, *Theogony* 94–96, trans. Evelyn-White
+
+  > it is through the Muses and far-shooting Apollo that there are singers and harpers upon the earth
+
+- [`greek/muses` `s4`](../gods/greek/muses.en.md#st-s4): They teach the poet Hesiod to sing while he tends his lambs.
+
+  Hesiod, *Theogony* 22–25, trans. Evelyn-White
+
+  > And one day they taught Hesiod glorious song while he was shepherding his lambs under holy
+
+  > the Muses of Olympus, daughters of Zeus
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/muses` `heaven-and-gaia` (of `parent-zeus`): Heaven and Gaia as parents
+- `greek/muses` `three-muses` (of `sisters-1`): Three Muses
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-furies-goddesses-of"></a>`furies-goddesses-of`
+
+<strong>Of what are the Furies the goddesses?</strong>
+
+- ✅ **right** `vengeance` Vengeance
+- `music` Music
+- `marriage` Marriage
+- `hunting` Hunting
+
+**Explanation:** In the <em>Iliad</em>, the <ins>Furies</ins><sup>→ greek/furies</sup> take vengeance under the earth on men who have sworn falsely.
+
+Level: easy. About: `greek/furies`.
+
+The right answer rests on:
+
+- [`greek/furies` `s1`](../gods/greek/furies.en.md#st-s1): The Furies, or Erinyes, are goddesses of vengeance.
+
+  Homer, *Iliad* 19\.258–260, trans. Murray
+
+  > the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath
+
+  *Metamorphoses (Miller), vol. 2*, p. 454
+
+  > Erinnys, a Fury, or goddess of vengeance
+
+- [`greek/furies` `s3`](../gods/greek/furies.en.md#st-s3): In the <em>Iliad</em>, they take vengeance under the earth on men who have sworn falsely.
+
+  Homer, *Iliad* 19\.258–260, trans. Murray
+
+  > the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/furies` `v-night` (of `parent-gaia`): Daughters of Night
+- `greek/furies` `v-epimenides` (of `parent-heaven`): Daughters of Cronos
+- `greek/furies` `v-hades` (of `parent-heaven`): Daughters of Hades
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-persephone-in-the-meadow"></a>`persephone-in-the-meadow`
+
+<strong>What is Persephone doing when Hades carries her off?</strong>
+
+- `tending-lambs` Tending lambs
+- `fetching-water` Fetching water
+- ✅ **right** `gathering-flowers` Gathering flowers
+- `hunting-deer` Hunting deer
+
+**Explanation:** <ins>Persephone</ins><sup>→ greek/persephone</sup> reaches for a marvellous narcissus, which Gaia has made grow in the meadow as a snare, and the ground opens.
+
+Level: easy. About: `greek/persephone`.
+
+The right answer rests on:
+
+- [`greek/persephone` `s3`](../gods/greek/persephone.en.md#st-s3): Hades carries her off against her will while she is gathering flowers in a meadow.
+
+  *Homeric Hymns* 2\.77–81, trans. Evelyn-White
+
+  > gave her to Hades
+
+  > And Hades seized her and took her loudly crying in his chariot
+
+  *Homeric Hymns* 2\.405–433, trans. Evelyn-White
+
+  > Then beautiful Persephone answered her thus
+
+  > we were playing in a lovely meadow
+
+  > we were playing and gathering sweet flowers in our hands
+
+  > in his golden chariot he bore me away, all unwilling, beneath the earth
+
+- [`greek/persephone` `meadow-3`](../gods/greek/persephone.en.md#st-meadow-3): At the will of Zeus, <ins>Gaia</ins><sup>→ greek/gaia</sup>, the Earth, makes a marvellous narcissus grow there as a snare for the girl.
+
+  *Homeric Hymns* 2\.8–11, trans. Evelyn-White
+
+  > the narcissus, which Earth made to grow at the will of Zeus and to please the Host of Many, to be a snare for the
+
+  > girl—a marvellous, radiant flower
+
+- [`greek/persephone` `meadow-4`](../gods/greek/persephone.en.md#st-meadow-4): When she reaches for it, the ground opens and Hades springs out with his immortal horses.
+
+  *Homeric Hymns* 2\.15–18, trans. Evelyn-White
+
+  > reached out with both hands to take the lovely toy ; but the wide-pathed earth yawned there
+
+  > horses sprang out upon her—the Son of Cronos, He who has many names
+
+  *Homeric Hymns* 2\.79–81, trans. Evelyn-White
+
+  > And Hades seized her
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/persephone` `v-styx` (of `parent-demeter`): A daughter of Styx
+- `greek/persephone` `v-zagreus` (of `consort-hades`): A son by Zeus
+- `greek/persephone` `v-furies` (of `consort-hades`): Mother of the Furies
+- `greek/persephone` `v-half` (of `year-3`): Half of the year
+- `greek/persephone` `v-forced` (of `seed-6`): The seed eaten by force
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-pan-instrument"></a>`pan-instrument`
+
+<strong>What does Pan play in the evening, when he comes back from the hunt?</strong>
+
+- `lyre` The lyre
+- `drum` The drum
+- `trumpet` The trumpet
+- ✅ **right** `pipes` The reed pipes
+
+**Explanation:** In the <em>Homeric Hymns</em>, <ins>Pan</ins><sup>→ greek/pan</sup> plays on his pipes of reed, and not even the bird that laments among the leaves in spring could surpass his melody.
+
+Level: easy. About: `greek/pan`.
+
+The right answer rests on:
+
+- [`greek/pan` `mountains-2`](../gods/greek/pan.en.md#st-mountains-2): Only in the evening, when he comes back from the hunt, does he play on his pipes of reed.
+
+  *Homeric Hymns* 19\.14–16, trans. Evelyn-White
+
+  > Only at evening as he returns from the chase
+
+  > playing sweet and low on his pipes of reed
+
+- [`greek/pan` `s3`](../gods/greek/pan.en.md#st-s3): He roams the mountains with dancing nymphs, hunts wild beasts and plays on pipes of reed.
+
+  *Homeric Hymns* 19\.2–16, trans. Evelyn-White
+
+  > Through wooded glades he wanders with dancing nymphs
+
+  > Often he courses through the glistening high mountains
+
+  > wild beasts, this keen-eyed god
+
+  > as he returns from the chase
+
+  > playing sweet and low on his pipes of reed
+
+- [`greek/pan` `mountains-3`](../gods/greek/pan.en.md#st-mountains-3): Not even the bird that laments among the leaves in spring could surpass his melody.
+
+  *Homeric Hymns* 19\.16–18, trans. Evelyn-White
+
+  > not even she could excel him in melody—that bird who in flower-laden spring pouring forth her lament utters honey-voiced song amid the leaves
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/pan` `v-penelope` (of `parent-daughter-of-dryops`): Penelope as his mother
+- `greek/pan` `v-zeus` (of `parent-hermes`): Pan as a son of Zeus
+- `greek/pan` `v-peitho` (of `child-iynx`): Peitho as the mother of Iynx
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-cronos-first-people"></a>`cronos-first-people`
+
+<strong>In Hesiod's <em>Works and Days</em>, how do the first people live while Cronos reigns in heaven?</strong>
+
+- `caves` In caves, like wild beasts
+- ✅ **right** `like-gods` Like gods, without grief
+- `war` In constant war and hunger
+- `fields` By hard work in the fields
+
+**Explanation:** While <ins>Cronos</ins><sup>→ greek/cronos</sup> reigns, a golden race of people lives free from toil, grief and old age, and the earth bears them plenty of fruit of its own accord.
+
+Level: medium. About: `greek/cronos`.
+
+The right answer rests on:
+
+- [`greek/cronos` `reign-4`](../gods/greek/cronos.en.md#st-reign-4): They live like gods, free from toil, grief and old age.
+
+  Hesiod, *Works and Days* 112–114, trans. Evelyn-White
+
+  > And they lived like gods without sorrow of heart, remote and free from toil and \_ grief
+
+  > miserable age rested not on them
+
+- [`greek/cronos` `reign-3`](../gods/greek/cronos.en.md#st-reign-3): In <em>Works and Days</em>, Hesiod tells that the first people, a golden race, live while Cronos reigns in heaven.
+
+  Hesiod, *Works and Days* 109–129, trans. Evelyn-White
+
+  > First of all the deathless gods who dwell on
+
+  > race of mortal men who
+
+  > lived in the time of Cronos when he was reigning in
+
+  > golden race neither in
+
+- [`greek/cronos` `reign-5`](../gods/greek/cronos.en.md#st-reign-5): The earth bears them plenty of fruit of its own accord.
+
+  Hesiod, *Works and Days* 117–118, trans. Evelyn-White
+
+  > the fruitful earth unforced bare them fruit abundantly and without stint
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/cronos` `v-epimenides` (of `fall-6`): The Furies as his daughters
+- `greek/cronos` `v-attack` (of `fall-5`): The Titans attack together
+- `greek/cronos` `v-ophion` (of `reign-1`): The rule of Ophion
+- `greek/cronos` `v-foal` (of `children-2`): A foal for Poseidon
+- `greek/cronos` `v-drug` (of `children-6`): The drug of Metis
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-gaia-monster-after-titans"></a>`gaia-monster-after-titans`
+
+<strong>In Hesiod's <em>Theogony</em>, which monster does Gaia bear after Zeus has driven the Titans from heaven?</strong>
+
+- ✅ **right** `typhoeus` Typhoeus
+- `medusa` Medusa
+- `polyphemus` Polyphemus
+- `hydra` The Hydra
+
+**Explanation:** Typhoeus is the youngest child of <ins>Gaia</ins><sup>→ greek/gaia</sup>, and his father is Tartarus. Zeus strikes him with thunder and lightning and conquers him.
+
+Level: medium. About: `greek/gaia`.
+
+The right answer rests on:
+
+- [`greek/gaia` `giants-6`](../gods/greek/gaia.en.md#st-giants-6): In the <em>Theogony</em>, when Zeus has driven the Titans from heaven, Gaia has her youngest child, Typhoeus, by Tartarus.
+
+  Hesiod, *Theogony* 820–822, trans. Evelyn-White
+
+  > But when Zeus had driven the Titans from heaven, huge Earth bare her youngest child Typhoeus of the love of Tartarus
+
+- [`greek/gaia` `giants-7`](../gods/greek/gaia.en.md#st-giants-7): <ins>Zeus</ins><sup>→ greek/zeus</sup> strikes him with thunder and lightning and conquers him.
+
+  Hesiod, *Theogony* 853–858, trans. Evelyn-White
+
+  > So when Zeus had raised up his might and seized his arms, thunder and lightning and lurid thunderbolt, he leaped from Olympus and struck him
+
+  > But when Zeus had conquered him and lashed him with strokes, Typhoeus was hurled down
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/gaia` `v-parents` (of `beginning-1`): A daughter of Aether and Day
+- `greek/gaia` `v-drug` (of `stone-6`): The drug of Metis
+- `greek/gaia` `v-muses` (of `heaven-1`): Mother of the Muses
+- `greek/gaia` `v-giants` (of `heaven-7`): Sons of Tartarus
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-leto-boast-of-niobe"></a>`leto-boast-of-niobe`
+
+<strong>Of what does Niobe boast in the <em>Iliad</em> when she compares herself with Leto?</strong>
+
+- `beauty` That she is more beautiful
+- `archery` That she is a better archer
+- `singing` That she is a better singer
+- ✅ **right** `children` That she has more children
+
+**Explanation:** Niobe says that <ins>Leto</ins><sup>→ greek/leto</sup> has borne only two children, but she herself many.
+
+Level: medium. About: `greek/leto`.
+
+The right answer rests on:
+
+- [`greek/leto` `niobe-2`](../gods/greek/leto.en.md#st-niobe-2): She compares herself with Leto, saying that the goddess has borne only two children, but she herself many.
+
+  Homer, *Iliad* 24\.606–608, trans. Murray
+
+  > for that Niobe had matched her with fair-cheeked Leto, saying that the goddess had borne but twain, while herself was mother to many
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/leto` `v-wife` (of `s4`): Wife or concubine of Zeus
+- `greek/leto` `v-demeter` (of `child-artemis`): Demeter as the mother of Artemis
+- `greek/leto` `v-birth` (of `birth-7`): Both children born on Delos
+- `greek/leto` `v-niobe` (of `niobe-1`): The number of Niobe's children
+- `greek/leto` `v-tityos` (of `tityos-1`): The parents of Tityos
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-fates-spinner"></a>`fates-spinner`
+
+<strong>According to Smith's <em>Dictionary</em>, which of the three Fates is the one who spins?</strong>
+
+- `atropos` Atropos
+- `lachesis` Lachesis
+- ✅ **right** `clotho` Clotho
+
+**Explanation:** Of the three <ins>Fates</ins><sup>→ greek/fates</sup>, Clotho spins, Lachesis assigns each person a fate, and Atropos is the fate that cannot be avoided.
+
+Level: medium. About: `greek/fates`.
+
+The right answer rests on:
+
+- [`greek/fates` `clotho-1`](../gods/greek/fates.en.md#st-clotho-1): In this account, Clotho is the Fate who spins.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Moira
+
+  > Clotho, or the spinning fate
+
+- [`greek/fates` `lachesis-1`](../gods/greek/fates.en.md#st-lachesis-1): Lachesis is the one who assigns each person a fate.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Moira
+
+  > Lachesis, or the one who assigns to man his fate
+
+- [`greek/fates` `atropos-1`](../gods/greek/fates.en.md#st-atropos-1): Atropos is the fate that cannot be avoided.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Moira
+
+  > and Atropos, or the fate that cannot be avoided
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/fates` `daughters-of-night` (of `parent-zeus`): Daughters of Night
+- `greek/fates` `night-and-erebus` (of `parent-zeus`): Daughters of Night and Erebus
+- `greek/fates` `zeus-submits` (of `thread-5`): Zeus under the Fates
+- `greek/fates` `three-sayings` (of `meleager`): Three sayings about Meleager
+- `greek/fates` `sisters-of-furies` (of `parent-zeus`): Sisters of the Furies
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-thetis-keeps-son-from-war"></a>`thetis-keeps-son-from-war`
+
+<strong>In Apollodorus, what does Thetis do to keep the young Achilles from the war at Troy?</strong>
+
+- `chest` She hides him in a chest
+- ✅ **right** `girl` She dresses him as a girl
+- `bird` She turns him into a bird
+- `olympus` She takes him to Olympus
+
+**Explanation:** <ins>Thetis</ins><sup>→ greek/thetis</sup> foresees that Achilles will die if he goes to Troy, and leaves him with king Lycomedes. But Odysseus finds him, and he goes to the war.
+
+Level: medium. About: `greek/thetis`.
+
+The right answer rests on:
+
+- [`greek/thetis` `childhood-6`](../gods/greek/thetis.en.md#st-childhood-6): She dresses him as a girl and leaves him with king Lycomedes, but <ins>Odysseus</ins><sup>→ glossary:odysseus</sup> finds him, and he goes to Troy.
+
+  Apollodorus, *The Library* 3\.13.8, trans. Frazer
+
+  > Thetis, foreseeing that it was fated he should perish if he went to the war, disguised him in female garb and entrusted him as a maiden to Lycomedes
+
+  > seeking him at the court of Lycomedes, discovered him by the blast of a trumpet
+
+  > And in that way Achilles went to Troy
+
+  *Metamorphoses (Miller), vol. 2*, p. 495
+
+  > war, she disguises him as a girl and hides him at the court of King Lycomedes at Scyros
+
+- [`greek/thetis` `childhood-5`](../gods/greek/thetis.en.md#st-childhood-5): When Achilles is nine, Thetis foresees that he will die if he goes to the war at Troy.
+
+  Apollodorus, *The Library* 3\.13.8, trans. Frazer
+
+  > When Achilles was nine years old, Calchas declared that Troy could not be taken without him
+
+  > so Thetis, foreseeing that it was fated he should perish if he went to the war
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/thetis` `v-chiron` (of `parent-nereus`): Chiron as her father
+- `greek/thetis` `v-refusal` (of `marriage-3`): Why Zeus gives her up
+- `greek/thetis` `v-ovid` (of `marriage-4`): The cave in Ovid
+- `greek/thetis` `v-children` (of `child-achilles`): Seven children
+- `greek/thetis` `v-styx` (of `childhood-2`): The heel of Achilles
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-eos-wish-for-tithonus"></a>`eos-wish-for-tithonus`
+
+<strong>In the <em>Homeric Hymns</em>, Eos asks Zeus to let Tithonus live for ever. What does she not think of asking for as well?</strong>
+
+- ✅ **right** `youth` Youth
+- `wealth` Wealth
+- `wisdom` Wisdom
+- `beauty` Beauty
+
+**Explanation:** Tithonus has eternal life, but not eternal youth. When his first grey hairs come, <ins>Eos</ins><sup>→ greek/eos</sup> keeps away from his bed, but she still feeds and clothes him.
+
+Level: medium. About: `greek/eos`.
+
+The right answer rests on:
+
+- [`greek/eos` `tithonus-4`](../gods/greek/eos.en.md#st-tithonus-4): She does not think of asking for youth as well.
+
+  *Homeric Hymns* 5\.223–224, trans. Evelyn-White
+
+  > Too simple was queenly Eos: she thought not in her heart to ask youth for him and to strip him of the slough of deadly age.
+
+- [`greek/eos` `tithonus-3`](../gods/greek/eos.en.md#st-tithonus-3): Eos asks Zeus to let Tithonus live for ever, and Zeus grants it.
+
+  *Homeric Hymns* 5\.218–222, trans. Evelyn-White
+
+  > So also golden-throned Eos rapt away Tithonus
+
+  > And she went to ask the dark-clouded Son of Cronos that he should be deathless and live eternally; and Zeus bowed his head to her prayer and fulfilled her desire.
+
+- [`greek/eos` `tithonus-6`](../gods/greek/eos.en.md#st-tithonus-6): When his first grey hairs come, she keeps away from his bed, but she still feeds and clothes him.
+
+  *Homeric Hymns* 5\.228–232, trans. Evelyn-White
+
+  > first grey hairs began to ripple from his comely head and noble chin
+
+  > kept away from his bed, though she cherished him in her house and nourished him with food and ambrosia and gave him rich clothing
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/eos` `v-euryphaessa` (of `parent-theia`): Euryphaessa as the mother
+- `greek/eos` `v-pallas` (of `parent-hyperion`): Pallas as the father
+- `greek/eos` `v-tithonus` (of `child-phaethon`): Tithonus as the son
+- `greek/eos` `v-grasshopper` (of `tithonus-7`): Tithonus becomes an insect
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-muses-mother"></a>`muses-mother`
+
+<strong>According to Hesiod, who is the mother of the Muses?</strong>
+
+- `themis` Themis
+- `rhea` Rhea
+- `phoebe` Phoebe
+- ✅ **right** `mnemosyne` Mnemosyne
+
+**Explanation:** Mnemosyne, or Memory, bears the <ins>Muses</ins><sup>→ greek/muses</sup> to Zeus in Pieria, a little way from the topmost peak of Olympus.
+
+Level: medium. About: `greek/muses`. Follows `hesiod` `theogony`, named by the words "According to Hesiod".
+
+The right answer rests on:
+
+- [`greek/muses` `parent-mnemosyne`](../gods/greek/muses.en.md#st-parent-mnemosyne): Parents: Mnemosyne<sup>→ greek/mnemosyne, no page yet</sup>
+
+  Versions differ here: `heaven-and-gaia`.
+
+  Hesiod, *Theogony* 52–62, trans. Evelyn-White
+
+  > Muses, daughters of Zeus the aegis-holder
+
+  > Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos
+
+- [`greek/muses` `s1`](../gods/greek/muses.en.md#st-s1): The Muses are nine sisters, the daughters of <ins>Zeus</ins><sup>→ greek/zeus</sup> and Mnemosyne, or Memory.
+
+  Hesiod, *Theogony* 52–62, trans. Evelyn-White
+
+  > Muses, daughters of Zeus the aegis-holder
+
+  > Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos
+
+  > she bare nine daughters
+
+- [`greek/muses` `birth-2`](../gods/greek/muses.en.md#st-birth-2): A year later she bears nine daughters in Pieria, a little way from the topmost peak of Olympus.
+
+  Hesiod, *Theogony* 53–62, trans. Evelyn-White
+
+  > Them in Pieria did Mnemosyne (Memory)
+
+  > when a year was passed
+
+  > she bare nine daughters
+
+  > a little way from the top- most peak of snowy Olympus
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/muses` `three-muses` (of `sisters-1`): Three Muses
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-titans-first-to-olympus"></a>`titans-first-to-olympus`
+
+<strong>In Hesiod's <em>Theogony</em>, Zeus makes a promise to every god who fights with him against the Titans. Who is the first to come to Olympus?</strong>
+
+- `metis` Metis
+- ✅ **right** `styx` Styx
+- `hecate` Hecate
+- `themis` Themis
+
+**Explanation:** Zeus promises that every god who fights with him against the <ins>Titans</ins><sup>→ greek/titans</sup> will keep his rights. Styx, a daughter of Ocean, comes first, through the wit of her father.
+
+Level: hard. About: `greek/titans`.
+
+The right answer rests on:
+
+- [`greek/titans` `war-4`](../gods/greek/titans.en.md#st-war-4): Styx, a daughter of Ocean, is the first to come to Olympus, through the wit of her father.
+
+  Hesiod, *Theogony* 383–398, trans. Evelyn-White
+
+  > And Styx the daughter of Ocean
+
+  > Styx came first to Olympus with her children through the wit of her dear father
+
+- [`greek/titans` `war-3`](../gods/greek/titans.en.md#st-war-3): Zeus promises that every god who fights with him against the Titans will keep his rights.
+
+  Hesiod, *Theogony* 388–403, trans. Evelyn-White
+
+  > but they dwell always with Zeus the loud-thunderer
+
+  > said that whosoever of the gods would fight with him against the Titans, he would
+
+  > not cast him out from his rights
+
+  > And Zeus honoured her
+
+  > And as he promised, so he performed fully unto them all
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/titans` `v-dione` (of `twelve-1`): Dione among the Titans
+- `greek/titans` `v-origin` (of `twelve-1`): Ocean as the origin
+- `greek/titans` `v-euryphaessa` (of `hyperion-1`): Euryphaessa as the wife
+- `greek/titans` `v-asia` (of `iapetus-1`): Asia as the mother
+- `greek/titans` `v-attack` (of `revolt-2`): All but Ocean attack
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-hecate-helps-herds-with"></a>`hecate-helps-herds-with`
+
+<strong>In Hesiod's <em>Theogony</em>, with which god does Hecate help herds to grow?</strong>
+
+- `apollo` Apollo
+- `pan` Pan
+- ✅ **right** `hermes` Hermes
+- `helios` Helios
+
+**Explanation:** Together with Hermes, <ins>Hecate</ins><sup>→ greek/hecate</sup> helps herds to grow, but if she wishes, she makes many animals into few.
+
+Level: hard. About: `greek/hecate`.
+
+The right answer rests on:
+
+- [`greek/hecate` `gifts-7`](../gods/greek/hecate.en.md#st-gifts-7): With <ins>Hermes</ins><sup>→ greek/hermes</sup> she helps herds to grow, and if she wishes, she makes many animals into few.
+
+  Hesiod, *Theogony* 444–447, trans. Evelyn-White
+
+  > She is good in the byre with Hermes to increase the stock
+
+  > if she will, she increases from a few, or makes many to be less
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/hecate` `v-demeter` (of `parent-perses`): A daughter of Zeus and Demeter
+- `greek/hecate` `v-children` (of `medea-1`): Hecate as a mother
+- `greek/hecate` `v-iphigenia` (of `s2`): Iphigenia becomes Hecate
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-prometheus-golden-apples"></a>`prometheus-golden-apples`
+
+<strong>In Apollodorus, whom does Prometheus advise Heracles to send for the golden apples?</strong>
+
+- ✅ **right** `atlas` Atlas
+- `chiron` Chiron
+- `epimetheus` Epimetheus
+- `hermes` Hermes
+
+**Explanation:** Atlas, a brother of <ins>Prometheus</ins><sup>→ greek/prometheus</sup>, has the sky on his shoulders. Heracles takes it from him, and Atlas brings three apples.
+
+Level: hard. About: `greek/prometheus`.
+
+The right answer rests on:
+
+- [`greek/prometheus` `help-1`](../gods/greek/prometheus.en.md#st-help-1): In Apollodorus, Heracles has to fetch golden apples, and Prometheus tells him not to go himself but to send Atlas.
+
+  Apollodorus, *The Library* 2\.5.11, trans. Frazer
+
+  > Eurystheus ordered Hercules, as an eleventh labour, to fetch golden apples
+
+  > Prometheus had told Hercules not to go
+
+  > the apples but to send Atlas, first relieving him of the burden of the sphere
+
+- [`greek/prometheus` `help-2`](../gods/greek/prometheus.en.md#st-help-2): Atlas, a brother of Prometheus, has the sky on his shoulders, and Heracles takes it from him.
+
+  Apollodorus, *The Library* 1\.2.3, trans. Frazer
+
+  > to Iapetus and Asia was born Atlas, who has the sky on his shoulders, and Prometheus
+
+  Apollodorus, *The Library* 2\.5.11, trans. Frazer
+
+  > he took the advice and relieved Atlas
+
+  > bade Hercules hold up the sky in his stead
+
+- [`greek/prometheus` `help-3`](../gods/greek/prometheus.en.md#st-help-3): Atlas brings three apples, but he does not want to take back the sky.
+
+  Apollodorus, *The Library* 2\.5.11, trans. Frazer
+
+  > when Atlas had received three apples from the Hesperides, he came
+
+  > to Hercules, and not wishing to support the sphere
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/prometheus` `v-asia` (of `parent-clymene`): Asia as the mother
+- `greek/prometheus` `v-ovid` (of `men-1`): Two answers in Ovid
+- `greek/prometheus` `v-torch` (of `theft-2`): Fire from the sun
+- `greek/prometheus` `v-tartarus` (of `eagle-1`): Hurled into Tartarus
+- `greek/prometheus` `v-secret` (of `eagle-4`): Freed for a secret
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-helios-gift-to-heracles"></a>`helios-gift-to-heracles`
+
+<strong>In Apollodorus, what does Helios give Heracles because he admires his boldness?</strong>
+
+- `chariot` A winged chariot
+- `helmet` A golden helmet
+- `horses` Four white horses
+- ✅ **right** `goblet` A golden goblet
+
+**Explanation:** Heated by the sun, Heracles has bent his bow at <ins>Helios</ins><sup>→ greek/helios</sup>. In the goblet he crosses the ocean to fetch the cattle of Geryon.
+
+Level: hard. About: `greek/helios`.
+
+The right answer rests on:
+
+- [`greek/helios` `goblet-3`](../gods/greek/helios.en.md#st-goblet-3): The god admires his boldness and gives him a golden goblet, in which Heracles crosses the ocean to Geryon’s island.
+
+  Apollodorus, *The Library* 2\.5.10, trans. Frazer
+
+  > This island was inhabited by Geryon
+
+  > who in admiration of his hardi- hood, gave him a golden goblet in which he crossed the ocean. And having reached Erythia
+
+- [`greek/helios` `goblet-2`](../gods/greek/helios.en.md#st-goblet-2): Heated by the sun on his journey, he bends his bow at Helios.
+
+  Apollodorus, *The Library* 2\.5.10, trans. Frazer
+
+  > being heated by the Sun on his journey, he bent his bow at the god
+
+- [`greek/helios` `goblet-1`](../gods/greek/helios.en.md#st-goblet-1): In Apollodorus, <ins>Heracles</ins><sup>→ glossary:heracles</sup> is ordered to fetch the cattle of Geryon, who has the body of three men grown together.
+
+  Apollodorus, *The Library* 2\.5.10, trans. Frazer
+
+  > As a tenth labour he was ordered to fetch the kine of Geryon from Erythia
+
+  > He had the body of three men grown together and joined in one at the waist
+
+  > And Hercules, embarking the kine
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/helios` `v-euryphaessa` (of `parent-theia`): Euryphaessa as the mother
+- `greek/helios` `v-heliades` (of `child-phaethusa`): Clymene’s daughters
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-persephone-gift-to-the-dead"></a>`persephone-gift-to-the-dead`
+
+<strong>In the <em>Odyssey</em>, to whom alone among the dead has Persephone granted understanding, according to Circe?</strong>
+
+- `agamemnon` Agamemnon
+- ✅ **right** `teiresias` Teiresias
+- `achilles` Achilles
+- `minos` Minos
+
+**Explanation:** <ins>Persephone</ins><sup>→ greek/persephone</sup> has granted understanding to the blind seer Teiresias alone, while the other dead flit about as shadows.
+
+Level: hard. About: `greek/persephone`.
+
+The right answer rests on:
+
+- [`greek/persephone` `dread-3`](../gods/greek/persephone.en.md#st-dread-3): Among the dead, Circe says, Persephone has granted understanding to the blind seer Teiresias alone, while the others flit about as shadows.
+
+  Homer, *Odyssey* 10\.490–501, trans. Murray
+
+  > Q Circe, who will guide us on this journey
+
+  > the spirit of Theban Teiresias, the blind seer
+
+  > To him even in death Persephone has granted reason, that he alone should have understanding ; but the others flit about as shadows
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/persephone` `v-styx` (of `parent-demeter`): A daughter of Styx
+- `greek/persephone` `v-zagreus` (of `consort-hades`): A son by Zeus
+- `greek/persephone` `v-furies` (of `consort-hades`): Mother of the Furies
+- `greek/persephone` `v-half` (of `year-3`): Half of the year
+- `greek/persephone` `v-forced` (of `seed-6`): The seed eaten by force
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-furies-and-xanthus"></a>`furies-and-xanthus`
+
+<strong>What do the Furies do in the <em>Iliad</em> when the horse Xanthus foretells the death of Achilles?</strong>
+
+- `mad` They drive it mad
+- `stone` They turn it to stone
+- ✅ **right** `voice` They stop its voice
+- `stars` They set it among the stars
+
+**Explanation:** The <ins>Furies</ins><sup>→ greek/furies</sup> stop the voice of the horse. In the same poem, a father who curses his son calls on them.
+
+Level: hard. About: `greek/furies`.
+
+The right answer rests on:
+
+- [`greek/furies` `horse-1`](../gods/greek/furies.en.md#st-horse-1): When the horse Xanthus foretells the death of <ins>Achilles</ins><sup>→ glossary:achilles</sup>, they stop its voice.
+
+  Homer, *Iliad* 19\.404–419, trans. Murray
+
+  > horse Xanthus, of the swift-glancing feet
+
+  > it is thine own self that art fated to be slain in fight by a god and a mortal
+
+  > When he had thus spoken, the Erinyes
+
+  > his voice. Then, his heart mightily stirred, spake to him swift-footed Achilles
+
+- [`greek/furies` `s4`](../gods/greek/furies.en.md#st-s4): In the same poem, a father who curses his son calls on them.
+
+  Homer, *Iliad* 9\.447–456, trans. Murray
+
+  > my father was ware thereof forthwith and cursed: me mightily, and invoked the dire Erinyes
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/furies` `v-night` (of `parent-gaia`): Daughters of Night
+- `greek/furies` `v-epimenides` (of `parent-heaven`): Daughters of Cronos
+- `greek/furies` `v-hades` (of `parent-heaven`): Daughters of Hades
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-pan-contest-midas"></a>`pan-contest-midas`
+
+<strong>In Ovid's <em>Metamorphoses</em>, who alone calls it unjust that Pan loses the musical contest with Apollo?</strong>
+
+- ✅ **right** `midas` Midas
+- `tmolus` Tmolus
+- `marsyas` Marsyas
+- `admetus` Admetus
+
+**Explanation:** The old mountain god Tmolus is the judge of the contest. King Midas, who worships <ins>Pan</ins><sup>→ greek/pan</sup>, calls the judgment unjust, and Apollo gives him the ears of an ass.
+
+Level: hard. About: `greek/pan`.
+
+The right answer rests on:
+
+- [`greek/pan` `contest-5`](../gods/greek/pan.en.md#st-contest-5): Midas alone calls the judgment unjust, and Apollo gives him the ears of an ass.
+
+  Ovid, *Metamorphoses* 11\.172–179, trans. Miller
+
+  > it was challenged and called unjust by Midas’ voice alone. The Delian god did not suffer ears so dull to keep their human form
+
+  > wore the ears of a slow- moving ass
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Midas
+
+  > To punish him for this, Apollo changed his ears into those of an ass
+
+- [`greek/pan` `contest-3`](../gods/greek/pan.en.md#st-contest-3): The two compete, and the old god of the mountain, also called Tmolus, is the judge.
+
+  Ovid, *Metamorphoses* 11\.156–157, trans. Miller
+
+  > came into an ill-matched contest with Tmolus as the judge
+
+  > The old judge took his seat upon his own moun- tain-top
+
+  Ovid, *Metamorphoses* 11\.172–173, trans. Miller
+
+  > All approved the judgment of the sacred mountain- god
+
+- [`greek/pan` `contest-1`](../gods/greek/pan.en.md#st-contest-1): In the <em>Metamorphoses</em>, King Midas hates wealth, haunts the woods and fields, and worships Pan.
+
+  Ovid, *Metamorphoses* 11\.146–147, trans. Miller
+
+  > But Midas, hating wealth, haunted the woods and fields, worshipping Pan
+
+  Ovid, *Metamorphoses* 11\.161–163, trans. Miller
+
+  > King Midas
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/pan` `v-penelope` (of `parent-daughter-of-dryops`): Penelope as his mother
+- `greek/pan` `v-zeus` (of `parent-hermes`): Pan as a son of Zeus
+- `greek/pan` `v-peitho` (of `child-iynx`): Peitho as the mother of Iynx
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="approval"></a>Approval
@@ -1708,7 +2666,7 @@ An approval stores the fingerprint below. A fingerprint is computed from what a 
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:greek` | `en` | `sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:greek` | `en` | `sha256:b4203fd4ccfe10639e3df6b280b9ccce29a6e90146d88ed9017e499390d2171d` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:greek en` prints it from the content file.
 

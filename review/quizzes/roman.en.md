@@ -7,14 +7,14 @@ This sheet is the record of the check of the **English** text: every statement w
 - **File:** `quiz:roman`, [`content/quizzes/roman.yaml`](../../content/quizzes/roman.yaml) · quiz · Roman
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Questions:** 36 (12 easy, 12 medium, 12 hard)
-- **The right option stands:** 9 at place 1 · 9 at place 2 · 9 at place 3 · 9 at place 4
+- **Questions:** 51 (17 easy, 17 medium, 17 hard)
+- **The right option stands:** 12 at place 1 · 13 at place 2 · 13 at place 3 · 13 at place 4
 - **Statements:** 0
-- **Checker's verdicts:** 36 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Checker's verdicts:** 51 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 0; 0 found word for word on the cited scan page
-- **Fingerprint of the English text:** `sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e`
+- **Fingerprint of the English text:** `sha256:bf7a0952b5d10ef66ed9002c66199a0eeb87a072a6d0797568cbd6d8ef84afd9`
 
 ## <a id="contents"></a>Contents
 
@@ -1722,6 +1722,789 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 ✅ **Checker: supported** (2026-12-28).
 
+### <a id="q-cybele-chariot"></a>`cybele-chariot`
+
+<strong>Which animals draw the chariot of the goddess Cybele?</strong>
+
+- `horses` Horses
+- ✅ **right** `lions` Lions
+- `tigers` Tigers
+- `stags` Stags
+
+**Explanation:** <ins>Cybele</ins><sup>→ roman/cybele</sup> rides in a chariot drawn by lions and wears a crown of towers.
+
+Level: easy. About: `roman/cybele`.
+
+The right answer rests on:
+
+- [`roman/cybele` `s3`](../gods/roman/cybele.en.md#st-s3): She rides in a chariot drawn by lions and wears a crown of towers.
+
+  Ovid, *Fasti* 4\.191–219, trans. Frazer
+
+  > The Cybelean goddess spied her learned
+
+  > that she testifies by her (lion-drawn) car
+
+  > why is her head weighted with a turreted crown
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/cybele` `v-mortal` (of `s1`): A king's daughter
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-anna-veiled-bride"></a>`anna-veiled-bride`
+
+<strong>In Ovid's <em>Fasti</em>, which god does Anna Perenna trick by coming to him veiled like a bride?</strong>
+
+- `mercury` Mercury
+- `jupiter` Jupiter
+- `vulcan` Vulcan
+- ✅ **right** `mars` Mars
+
+**Explanation:** <ins>Mars</ins><sup>→ roman/mars</sup> loves <ins>Minerva</ins><sup>→ roman/minerva</sup> and has asked Anna for help; when he wants to kiss the bride, he sees that she is <ins>Anna Perenna</ins><sup>→ roman/anna-perenna</sup>.
+
+Level: easy. About: `roman/anna-perenna`. Follows `fasti`, named by the words "In Ovid's Fasti".
+
+The right answer rests on:
+
+- [`roman/anna-perenna` `s3`](../gods/roman/anna-perenna.en.md#st-s3): As a new goddess she tricks <ins>Mars</ins><sup>→ roman/mars</sup>, who is in love with the goddess <ins>Minerva</ins><sup>→ roman/minerva</sup>.
+
+  Ovid, *Fasti* 3\.677–694, trans. Frazer
+
+  > When Anna had been but lately made a goddess
+
+  > fallen in love with the armed goddess Minerva
+
+  > She duped the god by a false promise
+
+  > Mars suddenly perceived Anna
+
+- [`roman/anna-perenna` `mars-1`](../gods/roman/anna-perenna.en.md#st-mars-1): Soon after Anna has become a goddess, Mars tells her that he loves Minerva and asks for her help.
+
+  Ovid, *Fasti* 3\.677–684, trans. Frazer
+
+  > When Anna had been but lately made a goddess
+
+  > God (Gradivus) came to her
+
+  > I have fallen in love with the armed goddess Minerva
+
+  > contrive to unite us
+
+  Ovid, *Fasti* 3\.691, trans. Frazer
+
+  > Mars suddenly perceived Anna
+
+- [`roman/anna-perenna` `mars-3`](../gods/roman/anna-perenna.en.md#st-mars-3): Mars prepares the bridal chamber, and Anna is led there like a bride, with a veil over her face.
+
+  Ovid, *Fasti* 3\.689–691, trans. Frazer
+
+  > The lover believed her
+
+  > and made ready the bridal chamber. Thither they escorted Anna, like a bride, with a veil upon her face
+
+  > Mars suddenly perceived Anna
+
+- [`roman/anna-perenna` `mars-4`](../gods/roman/anna-perenna.en.md#st-mars-4): When he wants to kiss her, he sees who she is, and the new goddess laughs at him.
+
+  Ovid, *Fasti* 3\.691–693, trans. Frazer
+
+  > When he would have kissed her, Mars suddenly perceived Anna
+
+  > The new goddess laughed at dear Minerva’s lover
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/anna-perenna` `v-atlas` (of `parent-belus`): A daughter of Atlas ⚠️ cites the source the question follows
+- `roman/anna-perenna` `v-moon` (of `dido`): Anna as the moon ⚠️ cites the source the question follows
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-aesculapius-shape"></a>`aesculapius-shape`
+
+<strong>In what shape does the healing god Aesculapius travel to Rome in Ovid's <em>Metamorphoses</em>?</strong>
+
+- ✅ **right** `serpent` A serpent
+- `raven` A raven
+- `bull` A bull
+- `dolphin` A dolphin
+
+**Explanation:** On the island in the Tiber <ins>Aesculapius</ins><sup>→ roman/aesculapius</sup> takes his divine form again, and he ends the plague in Rome.
+
+Level: easy. About: `roman/aesculapius`. Follows `metamorphoses`, named by the words "in Ovid's Metamorphoses".
+
+The right answer rests on:
+
+- [`roman/aesculapius` `s2`](../gods/roman/aesculapius.en.md#st-s2): Ovid tells how he comes from Epidaurus in Greece to Rome as a serpent and ends a plague.
+
+  Ovid, *Metamorphoses* 15\.641–645, trans. Miller
+
+  > sent an embassy by ship to seek out the eoast of Epidaurus
+
+  > the council of the Grecian elders
+
+  Ovid, *Metamorphoses* 15\.736–744, trans. Miller
+
+  > And now the ship had entered Rome
+
+  > the serpent-son of Phoebus disembarked from the Latian ship and, resuming his heavenly form, put an end to the people's woes
+
+  *Metamorphoses (Miller), vol. 2*, p. 434
+
+  > Aesculapius, son of Apollo and Coronis
+
+  > was brought to Rome at a time of great pesti- lence in the form of a serpent
+
+- [`roman/aesculapius` `voyage-6`](../gods/roman/aesculapius.en.md#st-voyage-6): The next day he leaves his temple as a huge serpent and glides through the city to the Roman ship.
+
+  Ovid, *Metamorphoses* 15\.664–693, trans. Miller
+
+  > The next morning had put the gleaming
+
+  > god, in the form of a serpent with high crest
+
+  > the huge serpent wound his way along the ground covered with scattered flowers, bending and coiling as he went, and proceeded through the city’s midst to the harbour
+
+  > he took his place within the Ausonian ship
+
+- [`roman/aesculapius` `voyage-8`](../gods/roman/aesculapius.en.md#st-voyage-8): In Rome he lands on the island in the Tiber, takes his divine form again and ends the plague.
+
+  Ovid, *Metamorphoses* 15\.624–627, trans. Miller
+
+  > the island bathed by the deep Tiber
+
+  > a deadly pestilence had corrupted Latium's air
+
+  Ovid, *Metamorphoses* 15\.736–744, trans. Miller
+
+  > And now the ship had entered Rome
+
+  > forming the place called the Island
+
+  > On this spot the serpent-son of Phoebus disembarked from the Latian ship and, resuming his heavenly form, put an end to the people's woes
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/aesculapius` `v-glaucus` (of `s4`): The revival of Glaucus
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-liber-greek-god"></a>`liber-greek-god`
+
+<strong>According to Smith's <em>Dictionary</em>, which Greek god was regarded as the same god as Liber?</strong>
+
+- `hermes` Hermes
+- `pan` Pan
+- ✅ **right** `dionysus` Dionysus
+- `hephaestus` Hephaestus
+
+**Explanation:** <ins>Liber</ins><sup>→ roman/liber</sup> is a Roman god of wine; Smith calls him an ancient Italian god, and adds that the Greek <ins>Dionysus</ins><sup>→ greek/dionysus</sup> was regarded as the same god.
+
+Level: easy. About: `roman/liber`. Follows `smith`, named by the words "According to Smith's Dictionary".
+
+The right answer rests on:
+
+- [`roman/liber` `s3`](../gods/roman/liber.en.md#st-s3): Smith adds that the Greek <ins>Dionysus</ins><sup>→ greek/dionysus</sup> was regarded as the same god.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber
+
+  > the Greek Bacchus or Dionysus, who was accordingly regarded as identical with the Italian Liber
+
+- [`roman/liber` `s2`](../gods/roman/liber.en.md#st-s2): According to Smith's <em>Dictionary</em>, he was an ancient Italian god who presided over the growing of the vine and the fertility of the fields.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber
+
+  > Liber and the feminine Libera were ancient Italian divi- nities, presiding over the cultivation of the vine and fertility of the fields
+
+- [`roman/liber` `s1`](../gods/roman/liber.en.md#st-s1): Liber is a Roman god of wine, whom Ovid also calls Bacchus.
+
+  Ovid, *Fasti* 1\.403–404, trans. Frazer
+
+  > Liber bestowed the wine
+
+  Ovid, *Fasti* 3\.727–736, trans. Frazer
+
+  > Before thy birth, Liber, the altars were without offerings
+
+  > they say that honey was discovered by Bacchus
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber
+
+  > This name, or Liber pater, is fre- quently applied by the Roman poets to the Greek Bacchus
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/liber` `v-ceres` (of `parent-semele`): A child of Ceres ⚠️ cites the source the question follows
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-lares-penates-gods-of"></a>`lares-penates-gods-of`
+
+<strong>What kind of gods are the Lares and the Penates?</strong>
+
+- `winds` Gods of the winds
+- ✅ **right** `house` Gods of the house
+- `sea` Gods of the sea
+- `rivers` Gods of the rivers
+
+**Explanation:** The <ins>Lares and the Penates</ins><sup>→ roman/lares-and-penates</sup> guard the house; the Lares also guard the crossroads and keep watch over Rome.
+
+Level: easy. About: `roman/lares-and-penates`.
+
+The right answer rests on:
+
+- [`roman/lares-and-penates` `s1`](../gods/roman/lares-and-penates.en.md#st-s1): The Lares and the Penates are two kinds of Roman gods who guard the house.
+
+  Ovid, *Fasti* 5\.137–139, trans. Frazer
+
+  > What was the reason for its standing with the Lar? Both guard the house
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Penates
+
+  > PENATES, the household gods of the Romans
+
+  > who thus protected the whole household
+
+- [`roman/lares-and-penates` `s2`](../gods/roman/lares-and-penates.en.md#st-s2): The Lares also guard the crossroads and always keep watch over Rome.
+
+  Ovid, *Fasti* 2\.615–616, trans. Frazer
+
+  > who guard the cross-roads and ever keep watch in our city: they are the Lares
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/lares-and-penates` `mother-mania` (of `birth-5`): Mania as the mother
+- `roman/lares-and-penates` `souls-of-the-dead` (of `birth-5`): The Lares as spirits of the dead
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-carmentis-son"></a>`carmentis-son`
+
+<strong>Who is the son of the prophetess Carmentis?</strong>
+
+- `latinus` Latinus
+- `romulus` Romulus
+- ✅ **right** `evander` Evander
+- `aeneas` Aeneas
+
+**Explanation:** With her son Evander, <ins>Carmentis</ins><sup>→ roman/carmentis</sup> leaves Arcadia for the place where Rome will stand.
+
+Level: medium. About: `roman/carmentis`.
+
+The right answer rests on:
+
+- [`roman/carmentis` `child-evander`](../gods/roman/carmentis.en.md#st-child-evander): Children: Evander<sup>→ glossary:evander</sup> · otherParent: `consort-mercury`
+
+  Virgil, *Aeneid* 8\.333–336, trans. Fairclough
+
+  > the dread warnings of my mother, the nymph Car- mentis
+
+  *Metamorphoses (Miller), vol. 2*, p. 455
+
+  > Euander, son of Carmentis
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Camenae
+
+  > she was the mother of Evander, the Arcadian, by Hermes
+
+- [`roman/carmentis` `s2`](../gods/roman/carmentis.en.md#st-s2): With her son <ins>Evander</ins><sup>→ glossary:evander</sup> she leaves Arcadia for the place where Rome will stand.
+
+  Ovid, *Fasti* 1\.471–478, trans. Frazer
+
+  > In that land Evander was
+
+  > the nobler for the blood of his sacred mother (Carmentis)
+
+  > Too true, indeed, the mother proved when, banished with her, the youth forsook Arcadia
+
+  Ovid, *Fasti* 5\.91–96, trans. Frazer
+
+  > An exile from Arcadia, Evander came to the Latin fields
+
+  > On the spot where now stands Rome
+
+  > When they had come hither, ‘ Halt ye,’ said his prophetic mother
+
+- [`roman/carmentis` `s1`](../gods/roman/carmentis.en.md#st-s1): Carmentis is a nymph and prophetess who becomes a goddess of the Romans.
+
+  Virgil, *Aeneid* 8\.337–341, trans. Fairclough
+
+  > the altar and the Carmental Gate, as the Romans call it, tribute of old to the Nymph Car- mentis, soothtelling prophetess
+
+  Ovid, *Fasti* 1\.471–474, trans. Frazer
+
+  > In that land Evander was
+
+  > the nobler for the blood of his sacred mother (Carmentis)
+
+  Ovid, *Fasti* 1\.583–586, trans. Frazer
+
+  > Nor did Evander’s mother hide the truth
+
+  > But the happy prophetess, even as she lived in highest favour with the gods, so now
+
+  > herself a goddess hath she this day in Janus’ month all to herself
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/carmentis` `v-flight` (of `journey-2`): Another account of the flight
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-cybele-ships"></a>`cybele-ships`
+
+<strong>In Virgil's <em>Aeneid</em>, what do the ships of Aeneas become when Cybele sets them free?</strong>
+
+- ✅ **right** `goddesses` Goddesses of the sea
+- `islands` Islands in the sea
+- `stars` Stars in the sky
+- `rocks` Rocks on the shore
+
+**Explanation:** <ins>Jupiter</ins><sup>→ roman/jupiter</sup> has promised this to his mother <ins>Cybele</ins><sup>→ roman/cybele</sup>; when Turnus tries to burn the ships, they dive like dolphins and come up as maidens.
+
+Level: medium. About: `roman/cybele`. Follows `aeneid`, named by the words "In Virgil's Aeneid".
+
+The right answer rests on:
+
+- [`roman/cybele` `ships-3`](../gods/roman/cybele.en.md#st-ships-3): He promises that the ships which survive the voyage will become goddesses of the sea.
+
+  Virgil, *Aeneid* 9\.93–103, trans. Fairclough
+
+  > replied her son, who sways the starry world
+
+  > from all that have escaped the waves, and borne the Dardan chief to the fields of Laurentum, will I take away their mortal shape, and bid them be goddesses of the great sea
+
+- [`roman/cybele` `ships-5`](../gods/roman/cybele.en.md#st-ships-5): Her voice from the sky sets the ships free.
+
+  Virgil, *Aeneid* 9\.111–117, trans. Fairclough
+
+  > through the air fell an awful voice
+
+  > Go ye free; go, goddesses of ocean; the Mother bids it.
+
+  Virgil, *Eneida*, book 9, lines 117–118, trans. Dmochowski (Polish)
+
+  > Wy zerwawszy wiązanie, idźcie iuż swobodne, Idźcie, tak rozkazuie matka, Nimfy wodne.
+
+- [`roman/cybele` `ships-6`](../gods/roman/cybele.en.md#st-ships-6): They dive like dolphins and come up as maidens.
+
+  Virgil, *Aeneid* 9\.117–122, trans. Fairclough
+
+  > at once each ship rends her cable from the bank, and like dolphins they dip their beaks and dive to the water’s depths; then as maiden forms—O wondrous portent !—they emerge
+
+- [`roman/cybele` `ships-4`](../gods/roman/cybele.en.md#st-ships-4): When Turnus, an enemy of the Trojans, tries to burn the fleet, she keeps the flames away.
+
+  Virgil, *Aeneid* 9\.57–72, trans. Fairclough
+
+  > By what path hurl the prisoned Teucrians
+
+  > Hard by the camp’s side lay the fleet
+
+  > this he assails, calling for fire to his exulting comrades
+
+  > spurred on by Turnus’ presence
+
+  Virgil, *Aeneid* 9\.108–109, trans. Fairclough
+
+  > Turnus’ outrage warned the Mother to ward off the brands from her sacred ships
+
+- [`roman/cybele` `ships-2`](../gods/roman/cybele.en.md#st-ships-2): She asks her son <ins>Jupiter</ins><sup>→ roman/jupiter</sup> that no voyage or storm may overcome the ships.
+
+  Virgil, *Aeneid* 9\.82–92, trans. Fairclough
+
+  > the very Mother of gods
+
+  > mighty Jove : “Grant, O son, to my prayer
+
+  > that they be overcome neither by stress of voyage nor by blast of wind
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/cybele` `v-mortal` (of `s1`): A king's daughter
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-flora-once"></a>`flora-once`
+
+<strong>In Ovid's <em>Fasti</em>, what does Flora say that she once was?</strong>
+
+- `queen` A queen
+- `priestess` A priestess
+- `shepherdess` A shepherdess
+- ✅ **right** `nymph` A nymph
+
+**Explanation:** <ins>Flora</ins><sup>→ roman/flora</sup>, the goddess of flowers and spring, tells the poet that she was once a nymph called Chloris.
+
+Level: medium. About: `roman/flora`. Follows `fasti`, named by the words "In Ovid's Fasti".
+
+The right answer rests on:
+
+- [`roman/flora` `s2`](../gods/roman/flora.en.md#st-s2): In Ovid's <em>Fasti</em> she tells the poet that she was once a nymph called Chloris.
+
+  Ovid, *Fasti* 5\.193–198, trans. Frazer
+
+  > So I spoke, and the goddess answered my question thus
+
+  > now am called Flora was formerly Chloris
+
+  > a nymph of the happy fields
+
+- [`roman/flora` `s1`](../gods/roman/flora.en.md#st-s1): Flora is the Roman goddess of flowers and spring.
+
+  Ovid, *Fasti* 5\.183–207, trans. Frazer
+
+  > Come, Mother of Flowers
+
+  > now am called Flora
+
+  > I enjoy perpetual spring
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Flora
+
+  > FLORA, the Roman goddess of flowers and spring
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/flora` `v-adonis` (of `garden-6`): The flower of Adonis
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-fortuna-takes-off"></a>`fortuna-takes-off`
+
+<strong>In a story that Smith's <em>Dictionary</em> retells from Plutarch, what does Fortuna take off when she enters Rome?</strong>
+
+- `crown` Her crown and veil
+- ✅ **right** `wings` Her wings and shoes
+- `helmet` Her helmet and armour
+- `cloak` Her cloak and girdle
+
+**Explanation:** <ins>Fortuna</ins><sup>→ roman/fortuna</sup> also throws away her globe, for she means to stay among the Romans for good.
+
+Level: medium. About: `roman/fortuna`. Follows `smith`, named by the words "Smith's Dictionary".
+
+The right answer rests on:
+
+- [`roman/fortuna` `arrival-2`](../gods/roman/fortuna.en.md#st-arrival-2): She takes off her wings and shoes and throws away her globe.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Fortuna
+
+  > she put off her wings and shoes, and threw away the globe
+
+- [`roman/fortuna` `arrival-1`](../gods/roman/fortuna.en.md#st-arrival-1): Smith's <em>Dictionary</em> retells a story from the writer Plutarch, in which Fortuna enters Rome.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Fortuna
+
+  > the story related by Plutarch
+
+  > on entering Rome she put off her wings and shoes
+
+- [`roman/fortuna` `arrival-3`](../gods/roman/fortuna.en.md#st-arrival-3): She means to stay among the Romans for good.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Fortuna
+
+  > threw away the globe, as she intended to take up her permanent abode among the Ptomans
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/fortuna` `v-mourning` (of `king-4`): A people in mourning
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-liber-cymbals"></a>`liber-cymbals`
+
+<strong>In Ovid's <em>Fasti</em>, which creatures does the clash of cymbals draw to Liber and his companions?</strong>
+
+- `tigers` Tigers
+- `snakes` Snakes
+- ✅ **right** `bees` Bees
+- `goats` Goats
+
+**Explanation:** <ins>Liber</ins><sup>→ roman/liber</sup> shuts the bees up in a hollow tree and so discovers honey.
+
+Level: medium. About: `roman/liber`. Follows `fasti`, named by the words "In Ovid's Fasti".
+
+The right answer rests on:
+
+- [`roman/liber` `honey-2`](../gods/roman/liber.en.md#st-honey-2): The sound draws bees, winged creatures that are not yet known.
+
+  Ovid, *Fasti* 3\.741–742, trans. Frazer
+
+  > drawn by the tinkle, winged things, as yet unknown, assemble, and the bees follow the sounding brass
+
+- [`roman/liber` `honey-1`](../gods/roman/liber.en.md#st-honey-1): In Ovid's <em>Fasti</em>, Liber is travelling with the satyrs when the cymbals in the hands of his companions clash.
+
+  Ovid, *Fasti* 3\.737–744, trans. Frazer
+
+  > Attended by the satyrs he was going from sandy Hebrus
+
+  > when the cymbals in the hands of his companions clashed
+
+  > Liber collected the stragglers
+
+- [`roman/liber` `honey-3`](../gods/roman/liber.en.md#st-honey-3): Liber shuts them up in a hollow tree and so discovers honey.
+
+  Ovid, *Fasti* 3\.743–744, trans. Frazer
+
+  > Liber collected the stragglers and shut them up in a hollow tree; and he was rewarded by the discovery of honey
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/liber` `v-ceres` (of `parent-semele`): A child of Ceres
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-quirinus-sabine-word"></a>`quirinus-sabine-word`
+
+<strong>In Ovid's <em>Fasti</em>, what is the meaning of the old Sabine word from which the name Quirinus may come?</strong>
+
+- ✅ **right** `spear` A spear
+- `shield` A shield
+- `star` A star
+- `hill` A hill
+
+**Explanation:** The word is <em>curis</em><sup>la</sup>; Ovid also gives two other explanations of the name of <ins>Quirinus</ins><sup>→ roman/quirinus</sup>, a warlike god.
+
+Level: hard. About: `roman/quirinus`. Follows `fasti`, named by the words "In Ovid's Fasti".
+
+The right answer rests on:
+
+- [`roman/quirinus` `rome-1`](../gods/roman/quirinus.en.md#st-rome-1): Ovid gives three explanations of the name Quirinus, the first from <em>curis</em><sup>la</sup>, a word of the ancient Sabines for a spear.
+
+  Ovid, *Fasti* 2\.475–480, trans. Frazer
+
+  > dedicated to Quirinus. He who owns this name was Romulus before, whether because the ancient Sabines called a spear curis
+
+  > or because the Quirites gave their own name to their king; or because he united Cures to Rome
+
+- [`roman/quirinus` `s1`](../gods/roman/quirinus.en.md#st-s1): Quirinus is a warlike Roman god and a son of <ins>Mars</ins><sup>→ roman/mars</sup>.
+
+  Ovid, *Fasti* 1\.199–200, trans. Frazer
+
+  > when a small hut sufficed to lodge Quirinus, son of Mars
+
+  Ovid, *Fasti* 2\.475–478, trans. Frazer
+
+  > the third is dedicated to Quirinus
+
+  > by his weapon the warlike god won his place among the stars
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/quirinus` `v-palatine` (of `heaven-3`): Taken from the Palatine
+- `roman/quirinus` `v-senators` (of `heaven-5`): Killed by the senators
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-carmentis-ino"></a>`carmentis-ino`
+
+<strong>In Ovid's <em>Fasti</em>, what does Carmentis foretell that her guest Ino will become?</strong>
+
+- `hearth` A goddess of the hearth
+- `moon` A goddess of the moon
+- `grain` A goddess of grain
+- ✅ **right** `sea` A goddess of the sea
+
+**Explanation:** <ins>Carmentis</ins><sup>→ roman/carmentis</sup> says that Ino will be called Matuta, and that her son will have power over all harbours.
+
+Level: hard. About: `roman/carmentis`. Follows `fasti`, named by the words "In Ovid's Fasti".
+
+The right answer rests on:
+
+- [`roman/carmentis` `ino-3`](../gods/roman/carmentis.en.md#st-ino-3): She foretells that Ino will be a goddess of the sea and be called Matuta by the people of that land.
+
+  Ovid, *Fasti* 6\.541–545, trans. Frazer
+
+  > Ino, thy labours are over
+
+  > Thou shalt be a divinity of the sea
+
+  > called Leucothea by the Greeks and Matuta by our people
+
+- [`roman/carmentis` `ino-1`](../gods/roman/carmentis.en.md#st-ino-1): In the <em>Fasti</em>, Ino, a daughter of <ins>Cadmus</ins><sup>→ glossary:cadmus</sup>, comes as a guest to the house of Carmentis.
+
+  Ovid, *Fasti* 6\.527–530, trans. Frazer
+
+  > Ino, was on many lips. It is said that as a guest thou didst enter the home of loyal Carmentis
+
+  Ovid, *Fasti* 6\.551–554, trans. Frazer
+
+  > One of thy handmaids, daughter of Cadmus, used often to submit
+
+- [`roman/carmentis` `ino-4`](../gods/roman/carmentis.en.md#st-ino-4): Ino's son will have power over all harbours, under the name of Portunus.
+
+  Ovid, *Fasti* 6\.541–547, trans. Frazer
+
+  > Ino, thy labours are over
+
+  > thy son will have all authority over harbours ; he whom we name Portunus
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/carmentis` `v-flight` (of `journey-2`): Another account of the flight
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-anna-feast-count"></a>`anna-feast-count`
+
+<strong>What did people count at the feast of Anna Perenna when they prayed for as many years?</strong>
+
+- `cakes` Their country cakes
+- ✅ **right** `cups` Their cups of wine
+- `songs` Their songs
+- `tents` Their tents
+
+**Explanation:** The common people drank on the grass near the Tiber at the merry feast of <ins>Anna Perenna</ins><sup>→ roman/anna-perenna</sup>, which was held in March.
+
+Level: hard. About: `roman/anna-perenna`.
+
+The right answer rests on:
+
+- [`roman/anna-perenna` `festivals-3`](../gods/roman/anna-perenna.en.md#st-festivals-3): They counted their cups of wine and prayed for as many years.
+
+  Ovid, *Fasti* 3\.531–532, trans. Frazer
+
+  > they grow warm with sun and wine
+
+  > they pray for as many years as they take cups, and they count the cups they drink
+
+- [`roman/anna-perenna` `festivals-2`](../gods/roman/anna-perenna.en.md#st-festivals-2): The common people drank on the grass near the Tiber, some under the open sky, a few in tents, some in huts of boughs.
+
+  Ovid, *Fasti* 3\.523–528, trans. Frazer
+
+  > far from thy banks, O Tiber
+
+  > common folk come, and scattered here and there over the green grass they drink
+
+  > Some camp under the open sky; a few pitch tents; some make a leafy hut of boughs
+
+- [`roman/anna-perenna` `s1`](../gods/roman/anna-perenna.en.md#st-s1): Anna Perenna is a Roman goddess whose merry feast was held in March, near the river Tiber.
+
+  Ovid, *Fasti* 3\.145–146, trans. Frazer
+
+  > Anna Perenna begins to be worshipped in this month
+
+  > the years of old began with March
+
+  Ovid, *Fasti* 3\.523–524, trans. Frazer
+
+  > On the Ides is held the jovial feast of Anna Perenna
+
+  > far from thy banks, O Tiber
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/anna-perenna` `v-atlas` (of `parent-belus`): A daughter of Atlas
+- `roman/anna-perenna` `v-moon` (of `dido`): Anna as the moon
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-faunus-spear"></a>`faunus-spear`
+
+<strong>In Virgil's <em>Aeneid</em>, where is the spear of Aeneas stuck fast when his enemy Turnus begs Faunus for pity?</strong>
+
+- `pine` In the trunk of a pine
+- `gate` In the gate of a temple
+- `shield` In the shield of Turnus
+- ✅ **right** `olive` In the root of a wild olive
+
+**Explanation:** The wild olive was sacred to <ins>Faunus</ins><sup>→ roman/faunus</sup>, and Aeneas cannot pull the spear out until <ins>Venus</ins><sup>→ roman/venus</sup> helps him.
+
+Level: hard. About: `roman/faunus`. Follows `aeneid`, named by the words "In Virgil's Aeneid".
+
+The right answer rests on:
+
+- [`roman/faunus` `oracle-5`](../gods/roman/faunus.en.md#st-oracle-5): In the war that follows, the spear of Aeneas sticks fast in the root of a felled wild olive sacred to Faunus.
+
+  Virgil, *Aeneid* 12\.766–779, trans. Fairclough
+
+  > Haply here had stood a bitter-leaved wild olive, sacred to Faunus
+
+  > the Teucrians, heeding naught, had shorn the sacred
+
+  > stood the spear of Aeneas; hither its force had borne it, and was holding it fast in the tough root
+
+  > which, in other wise, Aeneas’ sons have defiled by war
+
+  Ovid, *Metamorphoses* 14\.448–451, trans. Miller
+
+  > but not without a struggle. War with a fierce race is waged
+
+- [`roman/faunus` `oracle-6`](../gods/roman/faunus.en.md#st-oracle-6): His enemy Turnus begs Faunus for pity, and Aeneas cannot pull the spear out until <ins>Venus</ins><sup>→ roman/venus</sup> helps him.
+
+  Virgil, *Aeneid* 12\.776–787, trans. Fairclough
+
+  > Turnus, frantic with terror, cried: “ Faunus, have pity, I pray
+
+  > to no fruitless vow did he invoke the aid of heaven
+
+  > by no strength availed Aeneas to unlock the oaken bite
+
+  > Venus, wroth that such license is granted the bold nymph, drew nigh, and plucked the weapon from the deep root
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/faunus` `v-fauna-sister` (of `consort-fauna`): Fauna as his sister
+- `roman/faunus` `v-fauna-daughter` (of `consort-fauna`): Fauna as his daughter
+- `roman/faunus` `v-inuus` (of `festivals-2`): Inuus as the god of the Lupercalia
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-flora-neglected"></a>`flora-neglected`
+
+<strong>In Ovid's <em>Fasti</em>, who has neglected Flora when she stops guarding the countryside?</strong>
+
+- `priests` The priests of Ceres
+- `women` The women of Rome
+- ✅ **right** `senate` The Roman senate
+- `shepherds` The shepherds of Latium
+
+**Explanation:** The flowers wither and the crops are spoilt; the senate then vows <ins>Flora</ins><sup>→ roman/flora</sup> a yearly festival if the year proves fruitful.
+
+Level: hard. About: `roman/flora`. Follows `fasti`, named by the words "In Ovid's Fasti".
+
+The right answer rests on:
+
+- [`roman/flora` `neglect-1`](../gods/roman/flora.en.md#st-neglect-1): Flora tells Ovid that the Roman senate once neglected her.
+
+  Ovid, *Fasti* 5\.195, trans. Frazer
+
+  > now am called Flora
+
+  Ovid, *Fasti* 5\.312, trans. Frazer
+
+  > I myself was once neglected by the Roman senate
+
+- [`roman/flora` `neglect-2`](../gods/roman/flora.en.md#st-neglect-2): In her gloom she gives up her office and no longer guards the countryside.
+
+  Ovid, *Fasti* 5\.315–316, trans. Frazer
+
+  > In my gloom I relinquished my office. I guarded not the country- side
+
+- [`roman/flora` `neglect-3`](../gods/roman/flora.en.md#st-neglect-3): The lilies drop, the violets wither, and wind, hail and rain spoil the olive blossom, the crops and the vines.
+
+  Ovid, *Fasti* 5\.317–324, trans. Frazer
+
+  > The lilies had dropped ; you might see the violets withering
+
+  > The olive-trees were in blossom ; the wanton winds blighted them
+
+  > the crop was blasted by the hail: the vines were promising
+
+  > the leaves were shaken down by a sudden shower
+
+- [`roman/flora` `neglect-5`](../gods/roman/flora.en.md#st-neglect-5): The senate then vows her a yearly festival if the year proves fruitful.
+
+  Ovid, *Fasti* 5\.327–328, trans. Frazer
+
+  > The senate assembled and voted an annual festival to my divinity if the year should prove fruitful
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/flora` `v-adonis` (of `garden-6`): The flower of Adonis
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="approval"></a>Approval
@@ -1734,7 +2517,7 @@ An approval stores the fingerprint below. A fingerprint is computed from what a 
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:roman` | `en` | `sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:roman` | `en` | `sha256:bf7a0952b5d10ef66ed9002c66199a0eeb87a072a6d0797568cbd6d8ef84afd9` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:roman en` prints it from the content file.
 

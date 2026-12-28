@@ -1121,20 +1121,666 @@ questions:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:b3bba05faf00a903
+
+  - id: eos-goddess-of-dawn
+    about: [greek/eos]
+    level: easy
+    text:
+      en: "Which goddess is the goddess of the dawn?"
+      pl: "Która bogini jest boginią świtu?"
+    options:
+      - id: selene
+        text: { en: "Selene", pl: "Selene" }
+      - id: hecate
+        text: { en: "Hecate", pl: "Hekate" }
+      - id: eos
+        right: true
+        text: { en: "Eos", pl: "Eos" }
+      - id: iris
+        text: { en: "Iris", pl: "Iris" }
+    explanation:
+      en: "[[greek/eos|Eos]] is the goddess of the dawn. In the *Iliad*, she goes up to high Olympus to announce the light to Zeus and the other immortals."
+      pl: "[[greek/eos|Eos]] jest boginią świtu. W *Iliadzie* wstępuje na wysoki Olimp, by oznajmić światło Zeusowi i innym nieśmiertelnym."
+    from:
+      - page: greek/eos
+        statement: s1
+      - page: greek/eos
+        statement: light-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4fd97e5e1de12bf8
+
+  - id: prometheus-steals
+    about: [greek/prometheus]
+    level: easy
+    text:
+      en: "What does Prometheus steal for mortal men after Zeus has refused it to them?"
+      pl: "Co Prometeusz wykrada dla śmiertelnych ludzi, po tym jak Zeus im tego odmówił?"
+    options:
+      - id: fire
+        right: true
+        text: { en: "Fire", pl: "Ogień" }
+      - id: grain
+        text: { en: "Grain", pl: "Zboże" }
+      - id: wine
+        text: { en: "Wine", pl: "Wino" }
+      - id: song
+        text: { en: "Song", pl: "Śpiew" }
+    explanation:
+      en: "Zeus will not give fire to mortal men, because he has not forgotten how [[greek/prometheus|Prometheus]] tried to trick him with the portions of an ox."
+      pl: "Zeus nie chce dać ognia śmiertelnym ludziom, ponieważ nie zapomniał, jak [[greek/prometheus|Prometeusz]] próbował go oszukać przy podziale wołu."
+    from:
+      - page: greek/prometheus
+        statement: s2
+      - page: greek/prometheus
+        statement: theft-1
+      - page: greek/prometheus
+        statement: ox-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8337cbf233204669
+
+  - id: helios-daily-drive
+    about: [greek/helios]
+    level: easy
+    text:
+      en: "Which god drives his chariot and horses across heaven every day?"
+      pl: "Który bóg każdego dnia prowadzi swój rydwan i konie przez niebo?"
+    options:
+      - id: hades
+        text: { en: "Hades", pl: "Hades" }
+      - id: poseidon
+        text: { en: "Poseidon", pl: "Posejdon" }
+      - id: ares
+        text: { en: "Ares", pl: "Ares" }
+      - id: helios
+        right: true
+        text: { en: "Helios", pl: "Helios" }
+    explanation:
+      en: "[[greek/helios|Helios]] is the god of the sun. At the highest point of heaven he rests, and then he drives his horses down to Ocean."
+      pl: "[[greek/helios|Helios]] jest bogiem słońca. W najwyższym punkcie nieba odpoczywa, a potem prowadzi konie w dół, do Okeanosa."
+    from:
+      - page: greek/helios
+        statement: s3
+      - page: greek/helios
+        statement: s1
+      - page: greek/helios
+        statement: drive-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:10a5ca4814f2e4b8
+
+  - id: muses-singers-on-earth
+    about: [greek/muses]
+    level: easy
+    text:
+      en: "According to Hesiod, through Apollo and which sisters are there singers and harpers on the earth?"
+      pl: "Według Hezjoda śpiewacy i harfiarze są na ziemi dzięki Apollinowi i pewnym siostrom. Które to siostry?"
+    options:
+      - id: hours
+        text: { en: "The Hours", pl: "Hory" }
+      - id: muses
+        right: true
+        text: { en: "The Muses", pl: "Muzy" }
+      - id: nereids
+        text: { en: "The Nereids", pl: "Nereidy" }
+      - id: graces
+        text: { en: "The Graces", pl: "Charyty" }
+    explanation:
+      en: "Singers and harpers are there through the [[greek/muses|Muses]] and Apollo. The Muses also teach Hesiod himself to sing while he tends his lambs."
+      pl: "Śpiewacy i harfiarze są na ziemi dzięki [[greek/muses|Muzom]] i Apollinowi. Muzy uczą też śpiewu samego Hezjoda, gdy pasie on swoje jagnięta."
+    from:
+      - page: greek/muses
+        statement: s3
+      - page: greek/muses
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:86f5535cce0b8422
+
+  - id: furies-goddesses-of
+    about: [greek/furies]
+    level: easy
+    text:
+      en: "Of what are the Furies the goddesses?"
+      pl: "Czego boginiami są Erynie?"
+    options:
+      - id: vengeance
+        right: true
+        text: { en: "Vengeance", pl: "Zemsty" }
+      - id: music
+        text: { en: "Music", pl: "Muzyki" }
+      - id: marriage
+        text: { en: "Marriage", pl: "Małżeństwa" }
+      - id: hunting
+        text: { en: "Hunting", pl: "Łowów" }
+    explanation:
+      en: "In the *Iliad*, the [[greek/furies|Furies]] take vengeance under the earth on men who have sworn falsely."
+      pl: "W *Iliadzie* [[greek/furies|Erynie]] mszczą się pod ziemią na ludziach, którzy złożyli fałszywą przysięgę."
+    from:
+      - page: greek/furies
+        statement: s1
+      - page: greek/furies
+        statement: s3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:92fbea7d0da08240
+
+  - id: persephone-in-the-meadow
+    about: [greek/persephone]
+    level: easy
+    text:
+      en: "What is Persephone doing when Hades carries her off?"
+      pl: "Co robi Persefona, gdy porywa ją Hades?"
+    options:
+      - id: tending-lambs
+        text: { en: "Tending lambs", pl: "Pasie jagnięta" }
+      - id: fetching-water
+        text: { en: "Fetching water", pl: "Czerpie wodę" }
+      - id: gathering-flowers
+        right: true
+        text: { en: "Gathering flowers", pl: "Zbiera kwiaty" }
+      - id: hunting-deer
+        text: { en: "Hunting deer", pl: "Poluje na jelenie" }
+    explanation:
+      en: "[[greek/persephone|Persephone]] reaches for a marvellous narcissus, which Gaia has made grow in the meadow as a snare, and the ground opens."
+      pl: "Gaja sprawiła, że na łące wyrósł cudowny narcyz, który ma być pułapką; gdy [[greek/persephone|Persefona]] po niego sięga, ziemia się rozstępuje."
+    from:
+      - page: greek/persephone
+        statement: s3
+      - page: greek/persephone
+        statement: meadow-3
+      - page: greek/persephone
+        statement: meadow-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:63446ff776578328
+
+  - id: pan-instrument
+    about: [greek/pan]
+    level: easy
+    text:
+      en: "What does Pan play in the evening, when he comes back from the hunt?"
+      pl: "Na czym gra bóg Pan wieczorem, gdy wraca z łowów?"
+    options:
+      - id: lyre
+        text: { en: "The lyre", pl: "Na lirze" }
+      - id: drum
+        text: { en: "The drum", pl: "Na bębnie" }
+      - id: trumpet
+        text: { en: "The trumpet", pl: "Na trąbie" }
+      - id: pipes
+        right: true
+        text: { en: "The reed pipes", pl: "Na piszczałkach" }
+    explanation:
+      en: "In the *Homeric Hymns*, [[greek/pan|Pan]] plays on his pipes of reed, and not even the bird that laments among the leaves in spring could surpass his melody."
+      pl: "W *Hymnach homeryckich* [[greek/pan|Pan]] gra na swoich piszczałkach z trzciny i nawet ptak, który wiosną zawodzi wśród liści, nie mógłby prześcignąć jego melodii."
+    from:
+      - page: greek/pan
+        statement: mountains-2
+      - page: greek/pan
+        statement: s3
+      - page: greek/pan
+        statement: mountains-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ba982993e40468f2
+
+  - id: cronos-first-people
+    about: [greek/cronos]
+    level: medium
+    text:
+      en: "In Hesiod's *Works and Days*, how do the first people live while Cronos reigns in heaven?"
+      pl: "Jak w *Pracach i dniach* Hezjoda żyją pierwsi ludzie, gdy w niebie króluje Kronos?"
+    options:
+      - id: caves
+        text:
+          {
+            en: "In caves, like wild beasts",
+            pl: "W jaskiniach, jak dzikie zwierzęta",
+          }
+      - id: like-gods
+        right: true
+        text: { en: "Like gods, without grief", pl: "Jak bogowie, bez smutku" }
+      - id: war
+        text:
+          { en: "In constant war and hunger", pl: "W ciągłej wojnie i głodzie" }
+      - id: fields
+        text:
+          { en: "By hard work in the fields", pl: "Z ciężkiej pracy na polach" }
+    explanation:
+      en: "While [[greek/cronos|Cronos]] reigns, a golden race of people lives free from toil, grief and old age, and the earth bears them plenty of fruit of its own accord."
+      pl: "Gdy króluje [[greek/cronos|Kronos]], złoty ród ludzi żyje wolny od trudu, smutku i starości, a ziemia sama z siebie rodzi mu mnóstwo owoców."
+    from:
+      - page: greek/cronos
+        statement: reign-4
+      - page: greek/cronos
+        statement: reign-3
+      - page: greek/cronos
+        statement: reign-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b5c3d5613f579c40
+
+  - id: gaia-monster-after-titans
+    about: [greek/gaia]
+    level: medium
+    text:
+      en: "In Hesiod's *Theogony*, which monster does Gaia bear after Zeus has driven the Titans from heaven?"
+      pl: "Którego potwora rodzi Gaja w *Teogonii* Hezjoda, gdy Zeus wypędził już Tytanów z nieba?"
+    options:
+      - id: typhoeus
+        right: true
+        text: { en: "Typhoeus", pl: "Tyfoeusa" }
+      - id: medusa
+        text: { en: "Medusa", pl: "Meduzę" }
+      - id: polyphemus
+        text: { en: "Polyphemus", pl: "Polifema" }
+      - id: hydra
+        text: { en: "The Hydra", pl: "Hydrę" }
+    explanation:
+      en: "Typhoeus is the youngest child of [[greek/gaia|Gaia]], and his father is Tartarus. Zeus strikes him with thunder and lightning and conquers him."
+      pl: "Tyfoeus jest najmłodszym dzieckiem [[greek/gaia|Gai]], a jego ojcem jest Tartar. Zeus uderza go gromem i błyskawicą i pokonuje."
+    from:
+      - page: greek/gaia
+        statement: giants-6
+      - page: greek/gaia
+        statement: giants-7
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a957963db0dd4bd1
+
+  - id: leto-boast-of-niobe
+    about: [greek/leto]
+    level: medium
+    text:
+      en: "Of what does Niobe boast in the *Iliad* when she compares herself with Leto?"
+      pl: "Czym chełpi się Niobe w *Iliadzie*, gdy porównuje się z Leto?"
+    options:
+      - id: beauty
+        text:
+          { en: "That she is more beautiful", pl: "Tym, że jest piękniejsza" }
+      - id: archery
+        text:
+          {
+            en: "That she is a better archer",
+            pl: "Tym, że lepiej strzela z łuku",
+          }
+      - id: singing
+        text: { en: "That she is a better singer", pl: "Tym, że lepiej śpiewa" }
+      - id: children
+        right: true
+        text:
+          { en: "That she has more children", pl: "Tym, że ma więcej dzieci" }
+    explanation:
+      en: "Niobe says that [[greek/leto|Leto]] has borne only two children, but she herself many."
+      pl: "Niobe mówi, że [[greek/leto|Leto]] urodziła tylko dwoje dzieci, podczas gdy ona sama ma ich wiele."
+    from:
+      - page: greek/leto
+        statement: niobe-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2aaa72f0eba000ce
+
+  - id: fates-spinner
+    about: [greek/fates]
+    level: medium
+    text:
+      en: "According to Smith's *Dictionary*, which of the three Fates is the one who spins?"
+      pl: "Która z trzech Mojr jest według *Słownika* Smitha tą, która przędzie?"
+    options:
+      - id: atropos
+        text: { en: "Atropos", pl: "Atropos" }
+      - id: lachesis
+        text: { en: "Lachesis", pl: "Lachesis" }
+      - id: clotho
+        right: true
+        text: { en: "Clotho", pl: "Kloto" }
+    explanation:
+      en: "Of the three [[greek/fates|Fates]], Clotho spins, Lachesis assigns each person a fate, and Atropos is the fate that cannot be avoided."
+      pl: "Spośród trzech [[greek/fates|Mojr]] Kloto przędzie, Lachesis każdemu człowiekowi przydziela los, a Atropos to los, którego nie można uniknąć."
+    from:
+      - page: greek/fates
+        statement: clotho-1
+      - page: greek/fates
+        statement: lachesis-1
+      - page: greek/fates
+        statement: atropos-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3eaa53d8b214f748
+
+  - id: thetis-keeps-son-from-war
+    about: [greek/thetis]
+    level: medium
+    text:
+      en: "In Apollodorus, what does Thetis do to keep the young Achilles from the war at Troy?"
+      pl: "Co u Apollodorosa robi Tetyda, by uchronić młodego Achillesa przed wojną pod Troją?"
+    options:
+      - id: chest
+        text: { en: "She hides him in a chest", pl: "Ukrywa go w skrzyni" }
+      - id: girl
+        right: true
+        text:
+          { en: "She dresses him as a girl", pl: "Przebiera go za dziewczynę" }
+      - id: bird
+        text: { en: "She turns him into a bird", pl: "Zamienia go w ptaka" }
+      - id: olympus
+        text: { en: "She takes him to Olympus", pl: "Zabiera go na Olimp" }
+    explanation:
+      en: "[[greek/thetis|Thetis]] foresees that Achilles will die if he goes to Troy, and leaves him with king Lycomedes. But Odysseus finds him, and he goes to the war."
+      pl: "[[greek/thetis|Tetyda]] przewiduje, że Achilles zginie, jeśli pójdzie pod Troję, i zostawia go u króla Likomedesa. Ale Odyseusz znajduje Achillesa i ten wyrusza na wojnę."
+    from:
+      - page: greek/thetis
+        statement: childhood-6
+      - page: greek/thetis
+        statement: childhood-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:002faf9e129020e6
+
+  - id: eos-wish-for-tithonus
+    about: [greek/eos]
+    level: medium
+    text:
+      en: "In the *Homeric Hymns*, Eos asks Zeus to let Tithonus live for ever. What does she not think of asking for as well?"
+      pl: "W *Hymnach homeryckich* Eos prosi Zeusa, by Tytonos mógł żyć wiecznie. O co przy tym nie prosi, bo nie przychodzi jej to na myśl?"
+    options:
+      - id: youth
+        right: true
+        text: { en: "Youth", pl: "O młodość" }
+      - id: wealth
+        text: { en: "Wealth", pl: "O bogactwo" }
+      - id: wisdom
+        text: { en: "Wisdom", pl: "O mądrość" }
+      - id: beauty
+        text: { en: "Beauty", pl: "O urodę" }
+    explanation:
+      en: "Tithonus has eternal life, but not eternal youth. When his first grey hairs come, [[greek/eos|Eos]] keeps away from his bed, but she still feeds and clothes him."
+      pl: "Tytonos ma wieczne życie, ale nie wieczną młodość. Gdy pojawiają się u niego pierwsze siwe włosy, [[greek/eos|Eos]] stroni od jego łoża, ale nadal go żywi i odziewa."
+    from:
+      - page: greek/eos
+        statement: tithonus-4
+      - page: greek/eos
+        statement: tithonus-3
+      - page: greek/eos
+        statement: tithonus-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:29acba6b1d651d15
+
+  - id: muses-mother
+    about: [greek/muses]
+    level: medium
+    text:
+      en: "According to Hesiod, who is the mother of the Muses?"
+      pl: "Kto jest według Hezjoda matką Muz?"
+    options:
+      - id: themis
+        text: { en: "Themis", pl: "Temida" }
+      - id: rhea
+        text: { en: "Rhea", pl: "Rea" }
+      - id: phoebe
+        text: { en: "Phoebe", pl: "Fojbe" }
+      - id: mnemosyne
+        right: true
+        text: { en: "Mnemosyne", pl: "Mnemosyne" }
+    explanation:
+      en: "Mnemosyne, or Memory, bears the [[greek/muses|Muses]] to Zeus in Pieria, a little way from the topmost peak of Olympus."
+      pl: "Mnemosyne, czyli Pamięć, rodzi Zeusowi [[greek/muses|Muzy]] w Pierii, niedaleko najwyższego szczytu Olimpu."
+    from:
+      - page: greek/muses
+        statement: parent-mnemosyne
+      - page: greek/muses
+        statement: s1
+      - page: greek/muses
+        statement: birth-2
+    follows:
+      source: hesiod
+      work: theogony
+      words:
+        en: "According to Hesiod"
+        pl: "według Hezjoda"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bd2528c8ffacd7cb
+
+  - id: titans-first-to-olympus
+    about: [greek/titans]
+    level: hard
+    text:
+      en: "In Hesiod's *Theogony*, Zeus makes a promise to every god who fights with him against the Titans. Who is the first to come to Olympus?"
+      pl: "W *Teogonii* Hezjoda Zeus składa obietnicę każdemu bogu, który u jego boku będzie walczył z Tytanami. Kto pierwszy przybywa na Olimp?"
+    options:
+      - id: metis
+        text: { en: "Metis", pl: "Metyda" }
+      - id: styx
+        right: true
+        text: { en: "Styx", pl: "Styks" }
+      - id: hecate
+        text: { en: "Hecate", pl: "Hekate" }
+      - id: themis
+        text: { en: "Themis", pl: "Temida" }
+    explanation:
+      en: "Zeus promises that every god who fights with him against the [[greek/titans|Titans]] will keep his rights. Styx, a daughter of Ocean, comes first, through the wit of her father."
+      pl: "Zeus obiecuje, że każdy bóg, który u jego boku będzie walczył z [[greek/titans|Tytanami]], zachowa swoje prawa. Styks, córka Okeanosa, przybywa pierwsza, dzięki przemyślności swojego ojca."
+    from:
+      - page: greek/titans
+        statement: war-4
+      - page: greek/titans
+        statement: war-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:64f9581a60388ba5
+
+  - id: hecate-helps-herds-with
+    about: [greek/hecate]
+    level: hard
+    text:
+      en: "In Hesiod's *Theogony*, with which god does Hecate help herds to grow?"
+      pl: "Z którym bogiem Hekate pomaga powiększać stada w *Teogonii* Hezjoda?"
+    options:
+      - id: apollo
+        text: { en: "Apollo", pl: "Z Apollinem" }
+      - id: pan
+        text: { en: "Pan", pl: "Z Panem" }
+      - id: hermes
+        right: true
+        text: { en: "Hermes", pl: "Z Hermesem" }
+      - id: helios
+        text: { en: "Helios", pl: "Z Heliosem" }
+    explanation:
+      en: "Together with Hermes, [[greek/hecate|Hecate]] helps herds to grow, but if she wishes, she makes many animals into few."
+      pl: "Razem z Hermesem [[greek/hecate|Hekate]] pomaga powiększać stada, ale jeśli zechce, sprawia, że z wielu zwierząt zostaje niewiele."
+    from:
+      - page: greek/hecate
+        statement: gifts-7
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0224359107e9f0e7
+
+  - id: prometheus-golden-apples
+    about: [greek/prometheus]
+    level: hard
+    text:
+      en: "In Apollodorus, whom does Prometheus advise Heracles to send for the golden apples?"
+      pl: "Kogo u Apollodorosa Herakles ma za radą Prometeusza posłać po złote jabłka?"
+    options:
+      - id: atlas
+        right: true
+        text: { en: "Atlas", pl: "Atlasa" }
+      - id: chiron
+        text: { en: "Chiron", pl: "Chirona" }
+      - id: epimetheus
+        text: { en: "Epimetheus", pl: "Epimeteusza" }
+      - id: hermes
+        text: { en: "Hermes", pl: "Hermesa" }
+    explanation:
+      en: "Atlas, a brother of [[greek/prometheus|Prometheus]], has the sky on his shoulders. Heracles takes it from him, and Atlas brings three apples."
+      pl: "Atlas, brat [[greek/prometheus|Prometeusza]], dźwiga na barkach niebo. Herakles przejmuje je od niego, a Atlas przynosi trzy jabłka."
+    from:
+      - page: greek/prometheus
+        statement: help-1
+      - page: greek/prometheus
+        statement: help-2
+      - page: greek/prometheus
+        statement: help-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7bf1bea12c6a46b0
+
+  - id: helios-gift-to-heracles
+    about: [greek/helios]
+    level: hard
+    text:
+      en: "In Apollodorus, what does Helios give Heracles because he admires his boldness?"
+      pl: "Co u Apollodorosa Helios daje Heraklesowi, ponieważ podziwia jego śmiałość?"
+    options:
+      - id: chariot
+        text: { en: "A winged chariot", pl: "Skrzydlaty rydwan" }
+      - id: helmet
+        text: { en: "A golden helmet", pl: "Złoty hełm" }
+      - id: horses
+        text: { en: "Four white horses", pl: "Cztery białe konie" }
+      - id: goblet
+        right: true
+        text: { en: "A golden goblet", pl: "Złotą czarę" }
+    explanation:
+      en: "Heated by the sun, Heracles has bent his bow at [[greek/helios|Helios]]. In the goblet he crosses the ocean to fetch the cattle of Geryon."
+      pl: "Rozgrzany przez słońce, Herakles mierzył z łuku do [[greek/helios|Heliosa]]. W czarze przeprawia się przez ocean, by sprowadzić bydło Geriona."
+    from:
+      - page: greek/helios
+        statement: goblet-3
+      - page: greek/helios
+        statement: goblet-2
+      - page: greek/helios
+        statement: goblet-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f5789e804abfec5f
+
+  - id: persephone-gift-to-the-dead
+    about: [greek/persephone]
+    level: hard
+    text:
+      en: "In the *Odyssey*, to whom alone among the dead has Persephone granted understanding, according to Circe?"
+      pl: "Kogo jako jedynego spośród zmarłych Persefona obdarzyła rozumem, jak mówi Kirke w *Odysei*?"
+    options:
+      - id: agamemnon
+        text: { en: "Agamemnon", pl: "Agamemnona" }
+      - id: teiresias
+        right: true
+        text: { en: "Teiresias", pl: "Tejrezjasza" }
+      - id: achilles
+        text: { en: "Achilles", pl: "Achillesa" }
+      - id: minos
+        text: { en: "Minos", pl: "Minosa" }
+    explanation:
+      en: "[[greek/persephone|Persephone]] has granted understanding to the blind seer Teiresias alone, while the other dead flit about as shadows."
+      pl: "[[greek/persephone|Persefona]] obdarzyła rozumem tylko ślepego wróżbitę Tejrezjasza, a inni zmarli przemykają jak cienie."
+    from:
+      - page: greek/persephone
+        statement: dread-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bf2adfafa981d2d3
+
+  - id: furies-and-xanthus
+    about: [greek/furies]
+    level: hard
+    text:
+      en: "What do the Furies do in the *Iliad* when the horse Xanthus foretells the death of Achilles?"
+      pl: "Co w *Iliadzie* robią Erynie, gdy koń Ksantos przepowiada śmierć Achillesa?"
+    options:
+      - id: mad
+        text: { en: "They drive it mad", pl: "Wpędzają konia w szał" }
+      - id: stone
+        text: { en: "They turn it to stone", pl: "Zamieniają konia w kamień" }
+      - id: voice
+        right: true
+        text: { en: "They stop its voice", pl: "Odbierają koniowi głos" }
+      - id: stars
+        text:
+          {
+            en: "They set it among the stars",
+            pl: "Umieszczają konia wśród gwiazd",
+          }
+    explanation:
+      en: "The [[greek/furies|Furies]] stop the voice of the horse. In the same poem, a father who curses his son calls on them."
+      pl: "[[greek/furies|Erynie]] odbierają koniowi głos. W tym samym poemacie wzywa je ojciec, który przeklina syna."
+    from:
+      - page: greek/furies
+        statement: horse-1
+      - page: greek/furies
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:833b8885c707cbc4
+
+  - id: pan-contest-midas
+    about: [greek/pan]
+    level: hard
+    text:
+      en: "In Ovid's *Metamorphoses*, who alone calls it unjust that Pan loses the musical contest with Apollo?"
+      pl: "Kto w *Metamorfozach* Owidiusza jako jedyny nazywa niesprawiedliwym wyrok, przez który bóg Pan przegrywa zawody muzyczne z Apollinem?"
+    options:
+      - id: midas
+        right: true
+        text: { en: "Midas", pl: "Midas" }
+      - id: tmolus
+        text: { en: "Tmolus", pl: "Tmolos" }
+      - id: marsyas
+        text: { en: "Marsyas", pl: "Marsjasz" }
+      - id: admetus
+        text: { en: "Admetus", pl: "Admet" }
+    explanation:
+      en: "The old mountain god Tmolus is the judge of the contest. King Midas, who worships [[greek/pan|Pan]], calls the judgment unjust, and Apollo gives him the ears of an ass."
+      pl: "Sędzią w zawodach jest stary bóg góry, Tmolos. Król Midas, który czci boga [[greek/pan|Pana]], nazywa wyrok niesprawiedliwym, a Apollo daje mu ośle uszy."
+    from:
+      - page: greek/pan
+        statement: contest-5
+      - page: greek/pan
+        statement: contest-3
+      - page: greek/pan
+        statement: contest-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a58c65edaf082a71
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65
+    fingerprint: sha256:b4203fd4ccfe10639e3df6b280b9ccce29a6e90146d88ed9017e499390d2171d
   pl:
     date: 2026-12-28
-    fingerprint: sha256:e87955634949d056e0d3f041911e2e63ff3c05f272d3bffe9bf2d27f901e1918
-    of: sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65
+    fingerprint: sha256:3c325879298d3c2db689174657334a394a1dec0c1973d851f6d914a698cc7cb9
+    of: sha256:b4203fd4ccfe10639e3df6b280b9ccce29a6e90146d88ed9017e499390d2171d
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65
+    fingerprint: sha256:b4203fd4ccfe10639e3df6b280b9ccce29a6e90146d88ed9017e499390d2171d
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:e87955634949d056e0d3f041911e2e63ff3c05f272d3bffe9bf2d27f901e1918
+    fingerprint: sha256:3c325879298d3c2db689174657334a394a1dec0c1973d851f6d914a698cc7cb9

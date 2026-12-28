@@ -7,14 +7,14 @@ This sheet is the record of the check of the **English** text: every statement w
 - **File:** `quiz:egyptian`, [`content/quizzes/egyptian.yaml`](../../content/quizzes/egyptian.yaml) · quiz · Egyptian
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Questions:** 36 (12 easy, 12 medium, 12 hard)
-- **The right option stands:** 9 at place 1 · 9 at place 2 · 9 at place 3 · 9 at place 4
+- **Questions:** 51 (17 easy, 17 medium, 17 hard)
+- **The right option stands:** 13 at place 1 · 13 at place 2 · 13 at place 3 · 12 at place 4
 - **Statements:** 0
-- **Checker's verdicts:** 36 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Checker's verdicts:** 51 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 0; 0 found word for word on the cited scan page
-- **Fingerprint of the English text:** `sha256:07c2249c2755c04559c662932b5c3404623337ae1547b198db2b24a920e4a842`
+- **Fingerprint of the English text:** `sha256:c36e900923355b45914b2620e144ca81b55eb81ec39700534420eefccf8b0072`
 
 ## <a id="contents"></a>Contents
 
@@ -1683,6 +1683,750 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 ✅ **Checker: supported** (2026-12-28).
 
+### <a id="q-sobek-head"></a>`sobek-head`
+
+<strong>With the head of which animal is Sobek shown?</strong>
+
+- `ram` A ram
+- `lioness` A lioness
+- ✅ **right** `crocodile` A crocodile
+- `jackal` A jackal
+
+**Explanation:** <ins>Sobek</ins><sup>→ egyptian/sobek</sup>, the scholar Budge writes, is shown as a man with a crocodile’s head, and often simply as a crocodile.
+
+Level: easy. About: `egyptian/sobek`.
+
+The right answer rests on:
+
+- [`egyptian/sobek` `summary-1`](../gods/egyptian/sobek.en.md#st-summary-1): Sobek, the scholar Budge writes, is shown as a man with a crocodile’s head, and often simply as a crocodile.
+
+  Budge, *The Gods of the Egyptians, vol. 2*, p. 355
+
+  > god Sebek in the form of a crocodile-headed man
+
+  > Frequently the god is depicted simply in the form of the animal which was sacred to him, i.e., as a crocodile
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/sobek` `v-neith` (of `neith`): Husband of Neith
+- `egyptian/sobek` `v-ombos` (of `summary-3`): A family at Ombos
+- `egyptian/sobek` `v-heqet` (of `summary-3`): Heqet as his partner
+- `egyptian/sobek` `v-foe` (of `helper-6`): A danger to the child Horus
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-potters-wheel"></a>`potters-wheel`
+
+<strong>Which god, as his own priests said, fashioned the first man on a potter’s wheel?</strong>
+
+- ✅ **right** `khnum` Khnum
+- `ptah` Ptah
+- `atum` Atum
+- `thoth` Thoth
+
+**Explanation:** <ins>Khnum</ins><sup>→ egyptian/khnum</sup> is the lord of Elephantine, and his priests there, the scholar Budge writes, said that he fashioned the first man on a potter’s wheel.
+
+Level: easy. About: `egyptian/khnum`.
+
+The right answer rests on:
+
+- [`egyptian/khnum` `summary-3`](../gods/egyptian/khnum.en.md#st-summary-3): His priests there, Budge writes, said that he fashioned the first man on a potter’s wheel.
+
+  Budge, *The Gods of the Egyptians, vol. 2*, p. 50
+
+  > Khnemu was the
+
+  > made by his priests at Elephantine
+
+  > fashioned the first man upon a potter's wheel
+
+- [`egyptian/khnum` `summary-2`](../gods/egyptian/khnum.en.md#st-summary-2): He is the lord of Elephantine, an island near which, by Egyptian belief, the Nile had its sources.
+
+  Budge, *The Gods of the Egyptians, vol. 1*, p. 107
+
+  > the god Khnemu, the lord of the Island of Elephantine, close to which were situated, according to Egyp- tian belief, the sources of the Nile
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/khnum` `v-heqet` (of `summary-5`): Father of Horus the Elder
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-earth-and-sky-parted"></a>`earth-and-sky-parted`
+
+<strong>Which god parted earth and sky and then went on holding up the sky?</strong>
+
+- `geb` Geb
+- `khnum` Khnum
+- `atum` Atum
+- ✅ **right** `shu` Shu
+
+**Explanation:** <ins>Shu</ins><sup>→ egyptian/shu</sup>, the scholar Breasted writes, is the air god who parted earth and sky and then went on holding up the sky.
+
+Level: easy. About: `egyptian/shu`.
+
+The right answer rests on:
+
+- [`egyptian/shu` `s1`](../gods/egyptian/shu.en.md#st-s1): Shu, the scholar Breasted writes, is the air god who parted earth and sky and then went on holding up the sky.
+
+  Breasted, *Development of Religion and Thought in Ancient Egypt*, pp. 10–11
+
+  > This separation of
+
+  > earth and sky had been accomplished by Shu the god of the atmosphere, who afterward continued to support the sky
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/shu` `v-atum` (of `ra`): Son of Atum
+- `egyptian/shu` `v-hathor` (of `birth-4`): Son of Hathor
+- `egyptian/shu` `v-abyss` (of `ra`): Born of the abyss
+- `egyptian/shu` `v-osiris` (of `birth-6`): Father of Osiris
+- `egyptian/shu` `v-min` (of `geb`): Father of Min
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-two-ladies-names"></a>`two-ladies-names`
+
+<strong>Which two goddesses are the Two Ladies, who guard the south and the north of Egypt?</strong>
+
+- `isis-nephthys` Isis and Nephthys
+- ✅ **right** `nekhbet-wadjet` Nekhbet and Wadjet
+- `satet-anuket` Satet and Anuket
+- `nut-tefnut` Nut and Tefnut
+
+**Explanation:** The <ins>Two Ladies</ins><sup>→ egyptian/two-ladies</sup> are Nekhbet and Wadjet, and the kings of Egypt, the scholar Budge writes, declared that they ruled by their favour.
+
+Level: easy. About: `egyptian/two-ladies`.
+
+The right answer rests on:
+
+- [`egyptian/two-ladies` `s1`](../gods/egyptian/two-ladies.en.md#st-s1): The Two Ladies are Nekhbet and Wadjet, who, the scholar Budge writes, guard the south and the north of Egypt.
+
+  *Legends of the Gods (Budge)*, p. lxxii
+
+  > are the goddesses Nekhebet and Uatchet, who guard the South of Egypt and the North respectively
+
+- [`egyptian/two-ladies` `s4`](../gods/egyptian/two-ladies.en.md#st-s4): The kings of Egypt, he writes, proudly declared that they ruled by the favour of the two goddesses.
+
+  Budge, *The Gods of the Egyptians, vol. 1*, p. 438
+
+  > The vulture is the symbol of the goddess of the South, and the uraeus is the symbol of the goddess of the North
+
+  > kings of Egypt gloried in declaring that they were sovereigns of the country by virtue of the favour of the goddesses whose emblems were the vulture and uraeus
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/two-ladies` `wife-of-the-nile` (of `nekhbet-4`): Wife of the Nile
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-min-contest"></a>`min-contest`
+
+<strong>In which contest did people of the desert compete at the festivals of Min?</strong>
+
+- `wrestling` Wrestling
+- `rowing` Rowing boats
+- ✅ **right** `poles` Climbing poles
+- `spears` Throwing spears
+
+**Explanation:** People of the desert climbed poles in a contest at the festivals of <ins>Min</ins><sup>→ egyptian/min</sup>; a picture shows them on the poles in front of the god.
+
+Level: easy. About: `egyptian/min`.
+
+The right answer rests on:
+
+- [`egyptian/min` `summary-4`](../gods/egyptian/min.en.md#st-summary-4): His chief places, Müller writes, were Chemmis and Koptos; at his festivals people of the desert climbed poles in a contest.
+
+  Müller, *Egyptian Mythology*, pp. 137–138
+
+  > but the special sites
+
+  > of his cult were at Chemmis
+
+  > and at Koptos
+
+  > assembled at his festivals for a strange ceremony — a contest in
+
+  > BARBARIANS OF THE DESERT CLIMB-
+
+- [`egyptian/min` `festivals-1`](../gods/egyptian/min.en.md#st-festivals-1): People of the desert came to the festivals of Min, Müller writes, for a strange ceremony: a contest in climbing poles.
+
+  Müller, *Egyptian Mythology*, p. 138
+
+  > These barbarians assembled at his festivals for a strange ceremony — a contest in
+
+  > BARBARIANS OF THE DESERT CLIMB-
+
+  > ING POLES BEFORE MlN
+
+- [`egyptian/min` `festivals-2`](../gods/egyptian/min.en.md#st-festivals-2): A picture in his book shows them on the poles in front of the god.
+
+  Müller, *Egyptian Mythology*, p. 138
+
+  > FIG. 135. BARBARIANS OF THE DESERT CLIMB-
+
+  > ING POLES BEFORE MlN
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/min` `v-shat` (of `osiris`): Child of the White Shat
+- `egyptian/min` `v-ra` (of `osiris`): Son of the sun
+- `egyptian/min` `v-shu` (of `osiris`): Son of Shu
+- `egyptian/min` `v-usret` (of `isis`): Usret as his mother
+- `egyptian/min` `v-amun` (of `feathers-1`): A form of Amun
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-nut-carries-ra"></a>`nut-carries-ra`
+
+<strong>In <em>The Destruction of Mankind</em>, which animal does Nut become to carry Ra on her back?</strong>
+
+- ✅ **right** `cow` A cow
+- `lioness` A lioness
+- `mare` A mare
+- `gazelle` A gazelle
+
+**Explanation:** Ra is weary of living with human beings; <ins>Nut</ins><sup>→ egyptian/nut</sup> becomes a cow and sets him on her back, where men and women see him.
+
+Level: medium. About: `egyptian/nut`.
+
+The right answer rests on:
+
+- [`egyptian/nut` `cow-1`](../gods/egyptian/nut.en.md#st-cow-1): In <em>The Destruction of Mankind</em>, an Egyptian legend, Ra says that his heart is weary of living with human beings.
+
+  *Legends of the Gods*, p. 15, trans. Budge
+
+  > OF MANKIND,
+
+  *Legends of the Gods*, p. 23, trans. Budge
+
+  > Ra said, “I live, but my heart hath become exceed-
+
+  > weary? with existence with them (ie, with
+
+- [`egyptian/nut` `cow-3`](../gods/egyptian/nut.en.md#st-cow-3): She becomes a cow and sets Ra on her back, where men and women see him.
+
+  *Legends of the Gods*, p. 25, trans. Budge
+
+  > to the god Nu, and the goddess straightway became
+
+  > \[a cow\], and she set the Majesty of Ra upon \[her\]
+
+  > men and women saw the god Ra upon the
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/nut` `v-ra` (of `shu`): Daughter of Ra
+- `egyptian/nut` `v-nun` (of `shu`): Daughter of Nun
+- `egyptian/nut` `v-shu` (of `summary-3`): Children of Shu and Tefnut
+- `egyptian/nut` `v-fathers` (of `summary-3`): Three fathers
+- `egyptian/nut` `v-sun` (of `ra`): Geb as father of the sun god
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-atum-keeps-his-word"></a>`atum-keeps-his-word`
+
+<strong>In the Pyramid Texts, what does Atum make for King Pepi II so that he can reach the sky?</strong>
+
+- `boat` A boat
+- ✅ **right** `ladder` A ladder
+- `bridge` A bridge
+- `chariot` A chariot
+
+**Explanation:** <ins>Atum</ins><sup>→ egyptian/atum</sup> keeps his word to the king: he binds the ladder of rope and joins the ladder of wood.
+
+Level: medium. About: `egyptian/atum`.
+
+The right answer rests on:
+
+- [`egyptian/atum` `ladder-1`](../gods/egyptian/atum.en.md#st-ladder-1): In the Pyramid Texts, as Breasted translates them, a dead king can climb to the sky on a ladder.
+
+  Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 113
+
+  > They make a ladder for king Pepi that he may ascend upon it to the sky
+
+- [`egyptian/atum` `ladder-2`](../gods/egyptian/atum.en.md#st-ladder-2): Atum keeps his word to King Pepi II, says one text, and binds the ladder of rope and joins the ladder of wood.
+
+  Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 111
+
+  > Atum has done that which he said he would do for this king Pepi II
+
+  > for him the rope-ladder, joining together the (wooden) ladder for this king Pepi II
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/atum` `v-atum` (of `beginning-6`): Father of Shu and Tefnut
+- `egyptian/atum` `v-wife` (of `beginning-6`): A wife for Atum
+- `egyptian/atum` `v-memphis` (of `beginning-5`): Made by Ptah
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-festival-of-neith"></a>`festival-of-neith`
+
+<strong>What was the festival called for which the Egyptians gathered at the city of Neith, as Herodotus reports?</strong>
+
+- `drawing-of-water` The Drawing of Water
+- `weaving-of-linen` The Weaving of Linen
+- `opening-of-gates` The Opening of Gates
+- ✅ **right** `lighting-of-lamps` The Lighting of Lamps
+
+**Explanation:** At Sais, the city of <ins>Neith</ins><sup>→ egyptian/neith</sup>, lamps burned all night around the houses, and those who had not come lit lamps too.
+
+Level: medium. About: `egyptian/neith`.
+
+The right answer rests on:
+
+- [`egyptian/neith` `festivals-1`](../gods/egyptian/neith.en.md#st-festivals-1): Herodotus names the assembly for her at Sais as the third of the solemn assemblies of the Egyptians.
+
+  Herodotus, *History* 2\.59, trans. Macaulay
+
+  > Egyptians hold their solemn assemblies
+
+  > thirdly, they have a solemn assembly at the city of Sais for Athene
+
+  *Legends of the Gods (Budge)*, p. 211
+
+  > statue of Athene’ at-Sais
+
+  > The Egyptian goddess Net
+
+  > the great goddess of Sais, in the Western Delta
+
+- [`egyptian/neith` `festivals-3`](../gods/egyptian/neith.en.md#st-festivals-3): The lamps, saucers full of salt and oil, burned all night, and the festival was called the Lighting of Lamps.
+
+  Herodotus, *History* 2\.62, trans. Macaulay
+
+  > lamps are saucers full of salt and oil mixed
+
+  > this burns during the whole night
+
+  > to the festival is given the name Lychnocaia (the lighting of lamps)
+
+- [`egyptian/neith` `festivals-2`](../gods/egyptian/neith.en.md#st-festivals-2): On a certain night, he writes, everyone gathered there for the sacrifices lit many lamps around the houses.
+
+  Herodotus, *History* 2\.62, trans. Macaulay
+
+  > at the city of Sais for their sacrifices, on a certain night61 they all kindle lamps many in number
+
+- [`egyptian/neith` `festivals-4`](../gods/egyptian/neith.en.md#st-festivals-4): Those who had not come lit lamps too, so that they burned all over Egypt.
+
+  Herodotus, *History* 2\.62, trans. Macaulay
+
+  > the Egyptians who have not come to this solemn assembly observe the night of the festival and themselves also light lamps all of them, and thus not in Sais alone are they lighted, but over all Egypt
+
+- [`egyptian/neith` `worship-1`](../gods/egyptian/neith.en.md#st-worship-1): Her oldest and most famous sanctuary, Budge writes, was at Sais.
+
+  Budge, *The Gods of the Egyptians, vol. 1*, p. 451
+
+  > The most ancient and famous sanctuary of Net was at Sais
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/neith` `v-ra` (of `birth-7`): Neith as the mother of Ra
+- `egyptian/neith` `v-daughter` (of `birth-4`): Daughter of the sun god
+- `egyptian/neith` `v-osiris` (of `dead-3`): Mother of Osiris
+- `egyptian/neith` `v-sobek` (of `sobek`): Wife of Sobek
+- `egyptian/neith` `v-amun` (of `birth-7`): Mother of Amun-Ra
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-khonsu-leaves-bekhten"></a>`khonsu-leaves-bekhten`
+
+<strong>In the legend of Bekhten, in what form does the sleeping Prince see Khonsu leave his shrine?</strong>
+
+- `bull` A golden bull
+- `ram` A golden ram
+- ✅ **right** `hawk` A golden hawk
+- `ibis` A golden ibis
+
+**Explanation:** The Prince has kept <ins>Khonsu</ins><sup>→ egyptian/khonsu</sup> in Bekhten for years; when he sees the golden hawk fly away to Egypt, he sends the god’s image home with many gifts.
+
+Level: medium. About: `egyptian/khonsu`.
+
+The right answer rests on:
+
+- [`egyptian/khonsu` `gold-6`](../gods/egyptian/khonsu.en.md#st-gold-6): After three years and nine months the sleeping Prince sees the god leave his shrine as a golden hawk and fly away to Egypt.
+
+  *Legends of the Gods*, p. 117, trans. Budge
+
+  > this god had tarried for three years and nine months in Bekhten
+
+  > the Prince of Bekhten, who was lying down asleep on his bed, saw this god come forth outside his shrine (now he was in the form of a golden hawk), and he flew up into the heavens and departed to Egypt
+
+- [`egyptian/khonsu` `gold-5`](../gods/egyptian/khonsu.en.md#st-gold-5): The Prince then decides not to let the god go back to Egypt.
+
+  *Legends of the Gods*, p. 117, trans. Budge
+
+  > It hath happened that this god hath been
+
+  > I will not permit him “to depart to Egypt
+
+- [`egyptian/khonsu` `gold-7`](../gods/egyptian/khonsu.en.md#st-gold-7): He sends the god’s image home with many gifts, and in Thebes Khonsu places them all before Nefer-hetep.
+
+  *Legends of the Gods*, p. 119, trans. Budge
+
+  > the Prince of Bekhten permitted \[the image of\] the god to set out for Egypt, and he gave him many great gifts
+
+  > when they had arrived in peace in Thebes, Khensu
+
+  > he placed the offerings which the Prince of Bekhten kad given unto him, beautiful things of all kinds, before Khensu in Thebes, \[called\] “Nefer-Hetep
+
+  > he gave nothing thereof whatsoever to his \[own\] temple
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/khonsu` `v-sobek` (of `summary-2`): Son of Sobek and Hathor
+- `egyptian/khonsu` `v-osiris` (of `summary-2`): Son of Osiris and Isis
+- `egyptian/khonsu` `v-bastet` (of `summary-2`): Son of Bastet
+- `egyptian/khonsu` `v-youth` (of `worship-5`): A youth with a side-lock
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-wadjet-saves-horus"></a>`wadjet-saves-horus`
+
+<strong>Set is searching everywhere for Horus. How does Wadjet save the child, as Herodotus tells?</strong>
+
+- ✅ **right** `island` She hides him on an island
+- `shrew-mouse` She turns him into a mouse
+- `ark` She lays him in a papyrus ark
+- `ra-boat` She takes him to the boat of Ra
+
+**Explanation:** <ins>Wadjet</ins><sup>→ egyptian/two-ladies</sup> hides Horus on the island of Chemmis, and that is why it floats, the Egyptians say.
+
+Level: medium. About: `egyptian/two-ladies`. Follows `herodotus`, named by the words "as Herodotus tells".
+
+The right answer rests on:
+
+- [`egyptian/two-ladies` `marshes-5`](../gods/egyptian/two-ladies.en.md#st-marshes-5): When Set comes searching everywhere for the son of Osiris, she hides Horus on the island of Chemmis.
+
+  Herodotus, *History* 2\.156, trans. Macaulay
+
+  > the island called Chemmis
+
+  > preserved him, concealing him in the island which is said now to be a floating island, at that time when Typhon came after him seeking everywhere and desiring to find the son of Osiris
+
+  > in the Egyptian tongue Apollo is Oros
+
+- [`egyptian/two-ladies` `marshes-4`](../gods/egyptian/two-ladies.en.md#st-marshes-4): Herodotus tells that Isis gives Horus into the care of Wadjet, who lives in the city of Buto.
+
+  Herodotus, *History* 2\.156, trans. Macaulay
+
+  > dwelling in the city of Buto where she has this Oracle, received Apollo from Isis as a charge
+
+  > in the Egyptian tongue Apollo is Oros
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Buto
+
+  > BUTO (BouTftj), an Egyptian divinity, whom the Greeks identified with their Leto
+
+  Budge, *The Gods of the Egyptians, vol. 2*, p. 369
+
+  > According to Herodotus (ii. 67) the shrew- mouse was sacred to the goddess Buto, i.e., Uatchit
+
+  > Horus, the son of Osiris, after he had been committed to her charge
+
+- [`egyptian/two-ladies` `marshes-6`](../gods/egyptian/two-ladies.en.md#st-marshes-6): That is why the island floats, the Egyptians say, but Herodotus did not see it move.
+
+  Herodotus, *History* 2\.156, trans. Macaulay
+
+  > it is said by the Egyptians that this island is a floating island. I myself did not see it either floating about or moved from its place
+
+  > For this reason then, they say, it became a floating island
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/two-ladies` `wife-of-the-nile` (of `nekhbet-4`): Wife of the Nile
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-geb-settles-the-conflict"></a>`geb-settles-the-conflict`
+
+<strong>In an old text from Memphis, Geb settles the conflict between Horus and Set. What does he do in the end?</strong>
+
+- `set` He gives his heritage to Set
+- `osiris` He gives his heritage to Osiris
+- `half` He gives each of them one half
+- ✅ **right** `horus` He gives his heritage to Horus
+
+**Explanation:** <ins>Geb</ins><sup>→ egyptian/geb</sup> first makes Set king of Upper Egypt and Horus king of Lower Egypt, but then it seems evil to him that Horus has no larger share.
+
+Level: hard. About: `egyptian/geb`.
+
+The right answer rests on:
+
+- [`egyptian/geb` `heir-2`](../gods/egyptian/geb.en.md#st-heir-2): An old text from Memphis, quoted by the scholar Breasted, tells how he settles the conflict between <ins>Horus</ins><sup>→ egyptian/horus</sup>, the son of Osiris, and <ins>Set</ins><sup>→ egyptian/set</sup>.
+
+  Breasted, *Development of Religion and Thought in Ancient Egypt*, pp. 41–42
+
+  > An old Memphite document
+
+  > but Horus is here made the son of Osiris
+
+  > He prevented their conflict
+
+- [`egyptian/geb` `heir-7`](../gods/egyptian/geb.en.md#st-heir-7): He gives his heritage to Horus, the son of his first-born son, and Horus unites the land.
+
+  Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 42
+
+  > Then Geb gave his heritage to Horus, this son of his first-born son, and Horus stood in the land and united this land.
+
+- [`egyptian/geb` `heir-4`](../gods/egyptian/geb.en.md#st-heir-4): He makes Set king of Upper Egypt, in the place where Set was born.
+
+  Breasted, *Development of Religion and Thought in Ancient Egypt*, pp. 41–42
+
+  > Geb says to Set: 'Go to the place where thou wast born.'
+
+  > he installed Set as king of Upper Egypt in Upper Egypt, in the place where he was born
+
+- [`egyptian/geb` `heir-5`](../gods/egyptian/geb.en.md#st-heir-5): Horus he makes king of Lower Egypt, in the place where Osiris was drowned.
+
+  Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 42
+
+  > but Horus is here made the son of Osiris
+
+  > Then Geb installed Horus as king of Lower Egypt, in Lower Egypt in the place where his father was drowned
+
+- [`egyptian/geb` `heir-6`](../gods/egyptian/geb.en.md#st-heir-6): Then it seems evil to Geb that Horus has no larger share than Set.
+
+  Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 42
+
+  > It was evil to the heart of Geb, that the portion of Horus was (only) equal to the portion of Set.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/geb` `v-plutarch` (of `summary-4`): Father of only two of the five
+- `egyptian/geb` `v-shu` (of `summary-4`): A creation story without Geb
+- `egyptian/geb` `v-sun` (of `sky-1`): Father of the sun god
+- `egyptian/geb` `v-thoth` (of `heir-3`): Thoth or Geb as the judge
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-great-cackler"></a>`great-cackler`
+
+<strong>Geb is sometimes called the “Great Cackler”. What had he and Nut brought forth, as Budge explains the name?</strong>
+
+- `serpent` A great serpent
+- ✅ **right** `egg` A great egg
+- `ram` A great ram
+- `lotus` A great lotus
+
+**Explanation:** From the egg, Budge writes, the sun god sprang as a phoenix; the goose was the sacred bird of <ins>Geb</ins><sup>→ egyptian/geb</sup>.
+
+Level: hard. About: `egyptian/geb`. Follows `gods-of-the-egyptians` `vol-2`, named by the words "as Budge explains the name".
+
+The right answer rests on:
+
+- [`egyptian/geb` `v-sun-2`](../gods/egyptian/geb.en.md#st-v-sun-2): Because of this egg, he adds, Geb is sometimes called the “Great Cackler”; the goose was his sacred bird.
+
+  Versions differ here: `v-sun`.
+
+  Budge, *The Gods of the Egyptians, vol. 2*, pp. 94–96
+
+  > This bird was sacred to him because he was believed to have made his way through the air in its form
+
+  > of the peculiar species
+
+  > this Egg Seb is sometimes called the " Great Cackler," Kenken-ur
+
+- [`egyptian/geb` `v-sun-1`](../gods/egyptian/geb.en.md#st-v-sun-1): At <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, Budge writes, Geb and Nut brought forth a great egg, and from it the sun god sprang as a phoenix.
+
+  Versions differ here: `v-sun`.
+
+  Budge, *The Gods of the Egyptians, vol. 2*, pp. 95–96
+
+  > appears to have been at Heliopolis, where he and his female counterpart Nut produced the great Egg whereout sprang the Sun-
+
+  > god under the form of a phoenix
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/geb` `v-plutarch` (of `summary-4`): Father of only two of the five ⚠️ cites the source the question follows
+- `egyptian/geb` `v-shu` (of `summary-4`): A creation story without Geb
+- `egyptian/geb` `v-thoth` (of `heir-3`): Thoth or Geb as the judge
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-khnum-complaint"></a>`khnum-complaint`
+
+<strong>The Nile has failed for seven years, and Khnum appears to the king. What does the god complain about?</strong>
+
+- ✅ **right** `houses` Nobody builds or restores his houses
+- `catch` Nobody gives him his share of the catch
+- `grain` The priests keep the grain for themselves
+- `other-god` The king has prayed to another god
+
+**Explanation:** <ins>Khnum</ins><sup>→ egyptian/khnum</sup> complains that from olden time no one has worked the precious stones to build his houses or restore the ruined ones, but he promises that the Nile will rise.
+
+Level: hard. About: `egyptian/khnum`.
+
+The right answer rests on:
+
+- [`egyptian/khnum` `famine-5`](../gods/egyptian/khnum.en.md#st-famine-5): Yet from olden time, he complains, no one has worked the precious stones to build the god’s houses or restore the ruined ones.
+
+  *Legends of the Gods*, p. 133, trans. Budge
+
+  > am Khnemu
+
+  > from olden time, and no man hath worked them “in order to build the houses of the god, or to restore “those which haye fallen, into ruin
+
+- [`egyptian/khnum` `famine-1`](../gods/egyptian/khnum.en.md#st-famine-1): In an Egyptian legend the Nile fails to reach its proper height for seven years under Tcheser, the king who built the Step Pyramid.
+
+  *Legends of the Gods*, p. 121, trans. Budge
+
+  > Nile) hath not come forth® in my-time to the \[proper\] “height for seven years
+
+  *Legends of the Gods (Budge)*, p. 121
+
+  > Tcheser was a king of. the IlIrd Dynasty, and is famous as the builder of the Step Pyramid
+
+- [`egyptian/khnum` `famine-4`](../gods/egyptian/khnum.en.md#st-famine-4): The king makes offerings in the temple, and Khnum stands before him and says that it was he who fashioned him.
+
+  *Legends of the Gods*, pp. 131–133, trans. Budge
+
+  > I entered into \[the temple of Khnemu\]
+
+  > a great offering \[consisting\] of bread-cakes
+
+  > And I found the God standing in front of me
+
+  > I. am Khnemu,’ “who fashioned thee. My two hands were about thee- “and knitted together thy body
+
+- [`egyptian/khnum` `famine-6`](../gods/egyptian/khnum.en.md#st-famine-6): He promises that the Nile will rise and fail in no year, and that the storehouses of grain will no longer be empty.
+
+  *Legends of the Gods*, p. 135, trans. Budge
+
+  > the Nile) rise for thee, and \[in\] no year “shall \[he\] fail
+
+  > Green plants and herbs and trees. “shall bow beneath \[the weight of\] their produce.
+
+  > the “emptiness of their store-houses of grain shall come “to an end
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/khnum` `v-heqet` (of `summary-5`): Father of Horus the Elder
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-shu-at-ombos"></a>`shu-at-ombos`
+
+<strong>In the text of the temple of Ombos, Ra hides with his son Shu. Whose form does Shu take when the wicked come to seek Ra?</strong>
+
+- `set` The form of Set
+- `sobek` The form of Sobek
+- ✅ **right** `horus` The form of Horus
+- `khnum` The form of Khnum
+
+**Explanation:** <ins>Shu</ins><sup>→ egyptian/shu</sup> takes the form of Horus with his spear and defeats them, and the heart of the sun god is glad.
+
+Level: hard. About: `egyptian/shu`.
+
+The right answer rests on:
+
+- [`egyptian/shu` `helper-3`](../gods/egyptian/shu.en.md#st-helper-3): When the wicked come to seek him, Shu takes the form of <ins>Horus</ins><sup>→ egyptian/horus</sup> with his spear.
+
+  Müller, *Egyptian Mythology*, p. 86
+
+  > When the wicked came to seek him. Then Shu made his form (As that) of Horus, the fighter (?) with his spear
+
+- [`egyptian/shu` `helper-1`](../gods/egyptian/shu.en.md#st-helper-1): The temple of Ombos, the scholar Müller writes, boasted of being the place of Shu at the beginning.
+
+  Müller, *Egyptian Mythology*, p. 86
+
+  > the temple of Ombos boasts of being "The place of Shu at the beginning
+
+- [`egyptian/shu` `helper-2`](../gods/egyptian/shu.en.md#st-helper-2): Ra, its text says, comes there to his son, hiding from those who plot against him.
+
+  Müller, *Egyptian Mythology*, p. 86
+
+  > To which came his father Re', Hiding himself from those who plotted against him
+
+- [`egyptian/shu` `helper-4`](../gods/egyptian/shu.en.md#st-helper-4): He kills them at once.
+
+  Müller, *Egyptian Mythology*, p. 86
+
+  > Then Shu made his form
+
+  > He killed them immediately in this district
+
+- [`egyptian/shu` `helper-5`](../gods/egyptian/shu.en.md#st-helper-5): The heart of the sun god is glad over what his son has done for him.
+
+  Müller, *Egyptian Mythology*, p. 86
+
+  > The heart of the sun-god was glad over this, Over that which his son Shu had done for him
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/shu` `v-atum` (of `ra`): Son of Atum
+- `egyptian/shu` `v-hathor` (of `birth-4`): Son of Hathor
+- `egyptian/shu` `v-abyss` (of `ra`): Born of the abyss
+- `egyptian/shu` `v-osiris` (of `birth-6`): Father of Osiris
+- `egyptian/shu` `v-min` (of `geb`): Father of Min
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-inscription-at-sais"></a>`inscription-at-sais`
+
+<strong>Plutarch quotes the inscription on a statue at Sais, the city of Neith. What, says the goddess, has no mortal ever done?</strong>
+
+- `name` Spoken her true name
+- ✅ **right** `robe` Revealed her robe
+- `shrine` Entered her shrine
+- `face` Painted her face
+
+**Explanation:** The goddess declares that she is all that has been, is and shall be. In an Egyptian prayer, too, a dead man says that no one has penetrated the cloak that wraps <ins>Neith</ins><sup>→ egyptian/neith</sup>.
+
+Level: hard. About: `egyptian/neith`.
+
+The right answer rests on:
+
+- [`egyptian/neith` `robe-2`](../gods/egyptian/neith.en.md#st-robe-2): Its inscription, he writes, declares that she is all that has been, is and shall be, and that no mortal has ever revealed her robe.
+
+  Plutarch, *On Isis and Osiris* 9, trans. Mead
+
+  > at Sai's used to have the following inscription
+
+  > I am all that has been and is and shall be, and no mortal has ever re-vealed 3 my robe
+
+  *Thrice-Greatest Hermes (Mead), vol. 1*, p. 273
+
+  > logos of Net (Neith), the Great Mother
+
+- [`egyptian/neith` `robe-1`](../gods/egyptian/neith.en.md#st-robe-1): Plutarch, a Greek writer, tells of a seated statue at Sais of the goddess whom he calls <ins>Athena</ins><sup>→ greek/athena</sup>.
+
+  Plutarch, *On Isis and Osiris* 9, trans. Mead
+
+  > of Athena (that is Isis, as they think) at Sai's used to have the following inscription
+
+  *Thrice-Greatest Hermes (Mead), vol. 1*, p. 273
+
+  > The technical term for the sitting statue of a god or goddess
+
+  > logos of Net (Neith), the Great Mother
+
+- [`egyptian/neith` `robe-4`](../gods/egyptian/neith.en.md#st-robe-4): Budge quotes an Egyptian prayer in which a dead man says that no one has ever penetrated the cloak that wraps Neith.
+
+  Budge, *The Gods of the Egyptians, vol. 1*, pp. 459–460
+
+  > the mysterious character of the births of Net
+
+  > whilst the deceased declares that none has ever penetrated the cloak wherewith she is shrouded
+
+- [`egyptian/neith` `worship-1`](../gods/egyptian/neith.en.md#st-worship-1): Her oldest and most famous sanctuary, Budge writes, was at Sais.
+
+  Budge, *The Gods of the Egyptians, vol. 1*, p. 451
+
+  > The most ancient and famous sanctuary of Net was at Sais
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/neith` `v-ra` (of `birth-7`): Neith as the mother of Ra
+- `egyptian/neith` `v-daughter` (of `birth-4`): Daughter of the sun god
+- `egyptian/neith` `v-osiris` (of `dead-3`): Mother of Osiris
+- `egyptian/neith` `v-sobek` (of `sobek`): Wife of Sobek
+- `egyptian/neith` `v-amun` (of `birth-7`): Mother of Amun-Ra
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="approval"></a>Approval
@@ -1695,7 +2439,7 @@ An approval stores the fingerprint below. A fingerprint is computed from what a 
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:egyptian` | `en` | `sha256:07c2249c2755c04559c662932b5c3404623337ae1547b198db2b24a920e4a842` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:egyptian` | `en` | `sha256:c36e900923355b45914b2620e144ca81b55eb81ec39700534420eefccf8b0072` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:egyptian en` prints it from the content file.
 

@@ -7,14 +7,14 @@ This sheet is the record of the check of the **English** text: every statement w
 - **File:** `quiz:mixed`, [`content/quizzes/mixed.yaml`](../../content/quizzes/mixed.yaml) · quiz · across mythologies
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Questions:** 18 (6 easy, 6 medium, 6 hard)
-- **The right option stands:** 4 at place 1 · 5 at place 2 · 5 at place 3 · 4 at place 4
+- **Questions:** 27 (9 easy, 9 medium, 9 hard)
+- **The right option stands:** 6 at place 1 · 7 at place 2 · 8 at place 3 · 6 at place 4
 - **Statements:** 0
-- **Checker's verdicts:** 18 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Checker's verdicts:** 27 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 0; 0 found word for word on the cited scan page
-- **Fingerprint of the English text:** `sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77`
+- **Fingerprint of the English text:** `sha256:6215c25f4ce7de8afac939d1175b19546d5b16b2fbcaf5e2df0589a7c2d0e37c`
 
 ## <a id="contents"></a>Contents
 
@@ -1054,6 +1054,537 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 ✅ **Checker: supported** (2026-12-28).
 
+### <a id="q-egyptian-athena"></a>`egyptian-athena`
+
+<strong>Which Egyptian goddess of hunting and weaving do Greek writers call Athena?</strong>
+
+- `bastet` Bastet
+- `hathor` Hathor
+- `nephthys` Nephthys
+- ✅ **right** `neith` Neith
+
+**Explanation:** Greek writers call <ins>Neith</ins><sup>→ egyptian/neith</sup> by the name of <ins>Athena</ins><sup>→ greek/athena</sup>, a goddess who delights in battles and in famous crafts.
+
+Level: easy. About: `egyptian/neith`, `greek/athena`.
+
+The right answer rests on:
+
+- [`egyptian/neith` `summary-5`](../gods/egyptian/neith.en.md#st-summary-5): Greek writers call her <ins>Athena</ins><sup>→ greek/athena</sup>.
+
+  Plutarch, *On Isis and Osiris* 9, trans. Mead
+
+  > of Athena (that is Isis, as they think) at Sai's
+
+  Herodotus, *History* 2\.59, trans. Macaulay
+
+  > assembly at the city of Sais for Athene
+
+  *Legends of the Gods (Budge)*, p. 211
+
+  > statue of Athene’ at-Sais
+
+  > The Egyptian goddess Net
+
+  > the great goddess of Sais, in the Western Delta
+
+- [`egyptian/neith` `summary-1`](../gods/egyptian/neith.en.md#st-summary-1): Neith, the scholar Budge writes, is one of the oldest goddesses of Egypt and the goddess of hunting and weaving.
+
+  *The Book of the Dead (Budge), vol. 1*, p. 176
+
+  > arms of Neith,' the Lady of Sais
+
+  > One of the oldest goddesses of Egypt. She was the goddess of hunting and weaving
+
+  Budge, *The Gods of the Egyptians, vol. 1*, p. 450
+
+  > Net, or Neith, was one of the oldest of all the Egyptian goddesses
+
+- [`greek/athena` `s1`](../gods/greek/athena.en.md#st-s1): Athena is a goddess who delights in wars and battles and in famous crafts.
+
+  *Homeric Hymns* 5\.7–11, trans. Evelyn-White
+
+  > bright-eyed Athene; for she has no pleasure in the deeds of golden Aphrodite, but delights in wars and in the work of Ares, in strifes and battles and in preparing famous crafts
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/neith` `v-ra` (of `birth-7`): Neith as the mother of Ra
+- `egyptian/neith` `v-daughter` (of `birth-4`): Daughter of the sun god
+- `egyptian/neith` `v-osiris` (of `dead-3`): Mother of Osiris
+- `egyptian/neith` `v-sobek` (of `sobek`): Wife of Sobek
+- `egyptian/neith` `v-amun` (of `birth-7`): Mother of Amun-Ra
+- `greek/athena` `v-axe` (of `birth-4`): In Apollodorus, Prometheus, who gives men fire, or, as othe…
+- `greek/athena` `v-father` (of `parent-zeus`): Smith's Dictionary also reports a tradition in which the fa…
+- `greek/athena` `v-poseidon` (of `parent-zeus`): In a third tradition, which Smith's Dictionary places in Li…
+- `greek/athena` `v-atthis` (of `erichthonius-2`): Some, Apollodorus says, call Erichthonius a son of Hephaest…
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-norse-physician"></a>`norse-physician`
+
+<strong>The Roman Aesculapius is the god of healing. Which Norse goddess is the best physician?</strong>
+
+- `gna` Gna
+- ✅ **right** `eir` Eir
+- `fulla` Fulla
+- `syn` Syn
+
+**Explanation:** Eir is one of the <ins>Asynjur</ins><sup>→ norse/asynjur</sup>, the goddesses of Asgard; <ins>Aesculapius</ins><sup>→ roman/aesculapius</sup> is a son of Apollo.
+
+Level: easy. About: `norse/asynjur`, `roman/aesculapius`.
+
+The right answer rests on:
+
+- [`norse/asynjur` `s4`](../gods/norse/asynjur.en.md#st-s4): One of them, Eir, is the best physician.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson
+
+  > Whicli are the goddesses ?
+
+  > The third is Eir, who is the best leech.
+
+- [`norse/asynjur` `s1`](../gods/norse/asynjur.en.md#st-s1): The Asynjur are the goddesses of <ins>Asgard</ins><sup>→ glossary:asgard</sup>, the home of the Norse gods.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 14, trans. Anderson
+
+  > What did Alfather do when Asgard had been built?
+
+  > Then they built another hall as a home for the goddesses
+
+  Snorri Sturluson, *Prose Edda*, Brage's Talk 1, trans. Anderson
+
+  > He made a journey to Asgard.
+
+  > The asynjes (goddesses) also were with them
+
+- [`roman/aesculapius` `s1`](../gods/roman/aesculapius.en.md#st-s1): Aesculapius, the son of <ins>Apollo</ins><sup>→ roman/apollo</sup> and the nymph Coronis, is the god of healing.
+
+  Ovid, *Fasti* 1\.291, trans. Frazer
+
+  > received him whom the nymph Coronis bore to Phoebus
+
+  *Metamorphoses (Miller), vol. 2*, p. 434
+
+  > Aesculapius, son of Apollo and Coronis
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aesculapius
+
+  > the god of the medical art. In the Homeric poems Aesculapius
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `roman/aesculapius` `v-glaucus` (of `s4`): The revival of Glaucus
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-muses-and-aegirs-daughters"></a>`muses-and-aegirs-daughters`
+
+<strong>There are as many Greek Muses as there are daughters of the Norse sea god Aegir. How many are they?</strong>
+
+- `five` Five
+- `seven` Seven
+- ✅ **right** `nine` Nine
+- `twelve` Twelve
+
+**Explanation:** The <ins>Muses</ins><sup>→ greek/muses</sup> are nine sisters, and <ins>Aegir and Ran</ins><sup>→ norse/aegir-and-ran</sup> have nine daughters, whom the translator Bellows explains as the waves.
+
+Level: easy. About: `greek/muses`, `norse/aegir-and-ran`.
+
+The right answer rests on:
+
+- [`greek/muses` `s1`](../gods/greek/muses.en.md#st-s1): The Muses are nine sisters, the daughters of <ins>Zeus</ins><sup>→ greek/zeus</sup> and Mnemosyne, or Memory.
+
+  Hesiod, *Theogony* 52–62, trans. Evelyn-White
+
+  > Muses, daughters of Zeus the aegis-holder
+
+  > Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos
+
+  > she bare nine daughters
+
+- [`norse/aegir-and-ran` `s2`](../gods/norse/aegir-and-ran.en.md#st-s2): They have nine daughters; in the <em>Poetic Edda</em>, Aegir's daughters try to sink ships.
+
+  *Poetic Edda*, Helgakvitha Hundingsbana I 30, trans. Bellows
+
+  > Helgi bade higher hoist the sails, Nor did the ships’-folk shun the waves, Though dreadfully did Ægir’s daughters Seek the steeds of the sea to sink.
+
+  Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 188, trans. Anderson
+
+  > The name of ^ger's wife is Ran, and they have nine daugh- ters
+
+- [`norse/aegir-and-ran` `daughters-2`](../gods/norse/aegir-and-ran.en.md#st-daughters-2): Bellows explains Aegir's daughters as the waves and says that Kolga is one of them.
+
+  *The Poetic Edda (Bellows)*, p. 299
+
+  > Sisters of Kolga: the waves, Kolga (“The Gold”) being one of the daughters of the sea-god, Ægir.
+
+  > Ægir’s daughters : the waves
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/muses` `heaven-and-gaia` (of `parent-zeus`): Heaven and Gaia as parents
+- `greek/muses` `three-muses` (of `sisters-1`): Three Muses
+- `norse/aegir-and-ran` `v-invitation` (of `kettle-2`): Aegir invites the gods
+- `norse/aegir-and-ran` `v-hands` (of `net-4`): Without a net
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-greek-god-for-min"></a>`greek-god-for-min`
+
+<strong>With which of their own gods did the Greeks identify the Egyptian Min?</strong>
+
+- ✅ **right** `pan` Pan
+- `hermes` Hermes
+- `ares` Ares
+- `hephaestus` Hephaestus
+
+**Explanation:** The scholar Müller writes that the Greeks identified <ins>Min</ins><sup>→ egyptian/min</sup> with <ins>Pan</ins><sup>→ greek/pan</sup>, their god of flocks and shepherds.
+
+Level: medium. About: `egyptian/min`, `greek/pan`.
+
+The right answer rests on:
+
+- [`egyptian/min` `journey-1`](../gods/egyptian/min.en.md#st-journey-1): The Greeks, Müller writes, identified Min with their shepherd god <ins>Pan</ins><sup>→ greek/pan</sup>.
+
+  Müller, *Egyptian Mythology*, p. 139
+
+  > The Greek identification with the Hellenic shepherd-god, Pan
+
+  > whence "Min, fair of face,"
+
+- [`greek/pan` `s1`](../gods/greek/pan.en.md#st-s1): Pan is the Greek god of flocks and shepherds, with the feet of a goat and two horns.
+
+  *Homeric Hymns* 19\.1–5, trans. Evelyn-White
+
+  > tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns
+
+  > calling upon Pan, the shepherd-god
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Pan
+
+  > the great god of flocks and shep- herds among the Greeks
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/min` `v-shat` (of `osiris`): Child of the White Shat
+- `egyptian/min` `v-ra` (of `osiris`): Son of the sun
+- `egyptian/min` `v-shu` (of `osiris`): Son of Shu
+- `egyptian/min` `v-usret` (of `isis`): Usret as his mother
+- `egyptian/min` `v-amun` (of `feathers-1`): A form of Amun
+- `greek/pan` `v-penelope` (of `parent-daughter-of-dryops`): Penelope as his mother
+- `greek/pan` `v-zeus` (of `parent-hermes`): Pan as a son of Zeus
+- `greek/pan` `v-peitho` (of `child-iynx`): Peitho as the mother of Iynx
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-tears-of-eos"></a>`tears-of-eos`
+
+<strong>The Norse Freyja weeps tears of red gold. What are the tears of the Greek Eos in Ovid's <em>Metamorphoses</em>?</strong>
+
+- `amber` Amber
+- `pearls` Pearls
+- ✅ **right** `dew` Dew
+- `stars` Stars
+
+**Explanation:** To this day <ins>Eos</ins><sup>→ greek/eos</sup>, the goddess of the dawn, weeps for her son Memnon, whom Achilles killed at Troy, and her tears fall as dew over the whole world.
+
+Level: medium. About: `greek/eos`, `norse/freyja`.
+
+The right answer rests on:
+
+- [`greek/eos` `s5`](../gods/greek/eos.en.md#st-s5): <ins>Achilles</ins><sup>→ glossary:achilles</sup> kills their son Memnon at <ins>Troy</ins><sup>→ glossary:troy</sup>, and in Ovid’s <em>Metamorphoses</em> her tears for him are the dew.
+
+  Apollodorus, *Epitome* 5\.3, trans. Frazer
+
+  > Memnon, the son of Tithonus and the Dawn, came with a great force of Ethiopians to Troy against the Greeks
+
+  > he was himself slain by Achilles
+
+  Ovid, *Metamorphoses* 13\.576–580, trans. Miller
+
+  > grief for her own son, harassed her, the loss of Memnon, whom she, his bright mother, had seen dead by Achilles’ spear
+
+  Ovid, *Metamorphoses* 13\.620–622, trans. Miller
+
+  > but Aurora was all absorbed in her own grief; and even to this day she weeps pious tears and bedews the whole world with them
+
+- [`greek/eos` `memnon-8`](../gods/greek/eos.en.md#st-memnon-8): To this day Eos weeps for her son, and her tears fall as dew over the whole world.
+
+  Ovid, *Metamorphoses* 13\.576–580, trans. Miller
+
+  > grief for her own son, harassed her, the loss of Memnon, whom she, his bright mother, had seen dead by Achilles’ spear
+
+  Ovid, *Metamorphoses* 13\.620–622, trans. Miller
+
+  > but Aurora was all absorbed in her own grief
+
+  > even to this day she weeps pious tears and bedews the whole world with them.
+
+  Ovid, *Przemiany*, book 13, lines 629–630, trans. Kiciński (Polish)
+
+  > Jeszcze dziś pomna syna, jeszcze za nim tkliwa; Dotychczas w kroplach roszy łzy swoje rospływa.
+
+- [`greek/eos` `s1`](../gods/greek/eos.en.md#st-s1): Eos is the goddess of the dawn, who shines upon all on earth and upon the gods in heaven.
+
+  Hesiod, *Theogony* 371–374, trans. Evelyn-White
+
+  > Eos (Dawn) who shines upon all that are on earth and upon the deathless
+
+  Homer, *Iliad* 2\.48–49, trans. Murray
+
+  > Now the goddess Dawn went up to high Olympus
+
+- [`norse/freyja` `s4`](../gods/norse/freyja.en.md#st-s4): Her husband Od has gone far away, and she weeps tears of red gold for him.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson
+
+  > The sixth is Freyja, who is ranked with Frigg. She is wedded to the man whose name is Oder
+
+  > Oder went far away. Freyja weeps for him, but her tears are red gold.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/eos` `v-euryphaessa` (of `parent-theia`): Euryphaessa as the mother
+- `greek/eos` `v-pallas` (of `parent-hyperion`): Pallas as the father
+- `greek/eos` `v-tithonus` (of `child-phaethon`): Tithonus as the son
+- `greek/eos` `v-grasshopper` (of `tithonus-7`): Tithonus becomes an insect
+- `norse/freyja` `v-vanir` (of `v-noatun-1`): Born among the Vanir
+- `norse/freyja` `v-daughters` (of `od-2`): Two daughters
+- `norse/freyja` `v-slain` (of `slain-3`): The dead of noble birth
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-swallowed-by-nut"></a>`swallowed-by-nut`
+
+<strong>The Greek Cronos swallows his children. Who vanishes into the mouth of the Egyptian Nut in a myth that the scholar Budge reports?</strong>
+
+- `moon` The moon god
+- ✅ **right** `sun` The sun god
+- `earth` The earth god
+- `air` The air god
+
+**Explanation:** The sun god passes through the body of <ins>Nut</ins><sup>→ egyptian/nut</sup> and is born again the next morning; <ins>Cronos</ins><sup>→ greek/cronos</sup> fears that his own son will overcome him.
+
+Level: medium. About: `egyptian/nut`, `greek/cronos`.
+
+The right answer rests on:
+
+- [`egyptian/nut` `sun-4`](../gods/egyptian/nut.en.md#st-sun-4): One myth, writes Budge, lets the sun god vanish into her mouth, pass through her body and be born again the next morning.
+
+  Budge, *The Gods of the Egyptians, vol. 2*, p. 104
+
+  > According to one myth Nut gave birth to her son the Sun-god daily
+
+  > he arrived at her mouth, into which he disappeared, and passing through her body he was re-born the following morning
+
+- [`greek/cronos` `s4`](../gods/greek/cronos.en.md#st-s4): Because he has learned that his own son will overcome him, he swallows his children at birth.
+
+  Hesiod, *Theogony* 459–467, trans. Evelyn-White
+
+  > These great Cronos swallowed as each came forth from the womb to his
+
+  > For he learned from Earth and starry Heaven that he was destined to be overcome by his own son
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/nut` `v-ra` (of `shu`): Daughter of Ra
+- `egyptian/nut` `v-nun` (of `shu`): Daughter of Nun
+- `egyptian/nut` `v-shu` (of `summary-3`): Children of Shu and Tefnut
+- `egyptian/nut` `v-fathers` (of `summary-3`): Three fathers
+- `egyptian/nut` `v-sun` (of `ra`): Geb as father of the sun god
+- `greek/cronos` `v-epimenides` (of `fall-6`): The Furies as his daughters
+- `greek/cronos` `v-attack` (of `fall-5`): The Titans attack together
+- `greek/cronos` `v-ophion` (of `reign-1`): The rule of Ophion
+- `greek/cronos` `v-foal` (of `children-2`): A foal for Poseidon
+- `greek/cronos` `v-drug` (of `children-6`): The drug of Metis
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-nut-and-cybele-in-greek"></a>`nut-and-cybele-in-greek`
+
+<strong>Plutarch calls the Egyptian Nut by the name of a Greek goddess who was also identified with the Roman Cybele. Who is she?</strong>
+
+- `hera` Hera
+- `demeter` Demeter
+- `gaia` Gaia
+- ✅ **right** `rhea` Rhea
+
+**Explanation:** Rhea is the Greek name that Plutarch gives to <ins>Nut</ins><sup>→ egyptian/nut</sup>, and the Greek counterpart of <ins>Cybele</ins><sup>→ roman/cybele</sup>, whom the Romans fetch by ship from Phrygia.
+
+Level: hard. About: `egyptian/nut`, `roman/cybele`.
+
+The right answer rests on:
+
+- [`egyptian/nut` `worship-6`](../gods/egyptian/nut.en.md#st-worship-6): Plutarch calls her by the Greek name Rhea<sup>→ greek/rhea, no page yet</sup>, as Budge notes.
+
+  Plutarch, *On Isis and Osiris* 12, trans. Mead
+
+  > when Ehea 3 secretly united with Kronos
+
+  *Legends of the Gods (Budge)*, p. 215
+
+  > The goddess Rhea
+
+  > Le., Nor, o aif the Sky-goddess
+
+- [`roman/cybele` `counterpart-rhea`](../gods/roman/cybele.en.md#st-counterpart-rhea): Counterparts: Rhea<sup>→ greek/rhea, no page yet</sup>
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Rhea
+
+  > where Rhea became identified with Cybele
+
+  Bulfinch, *The Age of Fable*, ch. 18, p. 197
+
+  > Cybele is the Latin name of the goddess called by tlie Greeks Rhea and Ops
+
+- [`roman/cybele` `s2`](../gods/roman/cybele.en.md#st-s2): In Ovid's <em>Fasti</em>, the Romans fetch her by ship from Phrygia, a country in Asia Minor.
+
+  Ovid, *Fasti* 4\.263–276, trans. Frazer
+
+  > ‘ Fetch the Mother of the Gods
+
+  > Nobles were sent. The sceptre of Phrygia was then held by Attalus
+
+  > the Mother of the Gods is lodged in a
+
+  *Metamorphoses (Miller), vol. 2*, p. 449
+
+  > Cybele, mother of the gods
+
+  *Metamorphoses (Miller), vol. 2*, p. 485
+
+  > Phrygia, a country in Asia Minor
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/nut` `v-ra` (of `shu`): Daughter of Ra
+- `egyptian/nut` `v-nun` (of `shu`): Daughter of Nun
+- `egyptian/nut` `v-shu` (of `summary-3`): Children of Shu and Tefnut
+- `egyptian/nut` `v-fathers` (of `summary-3`): Three fathers
+- `egyptian/nut` `v-sun` (of `ra`): Geb as father of the sun god
+- `roman/cybele` `v-mortal` (of `s1`): A king's daughter
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-greek-goddess-for-buto"></a>`greek-goddess-for-buto`
+
+<strong>The Egyptian goddess Wadjet is also called Buto. With which of their goddesses did the Greeks identify Buto, according to Smith's <em>Dictionary</em>?</strong>
+
+- ✅ **right** `leto` Leto
+- `hestia` Hestia
+- `artemis` Artemis
+- `persephone` Persephone
+
+**Explanation:** Buto is the scholar Müller’s name for <ins>Wadjet</ins><sup>→ egyptian/two-ladies</sup>; <ins>Leto</ins><sup>→ greek/leto</sup> is the mother of Apollo and Artemis.
+
+Level: hard. About: `egyptian/two-ladies`, `greek/leto`.
+
+The right answer rests on:
+
+- [`egyptian/two-ladies` `wadjet-4`](../gods/egyptian/two-ladies.en.md#st-wadjet-4): Müller’s name for her is Buto, and Smith’s <em>Dictionary</em> says that the Greeks identified Buto with their <ins>Leto</ins><sup>→ greek/leto</sup>.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Buto
+
+  > an Egyptian divinity, whom the Greeks identified with their Leto
+
+  Müller, *Egyptian Mythology*, p. 132
+
+  > Buto (Egyptian Uazit, Uzoit) was the serpent-
+
+- [`egyptian/two-ladies` `s1`](../gods/egyptian/two-ladies.en.md#st-s1): The Two Ladies are Nekhbet and Wadjet, who, the scholar Budge writes, guard the south and the north of Egypt.
+
+  *Legends of the Gods (Budge)*, p. lxxii
+
+  > are the goddesses Nekhebet and Uatchet, who guard the South of Egypt and the North respectively
+
+- [`greek/leto` `s1`](../gods/greek/leto.en.md#st-s1): The goddess Leto is the mother of <ins>Apollo</ins><sup>→ greek/apollo</sup> and <ins>Artemis</ins><sup>→ greek/artemis</sup>, whose father is <ins>Zeus</ins><sup>→ greek/zeus</sup>.
+
+  Hesiod, *Theogony* 918–920, trans. Evelyn-White
+
+  > And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis
+
+  *Homeric Hymns* 3\.79–84, trans. Evelyn-White
+
+  > sware a great oath, goddess
+
+  > And Leto sware the great oath of the gods
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `egyptian/two-ladies` `wife-of-the-nile` (of `nekhbet-4`): Wife of the Nile
+- `greek/leto` `v-wife` (of `s4`): Wife or concubine of Zeus
+- `greek/leto` `v-demeter` (of `child-artemis`): Demeter as the mother of Artemis
+- `greek/leto` `v-birth` (of `birth-7`): Both children born on Delos
+- `greek/leto` `v-niobe` (of `niobe-1`): The number of Niobe's children
+- `greek/leto` `v-tityos` (of `tityos-1`): The parents of Tityos
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-islands-of-gefjon-and-helios"></a>`islands-of-gefjon-and-helios`
+
+<strong>The Norse Gefjon ploughs the land for the island of Seeland out of Sweden. How does the Greek Helios come by the island of Rhodes, according to Smith's <em>Dictionary</em>?</strong>
+
+- `lot` He draws it when the gods cast lots
+- `contest` He wins it in a contest with Poseidon
+- ✅ **right** `rises` He takes it when it rises from the sea
+- `cattle` He trades it with Zeus for his cattle
+
+**Explanation:** <ins>Helios</ins><sup>→ greek/helios</sup> is absent when the gods share out the earth, but then Rhodes rises from the sea, and Zeus lets him have it. The land that <ins>Gefjon</ins><sup>→ norse/gefjon</sup> ploughs out becomes a Danish island.
+
+Level: hard. About: `norse/gefjon`, `greek/helios`.
+
+The right answer rests on:
+
+- [`greek/helios` `rhodes-2`](../gods/greek/helios.en.md#st-rhodes-2): At that moment the island of Rhodes rises from the sea, and with the consent of Zeus he takes it.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Rhodos
+
+  > Helios was absent at the time
+
+  > at that moment the island of Rhodes rose out of the sea, and with the consent of Zeus he took possession of it
+
+- [`greek/helios` `rhodes-1`](../gods/greek/helios.en.md#st-rhodes-1): According to Smith’s <em>Dictionary</em>, Helios is absent when the gods share out the earth, and nobody draws a lot for him.
+
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Rhodos
+
+  > When the gods distributed among themselves the various countries of the earth
+
+  > Helios was absent at the time ; and as no one drew a lot for him, he was not to have any share
+
+- [`norse/gefjon` `s2`](../gods/norse/gefjon.en.md#st-s2): The <em>Prose Edda</em> tells how she ploughs a piece of land out of Sweden with four oxen.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 1, trans. Anderson
+
+  > King Gylfe ruled the lands that are now called Svithjod (Sweden).
+
+  > her name was Gefjun.
+
+  > She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow.
+
+  > Then went the plow so hard and deep that it tore up the land
+
+- [`norse/gefjon` `s3`](../gods/norse/gefjon.en.md#st-s3): The land becomes the Danish island of Seeland.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 1, trans. Anderson
+
+  > There Gef- jun set the land, gave it a name and called it See- land.
+
+  *Prose Edda (Anderson)*, p. 242
+
+  > Denmark's increase (Seeland)
+
+  *Prose Edda (Anderson)*, p. 231
+
+  > The grassy isle is Seeland.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `greek/helios` `v-euryphaessa` (of `parent-theia`): Euryphaessa as the mother
+- `greek/helios` `v-heliades` (of `child-phaethusa`): Clymene’s daughters
+- `norse/gefjon` `v-sent` (of `gift`): Sent out by Odin
+- `norse/gefjon` `v-skjold` (of `maidens-2`): The wife of Skjold
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="approval"></a>Approval
@@ -1066,7 +1597,7 @@ An approval stores the fingerprint below. A fingerprint is computed from what a 
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:mixed` | `en` | `sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:mixed` | `en` | `sha256:6215c25f4ce7de8afac939d1175b19546d5b16b2fbcaf5e2df0589a7c2d0e37c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:mixed en` prints it from the content file.
 

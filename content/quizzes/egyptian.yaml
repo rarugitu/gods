@@ -1364,20 +1364,614 @@ questions:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:d07929fb63a41ca0
+
+  - id: sobek-head
+    about: [egyptian/sobek]
+    level: easy
+    text:
+      en: With the head of which animal is Sobek shown?
+      pl: Z głową jakiego zwierzęcia przedstawia się Sobka?
+    options:
+      - id: ram
+        text:
+          en: A ram
+          pl: Barana
+      - id: lioness
+        text:
+          en: A lioness
+          pl: Lwicy
+      - id: crocodile
+        right: true
+        text:
+          en: A crocodile
+          pl: Krokodyla
+      - id: jackal
+        text:
+          en: A jackal
+          pl: Szakala
+    explanation:
+      en: "[[egyptian/sobek|Sobek]], the scholar Budge writes, is shown as a man with a crocodile’s head, and often simply as a crocodile."
+      pl: "[[egyptian/sobek|Sobka]], pisze uczony Budge, przedstawia się jako mężczyznę z głową krokodyla, a często po prostu jako krokodyla."
+    from:
+      - page: egyptian/sobek
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9afbc0286f6ff262
+
+  - id: potters-wheel
+    about: [egyptian/khnum]
+    level: easy
+    text:
+      en: Which god, as his own priests said, fashioned the first man on a potter’s wheel?
+      pl: Który bóg, jak mówili jego właśni kapłani, ulepił pierwszego człowieka na kole garncarskim?
+    options:
+      - id: khnum
+        right: true
+        text:
+          en: Khnum
+          pl: Chnum
+      - id: ptah
+        text:
+          en: Ptah
+          pl: Ptah
+      - id: atum
+        text:
+          en: Atum
+          pl: Atum
+      - id: thoth
+        text:
+          en: Thoth
+          pl: Thot
+    explanation:
+      en: "[[egyptian/khnum|Khnum]] is the lord of Elephantine, and his priests there, the scholar Budge writes, said that he fashioned the first man on a potter’s wheel."
+      pl: "[[egyptian/khnum|Chnum]] jest panem Elefantyny, a jego tamtejsi kapłani, pisze uczony Budge, mówili, że ulepił on pierwszego człowieka na kole garncarskim."
+    from:
+      - page: egyptian/khnum
+        statement: summary-3
+      - page: egyptian/khnum
+        statement: summary-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:34c8e2932fd530c3
+
+  - id: earth-and-sky-parted
+    about: [egyptian/shu]
+    level: easy
+    text:
+      en: Which god parted earth and sky and then went on holding up the sky?
+      pl: Który bóg rozdzielił ziemię i niebo, a potem nadal podtrzymywał niebo?
+    options:
+      - id: geb
+        text:
+          en: Geb
+          pl: Geb
+      - id: khnum
+        text:
+          en: Khnum
+          pl: Chnum
+      - id: atum
+        text:
+          en: Atum
+          pl: Atum
+      - id: shu
+        right: true
+        text:
+          en: Shu
+          pl: Szu
+    explanation:
+      en: "[[egyptian/shu|Shu]], the scholar Breasted writes, is the air god who parted earth and sky and then went on holding up the sky."
+      pl: "[[egyptian/shu|Szu]], pisze uczony Breasted, jest bogiem powietrza, który rozdzielił ziemię i niebo, a potem nadal podtrzymywał niebo."
+    from:
+      - page: egyptian/shu
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:42722ad3700ef5e6
+
+  - id: two-ladies-names
+    about: [egyptian/two-ladies]
+    level: easy
+    text:
+      en: Which two goddesses are the Two Ladies, who guard the south and the north of Egypt?
+      pl: Które dwie boginie to Dwie Panie, strzegące południa i północy Egiptu?
+    options:
+      - id: isis-nephthys
+        text:
+          en: Isis and Nephthys
+          pl: Izyda i Neftyda
+      - id: nekhbet-wadjet
+        right: true
+        text:
+          en: Nekhbet and Wadjet
+          pl: Nechbet i Wadżet
+      - id: satet-anuket
+        text:
+          en: Satet and Anuket
+          pl: Satet i Anuket
+      - id: nut-tefnut
+        text:
+          en: Nut and Tefnut
+          pl: Nut i Tefnut
+    explanation:
+      en: The [[egyptian/two-ladies|Two Ladies]] are Nekhbet and Wadjet, and the kings of Egypt, the scholar Budge writes, declared that they ruled by their favour.
+      pl: "[[egyptian/two-ladies|Dwie Panie]] to Nechbet i Wadżet, a królowie Egiptu, pisze uczony Budge, głosili, że panują dzięki ich łasce."
+    from:
+      - page: egyptian/two-ladies
+        statement: s1
+      - page: egyptian/two-ladies
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cc15365602ee1cfc
+
+  - id: min-contest
+    about: [egyptian/min]
+    level: easy
+    text:
+      en: In which contest did people of the desert compete at the festivals of Min?
+      pl: W czym współzawodniczyli ludzie z pustyni podczas świąt Mina?
+    options:
+      - id: wrestling
+        text:
+          en: Wrestling
+          pl: W zapasach
+      - id: rowing
+        text:
+          en: Rowing boats
+          pl: W wiosłowaniu
+      - id: poles
+        right: true
+        text:
+          en: Climbing poles
+          pl: We wspinaniu się na słupy
+      - id: spears
+        text:
+          en: Throwing spears
+          pl: W rzucaniu włóczniami
+    explanation:
+      en: People of the desert climbed poles in a contest at the festivals of [[egyptian/min|Min]]; a picture shows them on the poles in front of the god.
+      pl: Podczas świąt [[egyptian/min|Mina]] ludzie z pustyni wspinali się w zawodach na słupy; ilustracja pokazuje ich na słupach, przed bogiem.
+    from:
+      - page: egyptian/min
+        statement: summary-4
+      - page: egyptian/min
+        statement: festivals-1
+      - page: egyptian/min
+        statement: festivals-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c5a811e88b07962e
+
+  - id: nut-carries-ra
+    about: [egyptian/nut]
+    level: medium
+    text:
+      en: In *The Destruction of Mankind*, which animal does Nut become to carry Ra on her back?
+      pl: W jakie zwierzę zamienia się Nut w *Zagładzie ludzkości*, by nieść Ra na grzbiecie?
+    options:
+      - id: cow
+        right: true
+        text:
+          en: A cow
+          pl: W krowę
+      - id: lioness
+        text:
+          en: A lioness
+          pl: W lwicę
+      - id: mare
+        text:
+          en: A mare
+          pl: W klacz
+      - id: gazelle
+        text:
+          en: A gazelle
+          pl: W gazelę
+    explanation:
+      en: Ra is weary of living with human beings; [[egyptian/nut|Nut]] becomes a cow and sets him on her back, where men and women see him.
+      pl: Ra jest zmęczony życiem z ludźmi; [[egyptian/nut|Nut]] zamienia się w krowę i sadza go na swoim grzbiecie, gdzie widzą go mężczyźni i kobiety.
+    from:
+      - page: egyptian/nut
+        statement: cow-1
+      - page: egyptian/nut
+        statement: cow-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:63ccc69dee42e13d
+
+  - id: atum-keeps-his-word
+    about: [egyptian/atum]
+    level: medium
+    text:
+      en: In the Pyramid Texts, what does Atum make for King Pepi II so that he can reach the sky?
+      pl: Co w Tekstach Piramid Atum wykonuje dla króla Pepi II, by ten mógł dotrzeć do nieba?
+    options:
+      - id: boat
+        text:
+          en: A boat
+          pl: Łódź
+      - id: ladder
+        right: true
+        text:
+          en: A ladder
+          pl: Drabinę
+      - id: bridge
+        text:
+          en: A bridge
+          pl: Most
+      - id: chariot
+        text:
+          en: A chariot
+          pl: Rydwan
+    explanation:
+      en: "[[egyptian/atum|Atum]] keeps his word to the king: he binds the ladder of rope and joins the ladder of wood."
+      pl: "[[egyptian/atum|Atum]] dotrzymuje słowa danego królowi: wiąże drabinę sznurową i składa drabinę drewnianą."
+    from:
+      - page: egyptian/atum
+        statement: ladder-1
+      - page: egyptian/atum
+        statement: ladder-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9901ed82f8b411f3
+
+  - id: festival-of-neith
+    about: [egyptian/neith]
+    level: medium
+    text:
+      en: What was the festival called for which the Egyptians gathered at the city of Neith, as Herodotus reports?
+      pl: Jak, według Herodota, nazywało się święto, na które Egipcjanie zbierali się w mieście bogini Neit?
+    options:
+      - id: drawing-of-water
+        text:
+          en: The Drawing of Water
+          pl: Czerpanie Wody
+      - id: weaving-of-linen
+        text:
+          en: The Weaving of Linen
+          pl: Tkanie Lnu
+      - id: opening-of-gates
+        text:
+          en: The Opening of Gates
+          pl: Otwieranie Bram
+      - id: lighting-of-lamps
+        right: true
+        text:
+          en: The Lighting of Lamps
+          pl: Zapalanie Lamp
+    explanation:
+      en: At Sais, the city of [[egyptian/neith|Neith]], lamps burned all night around the houses, and those who had not come lit lamps too.
+      pl: W Sais, mieście bogini [[egyptian/neith|Neit]], lampy paliły się wokół domów przez całą noc, a ci, którzy nie przybyli, także zapalali lampy.
+    from:
+      - page: egyptian/neith
+        statement: festivals-1
+      - page: egyptian/neith
+        statement: festivals-3
+      - page: egyptian/neith
+        statement: festivals-2
+      - page: egyptian/neith
+        statement: festivals-4
+      - page: egyptian/neith
+        statement: worship-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:30f704eb82767114
+
+  - id: khonsu-leaves-bekhten
+    about: [egyptian/khonsu]
+    level: medium
+    text:
+      en: In the legend of Bekhten, in what form does the sleeping Prince see Khonsu leave his shrine?
+      pl: W legendzie o Bechten śpiący książę widzi, jak Chonsu opuszcza swoją kaplicę. Pod jaką postacią?
+    options:
+      - id: bull
+        text:
+          en: A golden bull
+          pl: Pod postacią złotego byka
+      - id: ram
+        text:
+          en: A golden ram
+          pl: Pod postacią złotego barana
+      - id: hawk
+        right: true
+        text:
+          en: A golden hawk
+          pl: Pod postacią złotego jastrzębia
+      - id: ibis
+        text:
+          en: A golden ibis
+          pl: Pod postacią złotego ibisa
+    explanation:
+      en: The Prince has kept [[egyptian/khonsu|Khonsu]] in Bekhten for years; when he sees the golden hawk fly away to Egypt, he sends the god’s image home with many gifts.
+      pl: Książę latami zatrzymywał [[egyptian/khonsu|Chonsu]] w Bechten; gdy widzi, jak złoty jastrząb odlatuje do Egiptu, odsyła wizerunek boga do domu z wieloma darami.
+    from:
+      - page: egyptian/khonsu
+        statement: gold-6
+      - page: egyptian/khonsu
+        statement: gold-5
+      - page: egyptian/khonsu
+        statement: gold-7
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:045b11f63d085328
+
+  - id: wadjet-saves-horus
+    about: [egyptian/two-ladies]
+    level: medium
+    text:
+      en: Set is searching everywhere for Horus. How does Wadjet save the child, as Herodotus tells?
+      pl: Set wszędzie szuka Horusa. Jak w opowieści Herodota Wadżet ratuje dziecko?
+    options:
+      - id: island
+        right: true
+        text:
+          en: She hides him on an island
+          pl: Ukrywa je na wyspie
+      - id: shrew-mouse
+        text:
+          en: She turns him into a mouse
+          pl: Zamienia je w mysz
+      - id: ark
+        text:
+          en: She lays him in a papyrus ark
+          pl: Kładzie je w koszu z papirusu
+      - id: ra-boat
+        text:
+          en: She takes him to the boat of Ra
+          pl: Zabiera je do barki Ra
+    explanation:
+      en: "[[egyptian/two-ladies|Wadjet]] hides Horus on the island of Chemmis, and that is why it floats, the Egyptians say."
+      pl: "[[egyptian/two-ladies|Wadżet]] ukrywa Horusa na wyspie Chemmis i dlatego, jak mówią Egipcjanie, wyspa pływa."
+    from:
+      - page: egyptian/two-ladies
+        statement: marshes-5
+      - page: egyptian/two-ladies
+        statement: marshes-4
+      - page: egyptian/two-ladies
+        statement: marshes-6
+    follows:
+      source: herodotus
+      words:
+        en: as Herodotus tells
+        pl: w opowieści Herodota
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:76894280cb971c29
+
+  - id: geb-settles-the-conflict
+    about: [egyptian/geb]
+    level: hard
+    text:
+      en: In an old text from Memphis, Geb settles the conflict between Horus and Set. What does he do in the end?
+      pl: W starym tekście z Memfis Geb rozstrzyga spór między Horusem a Setem. Co robi w końcu?
+    options:
+      - id: set
+        text:
+          en: He gives his heritage to Set
+          pl: Oddaje swoje dziedzictwo Setowi
+      - id: osiris
+        text:
+          en: He gives his heritage to Osiris
+          pl: Oddaje swoje dziedzictwo Ozyrysowi
+      - id: half
+        text:
+          en: He gives each of them one half
+          pl: Oddaje każdemu z nich połowę
+      - id: horus
+        right: true
+        text:
+          en: He gives his heritage to Horus
+          pl: Oddaje swoje dziedzictwo Horusowi
+    explanation:
+      en: "[[egyptian/geb|Geb]] first makes Set king of Upper Egypt and Horus king of Lower Egypt, but then it seems evil to him that Horus has no larger share."
+      pl: "[[egyptian/geb|Geb]] najpierw czyni Seta królem Górnego Egiptu, a Horusa królem Dolnego Egiptu, ale potem wydaje mu się złe, że Horus nie ma większego udziału."
+    from:
+      - page: egyptian/geb
+        statement: heir-2
+      - page: egyptian/geb
+        statement: heir-7
+      - page: egyptian/geb
+        statement: heir-4
+      - page: egyptian/geb
+        statement: heir-5
+      - page: egyptian/geb
+        statement: heir-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5652fa5c0b30874d
+
+  - id: great-cackler
+    about: [egyptian/geb]
+    level: hard
+    text:
+      en: Geb is sometimes called the “Great Cackler”. What had he and Nut brought forth, as Budge explains the name?
+      pl: Geb bywa nazywany „Wielkim Gęgaczem”. Co, jak objaśnia tę nazwę Budge, wydali na świat Geb i Nut?
+    options:
+      - id: serpent
+        text:
+          en: A great serpent
+          pl: Wielkiego węża
+      - id: egg
+        right: true
+        text:
+          en: A great egg
+          pl: Wielkie jajo
+      - id: ram
+        text:
+          en: A great ram
+          pl: Wielkiego barana
+      - id: lotus
+        text:
+          en: A great lotus
+          pl: Wielki lotos
+    explanation:
+      en: From the egg, Budge writes, the sun god sprang as a phoenix; the goose was the sacred bird of [[egyptian/geb|Geb]].
+      pl: Z jaja, pisze Budge, wyłonił się bóg słońca pod postacią feniksa; gęś była świętym ptakiem [[egyptian/geb|Geba]].
+    from:
+      - page: egyptian/geb
+        statement: v-sun-2
+      - page: egyptian/geb
+        statement: v-sun-1
+    follows:
+      source: gods-of-the-egyptians
+      work: vol-2
+      words:
+        en: as Budge explains the name
+        pl: jak objaśnia tę nazwę Budge
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f052680ba8341150
+
+  - id: khnum-complaint
+    about: [egyptian/khnum]
+    level: hard
+    text:
+      en: The Nile has failed for seven years, and Khnum appears to the king. What does the god complain about?
+      pl: Nil zawodzi od siedmiu lat, a Chnum staje przed królem. Na co bóg się skarży?
+    options:
+      - id: houses
+        right: true
+        text:
+          en: Nobody builds or restores his houses
+          pl: Na to, że nikt nie buduje ani nie odnawia jego domów
+      - id: catch
+        text:
+          en: Nobody gives him his share of the catch
+          pl: Na to, że nikt nie oddaje mu należnej części połowu
+      - id: grain
+        text:
+          en: The priests keep the grain for themselves
+          pl: Na to, że kapłani zatrzymują zboże dla siebie
+      - id: other-god
+        text:
+          en: The king has prayed to another god
+          pl: Na to, że król modlił się do innego boga
+    explanation:
+      en: "[[egyptian/khnum|Khnum]] complains that from olden time no one has worked the precious stones to build his houses or restore the ruined ones, but he promises that the Nile will rise."
+      pl: "[[egyptian/khnum|Chnum]] skarży się, że od dawnych czasów nikt nie obrabiał drogich kamieni, by budować jego domy albo odnawiać te, które popadły w ruinę, ale obiecuje, że Nil będzie wzbierał."
+    from:
+      - page: egyptian/khnum
+        statement: famine-5
+      - page: egyptian/khnum
+        statement: famine-1
+      - page: egyptian/khnum
+        statement: famine-4
+      - page: egyptian/khnum
+        statement: famine-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8ae0ceb6afbd062c
+
+  - id: shu-at-ombos
+    about: [egyptian/shu]
+    level: hard
+    text:
+      en: In the text of the temple of Ombos, Ra hides with his son Shu. Whose form does Shu take when the wicked come to seek Ra?
+      pl: W tekście świątyni w Ombos Ra kryje się u swojego syna Szu. Czyją postać przybiera Szu, gdy niegodziwcy przychodzą szukać Ra?
+    options:
+      - id: set
+        text:
+          en: The form of Set
+          pl: Postać Seta
+      - id: sobek
+        text:
+          en: The form of Sobek
+          pl: Postać Sobka
+      - id: horus
+        right: true
+        text:
+          en: The form of Horus
+          pl: Postać Horusa
+      - id: khnum
+        text:
+          en: The form of Khnum
+          pl: Postać Chnuma
+    explanation:
+      en: "[[egyptian/shu|Shu]] takes the form of Horus with his spear and defeats them, and the heart of the sun god is glad."
+      pl: "[[egyptian/shu|Szu]] przybiera postać Horusa z włócznią i pokonuje ich, a serce boga słońca się raduje."
+    from:
+      - page: egyptian/shu
+        statement: helper-3
+      - page: egyptian/shu
+        statement: helper-1
+      - page: egyptian/shu
+        statement: helper-2
+      - page: egyptian/shu
+        statement: helper-4
+      - page: egyptian/shu
+        statement: helper-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:809448b0a2821502
+
+  - id: inscription-at-sais
+    about: [egyptian/neith]
+    level: hard
+    text:
+      en: Plutarch quotes the inscription on a statue at Sais, the city of Neith. What, says the goddess, has no mortal ever done?
+      pl: Plutarch przytacza napis na posągu w Sais, mieście bogini Neit. Czego, jak mówi bogini, nie zrobił nigdy żaden śmiertelnik?
+    options:
+      - id: name
+        text:
+          en: Spoken her true name
+          pl: Nie wypowiedział jej prawdziwego imienia
+      - id: robe
+        right: true
+        text:
+          en: Revealed her robe
+          pl: Nie odsłonił jej szaty
+      - id: shrine
+        text:
+          en: Entered her shrine
+          pl: Nie wszedł do jej kaplicy
+      - id: face
+        text:
+          en: Painted her face
+          pl: Nie namalował jej twarzy
+    explanation:
+      en: The goddess declares that she is all that has been, is and shall be. In an Egyptian prayer, too, a dead man says that no one has penetrated the cloak that wraps [[egyptian/neith|Neith]].
+      pl: Bogini głosi, że jest wszystkim, co było, jest i będzie. Także w egipskiej modlitwie zmarły mówi, że nikt nie przeniknął płaszcza, który spowija [[egyptian/neith|Neit]].
+    from:
+      - page: egyptian/neith
+        statement: robe-2
+      - page: egyptian/neith
+        statement: robe-1
+      - page: egyptian/neith
+        statement: robe-4
+      - page: egyptian/neith
+        statement: worship-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:caee96b77c1912de
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:07c2249c2755c04559c662932b5c3404623337ae1547b198db2b24a920e4a842
+    fingerprint: sha256:c36e900923355b45914b2620e144ca81b55eb81ec39700534420eefccf8b0072
   pl:
     date: 2026-12-28
-    fingerprint: sha256:5d1178f253ecbaeaca763bdecda3fa38b10918b19972a1aff241e7f91ebc9f14
-    of: sha256:07c2249c2755c04559c662932b5c3404623337ae1547b198db2b24a920e4a842
+    fingerprint: sha256:92c64fbca2db4dcd393ea862e1b8552149eab83df07d12d3b197bf1ca2eec3b9
+    of: sha256:c36e900923355b45914b2620e144ca81b55eb81ec39700534420eefccf8b0072
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:07c2249c2755c04559c662932b5c3404623337ae1547b198db2b24a920e4a842
+    fingerprint: sha256:c36e900923355b45914b2620e144ca81b55eb81ec39700534420eefccf8b0072
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:5d1178f253ecbaeaca763bdecda3fa38b10918b19972a1aff241e7f91ebc9f14
+    fingerprint: sha256:92c64fbca2db4dcd393ea862e1b8552149eab83df07d12d3b197bf1ca2eec3b9
