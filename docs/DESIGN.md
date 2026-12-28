@@ -240,7 +240,7 @@ What a first visit loads before the reader scrolls, in kB (1,000 bytes): text pa
 | God | 16 (9.5) | 200 (122) | 350 (147) |
 | Mythology | 8 (1.4) | 200 (93) | 300 (39) |
 | Compare (2026-12-26, before a choice) | 10 (4.0) | 120 (101) | none |
-| Quiz (2026-12-28, 36 questions, before an answer) | 20 (8.9) | 120 (101) | none |
+| Quiz (2026-12-28, 57 questions, before an answer) | 20 (13.1) | 120 (101) | none |
 | Start page of the quizzes (2026-12-28) | 5 (1.9) | 120 (65) | 300 (115) |
 | Family tree (2026-12-26, 56 gods) | 24 (8.3) | 200 (101) | none |
 | List of all gods | 14 (2.1) | 200 (93) | 300 (34) |

@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:e87955634949d056e0d3f041911e2e63ff3c05f272d3bffe9bf2d27f901e1918`
+- **Fingerprint of the Polish text:** `sha256:3c325879298d3c2db689174657334a394a1dec0c1973d851f6d914a698cc7cb9`
 
 ## <a id="contents"></a>Contents
 
@@ -250,6 +250,132 @@ Nothing on this sheet is marked for attention.
 | Option `eurynome` | Eurynome | Eurynome |
 | Option `calypso` | Calypso | Kalipso |
 | Explanation | Lycurgus strikes the nurses of <ins>Dionysus</ins><sup>→ greek/dionysus</sup> with an ox-goad, and the god flees in dread into the sea, where the sea goddess Thetis receives him. | Likurg bije piastunki <ins>Dionizosa</ins><sup>→ greek/dionysus</sup> ościeniem na woły, a bóg ucieka w trwodze do morza, gdzie przyjmuje go morska bogini Tetyda. |
+| Question `eos-goddess-of-dawn` | Which goddess is the goddess of the dawn? | Która bogini jest boginią świtu? |
+| Option `selene` | Selene | Selene |
+| Option `hecate` | Hecate | Hekate |
+| Option `eos` (right) | Eos | Eos |
+| Option `iris` | Iris | Iris |
+| Explanation | <ins>Eos</ins><sup>→ greek/eos</sup> is the goddess of the dawn. In the <em>Iliad</em>, she goes up to high Olympus to announce the light to Zeus and the other immortals. | <ins>Eos</ins><sup>→ greek/eos</sup> jest boginią świtu. W <em>Iliadzie</em> wstępuje na wysoki Olimp, by oznajmić światło Zeusowi i innym nieśmiertelnym. |
+| Question `prometheus-steals` | What does Prometheus steal for mortal men after Zeus has refused it to them? | Co Prometeusz wykrada dla śmiertelnych ludzi, po tym jak Zeus im tego odmówił? |
+| Option `fire` (right) | Fire | Ogień |
+| Option `grain` | Grain | Zboże |
+| Option `wine` | Wine | Wino |
+| Option `song` | Song | Śpiew |
+| Explanation | Zeus will not give fire to mortal men, because he has not forgotten how <ins>Prometheus</ins><sup>→ greek/prometheus</sup> tried to trick him with the portions of an ox. | Zeus nie chce dać ognia śmiertelnym ludziom, ponieważ nie zapomniał, jak <ins>Prometeusz</ins><sup>→ greek/prometheus</sup> próbował go oszukać przy podziale wołu. |
+| Question `helios-daily-drive` | Which god drives his chariot and horses across heaven every day? | Który bóg każdego dnia prowadzi swój rydwan i konie przez niebo? |
+| Option `hades` | Hades | Hades |
+| Option `poseidon` | Poseidon | Posejdon |
+| Option `ares` | Ares | Ares |
+| Option `helios` (right) | Helios | Helios |
+| Explanation | <ins>Helios</ins><sup>→ greek/helios</sup> is the god of the sun. At the highest point of heaven he rests, and then he drives his horses down to Ocean. | <ins>Helios</ins><sup>→ greek/helios</sup> jest bogiem słońca. W najwyższym punkcie nieba odpoczywa, a potem prowadzi konie w dół, do Okeanosa. |
+| Question `muses-singers-on-earth` | According to Hesiod, through Apollo and which sisters are there singers and harpers on the earth? | Według Hezjoda śpiewacy i harfiarze są na ziemi dzięki Apollinowi i pewnym siostrom. Które to siostry? |
+| Option `hours` | The Hours | Hory |
+| Option `muses` (right) | The Muses | Muzy |
+| Option `nereids` | The Nereids | Nereidy |
+| Option `graces` | The Graces | Charyty |
+| Explanation | Singers and harpers are there through the <ins>Muses</ins><sup>→ greek/muses</sup> and Apollo. The Muses also teach Hesiod himself to sing while he tends his lambs. | Śpiewacy i harfiarze są na ziemi dzięki <ins>Muzom</ins><sup>→ greek/muses</sup> i Apollinowi. Muzy uczą też śpiewu samego Hezjoda, gdy pasie on swoje jagnięta. |
+| Question `furies-goddesses-of` | Of what are the Furies the goddesses? | Czego boginiami są Erynie? |
+| Option `vengeance` (right) | Vengeance | Zemsty |
+| Option `music` | Music | Muzyki |
+| Option `marriage` | Marriage | Małżeństwa |
+| Option `hunting` | Hunting | Łowów |
+| Explanation | In the <em>Iliad</em>, the <ins>Furies</ins><sup>→ greek/furies</sup> take vengeance under the earth on men who have sworn falsely. | W <em>Iliadzie</em> <ins>Erynie</ins><sup>→ greek/furies</sup> mszczą się pod ziemią na ludziach, którzy złożyli fałszywą przysięgę. |
+| Question `persephone-in-the-meadow` | What is Persephone doing when Hades carries her off? | Co robi Persefona, gdy porywa ją Hades? |
+| Option `tending-lambs` | Tending lambs | Pasie jagnięta |
+| Option `fetching-water` | Fetching water | Czerpie wodę |
+| Option `gathering-flowers` (right) | Gathering flowers | Zbiera kwiaty |
+| Option `hunting-deer` | Hunting deer | Poluje na jelenie |
+| Explanation | <ins>Persephone</ins><sup>→ greek/persephone</sup> reaches for a marvellous narcissus, which Gaia has made grow in the meadow as a snare, and the ground opens. | Gaja sprawiła, że na łące wyrósł cudowny narcyz, który ma być pułapką; gdy <ins>Persefona</ins><sup>→ greek/persephone</sup> po niego sięga, ziemia się rozstępuje. |
+| Question `pan-instrument` | What does Pan play in the evening, when he comes back from the hunt? | Na czym gra bóg Pan wieczorem, gdy wraca z łowów? |
+| Option `lyre` | The lyre | Na lirze |
+| Option `drum` | The drum | Na bębnie |
+| Option `trumpet` | The trumpet | Na trąbie |
+| Option `pipes` (right) | The reed pipes | Na piszczałkach |
+| Explanation | In the <em>Homeric Hymns</em>, <ins>Pan</ins><sup>→ greek/pan</sup> plays on his pipes of reed, and not even the bird that laments among the leaves in spring could surpass his melody. | W <em>Hymnach homeryckich</em> <ins>Pan</ins><sup>→ greek/pan</sup> gra na swoich piszczałkach z trzciny i nawet ptak, który wiosną zawodzi wśród liści, nie mógłby prześcignąć jego melodii. |
+| Question `cronos-first-people` | In Hesiod's <em>Works and Days</em>, how do the first people live while Cronos reigns in heaven? | Jak w <em>Pracach i dniach</em> Hezjoda żyją pierwsi ludzie, gdy w niebie króluje Kronos? |
+| Option `caves` | In caves, like wild beasts | W jaskiniach, jak dzikie zwierzęta |
+| Option `like-gods` (right) | Like gods, without grief | Jak bogowie, bez smutku |
+| Option `war` | In constant war and hunger | W ciągłej wojnie i głodzie |
+| Option `fields` | By hard work in the fields | Z ciężkiej pracy na polach |
+| Explanation | While <ins>Cronos</ins><sup>→ greek/cronos</sup> reigns, a golden race of people lives free from toil, grief and old age, and the earth bears them plenty of fruit of its own accord. | Gdy króluje <ins>Kronos</ins><sup>→ greek/cronos</sup>, złoty ród ludzi żyje wolny od trudu, smutku i starości, a ziemia sama z siebie rodzi mu mnóstwo owoców. |
+| Question `gaia-monster-after-titans` | In Hesiod's <em>Theogony</em>, which monster does Gaia bear after Zeus has driven the Titans from heaven? | Którego potwora rodzi Gaja w <em>Teogonii</em> Hezjoda, gdy Zeus wypędził już Tytanów z nieba? |
+| Option `typhoeus` (right) | Typhoeus | Tyfoeusa |
+| Option `medusa` | Medusa | Meduzę |
+| Option `polyphemus` | Polyphemus | Polifema |
+| Option `hydra` | The Hydra | Hydrę |
+| Explanation | Typhoeus is the youngest child of <ins>Gaia</ins><sup>→ greek/gaia</sup>, and his father is Tartarus. Zeus strikes him with thunder and lightning and conquers him. | Tyfoeus jest najmłodszym dzieckiem <ins>Gai</ins><sup>→ greek/gaia</sup>, a jego ojcem jest Tartar. Zeus uderza go gromem i błyskawicą i pokonuje. |
+| Question `leto-boast-of-niobe` | Of what does Niobe boast in the <em>Iliad</em> when she compares herself with Leto? | Czym chełpi się Niobe w <em>Iliadzie</em>, gdy porównuje się z Leto? |
+| Option `beauty` | That she is more beautiful | Tym, że jest piękniejsza |
+| Option `archery` | That she is a better archer | Tym, że lepiej strzela z łuku |
+| Option `singing` | That she is a better singer | Tym, że lepiej śpiewa |
+| Option `children` (right) | That she has more children | Tym, że ma więcej dzieci |
+| Explanation | Niobe says that <ins>Leto</ins><sup>→ greek/leto</sup> has borne only two children, but she herself many. | Niobe mówi, że <ins>Leto</ins><sup>→ greek/leto</sup> urodziła tylko dwoje dzieci, podczas gdy ona sama ma ich wiele. |
+| Question `fates-spinner` | According to Smith's <em>Dictionary</em>, which of the three Fates is the one who spins? | Która z trzech Mojr jest według <em>Słownika</em> Smitha tą, która przędzie? |
+| Option `atropos` | Atropos | Atropos |
+| Option `lachesis` | Lachesis | Lachesis |
+| Option `clotho` (right) | Clotho | Kloto |
+| Explanation | Of the three <ins>Fates</ins><sup>→ greek/fates</sup>, Clotho spins, Lachesis assigns each person a fate, and Atropos is the fate that cannot be avoided. | Spośród trzech <ins>Mojr</ins><sup>→ greek/fates</sup> Kloto przędzie, Lachesis każdemu człowiekowi przydziela los, a Atropos to los, którego nie można uniknąć. |
+| Question `thetis-keeps-son-from-war` | In Apollodorus, what does Thetis do to keep the young Achilles from the war at Troy? | Co u Apollodorosa robi Tetyda, by uchronić młodego Achillesa przed wojną pod Troją? |
+| Option `chest` | She hides him in a chest | Ukrywa go w skrzyni |
+| Option `girl` (right) | She dresses him as a girl | Przebiera go za dziewczynę |
+| Option `bird` | She turns him into a bird | Zamienia go w ptaka |
+| Option `olympus` | She takes him to Olympus | Zabiera go na Olimp |
+| Explanation | <ins>Thetis</ins><sup>→ greek/thetis</sup> foresees that Achilles will die if he goes to Troy, and leaves him with king Lycomedes. But Odysseus finds him, and he goes to the war. | <ins>Tetyda</ins><sup>→ greek/thetis</sup> przewiduje, że Achilles zginie, jeśli pójdzie pod Troję, i zostawia go u króla Likomedesa. Ale Odyseusz znajduje Achillesa i ten wyrusza na wojnę. |
+| Question `eos-wish-for-tithonus` | In the <em>Homeric Hymns</em>, Eos asks Zeus to let Tithonus live for ever. What does she not think of asking for as well? | W <em>Hymnach homeryckich</em> Eos prosi Zeusa, by Tytonos mógł żyć wiecznie. O co przy tym nie prosi, bo nie przychodzi jej to na myśl? |
+| Option `youth` (right) | Youth | O młodość |
+| Option `wealth` | Wealth | O bogactwo |
+| Option `wisdom` | Wisdom | O mądrość |
+| Option `beauty` | Beauty | O urodę |
+| Explanation | Tithonus has eternal life, but not eternal youth. When his first grey hairs come, <ins>Eos</ins><sup>→ greek/eos</sup> keeps away from his bed, but she still feeds and clothes him. | Tytonos ma wieczne życie, ale nie wieczną młodość. Gdy pojawiają się u niego pierwsze siwe włosy, <ins>Eos</ins><sup>→ greek/eos</sup> stroni od jego łoża, ale nadal go żywi i odziewa. |
+| Question `muses-mother` | According to Hesiod, who is the mother of the Muses? | Kto jest według Hezjoda matką Muz? |
+| Words that name the source | According to Hesiod | według Hezjoda |
+| Option `themis` | Themis | Temida |
+| Option `rhea` | Rhea | Rea |
+| Option `phoebe` | Phoebe | Fojbe |
+| Option `mnemosyne` (right) | Mnemosyne | Mnemosyne |
+| Explanation | Mnemosyne, or Memory, bears the <ins>Muses</ins><sup>→ greek/muses</sup> to Zeus in Pieria, a little way from the topmost peak of Olympus. | Mnemosyne, czyli Pamięć, rodzi Zeusowi <ins>Muzy</ins><sup>→ greek/muses</sup> w Pierii, niedaleko najwyższego szczytu Olimpu. |
+| Question `titans-first-to-olympus` | In Hesiod's <em>Theogony</em>, Zeus makes a promise to every god who fights with him against the Titans. Who is the first to come to Olympus? | W <em>Teogonii</em> Hezjoda Zeus składa obietnicę każdemu bogu, który u jego boku będzie walczył z Tytanami. Kto pierwszy przybywa na Olimp? |
+| Option `metis` | Metis | Metyda |
+| Option `styx` (right) | Styx | Styks |
+| Option `hecate` | Hecate | Hekate |
+| Option `themis` | Themis | Temida |
+| Explanation | Zeus promises that every god who fights with him against the <ins>Titans</ins><sup>→ greek/titans</sup> will keep his rights. Styx, a daughter of Ocean, comes first, through the wit of her father. | Zeus obiecuje, że każdy bóg, który u jego boku będzie walczył z <ins>Tytanami</ins><sup>→ greek/titans</sup>, zachowa swoje prawa. Styks, córka Okeanosa, przybywa pierwsza, dzięki przemyślności swojego ojca. |
+| Question `hecate-helps-herds-with` | In Hesiod's <em>Theogony</em>, with which god does Hecate help herds to grow? | Z którym bogiem Hekate pomaga powiększać stada w <em>Teogonii</em> Hezjoda? |
+| Option `apollo` | Apollo | Z Apollinem |
+| Option `pan` | Pan | Z Panem |
+| Option `hermes` (right) | Hermes | Z Hermesem |
+| Option `helios` | Helios | Z Heliosem |
+| Explanation | Together with Hermes, <ins>Hecate</ins><sup>→ greek/hecate</sup> helps herds to grow, but if she wishes, she makes many animals into few. | Razem z Hermesem <ins>Hekate</ins><sup>→ greek/hecate</sup> pomaga powiększać stada, ale jeśli zechce, sprawia, że z wielu zwierząt zostaje niewiele. |
+| Question `prometheus-golden-apples` | In Apollodorus, whom does Prometheus advise Heracles to send for the golden apples? | Kogo u Apollodorosa Herakles ma za radą Prometeusza posłać po złote jabłka? |
+| Option `atlas` (right) | Atlas | Atlasa |
+| Option `chiron` | Chiron | Chirona |
+| Option `epimetheus` | Epimetheus | Epimeteusza |
+| Option `hermes` | Hermes | Hermesa |
+| Explanation | Atlas, a brother of <ins>Prometheus</ins><sup>→ greek/prometheus</sup>, has the sky on his shoulders. Heracles takes it from him, and Atlas brings three apples. | Atlas, brat <ins>Prometeusza</ins><sup>→ greek/prometheus</sup>, dźwiga na barkach niebo. Herakles przejmuje je od niego, a Atlas przynosi trzy jabłka. |
+| Question `helios-gift-to-heracles` | In Apollodorus, what does Helios give Heracles because he admires his boldness? | Co u Apollodorosa Helios daje Heraklesowi, ponieważ podziwia jego śmiałość? |
+| Option `chariot` | A winged chariot | Skrzydlaty rydwan |
+| Option `helmet` | A golden helmet | Złoty hełm |
+| Option `horses` | Four white horses | Cztery białe konie |
+| Option `goblet` (right) | A golden goblet | Złotą czarę |
+| Explanation | Heated by the sun, Heracles has bent his bow at <ins>Helios</ins><sup>→ greek/helios</sup>. In the goblet he crosses the ocean to fetch the cattle of Geryon. | Rozgrzany przez słońce, Herakles mierzył z łuku do <ins>Heliosa</ins><sup>→ greek/helios</sup>. W czarze przeprawia się przez ocean, by sprowadzić bydło Geriona. |
+| Question `persephone-gift-to-the-dead` | In the <em>Odyssey</em>, to whom alone among the dead has Persephone granted understanding, according to Circe? | Kogo jako jedynego spośród zmarłych Persefona obdarzyła rozumem, jak mówi Kirke w <em>Odysei</em>? |
+| Option `agamemnon` | Agamemnon | Agamemnona |
+| Option `teiresias` (right) | Teiresias | Tejrezjasza |
+| Option `achilles` | Achilles | Achillesa |
+| Option `minos` | Minos | Minosa |
+| Explanation | <ins>Persephone</ins><sup>→ greek/persephone</sup> has granted understanding to the blind seer Teiresias alone, while the other dead flit about as shadows. | <ins>Persefona</ins><sup>→ greek/persephone</sup> obdarzyła rozumem tylko ślepego wróżbitę Tejrezjasza, a inni zmarli przemykają jak cienie. |
+| Question `furies-and-xanthus` | What do the Furies do in the <em>Iliad</em> when the horse Xanthus foretells the death of Achilles? | Co w <em>Iliadzie</em> robią Erynie, gdy koń Ksantos przepowiada śmierć Achillesa? |
+| Option `mad` | They drive it mad | Wpędzają konia w szał |
+| Option `stone` | They turn it to stone | Zamieniają konia w kamień |
+| Option `voice` (right) | They stop its voice | Odbierają koniowi głos |
+| Option `stars` | They set it among the stars | Umieszczają konia wśród gwiazd |
+| Explanation | The <ins>Furies</ins><sup>→ greek/furies</sup> stop the voice of the horse. In the same poem, a father who curses his son calls on them. | <ins>Erynie</ins><sup>→ greek/furies</sup> odbierają koniowi głos. W tym samym poemacie wzywa je ojciec, który przeklina syna. |
+| Question `pan-contest-midas` | In Ovid's <em>Metamorphoses</em>, who alone calls it unjust that Pan loses the musical contest with Apollo? | Kto w <em>Metamorfozach</em> Owidiusza jako jedyny nazywa niesprawiedliwym wyrok, przez który bóg Pan przegrywa zawody muzyczne z Apollinem? |
+| Option `midas` (right) | Midas | Midas |
+| Option `tmolus` | Tmolus | Tmolos |
+| Option `marsyas` | Marsyas | Marsjasz |
+| Option `admetus` | Admetus | Admet |
+| Explanation | The old mountain god Tmolus is the judge of the contest. King Midas, who worships <ins>Pan</ins><sup>→ greek/pan</sup>, calls the judgment unjust, and Apollo gives him the ears of an ass. | Sędzią w zawodach jest stary bóg góry, Tmolos. Król Midas, który czci boga <ins>Pana</ins><sup>→ greek/pan</sup>, nazywa wyrok niesprawiedliwym, a Apollo daje mu ośle uszy. |
 
 ## <a id="approval"></a>Approval
 
@@ -263,7 +389,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:greek` | `pl` | `sha256:e87955634949d056e0d3f041911e2e63ff3c05f272d3bffe9bf2d27f901e1918` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:greek` | `pl` | `sha256:3c325879298d3c2db689174657334a394a1dec0c1973d851f6d914a698cc7cb9` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:greek pl` prints it from the content file.
 

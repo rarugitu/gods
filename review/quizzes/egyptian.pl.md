@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:5d1178f253ecbaeaca763bdecda3fa38b10918b19972a1aff241e7f91ebc9f14`
+- **Fingerprint of the Polish text:** `sha256:92c64fbca2db4dcd393ea862e1b8552149eab83df07d12d3b197bf1ca2eec3b9`
 
 ## <a id="contents"></a>Contents
 
@@ -252,6 +252,98 @@ Nothing on this sheet is marked for attention.
 | Option `bull` | The bull | Byka |
 | Option `horse` (right) | The horse | Konia |
 | Explanation | <ins>Horus</ins><sup>→ egyptian/horus</sup> names the horse, because it can scatter a fleeing enemy. | <ins>Horus</ins><sup>→ egyptian/horus</sup> wymienia konia, bo koń może rozproszyć uciekającego wroga. |
+| Question `sobek-head` | With the head of which animal is Sobek shown? | Z głową jakiego zwierzęcia przedstawia się Sobka? |
+| Option `ram` | A ram | Barana |
+| Option `lioness` | A lioness | Lwicy |
+| Option `crocodile` (right) | A crocodile | Krokodyla |
+| Option `jackal` | A jackal | Szakala |
+| Explanation | <ins>Sobek</ins><sup>→ egyptian/sobek</sup>, the scholar Budge writes, is shown as a man with a crocodile’s head, and often simply as a crocodile. | <ins>Sobka</ins><sup>→ egyptian/sobek</sup>, pisze uczony Budge, przedstawia się jako mężczyznę z głową krokodyla, a często po prostu jako krokodyla. |
+| Question `potters-wheel` | Which god, as his own priests said, fashioned the first man on a potter’s wheel? | Który bóg, jak mówili jego właśni kapłani, ulepił pierwszego człowieka na kole garncarskim? |
+| Option `khnum` (right) | Khnum | Chnum |
+| Option `ptah` | Ptah | Ptah |
+| Option `atum` | Atum | Atum |
+| Option `thoth` | Thoth | Thot |
+| Explanation | <ins>Khnum</ins><sup>→ egyptian/khnum</sup> is the lord of Elephantine, and his priests there, the scholar Budge writes, said that he fashioned the first man on a potter’s wheel. | <ins>Chnum</ins><sup>→ egyptian/khnum</sup> jest panem Elefantyny, a jego tamtejsi kapłani, pisze uczony Budge, mówili, że ulepił on pierwszego człowieka na kole garncarskim. |
+| Question `earth-and-sky-parted` | Which god parted earth and sky and then went on holding up the sky? | Który bóg rozdzielił ziemię i niebo, a potem nadal podtrzymywał niebo? |
+| Option `geb` | Geb | Geb |
+| Option `khnum` | Khnum | Chnum |
+| Option `atum` | Atum | Atum |
+| Option `shu` (right) | Shu | Szu |
+| Explanation | <ins>Shu</ins><sup>→ egyptian/shu</sup>, the scholar Breasted writes, is the air god who parted earth and sky and then went on holding up the sky. | <ins>Szu</ins><sup>→ egyptian/shu</sup>, pisze uczony Breasted, jest bogiem powietrza, który rozdzielił ziemię i niebo, a potem nadal podtrzymywał niebo. |
+| Question `two-ladies-names` | Which two goddesses are the Two Ladies, who guard the south and the north of Egypt? | Które dwie boginie to Dwie Panie, strzegące południa i północy Egiptu? |
+| Option `isis-nephthys` | Isis and Nephthys | Izyda i Neftyda |
+| Option `nekhbet-wadjet` (right) | Nekhbet and Wadjet | Nechbet i Wadżet |
+| Option `satet-anuket` | Satet and Anuket | Satet i Anuket |
+| Option `nut-tefnut` | Nut and Tefnut | Nut i Tefnut |
+| Explanation | The <ins>Two Ladies</ins><sup>→ egyptian/two-ladies</sup> are Nekhbet and Wadjet, and the kings of Egypt, the scholar Budge writes, declared that they ruled by their favour. | <ins>Dwie Panie</ins><sup>→ egyptian/two-ladies</sup> to Nechbet i Wadżet, a królowie Egiptu, pisze uczony Budge, głosili, że panują dzięki ich łasce. |
+| Question `min-contest` | In which contest did people of the desert compete at the festivals of Min? | W czym współzawodniczyli ludzie z pustyni podczas świąt Mina? |
+| Option `wrestling` | Wrestling | W zapasach |
+| Option `rowing` | Rowing boats | W wiosłowaniu |
+| Option `poles` (right) | Climbing poles | We wspinaniu się na słupy |
+| Option `spears` | Throwing spears | W rzucaniu włóczniami |
+| Explanation | People of the desert climbed poles in a contest at the festivals of <ins>Min</ins><sup>→ egyptian/min</sup>; a picture shows them on the poles in front of the god. | Podczas świąt <ins>Mina</ins><sup>→ egyptian/min</sup> ludzie z pustyni wspinali się w zawodach na słupy; ilustracja pokazuje ich na słupach, przed bogiem. |
+| Question `nut-carries-ra` | In <em>The Destruction of Mankind</em>, which animal does Nut become to carry Ra on her back? | W jakie zwierzę zamienia się Nut w <em>Zagładzie ludzkości</em>, by nieść Ra na grzbiecie? |
+| Option `cow` (right) | A cow | W krowę |
+| Option `lioness` | A lioness | W lwicę |
+| Option `mare` | A mare | W klacz |
+| Option `gazelle` | A gazelle | W gazelę |
+| Explanation | Ra is weary of living with human beings; <ins>Nut</ins><sup>→ egyptian/nut</sup> becomes a cow and sets him on her back, where men and women see him. | Ra jest zmęczony życiem z ludźmi; <ins>Nut</ins><sup>→ egyptian/nut</sup> zamienia się w krowę i sadza go na swoim grzbiecie, gdzie widzą go mężczyźni i kobiety. |
+| Question `atum-keeps-his-word` | In the Pyramid Texts, what does Atum make for King Pepi II so that he can reach the sky? | Co w Tekstach Piramid Atum wykonuje dla króla Pepi II, by ten mógł dotrzeć do nieba? |
+| Option `boat` | A boat | Łódź |
+| Option `ladder` (right) | A ladder | Drabinę |
+| Option `bridge` | A bridge | Most |
+| Option `chariot` | A chariot | Rydwan |
+| Explanation | <ins>Atum</ins><sup>→ egyptian/atum</sup> keeps his word to the king: he binds the ladder of rope and joins the ladder of wood. | <ins>Atum</ins><sup>→ egyptian/atum</sup> dotrzymuje słowa danego królowi: wiąże drabinę sznurową i składa drabinę drewnianą. |
+| Question `festival-of-neith` | What was the festival called for which the Egyptians gathered at the city of Neith, as Herodotus reports? | Jak, według Herodota, nazywało się święto, na które Egipcjanie zbierali się w mieście bogini Neit? |
+| Option `drawing-of-water` | The Drawing of Water | Czerpanie Wody |
+| Option `weaving-of-linen` | The Weaving of Linen | Tkanie Lnu |
+| Option `opening-of-gates` | The Opening of Gates | Otwieranie Bram |
+| Option `lighting-of-lamps` (right) | The Lighting of Lamps | Zapalanie Lamp |
+| Explanation | At Sais, the city of <ins>Neith</ins><sup>→ egyptian/neith</sup>, lamps burned all night around the houses, and those who had not come lit lamps too. | W Sais, mieście bogini <ins>Neit</ins><sup>→ egyptian/neith</sup>, lampy paliły się wokół domów przez całą noc, a ci, którzy nie przybyli, także zapalali lampy. |
+| Question `khonsu-leaves-bekhten` | In the legend of Bekhten, in what form does the sleeping Prince see Khonsu leave his shrine? | W legendzie o Bechten śpiący książę widzi, jak Chonsu opuszcza swoją kaplicę. Pod jaką postacią? |
+| Option `bull` | A golden bull | Pod postacią złotego byka |
+| Option `ram` | A golden ram | Pod postacią złotego barana |
+| Option `hawk` (right) | A golden hawk | Pod postacią złotego jastrzębia |
+| Option `ibis` | A golden ibis | Pod postacią złotego ibisa |
+| Explanation | The Prince has kept <ins>Khonsu</ins><sup>→ egyptian/khonsu</sup> in Bekhten for years; when he sees the golden hawk fly away to Egypt, he sends the god’s image home with many gifts. | Książę latami zatrzymywał <ins>Chonsu</ins><sup>→ egyptian/khonsu</sup> w Bechten; gdy widzi, jak złoty jastrząb odlatuje do Egiptu, odsyła wizerunek boga do domu z wieloma darami. |
+| Question `wadjet-saves-horus` | Set is searching everywhere for Horus. How does Wadjet save the child, as Herodotus tells? | Set wszędzie szuka Horusa. Jak w opowieści Herodota Wadżet ratuje dziecko? |
+| Words that name the source | as Herodotus tells | w opowieści Herodota |
+| Option `island` (right) | She hides him on an island | Ukrywa je na wyspie |
+| Option `shrew-mouse` | She turns him into a mouse | Zamienia je w mysz |
+| Option `ark` | She lays him in a papyrus ark | Kładzie je w koszu z papirusu |
+| Option `ra-boat` | She takes him to the boat of Ra | Zabiera je do barki Ra |
+| Explanation | <ins>Wadjet</ins><sup>→ egyptian/two-ladies</sup> hides Horus on the island of Chemmis, and that is why it floats, the Egyptians say. | <ins>Wadżet</ins><sup>→ egyptian/two-ladies</sup> ukrywa Horusa na wyspie Chemmis i dlatego, jak mówią Egipcjanie, wyspa pływa. |
+| Question `geb-settles-the-conflict` | In an old text from Memphis, Geb settles the conflict between Horus and Set. What does he do in the end? | W starym tekście z Memfis Geb rozstrzyga spór między Horusem a Setem. Co robi w końcu? |
+| Option `set` | He gives his heritage to Set | Oddaje swoje dziedzictwo Setowi |
+| Option `osiris` | He gives his heritage to Osiris | Oddaje swoje dziedzictwo Ozyrysowi |
+| Option `half` | He gives each of them one half | Oddaje każdemu z nich połowę |
+| Option `horus` (right) | He gives his heritage to Horus | Oddaje swoje dziedzictwo Horusowi |
+| Explanation | <ins>Geb</ins><sup>→ egyptian/geb</sup> first makes Set king of Upper Egypt and Horus king of Lower Egypt, but then it seems evil to him that Horus has no larger share. | <ins>Geb</ins><sup>→ egyptian/geb</sup> najpierw czyni Seta królem Górnego Egiptu, a Horusa królem Dolnego Egiptu, ale potem wydaje mu się złe, że Horus nie ma większego udziału. |
+| Question `great-cackler` | Geb is sometimes called the “Great Cackler”. What had he and Nut brought forth, as Budge explains the name? | Geb bywa nazywany „Wielkim Gęgaczem”. Co, jak objaśnia tę nazwę Budge, wydali na świat Geb i Nut? |
+| Words that name the source | as Budge explains the name | jak objaśnia tę nazwę Budge |
+| Option `serpent` | A great serpent | Wielkiego węża |
+| Option `egg` (right) | A great egg | Wielkie jajo |
+| Option `ram` | A great ram | Wielkiego barana |
+| Option `lotus` | A great lotus | Wielki lotos |
+| Explanation | From the egg, Budge writes, the sun god sprang as a phoenix; the goose was the sacred bird of <ins>Geb</ins><sup>→ egyptian/geb</sup>. | Z jaja, pisze Budge, wyłonił się bóg słońca pod postacią feniksa; gęś była świętym ptakiem <ins>Geba</ins><sup>→ egyptian/geb</sup>. |
+| Question `khnum-complaint` | The Nile has failed for seven years, and Khnum appears to the king. What does the god complain about? | Nil zawodzi od siedmiu lat, a Chnum staje przed królem. Na co bóg się skarży? |
+| Option `houses` (right) | Nobody builds or restores his houses | Na to, że nikt nie buduje ani nie odnawia jego domów |
+| Option `catch` | Nobody gives him his share of the catch | Na to, że nikt nie oddaje mu należnej części połowu |
+| Option `grain` | The priests keep the grain for themselves | Na to, że kapłani zatrzymują zboże dla siebie |
+| Option `other-god` | The king has prayed to another god | Na to, że król modlił się do innego boga |
+| Explanation | <ins>Khnum</ins><sup>→ egyptian/khnum</sup> complains that from olden time no one has worked the precious stones to build his houses or restore the ruined ones, but he promises that the Nile will rise. | <ins>Chnum</ins><sup>→ egyptian/khnum</sup> skarży się, że od dawnych czasów nikt nie obrabiał drogich kamieni, by budować jego domy albo odnawiać te, które popadły w ruinę, ale obiecuje, że Nil będzie wzbierał. |
+| Question `shu-at-ombos` | In the text of the temple of Ombos, Ra hides with his son Shu. Whose form does Shu take when the wicked come to seek Ra? | W tekście świątyni w Ombos Ra kryje się u swojego syna Szu. Czyją postać przybiera Szu, gdy niegodziwcy przychodzą szukać Ra? |
+| Option `set` | The form of Set | Postać Seta |
+| Option `sobek` | The form of Sobek | Postać Sobka |
+| Option `horus` (right) | The form of Horus | Postać Horusa |
+| Option `khnum` | The form of Khnum | Postać Chnuma |
+| Explanation | <ins>Shu</ins><sup>→ egyptian/shu</sup> takes the form of Horus with his spear and defeats them, and the heart of the sun god is glad. | <ins>Szu</ins><sup>→ egyptian/shu</sup> przybiera postać Horusa z włócznią i pokonuje ich, a serce boga słońca się raduje. |
+| Question `inscription-at-sais` | Plutarch quotes the inscription on a statue at Sais, the city of Neith. What, says the goddess, has no mortal ever done? | Plutarch przytacza napis na posągu w Sais, mieście bogini Neit. Czego, jak mówi bogini, nie zrobił nigdy żaden śmiertelnik? |
+| Option `name` | Spoken her true name | Nie wypowiedział jej prawdziwego imienia |
+| Option `robe` (right) | Revealed her robe | Nie odsłonił jej szaty |
+| Option `shrine` | Entered her shrine | Nie wszedł do jej kaplicy |
+| Option `face` | Painted her face | Nie namalował jej twarzy |
+| Explanation | The goddess declares that she is all that has been, is and shall be. In an Egyptian prayer, too, a dead man says that no one has penetrated the cloak that wraps <ins>Neith</ins><sup>→ egyptian/neith</sup>. | Bogini głosi, że jest wszystkim, co było, jest i będzie. Także w egipskiej modlitwie zmarły mówi, że nikt nie przeniknął płaszcza, który spowija <ins>Neit</ins><sup>→ egyptian/neith</sup>. |
 
 ## <a id="approval"></a>Approval
 
@@ -265,7 +357,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:egyptian` | `pl` | `sha256:5d1178f253ecbaeaca763bdecda3fa38b10918b19972a1aff241e7f91ebc9f14` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:egyptian` | `pl` | `sha256:92c64fbca2db4dcd393ea862e1b8552149eab83df07d12d3b197bf1ca2eec3b9` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:egyptian pl` prints it from the content file.
 

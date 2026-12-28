@@ -548,20 +548,316 @@ questions:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:695fe557700dd4df
+
+  - id: egyptian-athena
+    about: [egyptian/neith, greek/athena]
+    level: easy
+    text:
+      en: Which Egyptian goddess of hunting and weaving do Greek writers call Athena?
+      pl: Którą egipską boginię łowów i tkactwa greccy pisarze nazywają Ateną?
+    options:
+      - id: bastet
+        text: { en: Bastet, pl: Bastet }
+      - id: hathor
+        text: { en: Hathor, pl: Hathor }
+      - id: nephthys
+        text: { en: Nephthys, pl: Neftydę }
+      - id: neith
+        right: true
+        text: { en: Neith, pl: Neit }
+    explanation:
+      en: Greek writers call [[egyptian/neith|Neith]] by the name of [[greek/athena|Athena]], a goddess who delights in battles and in famous crafts.
+      pl: Greccy pisarze nazywają [[egyptian/neith|Neit]] imieniem [[greek/athena|Ateny]], bogini, która znajduje upodobanie w bitwach i słynnych rzemiosłach.
+    from:
+      - page: egyptian/neith
+        statement: summary-5
+      - page: egyptian/neith
+        statement: summary-1
+      - page: greek/athena
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8ef93bf849747e5f
+
+  - id: norse-physician
+    about: [norse/asynjur, roman/aesculapius]
+    level: easy
+    text:
+      en: The Roman Aesculapius is the god of healing. Which Norse goddess is the best physician?
+      pl: Rzymski Eskulap jest bogiem uzdrawiania. Która nordycka bogini jest najlepszą lekarką?
+    options:
+      - id: gna
+        text: { en: Gna, pl: Gna }
+      - id: eir
+        right: true
+        text: { en: Eir, pl: Eir }
+      - id: fulla
+        text: { en: Fulla, pl: Fulla }
+      - id: syn
+        text: { en: Syn, pl: Syn }
+    explanation:
+      en: Eir is one of the [[norse/asynjur|Asynjur]], the goddesses of Asgard; [[roman/aesculapius|Aesculapius]] is a son of Apollo.
+      pl: Eir jest jedną z [[norse/asynjur|Asyń]], bogiń Asgardu; [[roman/aesculapius|Eskulap]] jest synem Apollina.
+    from:
+      - page: norse/asynjur
+        statement: s4
+      - page: norse/asynjur
+        statement: s1
+      - page: roman/aesculapius
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4db5589f474fb17b
+
+  - id: muses-and-aegirs-daughters
+    about: [greek/muses, norse/aegir-and-ran]
+    level: easy
+    text:
+      en: There are as many Greek Muses as there are daughters of the Norse sea god Aegir. How many are they?
+      pl: Greckich Muz jest tyle samo co córek nordyckiego boga morza Aegira. Ile ich jest?
+    options:
+      - id: five
+        text: { en: Five, pl: Pięć }
+      - id: seven
+        text: { en: Seven, pl: Siedem }
+      - id: nine
+        right: true
+        text: { en: Nine, pl: Dziewięć }
+      - id: twelve
+        text: { en: Twelve, pl: Dwanaście }
+    explanation:
+      en: The [[greek/muses|Muses]] are nine sisters, and [[norse/aegir-and-ran|Aegir and Ran]] have nine daughters, whom the translator Bellows explains as the waves.
+      pl: "[[greek/muses|Muzy]] to dziewięć sióstr, a [[norse/aegir-and-ran|Aegir i Ran]] mają dziewięć córek, które tłumacz Bellows objaśnia jako fale."
+    from:
+      - page: greek/muses
+        statement: s1
+      - page: norse/aegir-and-ran
+        statement: s2
+      - page: norse/aegir-and-ran
+        statement: daughters-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:79f39e3c76e34d10
+
+  - id: greek-god-for-min
+    about: [egyptian/min, greek/pan]
+    level: medium
+    text:
+      en: With which of their own gods did the Greeks identify the Egyptian Min?
+      pl: Z którym ze swoich bogów Grecy utożsamiali egipskiego Mina?
+    options:
+      - id: pan
+        right: true
+        text: { en: Pan, pl: Z Panem }
+      - id: hermes
+        text: { en: Hermes, pl: Z Hermesem }
+      - id: ares
+        text: { en: Ares, pl: Z Aresem }
+      - id: hephaestus
+        text: { en: Hephaestus, pl: Z Hefajstosem }
+    explanation:
+      en: The scholar Müller writes that the Greeks identified [[egyptian/min|Min]] with [[greek/pan|Pan]], their god of flocks and shepherds.
+      pl: Uczony Müller pisze, że Grecy utożsamiali [[egyptian/min|Mina]] z [[greek/pan|Panem]], swoim bogiem stad i pasterzy.
+    from:
+      - page: egyptian/min
+        statement: journey-1
+      - page: greek/pan
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c8d3ce7f90fc07b1
+
+  - id: tears-of-eos
+    about: [greek/eos, norse/freyja]
+    level: medium
+    text:
+      en: The Norse Freyja weeps tears of red gold. What are the tears of the Greek Eos in Ovid's *Metamorphoses*?
+      pl: Nordycka Freja płacze łzami z czerwonego złota. Czym są w *Metamorfozach* Owidiusza łzy greckiej Eos?
+    options:
+      - id: amber
+        text: { en: Amber, pl: Bursztynem }
+      - id: pearls
+        text: { en: Pearls, pl: Perłami }
+      - id: dew
+        right: true
+        text: { en: Dew, pl: Rosą }
+      - id: stars
+        text: { en: Stars, pl: Gwiazdami }
+    explanation:
+      en: "To this day [[greek/eos|Eos]], the goddess of the dawn, weeps for her son Memnon, whom Achilles killed at Troy, and her tears fall as dew over the whole world."
+      pl: Do dziś [[greek/eos|Eos]], bogini świtu, opłakuje syna Memnona, którego pod Troją zabił Achilles, a jej łzy opadają jako rosa na cały świat.
+    from:
+      - page: greek/eos
+        statement: s5
+      - page: greek/eos
+        statement: memnon-8
+      - page: greek/eos
+        statement: s1
+      - page: norse/freyja
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:13494f515a3d90d7
+
+  - id: swallowed-by-nut
+    about: [egyptian/nut, greek/cronos]
+    level: medium
+    text:
+      en: The Greek Cronos swallows his children. Who vanishes into the mouth of the Egyptian Nut in a myth that the scholar Budge reports?
+      pl: Grecki Kronos połyka swoje dzieci. Kto w micie, który przytacza uczony Budge, znika w ustach egipskiej Nut?
+    options:
+      - id: moon
+        text: { en: The moon god, pl: Bóg księżyca }
+      - id: sun
+        right: true
+        text: { en: The sun god, pl: Bóg słońca }
+      - id: earth
+        text: { en: The earth god, pl: Bóg ziemi }
+      - id: air
+        text: { en: The air god, pl: Bóg powietrza }
+    explanation:
+      en: The sun god passes through the body of [[egyptian/nut|Nut]] and is born again the next morning; [[greek/cronos|Cronos]] fears that his own son will overcome him.
+      pl: Bóg słońca przechodzi przez ciało [[egyptian/nut|Nut]] i następnego ranka rodzi się na nowo; [[greek/cronos|Kronos]] boi się, że pokona go własny syn.
+    from:
+      - page: egyptian/nut
+        statement: sun-4
+      - page: greek/cronos
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8518306d2f2751d4
+
+  - id: nut-and-cybele-in-greek
+    about: [egyptian/nut, roman/cybele]
+    level: hard
+    text:
+      en: Plutarch calls the Egyptian Nut by the name of a Greek goddess who was also identified with the Roman Cybele. Who is she?
+      pl: Plutarch nazywa egipską Nut imieniem greckiej bogini, z którą utożsamiano też rzymską Kybele. Która to bogini?
+    options:
+      - id: hera
+        text: { en: Hera, pl: Hera }
+      - id: demeter
+        text: { en: Demeter, pl: Demeter }
+      - id: gaia
+        text: { en: Gaia, pl: Gaja }
+      - id: rhea
+        right: true
+        text: { en: Rhea, pl: Rea }
+    explanation:
+      en: Rhea is the Greek name that Plutarch gives to [[egyptian/nut|Nut]], and the Greek counterpart of [[roman/cybele|Cybele]], whom the Romans fetch by ship from Phrygia.
+      pl: Rea to greckie imię, które Plutarch nadaje [[egyptian/nut|Nut]], i grecka odpowiedniczka [[roman/cybele|Kybele]], którą Rzymianie sprowadzają okrętem z Frygii.
+    from:
+      - page: egyptian/nut
+        statement: worship-6
+      - page: roman/cybele
+        statement: counterpart-rhea
+      - page: roman/cybele
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b417b14e55132719
+
+  - id: greek-goddess-for-buto
+    about: [egyptian/two-ladies, greek/leto]
+    level: hard
+    text:
+      en: The Egyptian goddess Wadjet is also called Buto. With which of their goddesses did the Greeks identify Buto, according to Smith's *Dictionary*?
+      pl: Egipska bogini Wadżet nazywana jest także Buto. Z którą ze swoich bogiń według *Słownika* Smitha Grecy utożsamiali Buto?
+    options:
+      - id: leto
+        right: true
+        text: { en: Leto, pl: Z Leto }
+      - id: hestia
+        text: { en: Hestia, pl: Z Hestią }
+      - id: artemis
+        text: { en: Artemis, pl: Z Artemidą }
+      - id: persephone
+        text: { en: Persephone, pl: Z Persefoną }
+    explanation:
+      en: Buto is the scholar Müller’s name for [[egyptian/two-ladies|Wadjet]]; [[greek/leto|Leto]] is the mother of Apollo and Artemis.
+      pl: Buto to imię, którym uczony Müller nazywa [[egyptian/two-ladies|Wadżet]]; [[greek/leto|Leto]] jest matką Apollina i Artemidy.
+    from:
+      - page: egyptian/two-ladies
+        statement: wadjet-4
+      - page: egyptian/two-ladies
+        statement: s1
+      - page: greek/leto
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aa8324a4563b679d
+
+  - id: islands-of-gefjon-and-helios
+    about: [norse/gefjon, greek/helios]
+    level: hard
+    text:
+      en: The Norse Gefjon ploughs the land for the island of Seeland out of Sweden. How does the Greek Helios come by the island of Rhodes, according to Smith's *Dictionary*?
+      pl: Nordycka Gefjon wyoruje ze Szwecji ziemię, z której powstaje wyspa Zelandia. Jak według *Słownika* Smitha grecki Helios wchodzi w posiadanie wyspy Rodos?
+    options:
+      - id: lot
+        text:
+          {
+            en: He draws it when the gods cast lots,
+            pl: "Losuje ją, gdy bogowie ciągną losy",
+          }
+      - id: contest
+        text:
+          {
+            en: He wins it in a contest with Poseidon,
+            pl: Wygrywa ją w zawodach z Posejdonem,
+          }
+      - id: rises
+        right: true
+        text:
+          {
+            en: He takes it when it rises from the sea,
+            pl: "Bierze ją, gdy ta wyłania się z morza",
+          }
+      - id: cattle
+        text:
+          {
+            en: He trades it with Zeus for his cattle,
+            pl: Kupuje ją od Zeusa za swoje bydło,
+          }
+    explanation:
+      en: "[[greek/helios|Helios]] is absent when the gods share out the earth, but then Rhodes rises from the sea, and Zeus lets him have it. The land that [[norse/gefjon|Gefjon]] ploughs out becomes a Danish island."
+      pl: "[[greek/helios|Helios]] jest nieobecny, gdy bogowie dzielą między siebie ziemię, ale potem z morza wyłania się Rodos, a Zeus pozwala mu wziąć tę wyspę. Ziemia, którą wyoruje [[norse/gefjon|Gefjon]], staje się duńską wyspą."
+    from:
+      - page: greek/helios
+        statement: rhodes-2
+      - page: greek/helios
+        statement: rhodes-1
+      - page: norse/gefjon
+        statement: s2
+      - page: norse/gefjon
+        statement: s3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9fe63a098e530f96
+
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77
+    fingerprint: sha256:6215c25f4ce7de8afac939d1175b19546d5b16b2fbcaf5e2df0589a7c2d0e37c
   pl:
     date: 2026-12-28
-    fingerprint: sha256:d8c463814646056c6ec6a790fa4d6af0ef2205d0501f82c5a9618bbdfd5e0449
-    of: sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77
+    fingerprint: sha256:1c32976ccf9eed44f3784a9e236a07cfc454f431dbf8d43968e202571f8f7d2a
+    of: sha256:6215c25f4ce7de8afac939d1175b19546d5b16b2fbcaf5e2df0589a7c2d0e37c
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77
+    fingerprint: sha256:6215c25f4ce7de8afac939d1175b19546d5b16b2fbcaf5e2df0589a7c2d0e37c
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:d8c463814646056c6ec6a790fa4d6af0ef2205d0501f82c5a9618bbdfd5e0449
+    fingerprint: sha256:1c32976ccf9eed44f3784a9e236a07cfc454f431dbf8d43968e202571f8f7d2a

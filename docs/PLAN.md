@@ -1,6 +1,6 @@
 # Build plan: Numina, built by AI agents
 
-Status: 2026-12-28. Phases 1, 1b, 2 and 3 are public: 100 gods and groups, family trees, Compare and five quizzes. The findings of the audit P2.4 are settled. Open: task P3.7 (questions for the 44 new pages, audit); task D1 on 1 January 2027
+Status: 2026-12-28. Phases 1, 1b, 2 and 3 are public: 100 gods and groups, family trees, Compare and five quizzes. The findings of the audit P2.4 are settled. Open: the rest of task P3.7 (its questions are written; the points marked open in section 6); task D1 on 1 January 2027
 
 This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phases 1 and 1b are planned in detail; phases 2 and 3 are outlined. The plan contains no code.
 
@@ -256,7 +256,7 @@ Decision 14 in section 12. Task P2.4 is left to an independent audit. Phase 3 wa
 | P3.4 | **Quiz questions** from the 56 approved pages, in English and Polish | Every question is approved by the checks in both languages | L | done |
 | P3.5 | **Quiz page.** Runs in the browser, no account, nothing stored about the reader. A start page, and a page for each mythology and for the mixed quiz; ten questions a round, one at a time, each with its source straight after the answer | The owner picks one of two designs, shown at phone and desktop width (A, one question at a time, 2026-12-28); browser and accessibility tests pass in both languages | L | done |
 | P3.6 | **Pages.** The chain of section 7 for the 44 pages, images and glossary entries. One group page first, because the group format has not been used yet. One branch and one pull request for all four mythologies, because the pages were written at the same time | Every file is approved by the checks in both languages | L | done: every file is approved by the checks in both languages (2026-12-28) |
-| P3.7 | **Questions for the new pages, audit and release** | No open finding; the owner's final yes | M | todo |
+| P3.7 | **Questions for the new pages, audit and release** | No open finding; the owner's final yes | M | in progress: 75 questions are written, checked and approved in both languages (2026-12-28), at least one for each new page; the points marked "Open, for P3.7" below remain |
 
 The new pages (groups in italics):
 

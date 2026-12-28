@@ -1201,20 +1201,516 @@ questions:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:e9f36f1b7eaa2e49
+
+  - id: cybele-chariot
+    about: [roman/cybele]
+    level: easy
+    text:
+      en: "Which animals draw the chariot of the goddess Cybele?"
+      pl: "Jakie zwierzęta ciągną rydwan bogini Kybele?"
+    options:
+      - id: horses
+        text: { en: "Horses", pl: "Konie" }
+      - id: lions
+        right: true
+        text: { en: "Lions", pl: "Lwy" }
+      - id: tigers
+        text: { en: "Tigers", pl: "Tygrysy" }
+      - id: stags
+        text: { en: "Stags", pl: "Jelenie" }
+    explanation:
+      en: "[[roman/cybele|Cybele]] rides in a chariot drawn by lions and wears a crown of towers."
+      pl: "[[roman/cybele|Kybele]] jeździ rydwanem zaprzężonym w lwy i nosi koronę z wież."
+    from:
+      - page: roman/cybele
+        statement: s3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3c84951d5a674648
+
+  - id: anna-veiled-bride
+    about: [roman/anna-perenna]
+    level: easy
+    text:
+      en: "In Ovid's *Fasti*, which god does Anna Perenna trick by coming to him veiled like a bride?"
+      pl: "Którego boga zwodzi w *Fasti* Owidiusza Anna Perenna, gdy przychodzi do niego z welonem na twarzy, jak panna młoda?"
+    options:
+      - id: mercury
+        text: { en: "Mercury", pl: "Merkurego" }
+      - id: jupiter
+        text: { en: "Jupiter", pl: "Jowisza" }
+      - id: vulcan
+        text: { en: "Vulcan", pl: "Wulkana" }
+      - id: mars
+        right: true
+        text: { en: "Mars", pl: "Marsa" }
+    explanation:
+      en: "[[roman/mars|Mars]] loves [[roman/minerva|Minerva]] and has asked Anna for help; when he wants to kiss the bride, he sees that she is [[roman/anna-perenna|Anna Perenna]]."
+      pl: "[[roman/mars|Mars]] kocha [[roman/minerva|Minerwę]] i poprosił Annę o pomoc; gdy chce pocałować pannę młodą, widzi, że to [[roman/anna-perenna|Anna Perenna]]."
+    from:
+      - page: roman/anna-perenna
+        statement: s3
+      - page: roman/anna-perenna
+        statement: mars-1
+      - page: roman/anna-perenna
+        statement: mars-3
+      - page: roman/anna-perenna
+        statement: mars-4
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e55d0b01f7ed9e1e
+
+  - id: aesculapius-shape
+    about: [roman/aesculapius]
+    level: easy
+    text:
+      en: "In what shape does the healing god Aesculapius travel to Rome in Ovid's *Metamorphoses*?"
+      pl: "Pod jaką postacią Eskulap, bóg uzdrawiania, przybywa do Rzymu w *Metamorfozach* Owidiusza?"
+    options:
+      - id: serpent
+        right: true
+        text: { en: "A serpent", pl: "Pod postacią węża" }
+      - id: raven
+        text: { en: "A raven", pl: "Pod postacią kruka" }
+      - id: bull
+        text: { en: "A bull", pl: "Pod postacią byka" }
+      - id: dolphin
+        text: { en: "A dolphin", pl: "Pod postacią delfina" }
+    explanation:
+      en: "On the island in the Tiber [[roman/aesculapius|Aesculapius]] takes his divine form again, and he ends the plague in Rome."
+      pl: "Na wyspie na Tybrze [[roman/aesculapius|Eskulap]] znów przybiera boską postać i kładzie kres zarazie w Rzymie."
+    from:
+      - page: roman/aesculapius
+        statement: s2
+      - page: roman/aesculapius
+        statement: voyage-6
+      - page: roman/aesculapius
+        statement: voyage-8
+    follows:
+      source: metamorphoses
+      words: { en: "in Ovid's Metamorphoses", pl: "w Metamorfozach Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:789709ccbd527147
+
+  - id: liber-greek-god
+    about: [roman/liber]
+    level: easy
+    text:
+      en: "According to Smith's *Dictionary*, which Greek god was regarded as the same god as Liber?"
+      pl: "Którego greckiego boga według *Słownika* Smitha uważano za tego samego boga co Libera?"
+    options:
+      - id: hermes
+        text: { en: "Hermes", pl: "Hermesa" }
+      - id: pan
+        text: { en: "Pan", pl: "Pana" }
+      - id: dionysus
+        right: true
+        text: { en: "Dionysus", pl: "Dionizosa" }
+      - id: hephaestus
+        text: { en: "Hephaestus", pl: "Hefajstosa" }
+    explanation:
+      en: "[[roman/liber|Liber]] is a Roman god of wine; Smith calls him an ancient Italian god, and adds that the Greek [[greek/dionysus|Dionysus]] was regarded as the same god."
+      pl: "[[roman/liber|Liber]] jest rzymskim bogiem wina; Smith nazywa go starożytnym bogiem italskim i dodaje, że greckiego [[greek/dionysus|Dionizosa]] uważano za tego samego boga."
+    from:
+      - page: roman/liber
+        statement: s3
+      - page: roman/liber
+        statement: s2
+      - page: roman/liber
+        statement: s1
+    follows:
+      source: smith
+      words:
+        { en: "According to Smith's Dictionary", pl: "według Słownika Smitha" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ecefe0dd0df650fd
+
+  - id: lares-penates-gods-of
+    about: [roman/lares-and-penates]
+    level: easy
+    text:
+      en: "What kind of gods are the Lares and the Penates?"
+      pl: "Jakimi bogami są Lary i Penaty?"
+    options:
+      - id: winds
+        text: { en: "Gods of the winds", pl: "Bogami wiatrów" }
+      - id: house
+        right: true
+        text: { en: "Gods of the house", pl: "Bogami domu" }
+      - id: sea
+        text: { en: "Gods of the sea", pl: "Bogami morza" }
+      - id: rivers
+        text: { en: "Gods of the rivers", pl: "Bogami rzek" }
+    explanation:
+      en: "The [[roman/lares-and-penates|Lares and the Penates]] guard the house; the Lares also guard the crossroads and keep watch over Rome."
+      pl: "[[roman/lares-and-penates|Lary i Penaty]] strzegą domu; Lary strzegą też rozstajnych dróg i czuwają nad Rzymem."
+    from:
+      - page: roman/lares-and-penates
+        statement: s1
+      - page: roman/lares-and-penates
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:06e9c7975623e36a
+
+  - id: carmentis-son
+    about: [roman/carmentis]
+    level: medium
+    text:
+      en: "Who is the son of the prophetess Carmentis?"
+      pl: "Kto jest synem wieszczki Karmenty?"
+    options:
+      - id: latinus
+        text: { en: "Latinus", pl: "Latynus" }
+      - id: romulus
+        text: { en: "Romulus", pl: "Romulus" }
+      - id: evander
+        right: true
+        text: { en: "Evander", pl: "Ewander" }
+      - id: aeneas
+        text: { en: "Aeneas", pl: "Eneasz" }
+    explanation:
+      en: "With her son Evander, [[roman/carmentis|Carmentis]] leaves Arcadia for the place where Rome will stand."
+      pl: "Razem z synem Ewandrem [[roman/carmentis|Karmenta]] opuszcza Arkadię i udaje się tam, gdzie stanie Rzym."
+    from:
+      - page: roman/carmentis
+        statement: child-evander
+      - page: roman/carmentis
+        statement: s2
+      - page: roman/carmentis
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5f19e74dbc33ff77
+
+  - id: cybele-ships
+    about: [roman/cybele]
+    level: medium
+    text:
+      en: "In Virgil's *Aeneid*, what do the ships of Aeneas become when Cybele sets them free?"
+      pl: "Czym stają się w *Eneidzie* Wergiliusza okręty Eneasza, gdy Kybele je uwalnia?"
+    options:
+      - id: goddesses
+        right: true
+        text: { en: "Goddesses of the sea", pl: "Boginiami morza" }
+      - id: islands
+        text: { en: "Islands in the sea", pl: "Wyspami na morzu" }
+      - id: stars
+        text: { en: "Stars in the sky", pl: "Gwiazdami na niebie" }
+      - id: rocks
+        text: { en: "Rocks on the shore", pl: "Skałami na brzegu" }
+    explanation:
+      en: "[[roman/jupiter|Jupiter]] has promised this to his mother [[roman/cybele|Cybele]]; when Turnus tries to burn the ships, they dive like dolphins and come up as maidens."
+      pl: "[[roman/jupiter|Jowisz]] obiecał to swojej matce, [[roman/cybele|Kybele]]; gdy Turnus próbuje spalić okręty, nurkują one jak delfiny i wynurzają się jako dziewczęta."
+    from:
+      - page: roman/cybele
+        statement: ships-3
+      - page: roman/cybele
+        statement: ships-5
+      - page: roman/cybele
+        statement: ships-6
+      - page: roman/cybele
+        statement: ships-4
+      - page: roman/cybele
+        statement: ships-2
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid", pl: "w Eneidzie Wergiliusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8114ff30bcbcaae5
+
+  - id: flora-once
+    about: [roman/flora]
+    level: medium
+    text:
+      en: "In Ovid's *Fasti*, what does Flora say that she once was?"
+      pl: "Kim niegdyś była Flora, jak sama mówi w *Fasti* Owidiusza?"
+    options:
+      - id: queen
+        text: { en: "A queen", pl: "Królową" }
+      - id: priestess
+        text: { en: "A priestess", pl: "Kapłanką" }
+      - id: shepherdess
+        text: { en: "A shepherdess", pl: "Pasterką" }
+      - id: nymph
+        right: true
+        text: { en: "A nymph", pl: "Nimfą" }
+    explanation:
+      en: "[[roman/flora|Flora]], the goddess of flowers and spring, tells the poet that she was once a nymph called Chloris."
+      pl: "[[roman/flora|Flora]], bogini kwiatów i wiosny, opowiada poecie, że była niegdyś nimfą imieniem Chloris."
+    from:
+      - page: roman/flora
+        statement: s2
+      - page: roman/flora
+        statement: s1
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cc80456798d43749
+
+  - id: fortuna-takes-off
+    about: [roman/fortuna]
+    level: medium
+    text:
+      en: "In a story that Smith's *Dictionary* retells from Plutarch, what does Fortuna take off when she enters Rome?"
+      pl: "Co zdejmuje Fortuna, gdy wkracza do Rzymu w opowieści Plutarcha, którą powtarza *Słownik* Smitha?"
+    options:
+      - id: crown
+        text: { en: "Her crown and veil", pl: "Koronę i welon" }
+      - id: wings
+        right: true
+        text: { en: "Her wings and shoes", pl: "Skrzydła i buty" }
+      - id: helmet
+        text: { en: "Her helmet and armour", pl: "Hełm i zbroję" }
+      - id: cloak
+        text: { en: "Her cloak and girdle", pl: "Płaszcz i pas" }
+    explanation:
+      en: "[[roman/fortuna|Fortuna]] also throws away her globe, for she means to stay among the Romans for good."
+      pl: "[[roman/fortuna|Fortuna]] odrzuca też swoją kulę, ponieważ zamierza pozostać wśród Rzymian na zawsze."
+    from:
+      - page: roman/fortuna
+        statement: arrival-2
+      - page: roman/fortuna
+        statement: arrival-1
+      - page: roman/fortuna
+        statement: arrival-3
+    follows:
+      source: smith
+      words: { en: "Smith's Dictionary", pl: "Słownik Smitha" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:10f9ea88ef9a961b
+
+  - id: liber-cymbals
+    about: [roman/liber]
+    level: medium
+    text:
+      en: "In Ovid's *Fasti*, which creatures does the clash of cymbals draw to Liber and his companions?"
+      pl: "Jakie stworzenia przywabia w *Fasti* Owidiusza dźwięk cymbałów do Libera i jego towarzyszy?"
+    options:
+      - id: tigers
+        text: { en: "Tigers", pl: "Tygrysy" }
+      - id: snakes
+        text: { en: "Snakes", pl: "Węże" }
+      - id: bees
+        right: true
+        text: { en: "Bees", pl: "Pszczoły" }
+      - id: goats
+        text: { en: "Goats", pl: "Kozy" }
+    explanation:
+      en: "[[roman/liber|Liber]] shuts the bees up in a hollow tree and so discovers honey."
+      pl: "[[roman/liber|Liber]] zamyka pszczoły w dziupli drzewa i tak odkrywa miód."
+    from:
+      - page: roman/liber
+        statement: honey-2
+      - page: roman/liber
+        statement: honey-1
+      - page: roman/liber
+        statement: honey-3
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:18227d333835b077
+
+  - id: quirinus-sabine-word
+    about: [roman/quirinus]
+    level: hard
+    text:
+      en: "In Ovid's *Fasti*, what is the meaning of the old Sabine word from which the name Quirinus may come?"
+      pl: "Co w *Fasti* Owidiusza oznacza dawne słowo sabińskie, od którego może pochodzić imię Kwirynus?"
+    options:
+      - id: spear
+        right: true
+        text: { en: "A spear", pl: "Włócznię" }
+      - id: shield
+        text: { en: "A shield", pl: "Tarczę" }
+      - id: star
+        text: { en: "A star", pl: "Gwiazdę" }
+      - id: hill
+        text: { en: "A hill", pl: "Wzgórze" }
+    explanation:
+      en: "The word is {{la|curis}}; Ovid also gives two other explanations of the name of [[roman/quirinus|Quirinus]], a warlike god."
+      pl: "Tym słowem jest {{la|curis}}; Owidiusz podaje też dwa inne wyjaśnienia imienia [[roman/quirinus|Kwirynusa]], wojowniczego boga."
+    from:
+      - page: roman/quirinus
+        statement: rome-1
+      - page: roman/quirinus
+        statement: s1
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:54bdce31299fd037
+
+  - id: carmentis-ino
+    about: [roman/carmentis]
+    level: hard
+    text:
+      en: "In Ovid's *Fasti*, what does Carmentis foretell that her guest Ino will become?"
+      pl: "Kim, jak przepowiada Karmenta w *Fasti* Owidiusza, będzie Ino, która przybywa do niej w gościnę?"
+    options:
+      - id: hearth
+        text: { en: "A goddess of the hearth", pl: "Boginią ogniska domowego" }
+      - id: moon
+        text: { en: "A goddess of the moon", pl: "Boginią księżyca" }
+      - id: grain
+        text: { en: "A goddess of grain", pl: "Boginią zboża" }
+      - id: sea
+        right: true
+        text: { en: "A goddess of the sea", pl: "Boginią morza" }
+    explanation:
+      en: "[[roman/carmentis|Carmentis]] says that Ino will be called Matuta, and that her son will have power over all harbours."
+      pl: "[[roman/carmentis|Karmenta]] mówi, że Ino będzie nazywana Matutą, a jej syn będzie miał władzę nad wszystkimi portami."
+    from:
+      - page: roman/carmentis
+        statement: ino-3
+      - page: roman/carmentis
+        statement: ino-1
+      - page: roman/carmentis
+        statement: ino-4
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f5a7ec405fccb923
+
+  - id: anna-feast-count
+    about: [roman/anna-perenna]
+    level: hard
+    text:
+      en: "What did people count at the feast of Anna Perenna when they prayed for as many years?"
+      pl: "Co liczyli ludzie w święto Anny Perenny, gdy modlili się o tyle samo lat?"
+    options:
+      - id: cakes
+        text: { en: "Their country cakes", pl: "Swoje wiejskie placki" }
+      - id: cups
+        right: true
+        text: { en: "Their cups of wine", pl: "Swoje kubki wina" }
+      - id: songs
+        text: { en: "Their songs", pl: "Swoje pieśni" }
+      - id: tents
+        text: { en: "Their tents", pl: "Swoje namioty" }
+    explanation:
+      en: "The common people drank on the grass near the Tiber at the merry feast of [[roman/anna-perenna|Anna Perenna]], which was held in March."
+      pl: "Lud pił na trawie w pobliżu Tybru podczas wesołego święta [[roman/anna-perenna|Anny Perenny]], które obchodzono w marcu."
+    from:
+      - page: roman/anna-perenna
+        statement: festivals-3
+      - page: roman/anna-perenna
+        statement: festivals-2
+      - page: roman/anna-perenna
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:89c6a428241e7dfa
+
+  - id: faunus-spear
+    about: [roman/faunus]
+    level: hard
+    text:
+      en: "In Virgil's *Aeneid*, where is the spear of Aeneas stuck fast when his enemy Turnus begs Faunus for pity?"
+      pl: "Gdzie w *Eneidzie* Wergiliusza tkwi włócznia Eneasza, gdy jego wróg Turnus błaga Fauna o litość?"
+    options:
+      - id: pine
+        text: { en: "In the trunk of a pine", pl: "W pniu sosny" }
+      - id: gate
+        text: { en: "In the gate of a temple", pl: "W bramie świątyni" }
+      - id: shield
+        text: { en: "In the shield of Turnus", pl: "W tarczy Turnusa" }
+      - id: olive
+        right: true
+        text:
+          { en: "In the root of a wild olive", pl: "W korzeniu dzikiej oliwki" }
+    explanation:
+      en: "The wild olive was sacred to [[roman/faunus|Faunus]], and Aeneas cannot pull the spear out until [[roman/venus|Venus]] helps him."
+      pl: "Dzika oliwka była poświęcona [[roman/faunus|Faunowi]], a Eneasz nie może wyrwać włóczni, dopóki nie pomoże mu [[roman/venus|Wenus]]."
+    from:
+      - page: roman/faunus
+        statement: oracle-5
+      - page: roman/faunus
+        statement: oracle-6
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid", pl: "w Eneidzie Wergiliusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6fcdfc471913b1d0
+
+  - id: flora-neglected
+    about: [roman/flora]
+    level: hard
+    text:
+      en: "In Ovid's *Fasti*, who has neglected Flora when she stops guarding the countryside?"
+      pl: "Kto w *Fasti* Owidiusza zaniedbał Florę, zanim przestała ona strzec wiejskich okolic?"
+    options:
+      - id: priests
+        text: { en: "The priests of Ceres", pl: "Kapłani Cerery" }
+      - id: women
+        text: { en: "The women of Rome", pl: "Kobiety z Rzymu" }
+      - id: senate
+        right: true
+        text: { en: "The Roman senate", pl: "Rzymski senat" }
+      - id: shepherds
+        text: { en: "The shepherds of Latium", pl: "Pasterze z Lacjum" }
+    explanation:
+      en: "The flowers wither and the crops are spoilt; the senate then vows [[roman/flora|Flora]] a yearly festival if the year proves fruitful."
+      pl: "Kwiaty więdną, a zboża niszczeją; senat ślubuje wtedy [[roman/flora|Florze]] doroczne święto, jeśli rok okaże się urodzajny."
+    from:
+      - page: roman/flora
+        statement: neglect-1
+      - page: roman/flora
+        statement: neglect-2
+      - page: roman/flora
+        statement: neglect-3
+      - page: roman/flora
+        statement: neglect-5
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1aa249017b8aebf9
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e
+    fingerprint: sha256:bf7a0952b5d10ef66ed9002c66199a0eeb87a072a6d0797568cbd6d8ef84afd9
   pl:
     date: 2026-12-28
-    fingerprint: sha256:f32b39a2c9ed80b66b71a17464fd4b3b6434953f3341a45421cecb2724e11a16
-    of: sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e
+    fingerprint: sha256:84f206e9fc74c678b3118883b8a240ce9165101a14444b163f27e4bab36e354d
+    of: sha256:bf7a0952b5d10ef66ed9002c66199a0eeb87a072a6d0797568cbd6d8ef84afd9
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e
+    fingerprint: sha256:bf7a0952b5d10ef66ed9002c66199a0eeb87a072a6d0797568cbd6d8ef84afd9
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:f32b39a2c9ed80b66b71a17464fd4b3b6434953f3341a45421cecb2724e11a16
+    fingerprint: sha256:84f206e9fc74c678b3118883b8a240ce9165101a14444b163f27e4bab36e354d

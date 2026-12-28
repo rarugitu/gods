@@ -7,14 +7,14 @@ This sheet is the record of the check of the **English** text: every statement w
 - **File:** `quiz:norse`, [`content/quizzes/norse.yaml`](../../content/quizzes/norse.yaml) · quiz · Norse
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Questions:** 36 (12 easy, 12 medium, 12 hard)
-- **The right option stands:** 9 at place 1 · 9 at place 2 · 10 at place 3 · 8 at place 4
+- **Questions:** 51 (17 easy, 17 medium, 17 hard)
+- **The right option stands:** 12 at place 1 · 13 at place 2 · 14 at place 3 · 12 at place 4
 - **Statements:** 0
-- **Checker's verdicts:** 36 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Checker's verdicts:** 51 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 0; 0 found word for word on the cited scan page
-- **Fingerprint of the English text:** `sha256:e7bfb4c6cf41aebefd475ea1dbf4e67537969df77531800d02bca29dd30c0827`
+- **Fingerprint of the English text:** `sha256:22cfe58e838b4e59f8dafdd6378acdf76719c2e12de1b180578c37fd985297c1`
 
 ## <a id="contents"></a>Contents
 
@@ -1625,6 +1625,654 @@ The right answer rests on:
 
 ✅ **Checker: supported** (2026-12-28).
 
+### <a id="q-baldr-slayer"></a>`baldr-slayer`
+
+<strong>Which blind god kills Baldr?</strong>
+
+- `ull` Ull
+- `honir` Honir
+- `bragi` Bragi
+- ✅ **right** `hod` Hod
+
+**Explanation:** <ins>Hod</ins><sup>→ norse/hod</sup> cannot see where his brother Baldr stands, and Loki guides him when he shoots.
+
+Level: easy. About: `norse/hod`.
+
+The right answer rests on:
+
+- [`norse/hod` `name-1`](../gods/norse/hod.en.md#st-name-1): The <em>Prose Edda</em> counts Hod among the gods and says that he is blind but exceedingly strong.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 28, trans. Anderson
+
+  > Hoder higlit one of the asas, who is blind, but exceedingly strong
+
+- [`norse/hod` `s3`](../gods/norse/hod.en.md#st-s3): Guided by <ins>Loki</ins><sup>→ norse/loki</sup>, he shoots mistletoe at his brother <ins>Baldr</ins><sup>→ norse/baldr</sup> and kills him.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson
+
+  > Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground.
+
+  *The Poetic Edda (Bellows)*, p. 25
+
+  > Baldr and his brother, Hoth, who unwittingly slew him at Loki’s instigation
+
+- [`norse/hod` `shot-3`](../gods/norse/hod.en.md#st-shot-3): When Loki asks why he does not shoot, Hod answers that he does not see where Baldr is and has no weapon.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson
+
+  > Hoder stood far to one side in the ring of men, because he was blind. Loke addressed himself to him, and asked
+
+  > Why do you not shoot at Balder ? He answered : Because I do not see where he is, and furthermore I have no weapons.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/hod` `v-hother` (of `s1`): A man and a king
+- `norse/hod` `v-sword` (of `shot-5`): A sword, not the mistletoe
+- `norse/hod` `v-boe` (of `revenge-5`): Another avenger
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-fenrir-slayer"></a>`fenrir-slayer`
+
+<strong>Which son of Odin kills the wolf Fenrir to avenge his father?</strong>
+
+- `baldr` Baldr
+- ✅ **right** `vidar` Vidar
+- `vali` Vali
+- `bragi` Bragi
+
+**Explanation:** In the last battle Fenrir swallows Odin, and <ins>Vidar</ins><sup>→ norse/vidar</sup>, the silent god, turns on the wolf at once.
+
+Level: easy. About: `norse/vidar`.
+
+The right answer rests on:
+
+- [`norse/vidar` `s1`](../gods/norse/vidar.en.md#st-s1): Vidar, called the silent god, is the son of <ins>Odin</ins><sup>→ norse/odin</sup> and the giantess Grid.
+
+  *Poetic Edda*, Lokasenna 1, trans. Bellows
+
+  > and Vithar, the son of Othin
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 29, trans. Anderson
+
+  > Vidar is the name of the silent asa.
+
+  Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 177, trans. Anderson
+
+  > the giantess whose name is Grid. She was the mother of Vidar the Silent.
+
+- [`norse/vidar` `s3`](../gods/norse/vidar.en.md#st-s3): At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills Odin, and Vidar kills the wolf in revenge.
+
+  *Poetic Edda*, Vafthruthnismol 52–53, trans. Bellows
+
+  > What shall bring the doom of death to Othin
+
+  > The wolf shall fell the father of men, And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson
+
+  > RAGNAROK. 55. Then said Ganglere: What tidings are to be told of
+
+  > he advances against the Fenris-wolf.
+
+  > over the earth and burns up all the world.
+
+- [`norse/vidar` `revenge-4`](../gods/norse/vidar.en.md#st-revenge-4): So the wolf dies, and Odin is avenged.
+
+  *Poetic Edda*, Vafthruthnismol 52–53, trans. Bellows
+
+  > What shall bring the doom of death to Othin
+
+  > The wolf shall fell the father of men, And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson
+
+  > Thus the wolf perishes.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/vidar` `v-sword` (of `revenge-3`): Killed with a sword
+- `norse/vidar` `v-iron` (of `shoe-3`): An iron shoe
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-drink-in-valhalla"></a>`drink-in-valhalla`
+
+<strong>Who carry the drink round in Valhalla, the hall of Odin?</strong>
+
+- ✅ **right** `valkyries` The Valkyries
+- `vanir` The Vanir
+- `daughters-of-aegir` The daughters of Aegir
+- `light-elves` The light elves
+
+**Explanation:** The <ins>Valkyries</ins><sup>→ norse/valkyries</sup> wait at table in <ins>Valhalla</ins><sup>→ glossary:valhalla</sup> and pass the ale-horns; Odin also sends them to every battle.
+
+Level: easy. About: `norse/valkyries`.
+
+The right answer rests on:
+
+- [`norse/valkyries` `s3`](../gods/norse/valkyries.en.md#st-s3): In <ins>Valhalla</ins><sup>→ glossary:valhalla</sup> they carry the drink round.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson
+
+  > There are still others who are to serve in Valhal, bear the drink around, wait upon the table and pass the ale-horns.
+
+  > These are called valkyries.
+
+- [`norse/valkyries` `choosers-5`](../gods/norse/valkyries.en.md#st-choosers-5): There they wait at table and pass the ale-horns.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson
+
+  > There are still others who are to serve in Valhal, bear the drink around, wait upon the table and pass the ale-horns.
+
+  > These are called valkyries.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/valkyries` `brynhild` (of `member-sigrdrifa`): Brynhild as the sleeping Valkyrie
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-ran-catches"></a>`ran-catches`
+
+<strong>With what does Ran catch everyone who dies at sea?</strong>
+
+- `hook` A hook
+- `rope` A rope
+- ✅ **right** `net` A net
+- `chain` A chain
+
+**Explanation:** <ins>Ran</ins><sup>→ norse/aegir-and-ran</sup> is the goddess of the sea and the wife of Aegir; the gods learn of her net at a feast in his hall.
+
+Level: easy. About: `norse/aegir-and-ran`.
+
+The right answer rests on:
+
+- [`norse/aegir-and-ran` `s4`](../gods/norse/aegir-and-ran.en.md#st-s4): Ran has a net in which she catches everyone who dies at sea.
+
+  Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 188, trans. Anderson
+
+  > Then the asas became aware that Ran had a net in which she caught all men who perish at sea.
+
+- [`norse/aegir-and-ran` `ran-2`](../gods/norse/aegir-and-ran.en.md#st-ran-2): At a feast in Aegir's hall, the gods learn that Ran has a net in which she catches all who perish at sea.
+
+  Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 187–188, trans. Anderson
+
+  > he invited Odin and all the asas to come and pay him a visit after the lapse of three months.
+
+  > When the gods had taken their seats, yEger let his servants bring in
+
+  > At this feast
+
+  > Then the asas became aware that Ran had a net in which she caught all men who perish at sea.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/aegir-and-ran` `v-invitation` (of `kettle-2`): Aegir invites the gods
+- `norse/aegir-and-ran` `v-hands` (of `net-4`): Without a net
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-norns-sprinkle-tree"></a>`norns-sprinkle-tree`
+
+<strong>With what do the Norns sprinkle the ash Yggdrasil every day?</strong>
+
+- `mead` Mead
+- ✅ **right** `water` Water
+- `milk` Milk
+- `ale` Ale
+
+**Explanation:** The <ins>Norns</ins><sup>→ norse/norns</sup> take the water from Urd's well, so that the branches of <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup> do not wither.
+
+Level: easy. About: `norse/norns`.
+
+The right answer rests on:
+
+- [`norse/norns` `s3`](../gods/norse/norns.en.md#st-s3): Every day the Norns sprinkle the tree with water from Urd's well, so that its branches do not wither.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 16, trans. Anderson
+
+  > the norns, that dwell in the fountain of Urd, every day take water from the fountain and take the clay that lies around the fountain and sprinkle therewith the ash, in order that its branches may not wither or decay.
+
+- [`norse/norns` `well-6`](../gods/norse/norns.en.md#st-well-6): Every day the Norns sprinkle the tree with water from the well and with the clay that lies around it.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 16, trans. Anderson
+
+  > the norns, that dwell in the fountain of Urd, every day take water from the fountain and take the clay that lies around the fountain and sprinkle therewith the ash, in order that its branches may not wither or decay.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/norns` `v-giants` (of `good-2`): Maidens of the giants' kin
+- `norse/norns` `v-giant-maids` (of `s2`): Three maids from the land of the giants
+- `norse/norns` `v-shield` (of `well-4`): Runes on a shield
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-gefjon-oxen"></a>`gefjon-oxen`
+
+<strong>Who are the four oxen with which Gefjon ploughs a piece of land out of Sweden?</strong>
+
+- `brothers` Her brothers
+- `suitors` Her suitors
+- `servants` Her servants
+- ✅ **right** `sons` Her sons
+
+**Explanation:** <ins>Gefjon</ins><sup>→ norse/gefjon</sup> has the four sons by a giant, and the land that they plough out becomes the Danish island of Seeland.
+
+Level: medium. About: `norse/gefjon`.
+
+The right answer rests on:
+
+- [`norse/gefjon` `s2`](../gods/norse/gefjon.en.md#st-s2): The <em>Prose Edda</em> tells how she ploughs a piece of land out of Sweden with four oxen.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 1, trans. Anderson
+
+  > King Gylfe ruled the lands that are now called Svithjod (Sweden).
+
+  > her name was Gefjun.
+
+  > She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow.
+
+  > Then went the plow so hard and deep that it tore up the land
+
+- [`norse/gefjon` `s4`](../gods/norse/gefjon.en.md#st-s4): The oxen are her own sons by a giant.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 1, trans. Anderson
+
+  > her name was Gefjun.
+
+  > She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/gefjon` `v-sent` (of `gift`): Sent out by Odin
+- `norse/gefjon` `v-skjold` (of `maidens-2`): The wife of Skjold
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-honir-wins"></a>`honir-wins`
+
+<strong>What does Honir win when the earth has risen again after Ragnarok?</strong>
+
+- ✅ **right** `wand` A wand
+- `hammer` A hammer
+- `horn` A horn
+- `ring` A ring
+
+**Explanation:** The wand is prophetic: in the new age, as Bellows explains, <ins>Honir</ins><sup>→ norse/honir</sup> has the gift of foretelling the future.
+
+Level: medium. About: `norse/honir`.
+
+The right answer rests on:
+
+- [`norse/honir` `s4`](../gods/norse/honir.en.md#st-s4): When the earth rises anew after <ins>the end of the world</ins><sup>→ glossary:ragnarok</sup>, he wins a prophetic wand.
+
+  *Poetic Edda*, Voluspo 57–59, trans. Bellows
+
+  > The sun turns black, earth sinks in the sea
+
+  > Now do I see the earth anew Rise all green from the waves again
+
+  *Poetic Edda*, Voluspo 63, trans. Bellows
+
+  > Then Hönir wins
+
+  > the prophetic wand,
+
+  *The Poetic Edda (Bellows)*, p. 24
+
+  > Here begins the description of the new world which is to rise out of the wreck of the old one.
+
+- [`norse/honir` `new-world-4`](../gods/norse/honir.en.md#st-new-world-4): Then Honir wins the prophetic wand.
+
+  *Poetic Edda*, Voluspo 63, trans. Bellows
+
+  > Then Hönir wins
+
+  > the prophetic wand,
+
+- [`norse/honir` `new-world-5`](../gods/norse/honir.en.md#st-new-world-5): Bellows explains that in this new age Honir has the gift of foretelling the future.
+
+  *The Poetic Edda (Bellows)*, p. 25
+
+  > Hönir : cf. stanza 18 and note. In this new age he has the gift of foretelling the future.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/honir` `v-bor` (of `people-4`): The sons of Bur
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-sign-of-peace"></a>`sign-of-peace`
+
+<strong>In the <em>Prose Edda</em>, what do the gods and the Vanir do as a sign of peace?</strong>
+
+- `blood` They mix their blood
+- `ring` They swear on a ring
+- ✅ **right** `spit` They spit into a jar
+- `horn` They drink from one horn
+
+**Explanation:** The gods do not want the sign of their peace with the <ins>Vanir</ins><sup>→ norse/vanir</sup> to be lost, and they shape it into a man, Kvasir, who can answer every question.
+
+Level: medium. About: `norse/vanir`. Follows `prose-edda` `brage`, named by the words "In the Prose Edda".
+
+The right answer rests on:
+
+- [`norse/vanir` `peace-1`](../gods/norse/vanir.en.md#st-peace-1): In the <em>Prose Edda</em>, the gods and the Vanir meet to make peace, and both spit into a jar.
+
+  Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson
+
+  > the gods had a war with the people that are called vans. They agreed to hold a meeting for the purpose of making peace, and settled their dispute in this wise, that they both went to a jar and spit into it.
+
+- [`norse/vanir` `peace-2`](../gods/norse/vanir.en.md#st-peace-2): The gods do not want this sign of peace to be lost, and they shape it into a man, Kvasir.
+
+  Versions differ here: `v-kvasir`.
+
+  Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson
+
+  > the gods, being unwilling to let this mark of peace perish, shaped it into a man whose name was Kvaser
+
+- [`norse/vanir` `peace-3`](../gods/norse/vanir.en.md#st-peace-3): He can answer every question, and he travels about the world to teach people wisdom.
+
+  Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson
+
+  > a man whose name was Kvaser, and who was so wise that no one could ask him any question that he could not answer. He traveled much about in the world to teach men wisdom.
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-sigrdrifa-punished"></a>`sigrdrifa-punished`
+
+<strong>Why does Odin put the Valkyrie Sigrdrifa to sleep?</strong>
+
+- `name` She gives a silent prince a name
+- ✅ **right** `king` She kills a king he promised victory
+- `runes` She teaches a warrior the runes
+- `flight` She flies away and never returns
+
+**Explanation:** Odin pricks <ins>Sigrdrifa</ins><sup>→ norse/valkyries</sup> with the sleep-thorn, and she sleeps in a tower of shields until the warrior Sigurd wakes her.
+
+Level: medium. About: `norse/valkyries`.
+
+The right answer rests on:
+
+- [`norse/valkyries` `s5`](../gods/norse/valkyries.en.md#st-s5): Another, Sigrdrifa, kills a king to whom Odin promised victory, and he puts her to sleep as a punishment.
+
+  *Poetic Edda*, Sigrdrifumol 4, trans. Bellows
+
+  > Her name was Sigrdrifa, and she was a Valkyrie.
+
+  > She said that two kings fought in battle
+
+  > one was called Hjalmgunnar, an old man but a mighty warrior, and Othin had promised him the victory
+
+  > Sigrdrifa slew Hjalmgunnar in the battle, and Othin
+
+  > with the sleep-thorn in punishment for this
+
+- [`norse/valkyries` `sleeper-1`](../gods/norse/valkyries.en.md#st-sleeper-1): Two kings fight, and Odin has promised victory to one of them, the old warrior Hjalmgunnar.
+
+  *Poetic Edda*, Sigrdrifumol 4, trans. Bellows
+
+  > She said that two kings fought in battle
+
+  > one was called Hjalmgunnar, an old man but a mighty warrior, and Othin had promised him the victory
+
+- [`norse/valkyries` `sleeper-2`](../gods/norse/valkyries.en.md#st-sleeper-2): The Valkyrie Sigrdrifa kills Hjalmgunnar in the battle.
+
+  *Poetic Edda*, Sigrdrifumol 4, trans. Bellows
+
+  > Her name was Sigrdrifa, and she was a Valkyrie.
+
+  > Sigrdrifa slew Hjalmgunnar in the battle
+
+- [`norse/valkyries` `sleeper-3`](../gods/norse/valkyries.en.md#st-sleeper-3): As a punishment, Odin pricks her with the sleep-thorn.
+
+  *Poetic Edda*, Sigrdrifumol 4, trans. Bellows
+
+  > Long did I sleep, my slumber was long, And long are the griefs of life ; Othin decreed that I could not break The heavy spells of sleep.
+
+  > Sigrdrifa slew Hjalmgunnar in the battle, and Othin
+
+  > with the sleep-thorn in punishment for this
+
+  *Edda (1828)*, p. 97, trans. Lelewel (Polish)
+
+  > Długom ja spała, długo snem ściśniona, długie są niedole, Odin był sprawcą, że nie mogłam zaśnięcia przerwać.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/valkyries` `brynhild` (of `member-sigrdrifa`): Brynhild as the sleeping Valkyrie
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-hot-world"></a>`hot-world`
+
+<strong>Which of the nine worlds is light and hot?</strong>
+
+- `niflheim` Niflheim
+- `jotunheim` Jotunheim
+- `vanaheim` Vanaheim
+- ✅ **right** `muspelheim` Muspelheim
+
+**Explanation:** Muspelheim lies in the south, and the giant Surt guards its border with a flaming sword.
+
+Level: medium. About: `page:intro-norse`.
+
+The right answer rests on:
+
+- [`page:intro-norse` `worlds-7`](../pages/intro-norse.en.md#st-worlds-7): Bellows names eight of the nine: <ins>Asgard</ins><sup>→ glossary:asgard</sup>, Vanaheim, Alfheim, Midgard, Jotunheim, Muspelheim, Svartalfaheim and Niflheim.
+
+  *The Poetic Edda (Bellows)*, p. 3
+
+  > Nine worlds : the worlds of the gods (Asgarth), of the Wanes (Vanaheim, cf. stanza 21 and note), of the elves (Alf- heim), of men (Mithgarth), of the giants (Jotunheim), of fire (Muspellsheim, cf. stanza 47 and note), of the dark elves (Svartalfaheim), of the dead (Niflheim)
+
+- [`page:intro-norse` `worlds-12`](../pages/intro-norse.en.md#st-worlds-12): Muspelheim, in the south, is light and hot, and the giant Surt guards its border with a flaming sword.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 4, trans. Anderson
+
+  > there was before a world to the south which hight Muspelheim. It is light and hot
+
+  > Surt is the name of
+
+  > him who stands on its border guarding it. He has a flaming sword in his hand
+
+  *The Poetic Edda (Bellows)*, p. 21
+
+  > Surt is the giant who rules the fire-world
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-ship-of-ull"></a>`ship-of-ull`
+
+<strong>In the language of poetry, what is called the ship of Ull?</strong>
+
+- ✅ **right** `shield` A shield
+- `bow` A bow
+- `ski` A ski
+- `ring` A ring
+
+**Explanation:** The <em>Prose Edda</em> calls <ins>Ull</ins><sup>→ norse/ull</sup> the god of the ski, the bow, the hunt and the shield, and it adds this name for a shield.
+
+Level: hard. About: `norse/ull`.
+
+The right answer rests on:
+
+- [`norse/ull` `archer-3`](../gods/norse/ull.en.md#st-archer-3): The same book, in its part on the language of poetry, calls him the god of the ski, the bow, the hunt and the shield.
+
+  Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 14 (our translation)
+
+  > umfchreibt man Ull? — Man nennt ihn Sohn der Sif, Stieffohn Thors, Schneefchuh-Afen, Bogen=Afen, Jagd⸗Aſen, Schild-Afen.
+
+- [`norse/ull` `archer-4`](../gods/norse/ull.en.md#st-archer-4): It adds that a shield is also called the ship of Ull.
+
+  Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 48 (our translation)
+
+  > Auch heißt der Schild Ulls Schiff
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-olaf-third-gift"></a>`olaf-third-gift`
+
+<strong>In Saxo's <em>Danish History</em>, what does the third of three maidens give the boy Olaf to spoil her sisters' gifts?</strong>
+
+- `cowardice` Cowardice
+- `laziness` Laziness
+- ✅ **right** `meanness` Meanness
+- `cruelty` Cruelty
+
+**Explanation:** The first maiden gives Olaf beauty and favour, and the second gives him generosity; Elton, the translator, explains that the three are <ins>Norns</ins><sup>→ norse/norns</sup>.
+
+Level: hard. About: `norse/norns`.
+
+The right answer rests on:
+
+- [`norse/norns` `olaf-3`](../gods/norse/norns.en.md#st-olaf-3): There he sees three maidens on three seats; Elton, the translator, explains that they are Norns.
+
+  Saxo Grammaticus, *Danish History*, book 6, p. 223, trans. Elton
+
+  > looking into the chapel, he saw three maidens
+
+  > sitting on three seats.
+
+  *Saxo Grammaticus (Elton)*, p. 223
+
+  > Three maidens\] Noras.
+
+- [`norse/norns` `olaf-4`](../gods/norse/norns.en.md#st-olaf-4): The first gives the boy beauty and favour in the eyes of others.
+
+  Saxo Grammaticus, *Danish History*, book 6, p. 223, trans. Elton
+
+  > The first of them was of a benignant temper, and bestowed upon the boy abundant beauty and ample store of favour in the eyes of men.
+
+- [`norse/norns` `olaf-5`](../gods/norse/norns.en.md#st-olaf-5): The second gives him great generosity.
+
+  Saxo Grammaticus, *Danish History*, book 6, p. 223, trans. Elton
+
+  > The second granted him the gift of surpassing generosity.
+
+- [`norse/norns` `olaf-6`](../gods/norse/norns.en.md#st-olaf-6): The third wants to spoil her sisters' gifts and marks him with meanness.
+
+  Saxo Grammaticus, *Danish History*, book 6, p. 223, trans. Elton
+
+  > a woman of more mischievous temper and malignant disposition, scorning the unanimous kindness of her sisters, and likewise wishing to mar their gifts, marked the future character of the boy with the slur of niggardliness.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/norns` `v-giants` (of `good-2`): Maidens of the giants' kin
+- `norse/norns` `v-giant-maids` (of `s2`): Three maids from the land of the giants
+- `norse/norns` `v-shield` (of `well-4`): Runes on a shield
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-goddess-of-oaths"></a>`goddess-of-oaths`
+
+<strong>Which goddess hears the oaths that men and women swear to each other, and punishes those who break them?</strong>
+
+- `lofn` Lofn
+- ✅ **right** `var` Var
+- `syn` Syn
+- `snotra` Snotra
+
+**Explanation:** Var is the ninth of the 14 goddesses whom the <em>Prose Edda</em> lists among the <ins>Asynjur</ins><sup>→ norse/asynjur</sup>.
+
+Level: hard. About: `norse/asynjur`.
+
+The right answer rests on:
+
+- [`norse/asynjur` `var-1`](../gods/norse/asynjur.en.md#st-var-1): Var, the ninth, hears the oaths that men and women swear to each other.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson
+
+  > The ainth is Var. She hears the oaths and troths that men and women plight to each other.
+
+- [`norse/asynjur` `var-2`](../gods/norse/asynjur.en.md#st-var-2): She takes vengeance on those who break them.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson
+
+  > The ainth is Var. She hears the oaths and troths that men and women plight to each other.
+
+  > she takes vengeance on those who break their promises.
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-help-for-the-gods"></a>`help-for-the-gods`
+
+<strong>According to the <em>Prose Edda</em>, what must people throw away if they want to help the gods?</strong>
+
+- `wool` Scraps of wool
+- `wood` Scraps of wood
+- `bone` Scraps of bone
+- ✅ **right** `leather` Scraps of leather
+
+**Explanation:** The pieces that people cut off for the toes and heels of shoes are the material for the thick shoe of <ins>Vidar</ins><sup>→ norse/vidar</sup>.
+
+Level: hard. About: `norse/vidar`. Follows `prose-edda` `gylfe`, named by the words "According to the Prose Edda".
+
+The right answer rests on:
+
+- [`norse/vidar` `shoe-3`](../gods/norse/vidar.en.md#st-shoe-3): It is the pieces of leather that people cut off for the toes and heels of shoes.
+
+  Versions differ here: `v-iron`.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson
+
+  > the shoe for which materials have been gathering through all ages, namely, the strips of leather which men cut off for the toes and heels of shoes
+
+- [`norse/vidar` `shoe-4`](../gods/norse/vidar.en.md#st-shoe-4): Anyone who wants to help the gods must therefore throw these pieces away.
+
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson
+
+  > the strips of leather which men cut off for the toes and heels of shoes ; wherefore he who wishes to render assist- ance to the asas must cast these strips away.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/vidar` `v-sword` (of `revenge-3`): Killed with a sword
+
+✅ **Checker: supported** (2026-12-28).
+
+### <a id="q-avenger-age"></a>`avenger-age`
+
+<strong>In the <em>Poetic Edda</em>, how old is Vali when he fights to avenge Baldr?</strong>
+
+- `nine-nights` Nine nights
+- `one-winter` One winter
+- ✅ **right** `one-night` One night
+- `three-winters` Three winters
+
+**Explanation:** A wise-woman tells Odin of Vali, his son by Rind; another poem adds that the avenger does not wash his hands or comb his hair until he has brought Baldr's foe to the fire.
+
+Level: hard. About: `norse/hod`.
+
+The right answer rests on:
+
+- [`norse/hod` `revenge-3`](../gods/norse/hod.en.md#st-revenge-3): She also names the avenger, Vali, the son of Odin and Rind, who fights when he is one night old.
+
+  *Poetic Edda*, Baldrs Draumar 10–11, trans. Bellows
+
+  > Who shall vengeance win for the evil work, Or bring to the flames the slayer of Baldr?
+
+  > The Wise-Woman spake: 11. “Rind bears Vali in Vestrsalir, And one night old fights Othin’s son;
+
+- [`norse/hod` `revenge-4`](../gods/norse/hod.en.md#st-revenge-4): Another poem says that the avenger does not wash his hands or comb his hair until he has brought Baldr's foe to the fire.
+
+  *Poetic Edda*, Voluspo 33–34, trans. Bellows
+
+  > But the brother of Baldr was born ere long, And one night old fought Othin’s son.
+
+  > His hands he washed not, his hair he combed not, Till he bore to the bale-blaze Baldr’s foe.
+
+  *Edda (1828)*, p. 15, trans. Lelewel (Polish)
+
+  > Nie umył rąk, nie czesał włosów, aż zgładził zabójcę Baldera.
+
+Other variants on these pages, which no script ties to the question. Does one of them make another option right?
+
+- `norse/hod` `v-hother` (of `s1`): A man and a king
+- `norse/hod` `v-sword` (of `shot-5`): A sword, not the mistletoe
+- `norse/hod` `v-boe` (of `revenge-5`): Another avenger
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="approval"></a>Approval
@@ -1637,7 +2285,7 @@ An approval stores the fingerprint below. A fingerprint is computed from what a 
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:norse` | `en` | `sha256:e7bfb4c6cf41aebefd475ea1dbf4e67537969df77531800d02bca29dd30c0827` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:norse` | `en` | `sha256:22cfe58e838b4e59f8dafdd6378acdf76719c2e12de1b180578c37fd985297c1` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:norse en` prints it from the content file.
 

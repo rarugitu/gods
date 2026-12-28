@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:f32b39a2c9ed80b66b71a17464fd4b3b6434953f3341a45421cecb2724e11a16`
+- **Fingerprint of the Polish text:** `sha256:84f206e9fc74c678b3118883b8a240ce9165101a14444b163f27e4bab36e354d`
 
 ## <a id="contents"></a>Contents
 
@@ -257,6 +257,107 @@ Nothing on this sheet is marked for attention.
 | Option `wine` | Their wine | Swoje wino |
 | Option `grain` (right) | Their grain | Swoje zboże |
 | Explanation | <ins>Jupiter</ins><sup>→ roman/jupiter</sup> has told <ins>Vesta</ins><sup>→ roman/vesta</sup> to make the grain seem plentiful, and the Gauls lose hope of starving out the citadel. | <ins>Jowisz</ins><sup>→ roman/jupiter</sup> kazał <ins>Weście</ins><sup>→ roman/vesta</sup> sprawić, by zdawało się, że zboża jest pod dostatkiem, a Galowie tracą nadzieję, że wezmą twierdzę głodem. |
+| Question `cybele-chariot` | Which animals draw the chariot of the goddess Cybele? | Jakie zwierzęta ciągną rydwan bogini Kybele? |
+| Option `horses` | Horses | Konie |
+| Option `lions` (right) | Lions | Lwy |
+| Option `tigers` | Tigers | Tygrysy |
+| Option `stags` | Stags | Jelenie |
+| Explanation | <ins>Cybele</ins><sup>→ roman/cybele</sup> rides in a chariot drawn by lions and wears a crown of towers. | <ins>Kybele</ins><sup>→ roman/cybele</sup> jeździ rydwanem zaprzężonym w lwy i nosi koronę z wież. |
+| Question `anna-veiled-bride` | In Ovid's <em>Fasti</em>, which god does Anna Perenna trick by coming to him veiled like a bride? | Którego boga zwodzi w <em>Fasti</em> Owidiusza Anna Perenna, gdy przychodzi do niego z welonem na twarzy, jak panna młoda? |
+| Words that name the source | In Ovid's Fasti | w Fasti Owidiusza |
+| Option `mercury` | Mercury | Merkurego |
+| Option `jupiter` | Jupiter | Jowisza |
+| Option `vulcan` | Vulcan | Wulkana |
+| Option `mars` (right) | Mars | Marsa |
+| Explanation | <ins>Mars</ins><sup>→ roman/mars</sup> loves <ins>Minerva</ins><sup>→ roman/minerva</sup> and has asked Anna for help; when he wants to kiss the bride, he sees that she is <ins>Anna Perenna</ins><sup>→ roman/anna-perenna</sup>. | <ins>Mars</ins><sup>→ roman/mars</sup> kocha <ins>Minerwę</ins><sup>→ roman/minerva</sup> i poprosił Annę o pomoc; gdy chce pocałować pannę młodą, widzi, że to <ins>Anna Perenna</ins><sup>→ roman/anna-perenna</sup>. |
+| Question `aesculapius-shape` | In what shape does the healing god Aesculapius travel to Rome in Ovid's <em>Metamorphoses</em>? | Pod jaką postacią Eskulap, bóg uzdrawiania, przybywa do Rzymu w <em>Metamorfozach</em> Owidiusza? |
+| Words that name the source | in Ovid's Metamorphoses | w Metamorfozach Owidiusza |
+| Option `serpent` (right) | A serpent | Pod postacią węża |
+| Option `raven` | A raven | Pod postacią kruka |
+| Option `bull` | A bull | Pod postacią byka |
+| Option `dolphin` | A dolphin | Pod postacią delfina |
+| Explanation | On the island in the Tiber <ins>Aesculapius</ins><sup>→ roman/aesculapius</sup> takes his divine form again, and he ends the plague in Rome. | Na wyspie na Tybrze <ins>Eskulap</ins><sup>→ roman/aesculapius</sup> znów przybiera boską postać i kładzie kres zarazie w Rzymie. |
+| Question `liber-greek-god` | According to Smith's <em>Dictionary</em>, which Greek god was regarded as the same god as Liber? | Którego greckiego boga według <em>Słownika</em> Smitha uważano za tego samego boga co Libera? |
+| Words that name the source | According to Smith's Dictionary | według Słownika Smitha |
+| Option `hermes` | Hermes | Hermesa |
+| Option `pan` | Pan | Pana |
+| Option `dionysus` (right) | Dionysus | Dionizosa |
+| Option `hephaestus` | Hephaestus | Hefajstosa |
+| Explanation | <ins>Liber</ins><sup>→ roman/liber</sup> is a Roman god of wine; Smith calls him an ancient Italian god, and adds that the Greek <ins>Dionysus</ins><sup>→ greek/dionysus</sup> was regarded as the same god. | <ins>Liber</ins><sup>→ roman/liber</sup> jest rzymskim bogiem wina; Smith nazywa go starożytnym bogiem italskim i dodaje, że greckiego <ins>Dionizosa</ins><sup>→ greek/dionysus</sup> uważano za tego samego boga. |
+| Question `lares-penates-gods-of` | What kind of gods are the Lares and the Penates? | Jakimi bogami są Lary i Penaty? |
+| Option `winds` | Gods of the winds | Bogami wiatrów |
+| Option `house` (right) | Gods of the house | Bogami domu |
+| Option `sea` | Gods of the sea | Bogami morza |
+| Option `rivers` | Gods of the rivers | Bogami rzek |
+| Explanation | The <ins>Lares and the Penates</ins><sup>→ roman/lares-and-penates</sup> guard the house; the Lares also guard the crossroads and keep watch over Rome. | <ins>Lary i Penaty</ins><sup>→ roman/lares-and-penates</sup> strzegą domu; Lary strzegą też rozstajnych dróg i czuwają nad Rzymem. |
+| Question `carmentis-son` | Who is the son of the prophetess Carmentis? | Kto jest synem wieszczki Karmenty? |
+| Option `latinus` | Latinus | Latynus |
+| Option `romulus` | Romulus | Romulus |
+| Option `evander` (right) | Evander | Ewander |
+| Option `aeneas` | Aeneas | Eneasz |
+| Explanation | With her son Evander, <ins>Carmentis</ins><sup>→ roman/carmentis</sup> leaves Arcadia for the place where Rome will stand. | Razem z synem Ewandrem <ins>Karmenta</ins><sup>→ roman/carmentis</sup> opuszcza Arkadię i udaje się tam, gdzie stanie Rzym. |
+| Question `cybele-ships` | In Virgil's <em>Aeneid</em>, what do the ships of Aeneas become when Cybele sets them free? | Czym stają się w <em>Eneidzie</em> Wergiliusza okręty Eneasza, gdy Kybele je uwalnia? |
+| Words that name the source | In Virgil's Aeneid | w Eneidzie Wergiliusza |
+| Option `goddesses` (right) | Goddesses of the sea | Boginiami morza |
+| Option `islands` | Islands in the sea | Wyspami na morzu |
+| Option `stars` | Stars in the sky | Gwiazdami na niebie |
+| Option `rocks` | Rocks on the shore | Skałami na brzegu |
+| Explanation | <ins>Jupiter</ins><sup>→ roman/jupiter</sup> has promised this to his mother <ins>Cybele</ins><sup>→ roman/cybele</sup>; when Turnus tries to burn the ships, they dive like dolphins and come up as maidens. | <ins>Jowisz</ins><sup>→ roman/jupiter</sup> obiecał to swojej matce, <ins>Kybele</ins><sup>→ roman/cybele</sup>; gdy Turnus próbuje spalić okręty, nurkują one jak delfiny i wynurzają się jako dziewczęta. |
+| Question `flora-once` | In Ovid's <em>Fasti</em>, what does Flora say that she once was? | Kim niegdyś była Flora, jak sama mówi w <em>Fasti</em> Owidiusza? |
+| Words that name the source | In Ovid's Fasti | w Fasti Owidiusza |
+| Option `queen` | A queen | Królową |
+| Option `priestess` | A priestess | Kapłanką |
+| Option `shepherdess` | A shepherdess | Pasterką |
+| Option `nymph` (right) | A nymph | Nimfą |
+| Explanation | <ins>Flora</ins><sup>→ roman/flora</sup>, the goddess of flowers and spring, tells the poet that she was once a nymph called Chloris. | <ins>Flora</ins><sup>→ roman/flora</sup>, bogini kwiatów i wiosny, opowiada poecie, że była niegdyś nimfą imieniem Chloris. |
+| Question `fortuna-takes-off` | In a story that Smith's <em>Dictionary</em> retells from Plutarch, what does Fortuna take off when she enters Rome? | Co zdejmuje Fortuna, gdy wkracza do Rzymu w opowieści Plutarcha, którą powtarza <em>Słownik</em> Smitha? |
+| Words that name the source | Smith's Dictionary | Słownik Smitha |
+| Option `crown` | Her crown and veil | Koronę i welon |
+| Option `wings` (right) | Her wings and shoes | Skrzydła i buty |
+| Option `helmet` | Her helmet and armour | Hełm i zbroję |
+| Option `cloak` | Her cloak and girdle | Płaszcz i pas |
+| Explanation | <ins>Fortuna</ins><sup>→ roman/fortuna</sup> also throws away her globe, for she means to stay among the Romans for good. | <ins>Fortuna</ins><sup>→ roman/fortuna</sup> odrzuca też swoją kulę, ponieważ zamierza pozostać wśród Rzymian na zawsze. |
+| Question `liber-cymbals` | In Ovid's <em>Fasti</em>, which creatures does the clash of cymbals draw to Liber and his companions? | Jakie stworzenia przywabia w <em>Fasti</em> Owidiusza dźwięk cymbałów do Libera i jego towarzyszy? |
+| Words that name the source | In Ovid's Fasti | w Fasti Owidiusza |
+| Option `tigers` | Tigers | Tygrysy |
+| Option `snakes` | Snakes | Węże |
+| Option `bees` (right) | Bees | Pszczoły |
+| Option `goats` | Goats | Kozy |
+| Explanation | <ins>Liber</ins><sup>→ roman/liber</sup> shuts the bees up in a hollow tree and so discovers honey. | <ins>Liber</ins><sup>→ roman/liber</sup> zamyka pszczoły w dziupli drzewa i tak odkrywa miód. |
+| Question `quirinus-sabine-word` | In Ovid's <em>Fasti</em>, what is the meaning of the old Sabine word from which the name Quirinus may come? | Co w <em>Fasti</em> Owidiusza oznacza dawne słowo sabińskie, od którego może pochodzić imię Kwirynus? |
+| Words that name the source | In Ovid's Fasti | w Fasti Owidiusza |
+| Option `spear` (right) | A spear | Włócznię |
+| Option `shield` | A shield | Tarczę |
+| Option `star` | A star | Gwiazdę |
+| Option `hill` | A hill | Wzgórze |
+| Explanation | The word is <em>curis</em><sup>la</sup>; Ovid also gives two other explanations of the name of <ins>Quirinus</ins><sup>→ roman/quirinus</sup>, a warlike god. | Tym słowem jest <em>curis</em><sup>la</sup>; Owidiusz podaje też dwa inne wyjaśnienia imienia <ins>Kwirynusa</ins><sup>→ roman/quirinus</sup>, wojowniczego boga. |
+| Question `carmentis-ino` | In Ovid's <em>Fasti</em>, what does Carmentis foretell that her guest Ino will become? | Kim, jak przepowiada Karmenta w <em>Fasti</em> Owidiusza, będzie Ino, która przybywa do niej w gościnę? |
+| Words that name the source | In Ovid's Fasti | w Fasti Owidiusza |
+| Option `hearth` | A goddess of the hearth | Boginią ogniska domowego |
+| Option `moon` | A goddess of the moon | Boginią księżyca |
+| Option `grain` | A goddess of grain | Boginią zboża |
+| Option `sea` (right) | A goddess of the sea | Boginią morza |
+| Explanation | <ins>Carmentis</ins><sup>→ roman/carmentis</sup> says that Ino will be called Matuta, and that her son will have power over all harbours. | <ins>Karmenta</ins><sup>→ roman/carmentis</sup> mówi, że Ino będzie nazywana Matutą, a jej syn będzie miał władzę nad wszystkimi portami. |
+| Question `anna-feast-count` | What did people count at the feast of Anna Perenna when they prayed for as many years? | Co liczyli ludzie w święto Anny Perenny, gdy modlili się o tyle samo lat? |
+| Option `cakes` | Their country cakes | Swoje wiejskie placki |
+| Option `cups` (right) | Their cups of wine | Swoje kubki wina |
+| Option `songs` | Their songs | Swoje pieśni |
+| Option `tents` | Their tents | Swoje namioty |
+| Explanation | The common people drank on the grass near the Tiber at the merry feast of <ins>Anna Perenna</ins><sup>→ roman/anna-perenna</sup>, which was held in March. | Lud pił na trawie w pobliżu Tybru podczas wesołego święta <ins>Anny Perenny</ins><sup>→ roman/anna-perenna</sup>, które obchodzono w marcu. |
+| Question `faunus-spear` | In Virgil's <em>Aeneid</em>, where is the spear of Aeneas stuck fast when his enemy Turnus begs Faunus for pity? | Gdzie w <em>Eneidzie</em> Wergiliusza tkwi włócznia Eneasza, gdy jego wróg Turnus błaga Fauna o litość? |
+| Words that name the source | In Virgil's Aeneid | w Eneidzie Wergiliusza |
+| Option `pine` | In the trunk of a pine | W pniu sosny |
+| Option `gate` | In the gate of a temple | W bramie świątyni |
+| Option `shield` | In the shield of Turnus | W tarczy Turnusa |
+| Option `olive` (right) | In the root of a wild olive | W korzeniu dzikiej oliwki |
+| Explanation | The wild olive was sacred to <ins>Faunus</ins><sup>→ roman/faunus</sup>, and Aeneas cannot pull the spear out until <ins>Venus</ins><sup>→ roman/venus</sup> helps him. | Dzika oliwka była poświęcona <ins>Faunowi</ins><sup>→ roman/faunus</sup>, a Eneasz nie może wyrwać włóczni, dopóki nie pomoże mu <ins>Wenus</ins><sup>→ roman/venus</sup>. |
+| Question `flora-neglected` | In Ovid's <em>Fasti</em>, who has neglected Flora when she stops guarding the countryside? | Kto w <em>Fasti</em> Owidiusza zaniedbał Florę, zanim przestała ona strzec wiejskich okolic? |
+| Words that name the source | In Ovid's Fasti | w Fasti Owidiusza |
+| Option `priests` | The priests of Ceres | Kapłani Cerery |
+| Option `women` | The women of Rome | Kobiety z Rzymu |
+| Option `senate` (right) | The Roman senate | Rzymski senat |
+| Option `shepherds` | The shepherds of Latium | Pasterze z Lacjum |
+| Explanation | The flowers wither and the crops are spoilt; the senate then vows <ins>Flora</ins><sup>→ roman/flora</sup> a yearly festival if the year proves fruitful. | Kwiaty więdną, a zboża niszczeją; senat ślubuje wtedy <ins>Florze</ins><sup>→ roman/flora</sup> doroczne święto, jeśli rok okaże się urodzajny. |
 
 ## <a id="approval"></a>Approval
 
@@ -270,7 +371,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:roman` | `pl` | `sha256:f32b39a2c9ed80b66b71a17464fd4b3b6434953f3341a45421cecb2724e11a16` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:roman` | `pl` | `sha256:84f206e9fc74c678b3118883b8a240ce9165101a14444b163f27e4bab36e354d` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:roman pl` prints it from the content file.
 

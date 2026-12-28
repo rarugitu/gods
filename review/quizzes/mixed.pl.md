@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:d8c463814646056c6ec6a790fa4d6af0ef2205d0501f82c5a9618bbdfd5e0449`
+- **Fingerprint of the Polish text:** `sha256:1c32976ccf9eed44f3784a9e236a07cfc454f431dbf8d43968e202571f8f7d2a`
 
 ## <a id="contents"></a>Contents
 
@@ -135,6 +135,60 @@ Nothing on this sheet is marked for attention.
 | Option `hel` (right) | Hel | Hel |
 | Option `idun` | Idun | Idun |
 | Explanation | Elton explains that Proserpine is <ins>Hel</ins><sup>→ norse/hel</sup>. In Ovid, Proserpina, the daughter of <ins>Ceres</ins><sup>→ roman/ceres</sup>, is carried off by the ruler of the underworld. | Elton wyjaśnia, że Prozerpina to <ins>Hel</ins><sup>→ norse/hel</sup>. U Owidiusza Prozerpinę, córkę <ins>Cerery</ins><sup>→ roman/ceres</sup>, porywa władca świata podziemnego. |
+| Question `egyptian-athena` | Which Egyptian goddess of hunting and weaving do Greek writers call Athena? | Którą egipską boginię łowów i tkactwa greccy pisarze nazywają Ateną? |
+| Option `bastet` | Bastet | Bastet |
+| Option `hathor` | Hathor | Hathor |
+| Option `nephthys` | Nephthys | Neftydę |
+| Option `neith` (right) | Neith | Neit |
+| Explanation | Greek writers call <ins>Neith</ins><sup>→ egyptian/neith</sup> by the name of <ins>Athena</ins><sup>→ greek/athena</sup>, a goddess who delights in battles and in famous crafts. | Greccy pisarze nazywają <ins>Neit</ins><sup>→ egyptian/neith</sup> imieniem <ins>Ateny</ins><sup>→ greek/athena</sup>, bogini, która znajduje upodobanie w bitwach i słynnych rzemiosłach. |
+| Question `norse-physician` | The Roman Aesculapius is the god of healing. Which Norse goddess is the best physician? | Rzymski Eskulap jest bogiem uzdrawiania. Która nordycka bogini jest najlepszą lekarką? |
+| Option `gna` | Gna | Gna |
+| Option `eir` (right) | Eir | Eir |
+| Option `fulla` | Fulla | Fulla |
+| Option `syn` | Syn | Syn |
+| Explanation | Eir is one of the <ins>Asynjur</ins><sup>→ norse/asynjur</sup>, the goddesses of Asgard; <ins>Aesculapius</ins><sup>→ roman/aesculapius</sup> is a son of Apollo. | Eir jest jedną z <ins>Asyń</ins><sup>→ norse/asynjur</sup>, bogiń Asgardu; <ins>Eskulap</ins><sup>→ roman/aesculapius</sup> jest synem Apollina. |
+| Question `muses-and-aegirs-daughters` | There are as many Greek Muses as there are daughters of the Norse sea god Aegir. How many are they? | Greckich Muz jest tyle samo co córek nordyckiego boga morza Aegira. Ile ich jest? |
+| Option `five` | Five | Pięć |
+| Option `seven` | Seven | Siedem |
+| Option `nine` (right) | Nine | Dziewięć |
+| Option `twelve` | Twelve | Dwanaście |
+| Explanation | The <ins>Muses</ins><sup>→ greek/muses</sup> are nine sisters, and <ins>Aegir and Ran</ins><sup>→ norse/aegir-and-ran</sup> have nine daughters, whom the translator Bellows explains as the waves. | <ins>Muzy</ins><sup>→ greek/muses</sup> to dziewięć sióstr, a <ins>Aegir i Ran</ins><sup>→ norse/aegir-and-ran</sup> mają dziewięć córek, które tłumacz Bellows objaśnia jako fale. |
+| Question `greek-god-for-min` | With which of their own gods did the Greeks identify the Egyptian Min? | Z którym ze swoich bogów Grecy utożsamiali egipskiego Mina? |
+| Option `pan` (right) | Pan | Z Panem |
+| Option `hermes` | Hermes | Z Hermesem |
+| Option `ares` | Ares | Z Aresem |
+| Option `hephaestus` | Hephaestus | Z Hefajstosem |
+| Explanation | The scholar Müller writes that the Greeks identified <ins>Min</ins><sup>→ egyptian/min</sup> with <ins>Pan</ins><sup>→ greek/pan</sup>, their god of flocks and shepherds. | Uczony Müller pisze, że Grecy utożsamiali <ins>Mina</ins><sup>→ egyptian/min</sup> z <ins>Panem</ins><sup>→ greek/pan</sup>, swoim bogiem stad i pasterzy. |
+| Question `tears-of-eos` | The Norse Freyja weeps tears of red gold. What are the tears of the Greek Eos in Ovid's <em>Metamorphoses</em>? | Nordycka Freja płacze łzami z czerwonego złota. Czym są w <em>Metamorfozach</em> Owidiusza łzy greckiej Eos? |
+| Option `amber` | Amber | Bursztynem |
+| Option `pearls` | Pearls | Perłami |
+| Option `dew` (right) | Dew | Rosą |
+| Option `stars` | Stars | Gwiazdami |
+| Explanation | To this day <ins>Eos</ins><sup>→ greek/eos</sup>, the goddess of the dawn, weeps for her son Memnon, whom Achilles killed at Troy, and her tears fall as dew over the whole world. | Do dziś <ins>Eos</ins><sup>→ greek/eos</sup>, bogini świtu, opłakuje syna Memnona, którego pod Troją zabił Achilles, a jej łzy opadają jako rosa na cały świat. |
+| Question `swallowed-by-nut` | The Greek Cronos swallows his children. Who vanishes into the mouth of the Egyptian Nut in a myth that the scholar Budge reports? | Grecki Kronos połyka swoje dzieci. Kto w micie, który przytacza uczony Budge, znika w ustach egipskiej Nut? |
+| Option `moon` | The moon god | Bóg księżyca |
+| Option `sun` (right) | The sun god | Bóg słońca |
+| Option `earth` | The earth god | Bóg ziemi |
+| Option `air` | The air god | Bóg powietrza |
+| Explanation | The sun god passes through the body of <ins>Nut</ins><sup>→ egyptian/nut</sup> and is born again the next morning; <ins>Cronos</ins><sup>→ greek/cronos</sup> fears that his own son will overcome him. | Bóg słońca przechodzi przez ciało <ins>Nut</ins><sup>→ egyptian/nut</sup> i następnego ranka rodzi się na nowo; <ins>Kronos</ins><sup>→ greek/cronos</sup> boi się, że pokona go własny syn. |
+| Question `nut-and-cybele-in-greek` | Plutarch calls the Egyptian Nut by the name of a Greek goddess who was also identified with the Roman Cybele. Who is she? | Plutarch nazywa egipską Nut imieniem greckiej bogini, z którą utożsamiano też rzymską Kybele. Która to bogini? |
+| Option `hera` | Hera | Hera |
+| Option `demeter` | Demeter | Demeter |
+| Option `gaia` | Gaia | Gaja |
+| Option `rhea` (right) | Rhea | Rea |
+| Explanation | Rhea is the Greek name that Plutarch gives to <ins>Nut</ins><sup>→ egyptian/nut</sup>, and the Greek counterpart of <ins>Cybele</ins><sup>→ roman/cybele</sup>, whom the Romans fetch by ship from Phrygia. | Rea to greckie imię, które Plutarch nadaje <ins>Nut</ins><sup>→ egyptian/nut</sup>, i grecka odpowiedniczka <ins>Kybele</ins><sup>→ roman/cybele</sup>, którą Rzymianie sprowadzają okrętem z Frygii. |
+| Question `greek-goddess-for-buto` | The Egyptian goddess Wadjet is also called Buto. With which of their goddesses did the Greeks identify Buto, according to Smith's <em>Dictionary</em>? | Egipska bogini Wadżet nazywana jest także Buto. Z którą ze swoich bogiń według <em>Słownika</em> Smitha Grecy utożsamiali Buto? |
+| Option `leto` (right) | Leto | Z Leto |
+| Option `hestia` | Hestia | Z Hestią |
+| Option `artemis` | Artemis | Z Artemidą |
+| Option `persephone` | Persephone | Z Persefoną |
+| Explanation | Buto is the scholar Müller’s name for <ins>Wadjet</ins><sup>→ egyptian/two-ladies</sup>; <ins>Leto</ins><sup>→ greek/leto</sup> is the mother of Apollo and Artemis. | Buto to imię, którym uczony Müller nazywa <ins>Wadżet</ins><sup>→ egyptian/two-ladies</sup>; <ins>Leto</ins><sup>→ greek/leto</sup> jest matką Apollina i Artemidy. |
+| Question `islands-of-gefjon-and-helios` | The Norse Gefjon ploughs the land for the island of Seeland out of Sweden. How does the Greek Helios come by the island of Rhodes, according to Smith's <em>Dictionary</em>? | Nordycka Gefjon wyoruje ze Szwecji ziemię, z której powstaje wyspa Zelandia. Jak według <em>Słownika</em> Smitha grecki Helios wchodzi w posiadanie wyspy Rodos? |
+| Option `lot` | He draws it when the gods cast lots | Losuje ją, gdy bogowie ciągną losy |
+| Option `contest` | He wins it in a contest with Poseidon | Wygrywa ją w zawodach z Posejdonem |
+| Option `rises` (right) | He takes it when it rises from the sea | Bierze ją, gdy ta wyłania się z morza |
+| Option `cattle` | He trades it with Zeus for his cattle | Kupuje ją od Zeusa za swoje bydło |
+| Explanation | <ins>Helios</ins><sup>→ greek/helios</sup> is absent when the gods share out the earth, but then Rhodes rises from the sea, and Zeus lets him have it. The land that <ins>Gefjon</ins><sup>→ norse/gefjon</sup> ploughs out becomes a Danish island. | <ins>Helios</ins><sup>→ greek/helios</sup> jest nieobecny, gdy bogowie dzielą między siebie ziemię, ale potem z morza wyłania się Rodos, a Zeus pozwala mu wziąć tę wyspę. Ziemia, którą wyoruje <ins>Gefjon</ins><sup>→ norse/gefjon</sup>, staje się duńską wyspą. |
 
 ## <a id="approval"></a>Approval
 
@@ -148,7 +202,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:mixed` | `pl` | `sha256:d8c463814646056c6ec6a790fa4d6af0ef2205d0501f82c5a9618bbdfd5e0449` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:mixed` | `pl` | `sha256:1c32976ccf9eed44f3784a9e236a07cfc454f431dbf8d43968e202571f8f7d2a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:mixed pl` prints it from the content file.
 
