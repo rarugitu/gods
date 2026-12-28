@@ -616,6 +616,101 @@ test("a one-sided relation is not one with a birth from one parent alone", () =>
   assert.deepEqual(sources(2), [high.source]);
 });
 
+test("two versions that one page keeps apart are never one", () => {
+  // The Fates: of Night alone (Hesiod), or of Night and Erebus (Hyginus).
+  const all: Record<string, Entry[]> = {
+    d: [
+      { id: "p1", kind: "parent", to: "a", variant: "alone", cites: [high] },
+      { id: "p2", kind: "parent", to: "a", variant: "two", cites: [low] },
+      { id: "p3", kind: "parent", to: "b", variant: "two", cites: [low] },
+    ],
+    a: [
+      { kind: "consort", to: "b" },
+      {
+        kind: "child",
+        to: "d",
+        otherParent: "consort-b",
+        variant: "v",
+        cites: [low],
+      },
+    ],
+    b: [{ kind: "consort", to: "a" }],
+  };
+  inEveryOrder(all, ["a > d ~", "a+b > d ~"]);
+  for (const entries of orders(Object.entries(all))) {
+    const cited = familyFrom(Object.fromEntries(entries)).births.map(
+      ({ parents, cites }) =>
+        `${String(parents.length)}: ${cites.map(({ source }) => source).join(" ")}`,
+    );
+    assert.deepEqual(cited.sort(), [`1: ${high.source}`, `2: ${low.source}`]);
+  }
+});
+
+test("siblings have a parent in common though the link to it is cut", () => {
+  const family = familyFrom({
+    a: [
+      { kind: "parent", to: "c", cites: [high] },
+      { kind: "child", to: "b", otherParent: "unknown", cites: [low] },
+      { kind: "child", to: "s", otherParent: "unknown", cites: [high] },
+    ],
+    b: [
+      { kind: "parent", to: "a", cites: [low] },
+      { kind: "sibling", to: "s" },
+    ],
+    c: [{ kind: "parent", to: "b", cites: [high] }],
+    s: [
+      { kind: "parent", to: "a", cites: [high] },
+      { kind: "sibling", to: "b" },
+    ],
+  });
+  assert.equal(family.cuts.length, 1);
+  assert.equal(family.cuts[0]?.child, "testian/b");
+  assert.deepEqual(family.siblings, []);
+});
+
+test("the site keeps every version of a page apart, with its own sources", () => {
+  const site = loadContent(process.cwd());
+  const parent = site.relations.find((kind) => kind.otherParent)?.inverse;
+  let compared = 0;
+  for (const { id: pantheon } of site.pantheons) {
+    const pages = [...site.gods.values()].filter(
+      (page) => page.pantheon === pantheon,
+    );
+    const { births } = familyOf(site, pantheon, pages);
+    for (const page of pages) {
+      const versions = new Map<string, string[]>();
+      for (const entry of page.relatives ?? []) {
+        if (entry.kind !== parent || entry.variant === undefined) continue;
+        const key = refKey(entry.ref, pantheon) ?? "";
+        versions.set(entry.variant, [
+          ...(versions.get(entry.variant) ?? []),
+          key,
+        ]);
+      }
+      if (versions.size < 2) continue;
+      // Each in a birth of its own. Another page may name the second parent
+      // where this one names one alone.
+      const taken = new Set<unknown>();
+      for (const [variant, parents] of versions) {
+        const told = births.filter(
+          (birth) =>
+            birth.child === page.key &&
+            birth.version !== null &&
+            parents.every((key) => birth.parents.includes(key)),
+        );
+        const birth =
+          told.find((item) => item.parents.length === parents.length) ??
+          told[0];
+        assert.ok(birth !== undefined, `${page.key} ${variant}`);
+        assert.ok(!taken.has(birth), `${page.key} ${variant}: merged`);
+        taken.add(birth);
+        compared += 1;
+      }
+    }
+  }
+  assert.ok(compared >= 2, String(compared));
+});
+
 test("the page of another counts before the list of people", () => {
   const person = {
     name: { en: "d", pl: "d" },
@@ -698,20 +793,22 @@ test("the trees of the site show every relation of its pages, in its version", (
     };
     tree.roots.forEach(walk);
     // Two people may have one name (the sons of Odin and of Loki, both Vali).
-    assert.equal(new Set(links).size, links.length, pantheon);
-    const words = new Set(
-      [
-        ...tree.lines.map((item) => ({ item, status: "" })),
-        ...tree.versions.map((item) => ({ item, status: " ~" })),
-        ...tree.circles.map(({ line: item }) => ({ item, status: " cut" })),
-      ].flatMap(({ item, status }) =>
-        item.children.flatMap(({ name, note }) => {
-          assert.ok(note !== null, name);
-          return item.parents.map((parent) => `${parent} > ${name}${status}`);
-        }),
-      ),
+    // In the main version a link is drawn once. Two other versions may share a
+    // parent: the Fates are of Night alone, or of Night and Erebus.
+    const once = links.filter((link) => !link.endsWith(" ~"));
+    assert.equal(new Set(once).size, once.length, pantheon);
+    const inWords = [
+      ...tree.lines.map((item) => ({ item, status: "" })),
+      ...tree.versions.map((item) => ({ item, status: " ~" })),
+      ...tree.circles.map(({ line: item }) => ({ item, status: " cut" })),
+    ].flatMap(({ item, status }) =>
+      item.children.flatMap(({ name, note }) => {
+        assert.ok(note !== null, name);
+        return item.parents.map((parent) => `${parent} > ${name}${status}`);
+      }),
     );
-    assert.deepEqual([...words].sort(), [...links].sort(), pantheon);
+    assert.deepEqual([...inWords].sort(), [...links].sort(), pantheon);
+    const words = new Set(inWords);
 
     // A circle that is cut is one: every step of it is a birth of the main
     // version on some page, and it ends where it began.
