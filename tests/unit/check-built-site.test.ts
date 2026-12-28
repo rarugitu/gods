@@ -39,7 +39,7 @@ import {
 } from "../../tools/check/built-site.ts";
 import type { PublicCheckOptions } from "../../tools/check/built-site.ts";
 import { publicCheckOptions } from "../../tools/check/public-build.ts";
-import { allDocs, docByKey, loadContent } from "../../tools/lib/content.ts";
+import { allFiles, docByKey, loadContent } from "../../tools/lib/content.ts";
 import { servedBytes, servedImage } from "../../tools/lib/images.ts";
 import type { SearchEntry } from "../../tools/lib/search-index.ts";
 
@@ -277,7 +277,7 @@ test("addresses become files, and every build has its frame", () => {
 
 test("public is: approved in every language, the image too", async () => {
   assert.deepEqual(
-    allDocs(model)
+    allFiles(model)
       .filter((doc) => isPublic(model, doc))
       .map((doc) => doc.key),
     [

@@ -621,20 +621,15 @@ export type LoadedQuiz = QuizFile &
     statements: Record<string, QuizStatement>;
   };
 
-/**
- * The files the site knows: what its templates are handed, and what
- * `allDocs` lists. A quiz is none of them while the site has no page for it.
- */
-export type ContentDoc =
+/** Every content file: what `allFiles` lists and the tools and the site work on. */
+export type ContentFile =
   | LoadedGodPage
   | LoadedGlossaryEntry
   | LoadedImage
   | LoadedPlainPage
   | SourcesPage
-  | LoadedPeople;
-
-/** Every file that is checked, stamped and approved: what the tools work on. */
-export type ContentFile = ContentDoc | LoadedQuiz;
+  | LoadedPeople
+  | LoadedQuiz;
 
 // ---------------------------------------------------------------------------
 // Things that carry citations

@@ -31,6 +31,7 @@ const pantheons = here
   }));
 const browse = pageOfKind("browse", page.lang);
 const search = pageOfKind("search", page.lang);
+const quizzes = pageOfKind("quizzes", page.lang);
 const glossary = pageOfKind("glossary", page.lang);
 const sources = pageOfKind("sources", page.lang);
 const plain = here
@@ -90,6 +91,11 @@ const plain = here
         {search !== undefined && (
           <li>
             <a href={href(search.path)}>{texts.search.title}</a>
+          </li>
+        )}
+        {quizzes !== undefined && (
+          <li>
+            <a href={href(quizzes.path)}>{texts.quiz.title}</a>
           </li>
         )}
         {glossary !== undefined && (

@@ -25,21 +25,21 @@ import {
   visibility,
 } from "../../src/lib/visibility.ts";
 import {
-  allDocs,
+  allFiles,
   docByKey,
   isPublishable,
   loadContent,
   publicVisibility,
   resolveRef,
 } from "../../tools/lib/content.ts";
-import type { ContentDoc, ContentModel } from "../../tools/lib/content.ts";
+import type { ContentFile, ContentModel } from "../../tools/lib/content.ts";
 import type { BuildSettings, SiteState } from "../../tools/lib/site.ts";
 
 const FIXTURE = join(process.cwd(), "tests", "fixtures", "site-content");
 const OVERLAY = join(process.cwd(), "tests", "fixtures", "site-content-stale");
 
 const model = loadContent(FIXTURE);
-const doc = (key: string, from: ContentModel = model): ContentDoc => {
+const doc = (key: string, from: ContentModel = model): ContentFile => {
   const found = docByKey(from, key);
   assert.ok(found !== undefined, `the fixture has no ${key}`);
   assert.ok(found.fileType !== "quiz", "the site has no page for a quiz");
@@ -89,18 +89,18 @@ test("the fixture is sound", () => {
     model.languages.map((language) => language.code),
     ["en", "pl"],
   );
-  assert.equal(allDocs(model).length, 17);
+  assert.equal(allFiles(model).length, 17);
 });
 
 test("a file is ready when it is approved in every language, and its image too", () => {
   assert.deepEqual(
-    allDocs(model)
+    allFiles(model)
       .filter((item) => isReady(model, item))
       .map((item) => item.key),
     READY,
   );
   // The same answer as the loader's rule asked of every language.
-  for (const item of allDocs(model)) {
+  for (const item of allFiles(model)) {
     assert.equal(
       isReady(model, item),
       model.languages.every(({ code }) => isPublishable(model, item, code)),
@@ -144,7 +144,7 @@ test("what keeps a file back is named language by language", () => {
 
 test("before the release nothing is visible", () => {
   const isVisible = visibility(model, "coming-soon");
-  for (const item of allDocs(model)) {
+  for (const item of allFiles(model)) {
     for (const { code } of model.languages) {
       assert.equal(isVisible(item, code), false, item.key);
     }
@@ -155,7 +155,7 @@ test("before the release nothing is visible", () => {
 
 test("after the release exactly the ready files are visible, in every language", () => {
   const isVisible = visibility(model, "released");
-  for (const item of allDocs(model)) {
+  for (const item of allFiles(model)) {
     for (const { code } of model.languages) {
       assert.equal(isVisible(item, code), READY.includes(item.key), item.key);
     }
@@ -168,7 +168,7 @@ test("after the release exactly the ready files are visible, in every language",
 
 test("the draft build shows every file in the languages it is written in", () => {
   const isVisible = visibility(model, "draft");
-  for (const item of allDocs(model)) {
+  for (const item of allFiles(model)) {
     assert.equal(isVisible(item, "en"), true, item.key);
     assert.equal(
       isVisible(item, "pl"),

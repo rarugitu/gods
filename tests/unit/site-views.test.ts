@@ -22,7 +22,7 @@ import type { GodView, ViewOptions } from "../../src/lib/views.ts";
 import {
   ID_PATTERN,
   RESERVED_IDS,
-  allDocs,
+  allFiles,
   citationParts,
   citeLists,
   fingerprint,
@@ -80,7 +80,7 @@ function sentence(view: GodView, id: string): string {
 
 test("a citation in pieces is the loader's line, with its titles marked", () => {
   let seen = 0;
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     for (const list of citeLists(doc)) {
       for (const cite of list.cites) {
         for (const lang of ["en", "pl"]) {
@@ -541,7 +541,7 @@ test("a list shows of each god the original form, the domains and the smallest a
 });
 
 test("the table of drafts has every file with its state in each language", () => {
-  const rows = statusRows(model, "pl", allDocs(model), (doc) =>
+  const rows = statusRows(model, "pl", allFiles(model), (doc) =>
     pathOf(doc, "pl"),
   );
   assert.equal(rows.length, 17);

@@ -68,6 +68,9 @@ export const LIMITS = {
   sources: { ...SHARED, page: 10 * kB, fonts: WITHOUT_GREEK, images: 0 },
   // Before anything is chosen; then come the pages of the gods.
   compare: { ...SHARED, page: 10 * kB, fonts: WITHOUT_GREEK, images: 0 },
+  // Every question with its answer; the pictures come one by one.
+  quiz: { ...SHARED, page: 20 * kB, fonts: WITHOUT_GREEK, images: 0 },
+  quizzes: { ...SHARED, page: 5 * kB, fonts: WITHOUT_GREEK, images: 300 * kB },
   search: { ...SHARED, page: 5 * kB, fonts: WITHOUT_GREEK, images: 0 },
   start: { ...SHARED, page: 8 * kB, fonts: WITHOUT_GREEK, images: 0 },
   plain: { ...SHARED, page: 8 * kB, fonts: WITHOUT_GREEK, images: 0 },
@@ -102,6 +105,8 @@ const TYPE_OF_KIND: Readonly<Record<SitePage["kind"], PageType | null>> = {
   sources: "sources",
   browse: "list",
   compare: "compare",
+  quizzes: "quizzes",
+  quiz: "quiz",
   search: "search",
   // The table of the draft preview: no page of the site.
   status: null,

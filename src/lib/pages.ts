@@ -7,6 +7,7 @@
 
 import {
   GLOSSARY_SEGMENT,
+  QUIZ_SEGMENT,
   SOURCES_SEGMENT,
   introductionOf,
   pagesOfPantheon,
@@ -17,6 +18,7 @@ import type {
   LoadedGlossaryEntry,
   LoadedGodPage,
   LoadedPlainPage,
+  LoadedQuiz,
   Pantheon,
 } from "../../tools/lib/content.ts";
 import { COMPARE_SEGMENT } from "../../tools/lib/compare.ts";
@@ -63,6 +65,9 @@ export type SitePage =
   | (PageBase & { kind: "browse"; pages: LoadedGodPage[] })
   /** Two or three gods side by side, chosen from every pantheon. */
   | (PageBase & { kind: "compare"; pages: LoadedGodPage[] })
+  /** The page the quizzes start from, in the order of their pantheons. */
+  | (PageBase & { kind: "quizzes"; quizzes: LoadedQuiz[] })
+  | (PageBase & { kind: "quiz"; doc: LoadedQuiz })
   /** The search, in the pages of its language. */
   | (PageBase & { kind: "search" })
   /** The table of every file and its state. Draft build only. */
@@ -167,6 +172,28 @@ export function sitePages(model: ContentModel, state: SiteState): SitePage[] {
         kind: "sources",
         ...inLanguage(lang, `/${SOURCES_SEGMENT}/`),
         sources: model.sourcesPage,
+      });
+    }
+
+    const orderOf = (quiz: LoadedQuiz): number =>
+      model.pantheons.find((item) => item.id === quiz.pantheon)?.order ??
+      Number.MAX_SAFE_INTEGER;
+    const quizzes = [...model.quizzes.values()]
+      .filter((quiz) => isVisible(quiz, lang))
+      // A quiz across mythologies comes last.
+      .sort((a, b) => orderOf(a) - orderOf(b));
+    if (quizzes.length > 0) {
+      pages.push({
+        kind: "quizzes",
+        ...inLanguage(lang, `/${QUIZ_SEGMENT}/`),
+        quizzes,
+      });
+    }
+    for (const doc of quizzes) {
+      pages.push({
+        kind: "quiz",
+        ...inLanguage(lang, `/${QUIZ_SEGMENT}/${doc.id}/`),
+        doc,
       });
     }
 

@@ -21,6 +21,7 @@ import { dirname, join } from "node:path";
 
 import {
   GLOSSARY_SEGMENT,
+  QUIZ_SEGMENT,
   SOURCES_SEGMENT,
   allFiles,
   citeLists,
@@ -104,7 +105,8 @@ export interface ExpectedFiles {
  * birth or a union, the glossary when it has a public entry, the
  * list of all gods when there is a public one, Compare when there are two, the search with its index when
  * there is something to find, the page of the sources when the content has its
- * texts, and the images of public pages. Nothing else.
+ * texts, the page the quizzes start from when there is a public one, and the
+ * images of public pages. Nothing else.
  * The versions of the images are made anew here, not taken from the cache of
  * the build.
  */
@@ -119,6 +121,9 @@ export async function releasedFiles(
       if (!isPublic(model, doc)) continue;
       const path = pathOf(doc, code);
       if (path !== null) pages.add(fileOfPath(path));
+      if (doc.fileType === "quiz") {
+        pages.add(fileOfPath(`/${code}/${QUIZ_SEGMENT}/`));
+      }
       if (doc.fileType === "god-page") {
         pages.add(fileOfPath(`/${code}/${doc.pantheon}/`));
         pages.add(fileOfPath(`/${code}/${BROWSE_SEGMENT}/`));
@@ -704,6 +709,8 @@ export function publicSearchTexts(
     if (path === null || !isPublic(model, doc)) continue;
     if (doc.fileType === "plain-page" && doc.place === "home") continue;
     if (doc.fileType === "sources-page") continue;
+    // A question found by its words would come with its answer.
+    if (doc.fileType === "quiz") continue;
     found.set(path, {
       allowed: new Set([
         ...fixed,
@@ -911,6 +918,8 @@ export function checkOwnPages(
     // Compare prints the names and the sources that pair two gods.
     set(`${COMPARE_SEGMENT}/`, godsOf());
     set(`${SEARCH_SEGMENT}/`, []);
+    // The quizzes have the names of the mythologies.
+    set(`${QUIZ_SEGMENT}/`, []);
     // Whether this page may be there at all is the business of `checkFileSet`.
     set(`${SOURCES_SEGMENT}/`, [
       ...textsWithin(model.sources),

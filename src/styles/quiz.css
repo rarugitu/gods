@@ -1,0 +1,584 @@
+/*
+ * The quizzes. Part of design.css, and like it in no layer.
+ *
+ * A quiz is played on the wall of its mythology, one question at a time. The
+ * frame beside the question is empty until the answer is given; then the
+ * artwork is hung in it. What is right and what is wrong is said in words,
+ * with a tick or a cross; colour and lines only repeat it.
+ */
+
+/* The page they start from: a wall for each quiz. The whole panel is the
+   link. */
+.page .quiz-panels {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.page .quiz-panel {
+  position: relative;
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border-top: 3px solid var(--accent);
+  background: var(--color-wall);
+}
+
+.quiz-panel-art {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  height: 7rem;
+  margin-block: var(--space-2) var(--space-3);
+  padding-left: 0.375rem;
+}
+
+.quiz-panel-art img {
+  flex: 0 1 auto;
+  width: auto;
+  max-width: 30%;
+  height: auto;
+  max-height: 100%;
+  outline: 0.375rem solid #ffffff;
+}
+
+.quiz-panel-name {
+  font-family: var(--font-heading);
+  font-size: var(--text-story);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.quiz-panel-name a::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+/* A quiz: the wall runs the whole width of the window, as on a god's page. */
+.page.quiz {
+  gap: var(--space-3);
+  align-content: start;
+  max-width: none;
+  min-height: 80vh;
+  padding-block: var(--space-4) var(--space-6);
+  background: var(--color-wall);
+  box-shadow: 0 0 0 100vmax var(--color-wall);
+  clip-path: inset(0 -100vmax);
+}
+
+/* The name of the quiz is a label here: the question is the large text. */
+.page.quiz h1 {
+  font-size: var(--text-story);
+  color: var(--accent);
+}
+
+.quiz-room {
+  display: grid;
+  gap: var(--space-4);
+}
+
+/* Until the script has put a round in its place, the list is not shown; when
+   the script does not come, it shows after a moment. Without scripts it shows
+   at once. */
+@media (scripting: enabled) {
+  .quiz-room:not([data-ready]) {
+    animation: quiz-script-missing 0s 2s both;
+  }
+}
+
+@keyframes quiz-script-missing {
+  from {
+    max-height: 100vh;
+    overflow: hidden;
+    visibility: hidden;
+  }
+
+  to {
+    max-height: none;
+    overflow: visible;
+    visibility: visible;
+  }
+}
+
+.quiz-room :is(h2, h3)[tabindex]:focus {
+  outline: none;
+}
+
+.quiz-level,
+.quiz-source {
+  font-size: var(--text-small);
+}
+
+.quiz-question,
+.quiz-answer {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+}
+
+.quiz-answer {
+  gap: var(--space-2);
+  max-width: var(--measure);
+}
+
+.page .quiz-read {
+  padding: 0;
+  list-style: none;
+}
+
+.quiz-read a,
+.quiz-more a {
+  display: inline-block;
+  padding-block: 0.25rem;
+}
+
+.quiz-art {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: center;
+  text-align: center;
+}
+
+.quiz-art img {
+  display: block;
+  width: auto;
+  max-width: calc(100% - 1.5rem);
+  height: auto;
+  max-height: 16rem;
+  margin: 0.75rem;
+  outline: 0.75rem solid #ffffff;
+}
+
+.quiz-art figcaption {
+  display: grid;
+  font-size: var(--text-small);
+}
+
+.quiz-art-name {
+  font-family: var(--font-heading);
+  font-size: var(--text-story);
+  line-height: 1.2;
+}
+
+/* The whole list, for a page without its script. */
+.page .quiz-questions {
+  display: grid;
+  gap: var(--space-5);
+  max-width: var(--measure);
+}
+
+.page .quiz-questions > li {
+  margin: 0;
+}
+
+.quiz-questions h2 {
+  font-size: var(--text-story);
+}
+
+.quiz-questions .quiz-question {
+  display: list-item;
+}
+
+.quiz-questions .quiz-question > * + * {
+  margin-top: var(--space-2);
+}
+
+.quiz-questions summary {
+  padding-block: 0.25rem;
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.quiz-solution {
+  margin-block: var(--space-2);
+  font-weight: 700;
+}
+
+.quiz-questions .quiz-art {
+  justify-items: start;
+  margin-top: var(--space-2);
+  text-align: left;
+}
+
+/* A round. */
+.quiz-progress {
+  display: flex;
+  gap: 0.375rem;
+  max-width: 33rem;
+}
+
+.quiz-progress span {
+  flex: 1 1 0;
+  border-bottom: 4px solid color-mix(in srgb, var(--accent) 30%, #ffffff);
+}
+
+.quiz-progress :is([data-state="now"], [data-state="right"]) {
+  border-color: var(--accent);
+}
+
+.quiz-progress [data-state="wrong"] {
+  border-bottom: 4px dotted var(--accent);
+}
+
+.quiz-room > .quiz-question h2 {
+  max-width: 22em;
+  font-size: clamp(1.75rem, 1.35rem + 1.9vw, 2.75rem);
+  line-height: 1.18;
+}
+
+.quiz-room > .quiz-question .quiz-options {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.quiz-option {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  gap: 0 var(--space-2);
+  align-items: center;
+  min-height: 3.75rem;
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid transparent;
+  border-radius: 0;
+  background: #ffffff;
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--text-lead);
+  line-height: 1.3;
+  text-align: left;
+  overflow-wrap: inherit;
+  cursor: pointer;
+}
+
+.quiz-option:hover {
+  border-color: var(--accent);
+}
+
+.quiz-letter {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--accent);
+}
+
+.quiz-option .quiz-mark {
+  grid-column: 2;
+}
+
+.quiz-option[aria-disabled] {
+  cursor: default;
+}
+
+.quiz-option[data-state="right"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.quiz-option[data-state="right"] .quiz-letter {
+  color: inherit;
+}
+
+.quiz-option[data-state="wrong"] {
+  border: 2px dashed var(--accent);
+}
+
+.quiz-option[data-state="rest"] {
+  border-color: color-mix(in srgb, var(--accent) 25%, #ffffff);
+  background: none;
+}
+
+.quiz-mark {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+/* A tick and a cross, drawn with lines: the fonts of the site have none. */
+.quiz-mark::before {
+  flex: none;
+  content: "";
+}
+
+.quiz-right::before {
+  width: 0.4rem;
+  height: 0.7rem;
+  margin: 0 0.15rem;
+  border: solid currentcolor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(42deg);
+}
+
+.quiz-wrong::before {
+  width: 0.7rem;
+  height: 0.7rem;
+  background:
+    linear-gradient(
+      45deg,
+      transparent 44%,
+      currentcolor 44% 56%,
+      transparent 56%
+    ),
+    linear-gradient(
+      -45deg,
+      transparent 44%,
+      currentcolor 44% 56%,
+      transparent 56%
+    );
+}
+
+.page .quiz-verdict {
+  font-size: var(--text-part);
+  line-height: 1.1;
+}
+
+.quiz-next {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.quiz-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: var(--space-2) var(--space-4);
+  border: var(--line-thin) solid var(--accent);
+  border-radius: 0;
+  background: var(--accent);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.quiz-button:hover {
+  text-decoration: underline;
+}
+
+.quiz-button.quiz-second {
+  background: none;
+  color: var(--accent);
+}
+
+/* On a phone there is no empty frame: the artwork follows the answer. */
+.quiz-frame {
+  display: none;
+  place-items: center;
+  align-content: center;
+  text-align: center;
+}
+
+.quiz-frame[data-hung] {
+  display: grid;
+}
+
+/* The result. */
+.quiz-result {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.page .quiz-score {
+  line-height: 1;
+}
+
+.quiz-score span {
+  font-size: clamp(4.5rem, 3rem + 7vw, 8rem);
+  letter-spacing: -0.02em;
+}
+
+.quiz-score small {
+  display: block;
+  margin-top: var(--space-2);
+  font-family: var(--font-body);
+  font-size: var(--text-lead);
+  font-weight: 400;
+}
+
+.quiz-levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+}
+
+.quiz-levels dt {
+  font-size: var(--text-small);
+}
+
+.quiz-levels dd {
+  font-family: var(--font-heading);
+  font-size: var(--text-story);
+  line-height: 1.2;
+}
+
+.quiz-result > h3 {
+  margin-top: var(--space-3);
+}
+
+.page :is(.quiz-missed, .quiz-hall) {
+  display: grid;
+  padding: 0;
+  list-style: none;
+}
+
+.page :is(.quiz-missed, .quiz-hall) > li {
+  margin: 0;
+}
+
+.page .quiz-missed {
+  gap: var(--space-4) var(--space-6);
+}
+
+.quiz-missed > li {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-line);
+}
+
+.quiz-missed-question {
+  margin: 0;
+  font-weight: 600;
+}
+
+.page .quiz-hall {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 7.75rem), 1fr));
+  gap: var(--space-4) var(--space-3);
+}
+
+.quiz-hall-art {
+  display: grid;
+  aspect-ratio: 1;
+  place-items: end start;
+  margin-bottom: var(--space-2);
+  padding: 0.375rem;
+}
+
+.quiz-hall-art img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
+  min-height: 0;
+  outline: 0.375rem solid #ffffff;
+}
+
+.quiz-hall-name {
+  font-family: var(--font-heading);
+  font-size: var(--text-story);
+  line-height: 1.2;
+}
+
+.quiz-hall-name a {
+  display: inline-block;
+  min-width: 1.625rem;
+}
+
+.quiz-hall .ai-label {
+  font-size: var(--text-small);
+}
+
+@media (min-width: 40rem) {
+  .quiz-room > .quiz-question .quiz-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+
+  .page .quiz-missed {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page .quiz-hall {
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    gap: var(--space-5) var(--space-4);
+  }
+}
+
+@media (min-width: 48rem) {
+  .page .quiz-panels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  /* The last of an odd number has the row to itself. */
+  .quiz-panel:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 60rem) {
+  .quiz-room > .quiz-question {
+    grid-template-columns: minmax(0, 1fr) 23rem;
+    grid-template-rows: repeat(4, auto) 1fr;
+    column-gap: var(--space-6);
+  }
+
+  .quiz-room > .quiz-question > :not(.quiz-frame) {
+    grid-column: 1;
+  }
+
+  .quiz-room > .quiz-question h2 {
+    margin-block: var(--space-3);
+  }
+
+  .quiz-frame {
+    display: grid;
+    grid-row: 1 / span 5;
+    grid-column: 2;
+    align-self: start;
+    min-height: 29rem;
+    border: 0.75rem solid #ffffff;
+  }
+
+  .quiz-frame > p {
+    max-width: 14rem;
+  }
+
+  .quiz-frame[data-hung] {
+    border-color: transparent;
+  }
+
+  .quiz-frame .quiz-art img {
+    max-height: 25rem;
+  }
+}
+
+@media print {
+  .page.quiz {
+    background: none;
+    box-shadow: none;
+    clip-path: none;
+  }
+
+  .page .quiz-questions,
+  .quiz-room,
+  .quiz-result {
+    display: block;
+  }
+
+  .quiz-questions > li,
+  .quiz-missed > li,
+  .quiz-hall > li {
+    break-inside: avoid;
+  }
+
+  .page .quiz-questions > li + li,
+  .quiz-result > * + * {
+    margin-top: var(--space-3);
+  }
+
+  .quiz-next,
+  .quiz-more {
+    display: none;
+  }
+}

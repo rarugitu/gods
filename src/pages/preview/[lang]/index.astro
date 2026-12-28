@@ -8,7 +8,7 @@ import { textsFor } from "../../../lib/i18n-texts.ts";
 import type { SitePage } from "../../../lib/pages.ts";
 import { build, href, languageOf, languages } from "../../../lib/site.ts";
 import { statusRows } from "../../../lib/views.ts";
-import { allDocs, pathOf } from "../../../../tools/lib/content.ts";
+import { allFiles, pathOf } from "../../../../tools/lib/content.ts";
 
 export function getStaticPaths() {
   return pagesOfKind("status").map((page) => ({
@@ -24,7 +24,7 @@ interface Props {
 const { page } = Astro.props;
 const language = languageOf(page.lang);
 const texts = textsFor(language);
-const rows = statusRows(model, page.lang, allDocs(model), (doc) => {
+const rows = statusRows(model, page.lang, allFiles(model), (doc) => {
   // The page of a file in this language, when the preview has it. An entry
   // of the glossary is a place in the glossary's page.
   const path = pathOf(doc, page.lang);

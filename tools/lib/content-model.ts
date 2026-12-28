@@ -22,7 +22,6 @@ import type {
   LoadedImage,
   LoadedPeople,
   LoadedPlainPage,
-  ContentDoc,
   Judged,
   LoadedQuiz,
   PathSegment,
@@ -211,6 +210,8 @@ export class ContentError extends Error {
 export const GLOSSARY_SEGMENT = "glossary";
 /** The same of the page that lists the sources (tools/lib/sources-page.ts). */
 export const SOURCES_SEGMENT = "sources";
+/** The same of the page the quizzes start from; each has its page below it. */
+export const QUIZ_SEGMENT = "quiz";
 
 /**
  * Ids the layout uses in every page (src/layouts/Base.astro). A glossary
@@ -229,6 +230,7 @@ export const OWN_ADDRESSES: ReadonlyMap<string, string> = new Map([
   [SOURCES_SEGMENT, "the page of the sources"],
   [BROWSE_SEGMENT, "the list of all gods"],
   [SEARCH_SEGMENT, "the search"],
+  [QUIZ_SEGMENT, "the quizzes"],
 ]);
 
 export const DATA_DIR = "data";
@@ -298,11 +300,11 @@ export function docByKey(
 }
 
 /**
- * The files the site knows: pages, glossary entries, images, plain pages,
- * the Sources page and the people without a page. A tool that checks or
- * approves asks `allFiles`.
+ * Every content file of the model that is checked and approved: pages,
+ * glossary entries, images, plain pages, the Sources page, the people without
+ * a page and the quizzes.
  */
-export function allDocs(model: ContentModel): ContentDoc[] {
+export function allFiles(model: ContentModel): ContentFile[] {
   return [
     ...model.gods.values(),
     ...model.glossary.values(),
@@ -310,15 +312,8 @@ export function allDocs(model: ContentModel): ContentDoc[] {
     ...model.plainPages.values(),
     ...(model.sourcesPage === null ? [] : [model.sourcesPage]),
     ...(model.people === null ? [] : [model.people]),
+    ...model.quizzes.values(),
   ];
-}
-
-/**
- * Every content file of the model that is checked and approved: those of
- * `allDocs` and the quizzes, which the site has no page for yet.
- */
-export function allFiles(model: ContentModel): ContentFile[] {
-  return [...allDocs(model), ...model.quizzes.values()];
 }
 
 /**
@@ -375,8 +370,9 @@ export function missingLanguages(
  * The address of a file's page inside the site, without the site's address
  * prefix: `/<lang>/<pantheon>/<id>/` for a god or group page,
  * `/<lang>/glossary/#<id>` for a glossary entry, for the Sources page its
- * own address, and for a plain page the address of its place. Null for what has no address of its own (an image,
- * the "not found" page).
+ * own address, for a plain page the address of its place, and
+ * `/<lang>/quiz/<id>/` for a quiz. Null for what has no address of its own (an
+ * image, the people without a page, the "not found" page).
  */
 export function pathOf(doc: ContentFile, lang: string): string | null {
   switch (doc.fileType) {
@@ -393,8 +389,9 @@ export function pathOf(doc: ContentFile, lang: string): string | null {
       return `/${lang}/${SOURCES_SEGMENT}/`;
     case "image":
     case "people":
-    case "quiz": // the site has no page for it yet
       return null;
+    case "quiz":
+      return `/${lang}/${QUIZ_SEGMENT}/${doc.id}/`;
   }
 }
 
@@ -407,7 +404,7 @@ export interface ResolveOptions {
    * Whether a file may be linked to in a language it is written in. Default:
    * every file. The public build passes `publicVisibility(model)`.
    */
-  isVisible?: (doc: ContentDoc, lang: string) => boolean;
+  isVisible?: (doc: ContentFile, lang: string) => boolean;
 }
 
 export interface ResolvedLink {
@@ -423,7 +420,7 @@ export function targetDoc(
   model: ContentModel,
   target: RefTarget,
   pantheon?: string | null,
-): ContentDoc | undefined {
+): ContentFile | undefined {
   switch (target.kind) {
     case "page": {
       const home = target.pantheon ?? pantheon ?? null;

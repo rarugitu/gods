@@ -152,6 +152,45 @@ const InterfaceTextsSchema = z.strictObject({
     pairingsHint: text,
     pair: textWith("{first}", "{second}"),
   }),
+  /** The quizzes: the page they start from, and the page of each. */
+  quiz: z.strictObject({
+    title: text,
+    /** The heading of a quiz; the name of a mythology stands inside it. */
+    name: textWith("{name}"),
+    /** The name of the quiz that goes across the mythologies. */
+    mixed: text,
+    choose: text,
+    lead: text,
+    count: textWith("{count}"),
+    /** One word for each level (`QUIZ_LEVELS`). */
+    levels: z.strictObject({ easy: text, medium: text, hard: text }),
+    /** Without scripts, before the whole list of the questions. */
+    without: text,
+    /** Opens the answer in that list. */
+    answer: text,
+    source: text,
+    read: textWith("{name}"),
+    /** From here on: the words of the script. */
+    place: textWith("{number}", "{total}"),
+    /** In the empty frame, until the question is answered. */
+    frame: text,
+    right: text,
+    wrong: text,
+    rightAnswer: text,
+    yourAnswer: text,
+    next: text,
+    /** In the place of "next" on the last question. */
+    finish: text,
+    score: textWith("{right}", "{total}"),
+    /** After the score, in one sentence with it. */
+    scoreText: text,
+    byLevel: text,
+    again: text,
+    other: text,
+    /** Over the questions that went wrong. */
+    missed: text,
+    round: text,
+  }),
   /** The family tree of a pantheon. */
   family: z.strictObject({
     title: text,
@@ -260,11 +299,23 @@ const InterfaceTextsSchema = z.strictObject({
       "plain-page": text,
       "sources-page": text,
       people: text,
+      quiz: text,
     }),
   }),
 });
 
 export type InterfaceTexts = z.infer<typeof InterfaceTextsSchema>;
+
+/** The name of a mythology as it stands inside a phrase of its language. */
+export function insidePhrase(
+  { mythologyInside }: InterfaceTexts,
+  lang: string,
+  name: string,
+): string {
+  return mythologyInside === "lower"
+    ? name.slice(0, 1).toLocaleLowerCase(lang) + name.slice(1)
+    : name;
+}
 
 export class InterfaceTextsError extends Error {
   override name = "InterfaceTextsError";

@@ -58,9 +58,11 @@ const isStart = path === localizedPath(language, "/");
 const names = {
   browse: texts.browse.link,
   compare: texts.compare.title,
+  quizzes: texts.quiz.title,
   search: texts.search.title,
 };
-const menu = (["browse", "compare", "search"] as const).flatMap((kind) => {
+const KINDS = ["browse", "compare", "quizzes", "search"] as const;
+const menu = KINDS.flatMap((kind) => {
   const page =
     versions === undefined ? undefined : pageOfKind(kind, language.code);
   return page === undefined
