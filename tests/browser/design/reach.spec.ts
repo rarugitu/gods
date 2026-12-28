@@ -208,6 +208,20 @@ test("a title in another language carries it in the notes", async ({
   }
   await open(page, "en/greek/zeus/", 1280);
   await expect(page.locator(".notes [lang=en]")).toHaveCount(0);
+
+  // With a volume or a translator after it, the title alone is marked.
+  for (const [path, title, rest] of [
+    ["pl/egyptian/family-tree/", "The Gods of the Egyptians", ", t. 1"],
+    ["pl/compare/", "Legends of the Gods", " (Budge)"],
+  ] as const) {
+    await open(page, path, 1280);
+    const cites = page.locator("cite", { hasText: `${title}${rest}` });
+    expect(await cites.count()).toBeGreaterThan(0);
+    for (const cite of await cites.all()) {
+      await expect(cite).toHaveText(`${title}${rest}`);
+      await expect(cite.locator("[lang=en]")).toHaveText(title);
+    }
+  }
 });
 
 test("a citation names its passage in the language of the page", async ({

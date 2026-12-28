@@ -441,6 +441,14 @@ test("two gods of one name are told apart", async ({ page }) => {
     "Apollo (Greek mythology)",
     "Apollo (Roman mythology)",
   ]);
+  // Their two links have one name: the list item says which is which.
+  const heads = comparison(page)
+    .getByRole("listitem")
+    .filter({ has: page.getByRole("link", { name: "Apollo", exact: true }) })
+    .filter({ has: page.getByRole("img") });
+  await expect(heads).toHaveCount(2);
+  await expect(heads.nth(0)).toContainText("Greek mythology");
+  await expect(heads.nth(1)).toContainText("Roman mythology");
 });
 
 test("the page of a god leads here with the god chosen", async ({ page }) => {

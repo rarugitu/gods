@@ -15,7 +15,7 @@
 //   [data-comparison]      the comparison, with its words in `data-`
 //     [data-title]         the names
 //     [data-pairings]      which sources pair these gods, or that none does
-//     [data-heads]         the gods: picture, name, mythology
+//     [data-heads]         the list of the gods: picture, name, mythology
 //     [data-row=<part>]    a row; [data-cells] in it takes a cell for each god
 //       data-whole         the part of a page that says, for this row too,
 //                          that nothing is known
@@ -138,7 +138,9 @@ function start(form) {
   const partOf = (god, name) => god.root.querySelector(`[data-part="${name}"]`);
 
   const headOf = (god) => {
-    const head = element("div", "compare-head");
+    // An item of a list: two gods of one name are told apart by what stands
+    // in the item with the link.
+    const head = element("li", "compare-head");
     head.dataset.accent = god.accent;
     const art = element("div", "god-card-art");
     const image = god.root.querySelector(".god .image img");
