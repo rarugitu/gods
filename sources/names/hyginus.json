@@ -4,7 +4,7 @@
   "languages": [
     "la"
   ],
-  "note": "Latin. Schmidt prints I for J and distinguishes u and v: Iuppiter or Iupiter, Iovis (also as a nominative: \"at Iovis ob id fecit\"), Iovi, Iovem, Iove; Iuno, Iunonis; Neptunus, Ceres, Minerva, Apollo, Diana, Mars, Venus, Vulcanus, Mercurius, Vesta, Saturnus; Liber or Liber pater for Dionysus; Pluto or Pluton, once Orcus, for Hades (checked against the image of scan p. 80). The stored text is a Google scan read by a recognition that takes a capital I for a small l almost everywhere: \"lovis\", \"love\", \"lupiter\", \"luno\", \"lunonis\"; it reads ll as U (\"ApoUinis\"), u as n (\"Inno\" for Iuno) and a final s as B in the index (\"NeptunuB\"). Where the correct spelling never stands in the stored text, the damaged spelling is the recorded form, flagged ocr (\"lovem\", \"lupiter\", \"luno\"); the other damaged spellings are listed as recognition errors of the correct form. All of them were read in context and count as sure hits. Hyginus tells Greek myths with the Latin names, so one printed name serves the Roman god and the Greek one: the forms are listed under the Roman god and each Greek god points there (\"see\"). Liber and Pluto have no Roman page and are listed under greek/dionysus and greek/hades. Greek names in Latin letters are rare (Dionysus twice, Hermes once in the apparatus); Greek words in Greek script are noise in the stored text and are not searched. The critical apparatus stands at the foot of every text page and cannot be separated by page ranges: hits in the last lines of a page (manuscript readings such as \"iouis F\", conjectures, parallels) are the editor speaking, not Hyginus. Square brackets and upright strokes in the text mark what the editor deletes or adds. Printed page + 62 = scan page; the index of names cites printed page and line.",
+  "note": "Latin. Schmidt prints I for J and distinguishes u and v: Iuppiter or Iupiter, Iovis (also as a nominative: \"at Iovis ob id fecit\"), Iovi, Iovem, Iove; Iuno, Iunonis; Neptunus, Ceres, Minerva, Apollo, Diana, Mars, Venus, Vulcanus, Mercurius, Vesta, Saturnus; Liber or Liber pater for Dionysus; Pluto or Pluton, once Orcus, for Hades (checked against the image of scan p. 80). The stored text is a Google scan read by a recognition that takes a capital I for a small l almost everywhere: \"lovis\", \"love\", \"lupiter\", \"luno\", \"lunonis\"; it reads ll as U (\"ApoUinis\"), u as n (\"Inno\" for Iuno) and a final s as B in the index (\"NeptunuB\"). Where the correct spelling never stands in the stored text, the damaged spelling is the recorded form, flagged ocr (\"lovem\", \"lupiter\", \"luno\"); the other damaged spellings are listed as recognition errors of the correct form. All of them were read in context and count as sure hits. Hyginus tells Greek myths with the Latin names, so one printed name serves the Roman god and the Greek one: the forms are listed under the Roman god and each Greek god points there (\"see\"). Liber and Pluto are listed under greek/dionysus and greek/hades; roman/liber points to greek/dionysus. Names that serve only one page of the site (Proserpina, Terra, Sol, Aurora, Latona, the Parcae, the Furiae) stand under the Greek god. Greek names in Latin letters are rare (Dionysus twice, Hermes once in the apparatus); Greek words in Greek script are noise in the stored text and are not searched. The critical apparatus stands at the foot of every text page and cannot be separated by page ranges: hits in the last lines of a page (manuscript readings such as \"iouis F\", conjectures, parallels) are the editor speaking, not Hyginus. Square brackets and upright strokes in the text mark what the editor deletes or adds. Printed page + 62 = scan page; the index of names cites printed page and line.",
   "volumes": [
     {
       "id": "hyginus",
@@ -933,6 +933,873 @@
         "confirmed": 19,
         "note": "All nineteen hits were read, not a draw: the genealogies (scan pp. 72 and 73, three), chapter CXXXVIII (scan p. 78), chapter CXXXIX with \"Sa- / turnus\" over a line end and the Latin of Dositheus in the apparatus (scan p. 79, four), chapter CL and a conjecture below it (scan p. 87), the Horae (scan p. 98), \"ipse Saturno fecerat\" (scan p. 121), the judgment in chapter CCXX with its apparatus (scan p. 192, three), \"templum Saturni\" (scan p. 207), Chiron \"Saturni filius\" (scan p. 212), and the two index lines."
       }
+    },
+    "greek/persephone": {
+      "forms": [
+        {
+          "stem": "Proserpin",
+          "endings": [
+            "a",
+            "ae",
+            "am"
+          ],
+          "note": "The only name of the goddess in the book; no word beginning Perseph… or Persepo… stands in it."
+        }
+      ],
+      "ocr": {
+        "Froserpinae": "Proserpinae",
+        "Proserpinal": "Proserpina"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 82,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Proserpina\" as chapter CXLVI; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 20,20 under \"Proserpina\": Pluton carries her off from Aetna."
+        },
+        {
+          "volume": "hyginus",
+          "page": 84,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 22,11 under \"Proserpina\": chapter CXLI, the Sirens, who did not help her."
+        },
+        {
+          "volume": "hyginus",
+          "page": 143,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 81,6 under \"Proserpina\": Theseus and Pirithous ask Pluto for her."
+        }
+      ]
+    },
+    "greek/cronos": {
+      "see": "roman/saturn",
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 79,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Curetes\" as chapter CXXXIX: he has cast down his sons and swallows the stone. The Latin name stands for the Greek god throughout; no Greek form of the name is printed in Latin letters."
+        }
+      ]
+    },
+    "greek/gaia": {
+      "forms": [
+        {
+          "form": "Terra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Also the land or the earth: \"Terra\" with a capital is the goddess in the genealogies (\"Ex Aethere et Terra\", scan p. 71), in chapter CCIII (Daphne, scan p. 190) and in \"Terrae filius\". With a small letter (\"in terra\", \"terram\") it is the ground and is not matched."
+        },
+        {
+          "form": "Terrae",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Genitive: Python (scan p. 79), Tityus (p. 121), Antaeus (p. 127) and Cecrops (p. 134) are \"Terrae filius\"."
+        },
+        {
+          "form": "Tellus",
+          "note": "Once (scan p. 192), in the dispute of Cura and Iovis over man; and the index."
+        }
+      ],
+      "ocr": {
+        "TelluB": "Tellus"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 71,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 9,17 and 9,18 under \"Terra\": the genealogies."
+        },
+        {
+          "volume": "hyginus",
+          "page": 190,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Daphne\" as chapter CCIII; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 128,13 under \"Terra\": she takes Daphne in."
+        },
+        {
+          "volume": "hyginus",
+          "page": 192,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 130,6 under \"Tellus\", as a headword of its own: chapter CCXX, Cura."
+        }
+      ]
+    },
+    "greek/prometheus": {
+      "forms": [
+        {
+          "stem": "Prometh",
+          "endings": [
+            "eus",
+            "ei",
+            "eo",
+            "eum"
+          ],
+          "note": "In chapter XXXI (scan p. 127) \"Aethonem aquilam quae Prometheo cor exedebat\"."
+        }
+      ],
+      "ocr": {
+        "PrometheuB": "Prometheus",
+        "Prometheusl": "Prometheus"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 85,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Prometheus\" as chapter CXLIV; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 23,1 and 23,7 under \"Prometheus\": he shapes men, brings the fire and is bound."
+        },
+        {
+          "volume": "hyginus",
+          "page": 121,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 59,8 under \"Prometheus\": chapter LIV, Thetis."
+        }
+      ]
+    },
+    "greek/helios": {
+      "forms": [
+        {
+          "form": "Sol",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god and the sun in the sky under one word: the sun in \"quo Sol non accederet\" (scan p. 80). Written small (\"sole cera calefacta\", \"sol\") it is the sun and is not matched."
+        },
+        {
+          "stem": "Sol",
+          "endings": [
+            "is",
+            "i",
+            "em",
+            "e"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Most often \"Solis filius\" or \"filia\" (Aeeta, Circe, Pasiphae, Perses). Not a person in \"Solis cursum\" (scan p. 191, though the god answers in the next line) and \"Rhodi signum Solis\" is his statue (scan p. 193)."
+        }
+      ],
+      "ocr": {
+        "Solll": "Sol"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 75,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Solis filii\" as chapter CLVI: the list of his children."
+        },
+        {
+          "volume": "hyginus",
+          "page": 98,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"equorum Solis et Horarum nomina\" as chapter CLXXXIII: his horses."
+        },
+        {
+          "volume": "hyginus",
+          "page": 84,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 22,4 under \"Sol\": he tells Vulcanus of Mars and Venus."
+        }
+      ]
+    },
+    "greek/thetis": {
+      "forms": [
+        {
+          "form": "Thetis"
+        },
+        {
+          "stem": "Thetid",
+          "endings": [
+            "i",
+            "e",
+            "is"
+          ]
+        }
+      ],
+      "ocr": {
+        "Tbetidis": "Thetidis"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 121,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Thetis\" as chapter LIV; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 59,7 under \"Thetis\": the son who will be stronger than his father."
+        },
+        {
+          "volume": "hyginus",
+          "page": 151,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 89,11 under \"Thetis\": chapter XCVI, she hides Achilles on Scyros."
+        },
+        {
+          "volume": "hyginus",
+          "page": 159,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 97,7 under \"Thetis\": the arms from Vulcanus."
+        }
+      ]
+    },
+    "greek/muses": {
+      "forms": [
+        {
+          "stem": "Mus",
+          "endings": [
+            "ae",
+            "as",
+            "is"
+          ],
+          "note": "The Muses as a group, and \"Musae\" as the genitive of one of them (\"Calliopes Musae filius\"). \"Musice\" (scan p. 98) is one of the Horae and is not matched. \"Musis\" stands only in the apparatus (scan p. 195, a conjecture)."
+        },
+        {
+          "form": "Musanim",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Musarum\" (scan p. 194: Crotus, \"conlactius Musarum\"); the correct spelling never stands in the stored text."
+        },
+        {
+          "form": "musa",
+          "case": "initial",
+          "note": "Of one Muse, with a small letter: \"ex Urania musa\" (scan p. 77)."
+        },
+        {
+          "form": "musae",
+          "note": "With a small letter: \"Melpomenes musae\" (scan p. 170)."
+        },
+        {
+          "form": "Calliopes",
+          "note": "Mother of Orpheus (scan p. 106)."
+        },
+        {
+          "form": "Calliope",
+          "note": "Only in the index."
+        },
+        {
+          "form": "Melpomene",
+          "note": "Mother of the Sirens by Achelous (scan p. 74)."
+        },
+        {
+          "form": "Melpomenes"
+        },
+        {
+          "form": "Urania",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muse, mother of Linus, on scan p. 77; on scan p. 99 the name of a dog in the list of the hounds of Actaeon. The index puts both places under one headword."
+        }
+      ],
+      "ocr": {
+        "Mueae": "Musae"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 74,
+          "how": "The genealogies, read whole: \"Ex Iove et Moneta Musae\" (stored \"love\")."
+        },
+        {
+          "volume": "hyginus",
+          "page": 81,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Marsyas\" as chapter CLXV: the Muses are judges of the contest."
+        },
+        {
+          "volume": "hyginus",
+          "page": 106,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 44,10 under \"Calliope\": Orpheus, her son."
+        }
+      ],
+      "note": "Not the Muses and not recorded: \"Erato\", a nymph of Dodona (scan p. 97) and, as \"Erate\", a daughter of Danaus (scan p. 96); \"Polyhymno\", a nymph of Dodona (scan p. 97); \"Thalia\", a Nereid (scan p. 72). Clio, Euterpe and Terpsichore are not named. The mother of the Muses is Moneta (scan p. 74); see greek/titans."
+    },
+    "greek/leto": {
+      "forms": [
+        {
+          "stem": "Laton",
+          "endings": [
+            "a",
+            "ae",
+            "am"
+          ]
+        }
+      ],
+      "ocr": {
+        "Latonal": "Latona"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 80,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Python\" as chapter CXL; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 18,1 under \"Latona\": the birth on Delos."
+        },
+        {
+          "volume": "hyginus",
+          "page": 104,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Niobe\" as chapter IX; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 42,12 under \"Latona\": Niobe sets her children above hers."
+        },
+        {
+          "volume": "hyginus",
+          "page": 121,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 59,5 and 59,16 under \"Latona\": chapters LIII and LV, Tityus."
+        }
+      ]
+    },
+    "greek/eos": {
+      "forms": [
+        {
+          "stem": "Auror",
+          "endings": [
+            "a",
+            "ae"
+          ],
+          "note": "\"Eous\" (scan p. 98) is a horse of the Sun and is not matched."
+        },
+        {
+          "form": "Àuroram",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Auroram\" (scan p. 183); the correct spelling never stands in the stored text."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 182,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Procris\" as chapter CLXXXIX; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 120,6 under \"Aurora\": she loves Cephalus."
+        },
+        {
+          "volume": "hyginus",
+          "page": 207,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 146,16 under \"Aurora\" (the page is printed 145, the index errs by one): Cephalus and Tithonus."
+        }
+      ]
+    },
+    "greek/titans": {
+      "forms": [
+        {
+          "form": "Titanes",
+          "note": "In the genealogies (scan p. 71) and \"Liber … quem Titanes carpserunt\" (scan p. 75)."
+        },
+        {
+          "form": "Titanosque",
+          "note": "Scan p. 87: Iuno urges the Titans against Iovis."
+        },
+        {
+          "form": "Titani",
+          "note": "Only in the preface, the apparatus and the index: the index has a second headword \"Titani 20,12. 25,6\"."
+        },
+        {
+          "form": "Titanibus",
+          "note": "Only in the preface (scan p. 43): \"de Libero a Titanibus discerpto\"."
+        },
+        {
+          "form": "Titanis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Ablative plural on scan p. 82 (\"a Titanis est distractus\"); on scan p. 120 the genitive of one Titan, the father of Asterie, whose name is lost or was never there."
+        },
+        {
+          "form": "Titan",
+          "note": "Only in the index, for the Titan of scan p. 120."
+        },
+        {
+          "form": "Titanomachia",
+          "note": "The title of chapter CL."
+        },
+        {
+          "stem": "Ocean",
+          "endings": [
+            "us",
+            "i",
+            "o",
+            "um"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan in the genealogies (scan pp. 72, 73) and as father (\"Oceani filia\"); \"in Oceanum occidere\" (scan p. 92) is also the water in which stars set."
+        },
+        {
+          "form": "Tethys"
+        },
+        {
+          "form": "Tethye",
+          "note": "Ablative (scan p. 73)."
+        },
+        {
+          "form": "Hyperion",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan on scan p. 72. On scan p. 148 a son of Priam in the list of his sons is stored \"Hyperi o n\" and does not match; the index has him under the same headword (86,25)."
+        },
+        {
+          "form": "Hyperione"
+        },
+        {
+          "form": "lapetus",
+          "flags": [
+            "ocr",
+            "ambiguous"
+          ],
+          "note": "\"Iapetus\"; the correct spelling with a capital I never stands in the stored text. Once the Titan (scan p. 72, line 4) and once a Giant in the list below it (line 12)."
+        },
+        {
+          "form": "lapeto",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Iapeto\" (scan p. 73)."
+        },
+        {
+          "form": "lapeti",
+          "flags": [
+            "ocr",
+            "ambiguous"
+          ],
+          "note": "\"Iapeti\": father of Prometheus (scan p. 85); on scan p. 91 the father of Dryas in the list of the Calydonian hunt."
+        },
+        {
+          "form": "Themis",
+          "note": "Stored so in the index; in the text \"Tbemis\" (scan p. 72), where the editor supplied the name."
+        },
+        {
+          "form": "Themide"
+        },
+        {
+          "form": "Tbemidis",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Themidis\" (scan p. 98: \"Tbe-\" / \"midis\"); the correct spelling never stands in the stored text."
+        },
+        {
+          "form": "Thia",
+          "note": "In the text on scan p. 73; on scan p. 72 stored \"Tliia\". On scan p. 184 a word of the apparatus."
+        },
+        {
+          "form": "Phoebe",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titaness on scan pp. 72 and 73, wife of Polus and mother of Latona and Asterie. Elsewhere a daughter of the Sun (scan pp. 75 and 89) or of Leucippus (scan p. 143)."
+        },
+        {
+          "form": "Polus",
+          "flags": [
+            "unsure"
+          ],
+          "note": "The book has Polus where others have Coeus: it stands in the list of the Titans (scan p. 72), is the husband of Phoebe and the father of Latona (scan p. 73). That he is Coeus is not said."
+        },
+        {
+          "form": "Moneta",
+          "flags": [
+            "unsure"
+          ],
+          "note": "In the list of the Titans (scan p. 72) and as mother of the Muses by Iovis (scan p. 74). That she is Mnemosyne is not said: \"Mnemosyne\" is a daughter of Iovis and Clymene in the line after."
+        },
+        {
+          "form": "Mnemosyne",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Once (scan p. 74), as a daughter of Iovis and Clymene, not in the list of the Titans; and the index."
+        },
+        {
+          "stem": "Dione",
+          "endings": [
+            "",
+            "s"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the list of the Titans (scan p. 72) and mother of Venus (scan p. 74); on scan pp. 104, 144 and 145 a daughter of Atlas, mother of Pelops and Niobe."
+        },
+        {
+          "form": "Ops",
+          "note": "In the list of the Titans beside Saturnus (scan p. 72), his wife; the name the book has for the mother of Iovis. \"Rhea\" stands nowhere."
+        },
+        {
+          "form": "Ope",
+          "note": "Ablative (scan p. 73)."
+        },
+        {
+          "form": "Opis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Nominative and genitive: the mother of Iovis on scan p. 79; a Nereid on scan p. 72, the mother of Eurypylus on scan p. 152."
+        },
+        {
+          "form": "IGrìus",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"|Crius\" (scan p. 72), supplied by the editor."
+        },
+        {
+          "form": "Crio",
+          "note": "Only in the apparatus of scan p. 73."
+        }
+      ],
+      "ocr": {
+        "Titanomachial": "Titanomachia",
+        "OceanuB": "Oceanus",
+        "lapetuB": "lapetus",
+        "Tbemis": "Themis",
+        "Tliia": "Thia"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 72,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 10,2 under \"Oceanus\" and \"Tethys\", 10,3 under \"Ops\" and \"Polus\": the list of the Titans."
+        },
+        {
+          "volume": "hyginus",
+          "page": 87,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Titanomachia\" as chapter CL; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 25,6 under \"Titani\"."
+        },
+        {
+          "volume": "hyginus",
+          "page": 74,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 12,6 under \"Themis\" and 12,7 under \"Moneta\": the Horae and the Muses."
+        }
+      ],
+      "note": "Cronos has a page of his own: the book calls him Saturnus (roman/saturn). Coeus as a Titan is not named: \"Coeus\" (stored \"Goeus\") is one of the Giants (scan p. 72; index \"CoeuB 10,7\"), and \"Coei\" (scan p. 120) is a conjecture in the apparatus. \"Titanidae\" (scan p. 98) are the Horae. Atlas, leader of the Titans in chapter CL, is not recorded."
+    },
+    "greek/pan": {
+      "forms": [
+        {
+          "form": "Pan"
+        },
+        {
+          "form": "Panis"
+        },
+        {
+          "form": "Pane",
+          "note": "Twice on scan p. 184: \"vel Pane fistula\", words that the editor holds to be added, and his note on them."
+        },
+        {
+          "form": "Aegipan",
+          "flags": [
+            "unsure"
+          ],
+          "note": "A son of Iovis by a goat (scan p. 75), a different figure in the lists of the book: \"Pan\" is the son of Mercurius and Penelope (scan p. 194). That the two are one is not said."
+        },
+        {
+          "form": "Aegipani",
+          "flags": [
+            "unsure"
+          ],
+          "note": "Only in the preface (scan p. 43)."
+        },
+        {
+          "form": "Aegipana",
+          "flags": [
+            "unsure"
+          ],
+          "note": "Only in the preface (scan p. 43)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 187,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Pan\" as chapter CXCVI; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 125,17 under \"Pan\": the gods flee from Typhon in the shapes of beasts."
+        },
+        {
+          "volume": "hyginus",
+          "page": 212,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 160,25 under \"Pan\" (printed so for 150,25): he invents the pipe."
+        }
+      ]
+    },
+    "greek/hecate": {
+      "absent": true,
+      "searched": [
+        "Hecat",
+        "Trivi"
+      ],
+      "otherWords": [
+        {
+          "word": "Hecateae",
+          "note": "In the preface (scan p. 33): the title of the lost chapter CCX, which the editor thinks corrupt."
+        },
+        {
+          "word": "Hecatea",
+          "note": "The title of the lost chapter CCX in the list of chapters (scan p. 67) and in the index (5,210)."
+        },
+        {
+          "word": "HecateaC",
+          "note": "The same title (scan p. 52: \"Hecatea(?)\")."
+        },
+        {
+          "word": "Hecato",
+          "note": "\"Hecaton\", in the apparatus or a list (scan p. 73)."
+        },
+        {
+          "word": "Hecaton",
+          "note": "The father of Calyce (index: 14,6)."
+        },
+        {
+          "word": "Hecatonis",
+          "note": "\"Calyce Hecatonis filia\" (scan p. 76)."
+        }
+      ],
+      "note": "The goddess is not named. Diana is not called Trivia; in chapter CCLXI (scan p. 207) she is called Lucifera and Fascelis."
+    },
+    "greek/fates": {
+      "forms": [
+        {
+          "form": "Parcae"
+        },
+        {
+          "form": "Parcis",
+          "note": "Only in the editor's note of scan p. 215."
+        },
+        {
+          "form": "Parcarum",
+          "case": "initial",
+          "note": "Also with a small letter (\"memor parcarum praecepti\", scan p. 91)."
+        },
+        {
+          "form": "Clotho"
+        },
+        {
+          "form": "Lachesis"
+        },
+        {
+          "form": "Atropos",
+          "note": "The Fate everywhere; \"Atbopob\" (scan p. 119) is a reading of the manuscript and is not matched."
+        }
+      ],
+      "ocr": {
+        "Glotho": "Clotho",
+        "Lachesù": "Lachesis",
+        "ParcaetreB": "Parcae"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 71,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 9,8 under \"Parcae tres\" and 9,9 under \"Clotho\", \"Lachesis\" and \"Atropos\": the children of Night and Erebus."
+        },
+        {
+          "volume": "hyginus",
+          "page": 89,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Althaea\" as chapter CLXXI; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 27,21 under \"Parcae\": they sing the fate of Meleager."
+        },
+        {
+          "volume": "hyginus",
+          "page": 214,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Rerum inventores primi\" as chapter CCLXXVII; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 152,22 under \"Parcae\": they find seven letters."
+        }
+      ],
+      "note": "\"Fatum\" and \"fata\" (scan pp. 71, 79, 89 and others) are fate, or in the genealogies a child of Night, and are not recorded."
+    },
+    "greek/furies": {
+      "forms": [
+        {
+          "form": "Furiae",
+          "case": "initial",
+          "note": "In the text mostly with a small letter (\"quem postea furiae exagitarunt\")."
+        },
+        {
+          "form": "furiis",
+          "note": "Scan p. 143: \"a furiis strati\"."
+        },
+        {
+          "form": "Alecto",
+          "note": "In the text (scan p. 72) stored \"Àlecto\"."
+        },
+        {
+          "form": "Megaera",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Fury on scan p. 72; on scan pp. 39 and 198 a reading for Neaera, daughter of Autolycus, in the editor's notes."
+        },
+        {
+          "form": "Tisiphone"
+        }
+      ],
+      "ocr": {
+        "Furìae": "Furiae",
+        "furìae": "Furiae",
+        "furiaè": "Furiae",
+        "Àlecto": "Alecto"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 72,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 10,5 under \"Furiae tres\", \"Alecto\" and \"Tisiphone\"."
+        },
+        {
+          "volume": "hyginus",
+          "page": 165,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Orestes\" as chapter CXIX and \"Iphigenia Taurica\" as CXX: the Furies drive Orestes."
+        },
+        {
+          "volume": "hyginus",
+          "page": 141,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Amphiaraus Eriphyle et Alcmaeon\" as chapter LXXIII: the Furies drive Alcmaeon."
+        }
+      ]
+    },
+    "roman/faunus": {
+      "absent": true,
+      "searched": [
+        "Faun",
+        "Inuus",
+        "Luperc"
+      ],
+      "note": "Neither Faunus nor Inuus nor the Lupercalia are named. Pan is Pan here (greek/pan)."
+    },
+    "roman/lares-and-penates": {
+      "forms": [
+        {
+          "form": "Lares",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Twice, and neither time the household gods for certain: chapter CXXXIX (scan p. 79) says of the armed boys around the cradle of Iovis, the Curetes or Corybantes, \"hi autem Lares appellantur\"; the other hit is the index."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 79,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Curetes\" as chapter CXXXIX; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 17,12 under \"Lares\"."
+        }
+      ],
+      "note": "No word beginning Penat… stands in the book."
+    },
+    "roman/cybele": {
+      "forms": [
+        {
+          "form": "Cybeles",
+          "note": "Genitive, once (scan p. 211): \"Midas rex Cybeles filius Phryx\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 211,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"qui quid invenit\" as chapter CCLXXIV: Midas, her son, finds lead."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The one hit was read."
+      },
+      "note": "In chapter CXCI (scan p. 184) Midas is \"filius matris |I|deae\", the son of the Idaean mother; the stroke of the editor inside the word keeps the phrase from being a form. Ops, the wife of Saturnus, is listed under greek/titans; the book does not call her Cybele."
+    },
+    "roman/anna-perenna": {
+      "absent": true,
+      "searched": [
+        "Anna",
+        "Peren"
+      ],
+      "note": "No word of the volume begins Anna… or Peren…; the index of names has no entry."
+    },
+    "roman/flora": {
+      "absent": true,
+      "searched": [
+        "Flora",
+        "Floral"
+      ],
+      "note": "\"Chloris\" (scan pp. 104 and 105) is the daughter of Niobe, not the goddess."
+    },
+    "roman/quirinus": {
+      "absent": true,
+      "searched": [
+        "Quirin"
+      ],
+      "note": "Romulus is named once in the text (scan p. 201, stored \"Bomulus\": a son of Mars and Ilia, fed by a she-wolf); the book does not call him Quirinus or a god."
+    },
+    "roman/carmentis": {
+      "forms": [
+        {
+          "form": "Carmenta",
+          "note": "Only in the index (153,6). In the text of chapter CCLXXVII (scan p. 215) stored \"Gannenta\"."
+        },
+        {
+          "form": "Carmentam",
+          "note": "Only in the preface (scan p. 36)."
+        }
+      ],
+      "ocr": {
+        "Gannenta": "Carmenta"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 215,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Rerum inventores primi\" as chapter CCLXXVII; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 153,6 under \"Carmenta\": the mother of Euander changes the letters into Latin ones."
+        }
+      ]
+    },
+    "roman/liber": {
+      "see": "greek/dionysus",
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 174,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Icarius Erigone et canis\" as chapter CXXX: Liber gives wine. The Latin name stands for the Greek god throughout."
+        }
+      ],
+      "note": "\"Libera\" (scan p. 194, stored \"Lìberam\") is the name Liber gave to Ariadne; it is not a form of the god."
+    },
+    "roman/fortuna": {
+      "absent": true,
+      "searched": [
+        "Fortun"
+      ],
+      "note": "No word of the volume begins Fortun…, neither the goddess nor the common noun; the index of names has no entry."
+    },
+    "roman/aesculapius": {
+      "forms": [
+        {
+          "form": "Aesculapius",
+          "note": "In the text only in chapter XLIX (scan p. 119) and in the list of the Calydonian hunters (scan p. 90, in capitals)."
+        },
+        {
+          "stem": "Aesculapi",
+          "endings": [
+            "i",
+            "o",
+            "um"
+          ],
+          "note": "Only in the preface and the apparatus."
+        },
+        {
+          "stem": "Asclepi",
+          "endings": [
+            "us",
+            "um",
+            "i"
+          ],
+          "note": "The other name for the same god, in the lists and in chapter CCII. In chapter XCVII (scan p. 152) the father of Machaon."
+        }
+      ],
+      "ocr": {
+        "AesculapiuB": "Aesculapius",
+        "AsclepiuB": "Asclepius",
+        "Aesculnpius": "Aesculapius"
+      },
+      "known": [
+        {
+          "volume": "hyginus",
+          "page": 119,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Aesculapius\" as chapter XLIX; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 57,13 under \"Aesculapius\": he brings Glaucus back to life."
+        },
+        {
+          "volume": "hyginus",
+          "page": 190,
+          "how": "The list of chapters (scan pp. 64 to 68) has \"Coronis\" as chapter CCII; The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 128,9 under \"Asclepius\": cut from his mother's womb."
+        },
+        {
+          "volume": "hyginus",
+          "page": 212,
+          "how": "The index of names (scan pp. 216 to 234; printed page + 62 = scan page) gives 150,3 under \"Asclepius\": he finds the \"clinice\", the medicine of the sickbed."
+        }
+      ]
     }
   },
   "probes": [
@@ -955,6 +1822,11 @@
       "volume": "hyginus",
       "page": 150,
       "result": "Chapters XCII (end: the judgment of Paris), XCIII and XCIV, read in full. Every mention is marked: Iovis, Mercurio, Iuno (stored \"luno\" and \"Inno\"), Minerva ×2, Venus ×2 (stored \"Yenus\"), Veneremque, Veneris, Apollinis (stored \"ApoUinis\"), Apollo ×2. No miss."
+    },
+    {
+      "volume": "hyginus",
+      "page": 72,
+      "result": "The genealogies (printed p. 10), read in full for the gods added for phase 3. Marked: Oceanus, Tethys, Hyperion, Thia (stored \"Tliia\"), Polus, Phoebe, Ops, Crius (stored \"IGrìus\"), Iapetus twice (the Titan and the Giant), Themis (stored \"Tbemis\"), Moneta, Dione, the Furies with Alecto, Megaera and Tisiphone, Terra twice. Not marked on purpose: \"Goeus\", a Giant."
     }
   ]
 }

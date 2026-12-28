@@ -521,6 +521,318 @@
         "confirmed": 7,
         "note": "All seven hits were read: six in the introduction, one in the index of poems. None is in Saxo's text."
       }
+    },
+    "norse/norns": {
+      "forms": [
+        {
+          "form": "Norns",
+          "note": "Only in Powell's introduction (\"the Fates [Norns], (iii. 70), three Ladies who are met with together\") and in the index. Saxo's text does not print the name."
+        },
+        {
+          "form": "Noras",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Elton's footnote to book VI: \"Three maidens] Noras\", misread for Norns."
+        },
+        {
+          "form": "Fates",
+          "kind": "epithet",
+          "tolerant": false,
+          "note": "Powell's introduction and the index: \"Fates, Parcae, 223, 294\". In book VI (scan p. 359) the word is damaged in the stored text (\"the oracles of the Fa(<v>\") and is not found. As written only: the tolerant search reads \"sates\" (scan p. 534) as the word."
+        },
+        {
+          "form": "fates",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "note": "Lower case, in the songs: \"the prophetic order of the fates\" (book VII, scan p. 430; the index has this place under \"Fates, Parcae\"), \"The fates have given Frode an offspring\" (book VI, scan p. 392, not in the index). Also the heading \"gods and goddesses, fates, giants\" in the introduction. Destiny rather than persons."
+        },
+        {
+          "form": "three maidens",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Book VI: three maidens on three seats in the house of the gods give the child Olaf his gifts (scan p. 359); Elton's footnote says Norns. In book III (scan p. 229) three other maidens carry Balder's food; there only Powell's introduction speaks of the Fates."
+        },
+        {
+          "form": "wood maidens",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Book III: \"certain lodge in which were wood-maidens\", who determine the fortunes of war (scan p. 220). Neither Saxo nor Elton says who they are; Powell's introduction counts them among the Fates (\"iii. 70\" is this place). Listed under the valkyries too."
+        },
+        {
+          "form": "Wood Maidens",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Powell's introduction (scan p. 69), of the same maidens."
+        }
+      ],
+      "known": [
+        {
+          "volume": "saxo",
+          "page": 359,
+          "how": "Index I, Persons and Places (scan pp. 558 to 569), lists p. 223 under \"Fates, Parcae\"; printed page + 136 = scan page for the translation, roman page + 8 for the introduction. Book VI: Fridleif asks the oracle about his son Olaf; found by \"three maidens\", for the word \"Fates\" is damaged on the page."
+        },
+        {
+          "volume": "saxo",
+          "page": 430,
+          "how": "Index I, Persons and Places (scan pp. 558 to 569), lists p. 294 under \"Fates, Parcae\"; printed page + 136 = scan page for the translation, roman page + 8 for the introduction. Book VII, the dying song of Hildiger: \"the prophetic order of the fates\"."
+        },
+        {
+          "volume": "saxo",
+          "page": 72,
+          "how": "Index I, Persons and Places (scan pp. 558 to 569), lists p. lxiv under \"Norns\"; printed page + 136 = scan page for the translation, roman page + 8 for the introduction. Powell's introduction on the Fates."
+        }
+      ]
+    },
+    "norse/valkyries": {
+      "forms": [
+        {
+          "form": "Walcyries",
+          "note": "Only in the list of contents of Powell's folk-lore index: \"Supernatural beings, gods and goddesses, fates, giants, Dwarves, Walcyries\"."
+        },
+        {
+          "form": "Walkyries",
+          "note": "Elton's footnote to book VI: \"Rote] Rotho; a name of one of the Walkyries in the prose Edda, whom Odin sent out to choose who should fall in battle\"."
+        },
+        {
+          "form": "Walkyrie",
+          "note": "The index: \"Rote, Rotho, Walkyrie, 258\"."
+        },
+        {
+          "form": "Rote",
+          "flags": [
+            "unsure"
+          ],
+          "note": "Book VI, Starkad's song: \"Tell me, Rote, continual derider of cowards\" (scan p. 394). The text does not say who she is; Elton's footnote and the index do."
+        },
+        {
+          "form": "Rotho",
+          "flags": [
+            "unsure"
+          ],
+          "note": "Elton's footnote, as Rote."
+        },
+        {
+          "form": "wood maidens",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Book III: maidens who \"often invisibly took part in battles, and by their secret assistance won for their friends the coveted victories\" (scan p. 220). Neither Saxo nor Elton calls them valkyries; Powell's introduction counts them among the Fates. Listed under the Norns too."
+        },
+        {
+          "form": "Wood Maidens",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Powell's introduction (scan p. 69), of the same maidens."
+        },
+        {
+          "form": "nymphs",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Book III: \"the same nymphs\" give Hother a belt and a girdle that assures victory (scan p. 229): the maidens who prepare Balder's food. Not called valkyries."
+        },
+        {
+          "form": "shield maidens",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Powell's introduction: women who fight (Alfhild, Sela, Rusila). They are human warriors, not valkyries."
+        }
+      ],
+      "known": [
+        {
+          "volume": "saxo",
+          "page": 394,
+          "how": "Index I, Persons and Places (scan pp. 558 to 569), lists p. 258 under \"Rote, Rotho, Walkyrie\"; printed page + 136 = scan page for the translation, roman page + 8 for the introduction. Book VI, Starkad's song, with Elton's footnote."
+        }
+      ]
+    },
+    "norse/vanir": {
+      "forms": [
+        {
+          "form": "Wanes",
+          "note": "Only in Powell's introduction, on one page (scan p. 130): \"The war between the Anses and Wanes, which Woluspa and others of the Eddic poems mention, has left some traces in Saxo\". Saxo's text has no name for the group. Frey, the only member it names, has an entry of his own; Niord and Freya, also with entries of their own, stand in the introduction only. Kvasir, Hnoss and Gerseme occur nowhere."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both hits were read; both are Powell's words on scan p. 130."
+      }
+    },
+    "norse/hod": {
+      "forms": [
+        {
+          "form": "Hother",
+          "note": "Elton's form. Saxo tells of him as a man: the son of King Hothbrodd of Sweden, fosterling of King Gewar, king of Sweden and Denmark, who wins Nanna and kills Balder (book III, scan pp. 219 to 236; first named in book II, scan p. 200). The text never calls him a god, a son of Odin or blind. Powell's introduction equates him with Hodr (\"Hother [Hodr], the blind, was mixed up with Odr\")."
+        },
+        {
+          "form": "Mother",
+          "flags": [
+            "ocr"
+          ],
+          "note": "A misreading of Hother on scan pp. 219, 221 and 223, five times, once in capitals; all five were read. Written with a capital the word is nowhere else in the volume; the common word \"mother\" is not found by this form."
+        },
+        {
+          "form": "Hotherus",
+          "note": "Saxo's Latin form, in the index and in the genealogy of Appendix III (\"12. HOTHERUS\")."
+        },
+        {
+          "form": "Hodr",
+          "note": "Powell's footnote: \"Dr. Rydberg has suggested that in Hotherus Hodr and Od are confounded\"."
+        }
+      ],
+      "ocr": {
+        "Hothents": "Hotherus",
+        "Hrthcrus": "Hotherus"
+      },
+      "known": [
+        {
+          "volume": "saxo",
+          "page": 200,
+          "how": "Index I, Persons and Places (scan pp. 558 to 569), lists p. 64 under \"Hother, Hotherus\"; printed page + 136 = scan page for the translation, roman page + 8 for the introduction. Book II: King Hothbrodd \"begat two sons, Athisl and Hother\"."
+        },
+        {
+          "volume": "saxo",
+          "page": 229,
+          "how": "Index I, Persons and Places (scan pp. 558 to 569), lists p. 83-93 under \"Hother, Hotherus\"; printed page + 136 = scan page for the translation, roman page + 8 for the introduction. Book III: Hother wounds Balder."
+        },
+        {
+          "volume": "saxo",
+          "page": 130,
+          "how": "Index I, Persons and Places (scan pp. 558 to 569), lists p. cxxii under \"Hother, Hotherus\"; printed page + 136 = scan page for the translation, roman page + 8 for the introduction. Powell's introduction: \"Hother [Hodr], the blind, was mixed up with Odr\"."
+        }
+      ]
+    },
+    "norse/honir": {
+      "absent": true,
+      "searched": [
+        "Honer",
+        "Honir",
+        "Hoen",
+        "Haen",
+        "Hæn"
+      ],
+      "note": "No form of the name in the volume, the introduction and the index included."
+    },
+    "norse/aegir-and-ran": {
+      "absent": true,
+      "searched": [
+        "Aeg",
+        "Æg",
+        "Oegir",
+        "Egir",
+        "Eger",
+        "Himinglaef"
+      ],
+      "note": "No form of either name. \"Ran\" was read as a whole word: only in \"Rothe-Ran [Rothe's Robbery]\" (scan pp. 426 and 566), a name for cruelty. Elton's appendix on Amleth (scan p. 538) translates a verse of Snaebiorn, \"the nine maidens of the island-mill [the ocean]\"; it does not say whose daughters they are."
+    },
+    "norse/vidar": {
+      "absent": true,
+      "searched": [
+        "Vid",
+        "Vithar",
+        "Widar"
+      ],
+      "otherWords": [
+        {
+          "word": "Vidforle",
+          "note": "In the introduction: \"Vidforle\", the by-name of a traveller."
+        }
+      ],
+      "note": "No form of the name; the index has no entry."
+    },
+    "norse/gefjon": {
+      "absent": true,
+      "searched": [
+        "Gefi",
+        "Gefj",
+        "Gefy",
+        "Gevi",
+        "Gevj"
+      ],
+      "note": "No form of the name; the index has no entry."
+    },
+    "norse/ull": {
+      "forms": [
+        {
+          "form": "Oiler",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Book III: the gods exile Odin and \"put one Oiler in his place\" (scan pp. 234 and 235). The stored text always has this misreading of Oller."
+        },
+        {
+          "form": "Wuldor",
+          "note": "Powell's name for him in the introduction, and Elton's bracket in the text: \"Oiler [Wuldor ?]\". On scan p. 126 Powell's table gives the name to a friend of Swipdag."
+        }
+      ],
+      "known": [
+        {
+          "volume": "saxo",
+          "page": 234,
+          "how": "Index I, Persons and Places (scan pp. 558 to 569), lists p. 98, 99 under \"Oller, -us, Wuldor, pseudo-god\"; printed page + 136 = scan page for the translation, roman page + 8 for the introduction. Book III: Oller is put in Odin's place."
+        },
+        {
+          "volume": "saxo",
+          "page": 70,
+          "how": "Index I, Persons and Places (scan pp. 558 to 569), lists p. lxii under \"Oller, -us, Wuldor, pseudo-god\"; printed page + 136 = scan page for the translation, roman page + 8 for the introduction. Powell's introduction: \"his replacement by Wuldor (Oller), a high priest who assumed Woden's name\"."
+        }
+      ]
+    },
+    "norse/asynjur": {
+      "absent": true,
+      "searched": [
+        "Asyn",
+        "Eir",
+        "Fulla",
+        "Sjof",
+        "Siof",
+        "Lofn",
+        "Hlin",
+        "Snotr",
+        "Gna",
+        "Sif"
+      ],
+      "otherWords": [
+        {
+          "word": "Elrik",
+          "note": "A man (Elrik, at Bravalla), found because l and i are read as one letter."
+        },
+        {
+          "word": "Elricus",
+          "note": "The index: the Latin form of Elrik."
+        },
+        {
+          "word": "Hiina",
+          "note": "A piece of a damaged line in the introduction (scan p. 66)."
+        },
+        {
+          "word": "Hiinferth",
+          "note": "The index: a man, Hunferth."
+        },
+        {
+          "word": "Sister",
+          "note": "The common word, on scan p. 136."
+        }
+      ],
+      "note": "The whole words Saga, Var, Vor and Syn were read too: \"Saga\" is always a book. The goddesses of the text are Frigga and Proserpine, who have entries of their own. Nanna is a mortal here, the daughter of King Gewar (book III)."
     }
   },
   "probes": [
@@ -548,6 +860,11 @@
       "volume": "saxo",
       "page": 434,
       "result": "Read the passage (book VII): \"an old man of great height, but lacking one eye … declared that he was called Odin\": marked. The old man who helps Hadding in book I (scan pp. 165, 174 and 175) is nowhere named on his pages and is not found by the map; the index entry \"Odin\" does not list those pages either (it lists 30-2), Powell's introduction does (\"He teaches Hadding how to array his troops (i. 32)\")."
+    },
+    {
+      "volume": "saxo",
+      "page": 229,
+      "result": "Read in full again for the pages of phase 3. Marked: Hother three times, \"three maidens\" and \"nymphs\" (both flagged). Not searched: \"some of the maidens\", \"the eldest of the three\", and Hother as \"he\"."
     }
   ]
 }

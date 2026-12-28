@@ -235,6 +235,38 @@ Decision 13 in section 12. P2.1 comes first because the trees and the comparison
 | P2.3 | **Compare.** Two or three gods side by side with their cited facts. Pairings are suggested only where a listed source makes them, from both sides of a recorded counterpart, with the passage that makes the pairing; for other gods free choice. Domains are compared as lists by id, symbols never by raw id or name; an empty field has a designed cell; the row of unions and marriages is headed "Unions" | Browser and accessibility tests pass in both languages | M | done |
 | P2.4 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | todo |
 
+### Phase 3: growth and quizzes
+
+Decision 14 in section 12. Task P2.4 is left to an independent audit; nothing of phase 3 is merged before it closes, so that it reads a site that stands still.
+
+| ID | Task | Done when | Size | Status |
+|---|---|---|---|---|
+| P3.1 | **The list.** A survey of the source library for each mythology: who has enough material for a page, who belongs on a group page, who is left out | 44 new pages are chosen, which makes 100 | M | done |
+| P3.2 | **Material.** The name map for the 44 pages in every source, and the harvest of every source into `evidence/` | `names.ts verify` and the evidence check pass; each page has its `index.md`; a page with too little material is replaced from the reserve | L | done |
+| P3.3 | **Quiz format.** Questions that rest on approved statements of the pages; checks, stamp and approval as for pages | Each check has one passing and one failing test; a fresh agent has reviewed the code | M | doing |
+| P3.4 | **Quiz questions** from the 56 approved pages, in English and Polish | Every question is approved by the checks in both languages | L | todo |
+| P3.5 | **Quiz page.** Runs in the browser, no account, nothing stored about the reader | The owner picks one of two designs, shown at phone and desktop width; browser and accessibility tests pass in both languages | L | todo |
+| P3.6 | **Pages.** The chain of section 7 for the 44 pages, images and glossary entries. One group page first, because the group format has not been used yet. One branch and one pull request for each mythology | Every file is approved by the checks in both languages | L | todo |
+| P3.7 | **Questions for the new pages, audit and release** | No open finding; the owner's final yes | M | todo |
+
+The new pages (groups in italics):
+
+- **Greek (14):** Persephone, Cronos, Gaia, Prometheus, Helios, Thetis, Leto, Eos, Pan, Hecate, *Muses*, *Titans*, *Fates*, *Furies*. Reserve: Asclepius, Rhea, Iris.
+- **Roman (10):** Faunus, Cybele, Anna Perenna, Flora, Quirinus, Carmentis, Liber, Fortuna, Aesculapius, *Lares and Penates*. Reserve: Vertumnus and Pomona, Mater Matuta, Terminus, Pales, Picus. Hercules stays a glossary matter: the PRD puts heroes there.
+- **Norse (10):** Hod, Honir, Vidar, Gefjon, Ull, *Norns*, *Valkyries*, *Vanir*, *Aegir and Ran*, *Asynjur*. Reserve: Vali, Sif, Sol and Mani, Magni and Modi.
+- **Egyptian (10):** Nut, Geb, Shu, Khnum, Khonsu, Sobek, Atum, Neith, Min, *Nekhbet and Wadjet* (`two-ladies`). Reserve: Four Sons of Horus, Hapi, Eight Gods of Hermopolis, Tefnut.
+
+Notes on the material, 2026-12-28 (3,200 passages in 319 files, 20 to 187 for a page):
+
+- **Thinnest:** Honir, Gefjon, Ull, Anna Perenna, Flora. No note read says that Saxo's Oller is Ull, so his story does not belong on Ull's page; if the page stays too thin, Sif takes its place (her passages stand in `evidence/norse/asynjur`).
+- **Min** has worship, a festival and a description, but no story of his own: the page says so.
+- **Khonsu:** Müller's note 21 (p. 404) takes back the symbol in `khonsu/mueller.yaml` `m132`: it is not used.
+- **Quirinus is Romulus** by Ovid and by the editors' indexes, never by Livy's own words.
+- **Partly read:** the scattered hits in Smith and in Budge's *Gods of the Egyptians*, and the editors' notes. Their silence alone never makes a field "not known".
+- **For the audit P2.4:** `greek/dionysus` has no evidence file from the *Metamorphoses* (Semele, Pentheus, the sailors, the daughters of Minyas).
+
+Settled by the recommended option, for the pages to come: a figure whom a glossary entry covers well stays there and is in the reserve. The pages of the Titans and the Valkyries replace their glossary entries, and the links move. `greek/earth` of `people.yaml` becomes the page `greek/gaia`. Stories only Ovid tells about a Greek god without a Roman page (Syrinx, Phaethon, the Lycian peasants) stand on the Greek page, with Ovid named in the sentence.
+
 ## 7. The content chain for one page
 
 | Step | Who | Works from | Produces | Must pass |
@@ -316,9 +348,9 @@ Added by this plan:
 
 - **Phase 1b.** The Egyptian gods come before phase 2 (section 6, tasks E1 to E5).
 - **Phase 2.** Family trees come from the relations already recorded on the pages; the highest-ranked source gives the main line. Compare uses the cited facts of the pages.
-- **Phase 3.** Quiz questions come from approved claims. The site grows to about 100 gods and groups with the same chain.
+- **Phase 3.** Quiz questions come from approved claims. The site grows to 100 gods and groups with the same chain (section 6, tasks P3.1 to P3.7).
 
-Both reuse the page format. They are planned in detail after the release.
+Both reuse the page format.
 
 ## 12. The owner's decisions
 
@@ -339,3 +371,4 @@ Decided on 2026-12-23, unless the row gives another date.
 | 11 | Egyptian gods (2026-12-25) | "before phase 2, I'd like to have Egyptian gods". They are phase 1b in the PRD. The books that pass the public-domain rule are added to `SOURCES.md` |
 | 12 | Auto-merge (2026-12-25) | "Please do auto merge on from the next PR onward". Every pull request after number 11 has auto-merge on. The rules of `main` still ask for a green `ci` and the owner's approval |
 | 13 | Phase 2 begins with the data (2026-12-26) | The owner had the data of the 56 pages reviewed and said: "read it, and act on it". The recommended answers to its questions D1 to D11 are taken; they stand in `CONTENT-FORMAT.md` (section 6), in `CONTENT-GUIDE.md` (section 7) and in the tasks P2.2 and P2.3 |
+| 14 | Phase 3 begins (2026-12-28) | "source the 100 gods/groups materials and prepare the quizzes. use many subagents to make work parallel". The limit of three agents at once (decision 3) does not hold for this task; no two agents write in one file. P2.4 is left "for independen audit" |

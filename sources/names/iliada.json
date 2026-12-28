@@ -941,6 +941,755 @@
         }
       ],
       "note": "No form of Westa or Hestia occurs in the three volumes, apart from the one \"Westy\" of the index, which is another figure. Homer's Iliad does not name the goddess; the index of names in volume 3 has no entry for her."
+    },
+    "greek/persephone": {
+      "forms": [
+        {
+          "stem": "Prozerpin",
+          "endings": [
+            "a",
+            "y"
+          ]
+        },
+        {
+          "form": "Proserpina",
+          "note": "The Latin headword of the index of names in volume 3."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliada-1",
+          "page": 260,
+          "how": "The index of names in volume 3, PROZERPINA: \"IX. 466\". Book 9 from verse 465."
+        }
+      ]
+    },
+    "greek/cronos": {
+      "forms": [
+        {
+          "form": "Saturn",
+          "note": "Himself twice in the poem, both times in Tartarus: named by Jowisz (book 8) and in the oath by the gods below (book 14)."
+        },
+        {
+          "form": "Saturnus",
+          "note": "The Latin headword of the index of names in volume 3."
+        },
+        {
+          "form": "Saturna",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Himself once in the poem (book 14, Juno: \"Gdy Jowisz pchnął Saturna pod ziemię i wody\") and in the index. Otherwise \"syn Saturna\" (Jowisz, sometimes a brother) or \"córa Saturna\" (Juno), as recorded under greek/zeus and greek/hera."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliada-1",
+          "page": 235,
+          "how": "The index of names in volume 3, JAPET: \"VIII\" with a damaged verse number; Saturn and Japet in Tartarus, book 8, about verse 479."
+        },
+        {
+          "volume": "iliada-2",
+          "page": 56,
+          "how": "The index of names in volume 3, SEN: \"XIV. Wymawia się Junonie\"; the oath that she swears to him."
+        }
+      ]
+    },
+    "greek/gaia": {
+      "forms": [
+        {
+          "form": "ziemio",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "case": "initial",
+          "note": "The earth called upon in an oath: twice in the poem (books 3 and 19: \"Ty ziemio! i ty Słońce! wy Jędze pitkiełne\") and twice in other translations quoted in volume 3. The hit on p. 114 of volume 3 (\"O ziemio! … Rozstąp się\") is only the ground. The tolerant search would take in \"ziemi\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 4,
+        "note": "All hits were read in context, not a draw. Four are the earth called upon in an oath, one is only the ground."
+      },
+      "note": "She has no name of her own in this translation: \"ziemia\" as a common word is not recorded. The index calls Japet and the father of the Titans sons \"nieba i ziemi\", in small letters."
+    },
+    "greek/prometheus": {
+      "forms": [
+        {
+          "form": "Prometeia",
+          "note": "Only in the index of names in volume 3, under JAPET: \"oyciec Epimeteia, Prometeia\". The poem does not name him."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliada-3",
+          "page": 312,
+          "how": "The index of names in volume 3, JAPET, read as an entry of Japet, not of Prometheus."
+        }
+      ]
+    },
+    "greek/helios": {
+      "forms": [
+        {
+          "form": "Słońce",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With a capital: the god called upon as a witness in the oath of book 19, and in another translation of the oath of book 3 quoted in volume 3; otherwise the sun in the sky."
+        },
+        {
+          "form": "słońca i dla bogów pana",
+          "kind": "epithet",
+          "note": "Book 19: the boar to be killed for the Sun and for Jowisz (\"Zabiiem ia dla słońca i dla bogów pana\")."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 6,
+        "confirmed": 3,
+        "note": "All hits were read in context, not a draw. Three are the god (the oath and the boar of book 19, the oath in volume 3), three the sun in the sky."
+      },
+      "note": "The sun written small is not recorded. One such place is the god all the same: the oath of book 3, \"słońce! świata oko\" (volume 1, p. 98). The name Helios is not used."
+    },
+    "greek/thetis": {
+      "forms": [
+        {
+          "stem": "Tety",
+          "endings": [
+            "s",
+            "da",
+            "dy",
+            "dzie",
+            "dę",
+            "dą",
+            "do"
+          ]
+        },
+        {
+          "form": "Thetis",
+          "note": "The Latin headword of the index of names in volume 3."
+        },
+        {
+          "stem": "srebrnonog",
+          "endings": [
+            "a"
+          ],
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"Silver-footed\": in the poem and in the quotations of volume 3."
+        },
+        {
+          "form": "Córa morskiego starca",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"Daughter of the old man of the sea\", in volume 3; in the poem the words are stored damaged (volume 1, p. 45: \"córka -morlkiego starca\")."
+        },
+        {
+          "form": "wód morlkich pani",
+          "kind": "epithet",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Lady of the waters of the sea\" (morskich)."
+        },
+        {
+          "form": "wód morfkich bogini",
+          "kind": "epithet",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Goddess of the waters of the sea\" (morskich)."
+        },
+        {
+          "form": "Tetys matka",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "This is Tethys, the wife of Ocean, not Thetis: \"Tetys matka i bogów oyciec siwobrody\" (book 14)."
+        },
+        {
+          "form": "matkę Tetydę",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "This is Tethys, not Thetis: \"Chcę Ocean odwiedzić i matkę Tetydę\" (book 14)."
+        },
+        {
+          "form": "Oceanu i Tetydy",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "This is Tethys, not Thetis: in the index of volume 3, the parents of Dyona."
+        },
+        {
+          "form": "mąż Tetydy",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the index of volume 3: under OCEAN this is Tethys; under PELEY it is Thetis."
+        },
+        {
+          "form": "TETYS Tethys",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The second headword TETYS of the index: \"matka bogow, żona Oceanu\", Tethys and not Thetis."
+        }
+      ],
+      "ocr": {
+        "etydzie": "Tetydzie",
+        "Tecydzie": "Tetydzie",
+        "Tecydy": "Tetydy",
+        "etydy": "Tetydy",
+        "etydą": "Tetydą",
+        "Tctys": "Tetys"
+      },
+      "known": [
+        {
+          "volume": "iliada-1",
+          "page": 43,
+          "how": "The index of names in volume 3, TETYS: \"I. … uskarża się przed Jowiszem 499\"."
+        },
+        {
+          "volume": "iliada-2",
+          "page": 173,
+          "how": "The index of names in volume 3, TETYS: \"XVIII. Ubolewa nad Achillesem … 73\"."
+        }
+      ],
+      "note": "\"Tetys\" stands in this translation for Thetis and for Tethys. Tethys is meant only in the phrases flagged here and listed under greek/titans, and in \"Oceanu i Terydy\" of the index (Eurynome). Every other hit is Thetis."
+    },
+    "greek/muses": {
+      "forms": [
+        {
+          "stem": "Muz",
+          "endings": [
+            "a",
+            "y",
+            "",
+            "o",
+            "om"
+          ]
+        },
+        {
+          "form": "Klio",
+          "note": "One of the nine, only in the index of names in volume 3, under MUZA."
+        },
+        {
+          "form": "Melpomene",
+          "note": "One of the nine, only in the index of names in volume 3, under MUZA."
+        },
+        {
+          "form": "Euterpe",
+          "note": "One of the nine, only in the index of names in volume 3, under MUZA."
+        },
+        {
+          "form": "Terpsicory",
+          "note": "One of the nine, only in the index of names in volume 3, under MUZA."
+        },
+        {
+          "form": "Erato",
+          "note": "One of the nine, only in the index of names in volume 3, under MUZA."
+        },
+        {
+          "form": "Talia",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "One of the nine in the index of volume 3 under MUZA; under GRACYE the same name is one of the Graces, and \"Taliia\" in book 18 is a Nereid."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliada-1",
+          "page": 24,
+          "how": "The invocation that opens book 1."
+        },
+        {
+          "volume": "iliada-1",
+          "page": 73,
+          "how": "The index of names in volume 3, TAMIR: the singer who challenged the Muses, book 2."
+        }
+      ],
+      "note": "Uranija and Polihimnija are named in the same entry, but are stored as \"tTraniia\" and \"ftnlitnnia\"; Kaliope is broken over two lines without a hyphen (\"Ka / liope\"). \"Muzeusz\" (volume 3) is a poet."
+    },
+    "greek/leto": {
+      "forms": [
+        {
+          "stem": "Laton",
+          "endings": [
+            "a",
+            "y",
+            "ie",
+            "ę"
+          ],
+          "note": "\"Syn Latony\" is Apollo, as recorded under greek/apollo."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliada-2",
+          "page": 220,
+          "how": "The index of names in volume 3, LATONA: \"XX. uzbraia się na Merkurego 70\"."
+        },
+        {
+          "volume": "iliada-2",
+          "page": 259,
+          "how": "The index of names in volume 3, MERKURY: \"XXI. Podczas bitwy bogow, ustępuie zwycięztwa Latonie 397\" (misprinted for 497)."
+        }
+      ]
+    },
+    "greek/eos": {
+      "forms": [
+        {
+          "stem": "jutrzenk",
+          "endings": [
+            "a",
+            "i",
+            "ą",
+            "ę"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "initial",
+          "note": "The goddess or only the daybreak; also written small. She acts or is described as a person at the opening of books 11 and 19 and in books 2, 8 and 24."
+        },
+        {
+          "form": "Aurora",
+          "note": "The Latin headword of the index of names in volume 3."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliada-1",
+          "page": 298,
+          "how": "The index of names in volume 3, TYTOŃ: \"XI. 1\"."
+        }
+      ],
+      "note": "Her husband is \"Tyton\" (index: TYTOŃ), stored \"Tytona\" in book 11."
+    },
+    "greek/titans": {
+      "forms": [
+        {
+          "form": "Tytany",
+          "note": "The group, in the oath of Juno (book 14)."
+        },
+        {
+          "form": "Tytanów",
+          "note": "The group (book 5)."
+        },
+        {
+          "form": "Tytanowie",
+          "note": "Index headword in volume 3."
+        },
+        {
+          "form": "Tytanes",
+          "note": "Index of volume 3."
+        },
+        {
+          "form": "Tytana",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Index of volume 3: Titan, the father of the Titans in that entry (\"synowie Tytana spłodzonego od nieba i ziemi\"), not one of the group."
+        },
+        {
+          "form": "Tytanki",
+          "note": "Volume 3: said of Latona."
+        },
+        {
+          "stem": "Japet",
+          "endings": [
+            "",
+            "a"
+          ],
+          "note": "Member; in Tartarus with Saturn (book 8), and in the index."
+        },
+        {
+          "stem": "Temid",
+          "endings": [
+            "y",
+            "zie"
+          ],
+          "note": "Themis, member. The translator does not count her among the Titans."
+        },
+        {
+          "form": "Rei",
+          "note": "Rhea, member; book 14 and volume 3."
+        },
+        {
+          "form": "Rhea",
+          "note": "Index of volume 3, headword REA: \"Rhea albo Cybele\"."
+        },
+        {
+          "form": "Mnemozyny",
+          "note": "Member; only in the index entry MUZA."
+        },
+        {
+          "stem": "Ocean",
+          "endings": [
+            "",
+            "u",
+            "ie",
+            "us"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Member; more often the river or the sea than the god. The god in books 14, 20 and 21 and in the index."
+        },
+        {
+          "form": "Tetys matka",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Tethys, member: \"Tetys matka i bogów oyciec siwobrody\" (book 14). Listed also under greek/thetis, whose name is spelled the same."
+        },
+        {
+          "form": "matkę Tetydę",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Tethys: \"Chcę Ocean odwiedzić i matkę Tetydę\" (book 14)."
+        },
+        {
+          "form": "Oceanu i Tetydy",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Tethys, in the index entry DYONA of volume 3."
+        },
+        {
+          "form": "Oceanu i Terydy",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Oceanu i Tetydy: Tethys, in the index entry EURYNOME of volume 3."
+        },
+        {
+          "form": "mąż Tetydy",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Tethys in the index entry OCEAN; in the entry PELEY it is Thetis."
+        },
+        {
+          "form": "TETYS Tethys",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The index headword of Tethys: \"matka bogow, żona Oceanu\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliada-1",
+          "page": 235,
+          "how": "The index of names in volume 3, JAPET: \"VIII\" with a damaged verse number."
+        },
+        {
+          "volume": "iliada-2",
+          "page": 53,
+          "how": "The index of names in volume 3, REA: \"XIV. 203\"."
+        },
+        {
+          "volume": "iliada-2",
+          "page": 56,
+          "how": "The index of names in volume 3, SEN: \"XIV. Wymawia się Junonie\"; the oath that she swears to him."
+        }
+      ],
+      "note": "Group and members. Cronos has an entry of his own and is not listed here. \"Tytan\" (book 2 and the index) is a mountain in Thessaly. Hyperion, Coeus, Crius, Theia and Phoebe are not named as Titans."
+    },
+    "greek/pan": {
+      "absent": true,
+      "searched": [
+        "Pan"
+      ],
+      "otherWords": [
+        {
+          "word": "Pandar",
+          "note": "A form of Pandar, the Lycian archer."
+        },
+        {
+          "word": "Pandara",
+          "note": "A form of Pandar, the Lycian archer."
+        },
+        {
+          "word": "Pandarem",
+          "note": "A form of Pandar, the Lycian archer."
+        },
+        {
+          "word": "Pandarowi",
+          "note": "A form of Pandar, the Lycian archer."
+        },
+        {
+          "word": "Pandarus",
+          "note": "A form of Pandar, the Lycian archer."
+        },
+        {
+          "word": "Pandarze",
+          "note": "A form of Pandar, the Lycian archer."
+        },
+        {
+          "word": "Pandac",
+          "note": "A form of Pandar, the Lycian archer."
+        },
+        {
+          "word": "Pandata",
+          "note": "A form of Pandar, the Lycian archer."
+        },
+        {
+          "word": "PANDAR",
+          "note": "A form of Pandar, the Lycian archer."
+        },
+        {
+          "word": "Pan",
+          "note": "\"Lord\" (\"Pan górny\", Jowisz), and once a part of \"Pandara\", broken over two lines."
+        },
+        {
+          "word": "Pana",
+          "note": "\"Lord\" (\"Pana Olimpu\", Jowisz) and \"Mister\" (volume 3)."
+        },
+        {
+          "word": "Pani",
+          "note": "\"Lady\", \"mistress\"."
+        },
+        {
+          "word": "Panie",
+          "note": "\"Lord\" or \"ladies\", the common word."
+        },
+        {
+          "word": "Pancerz",
+          "note": "Armour."
+        },
+        {
+          "word": "Pański",
+          "note": "\"The lord's\", the common word."
+        },
+        {
+          "word": "Panuy",
+          "note": "\"Rule!\", the verb."
+        },
+        {
+          "word": "Panateneyfkich",
+          "note": "The Panathenaic festival."
+        },
+        {
+          "word": "Pandit",
+          "note": "A Latin verb in a quotation."
+        },
+        {
+          "word": "Panzaniasza",
+          "note": "The writer Pausanias."
+        },
+        {
+          "word": "Pantaleon",
+          "note": "A name in the front matter of volume 3."
+        },
+        {
+          "word": "Panope",
+          "note": "A Nereid and a town in Phocis."
+        },
+        {
+          "word": "Panopa",
+          "note": "The same names."
+        },
+        {
+          "word": "PANOPA",
+          "note": "Index headword, the town."
+        },
+        {
+          "word": "PANoPA",
+          "note": "Index headword, the Nereid."
+        },
+        {
+          "word": "Panopie",
+          "note": "The town."
+        },
+        {
+          "word": "Panopy",
+          "note": "The town."
+        },
+        {
+          "word": "Pandion",
+          "note": "A man in the index."
+        },
+        {
+          "word": "Pandyon",
+          "note": "A comrade of Teucer."
+        },
+        {
+          "word": "Pandocus",
+          "note": "A Trojan in the index."
+        },
+        {
+          "word": "PANDOR",
+          "note": "Index headword, the same Trojan."
+        },
+        {
+          "word": "Pandoka",
+          "note": "The same Trojan."
+        },
+        {
+          "word": "Pandokiem",
+          "note": "The same Trojan."
+        },
+        {
+          "word": "Pant",
+          "note": "The Trojan Panthous, or his father's name in the index."
+        },
+        {
+          "word": "PANT",
+          "note": "Index headword."
+        },
+        {
+          "word": "Panta",
+          "note": "The Trojan Panthous, father of Polidam and Euforb."
+        },
+        {
+          "word": "Panthes",
+          "note": "The same man in the notes."
+        },
+        {
+          "word": "Panthus",
+          "note": "The same man in the index."
+        },
+        {
+          "word": "Panthut",
+          "note": "The same man in the index."
+        }
+      ],
+      "note": "The god is not named in the poem, the essays or the index: every word that begins so is \"lord\" or \"lady\", another common word, or a name such as Pandar."
+    },
+    "greek/hecate": {
+      "forms": [
+        {
+          "form": "Hecate",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Only in the index of names in volume 3, under DYANA: \"zwano ią Hecate w piekłach\". A name given to Dyana there, not a goddess of her own."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliada-3",
+          "page": 300,
+          "how": "The index of names in volume 3, DYANA, read as an entry of Dyana."
+        }
+      ]
+    },
+    "greek/fates": {
+      "forms": [
+        {
+          "stem": "Park",
+          "endings": [
+            "i",
+            "a",
+            "ą"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Several times the goddesses who spin or decide (books 2, 10, 20); more often a word for death (\"srogą Parką\")."
+        },
+        {
+          "form": "Parca",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In a Latin quotation in volume 3."
+        },
+        {
+          "form": "Parcae",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In a Latin quotation in volume 3."
+        },
+        {
+          "form": "Parcie",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Parcae, the Latin headword of the index entry PARKI."
+        },
+        {
+          "form": "Klato",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Kloto, in the index entry PARKI."
+        },
+        {
+          "form": "Lachezys",
+          "note": "In the index entry PARKI."
+        },
+        {
+          "form": "Atropos",
+          "note": "In the index entry PARKI."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 4,
+        "note": "The sure hits, all in the index entry PARKI. The hits to read were read too: the goddesses act on iliada-1 pp. 61, 82, 275 and iliada-2 pp. 223, 244, 331."
+      }
+    },
+    "greek/furies": {
+      "forms": [
+        {
+          "stem": "Jędz",
+          "endings": [
+            "e"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Furies in books 9, 15 and 19 and in volume 3. In book 19 once Ate (volume 2, p. 202)."
+        },
+        {
+          "stem": "Jędz",
+          "endings": [
+            "a",
+            "ę"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Ate, whom the translator calls \"Jędza\" (book 19); not a Fury."
+        },
+        {
+          "form": "Furia",
+          "note": "Index entry JĘDZE in volume 3."
+        },
+        {
+          "form": "Megera",
+          "note": "In the index entry JĘDZE."
+        },
+        {
+          "form": "Tyzyfone",
+          "note": "In the index entry JĘDZE."
+        },
+        {
+          "form": "AJekco",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Alekto, in the index entry JĘDZE."
+        }
+      ],
+      "known": [
+        {
+          "volume": "iliada-2",
+          "page": 214,
+          "how": "The index of names in volume 3, XANT, the horse of Achilles: \"przepowiada mu zgoń blizki, XIX. 401\"; the Furies stop its voice."
+        }
+      ],
+      "note": "Eumenides stands in the index entry JĘDZE broken over two lines (\"Eumeni./des\") and cannot be recorded."
     }
   },
   "probes": [
@@ -978,6 +1727,11 @@
       "volume": "iliada-2",
       "page": 220,
       "result": "Read in full. All named mentions found. Missed at first: \"Król piekieł\" (Pluton; stored as \"Król pielcieł\"), added as a recognition form. Not searched: \"z morza … panem\" (Neptun, named four lines above)."
+    },
+    {
+      "volume": "iliada-2",
+      "page": 207,
+      "result": "Read in full for the fourteen Greek pages of phase 3 (the oath of book 19). All named mentions found: \"ziemio\", \"Słońce\", \"Jędze\". Nothing missed."
     }
   ]
 }

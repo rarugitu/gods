@@ -952,6 +952,879 @@
         "drawn": 5,
         "confirmed": 5
       }
+    },
+    "norse/norns": {
+      "forms": [
+        {
+          "stem": "Norne",
+          "endings": [
+            "",
+            "n"
+          ],
+          "note": "The group."
+        },
+        {
+          "form": "Urd",
+          "note": "The first of the three; once in a refrain (scan p. 223) and once in the words that introduce a verse of Eilif (scan p. 233: \"den Brunnen der Urd\")."
+        },
+        {
+          "stem": "Urdbrunnen",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "The well of Urd."
+        },
+        {
+          "form": "Urdarbrunn",
+          "note": "The well of Urd in a verse (scan p. 233)."
+        },
+        {
+          "form": "Werdandi",
+          "note": "The second of the three."
+        },
+        {
+          "form": "Skuld",
+          "note": "The third of the three (scan p. 71). In chapter 36 (scan p. 89, stored \"SPuld\") \"die jüngste Norne\" rides with the valkyries.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "SPuld",
+          "note": "\"Skuld\" as stored in chapter 36 (scan p. 89).",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ]
+        }
+      ],
+      "ocr": {
+        "Ylornen": "Nornen",
+        "Vornen": "Nornen",
+        "Llornen": "Nornen"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 71,
+          "how": "Found by reading the book in order, not by the name. Chapter 15: \"Diese Mädchen bescheren den Menschen das Leben\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 72,
+          "how": "Found by reading the book in order, not by the name. Chapter 16: the norns water the ash."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 184,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 31: how a woman is paraphrased."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 23,
+        "confirmed": 23,
+        "note": "All 23 hits were read, not a draw."
+      }
+    },
+    "norse/valkyries": {
+      "forms": [
+        {
+          "stem": "Walküre",
+          "endings": [
+            "",
+            "n"
+          ],
+          "note": "The group. Mostly in the translators' footnotes, which explain a name in a verse (\"Gunn: eine Walküre\")."
+        },
+        {
+          "stem": "Walkyrje",
+          "endings": [
+            "",
+            "n"
+          ],
+          "note": "The group; scan pp. 113 and 195."
+        },
+        {
+          "form": "Walmaide",
+          "note": "Scan p. 219."
+        },
+        {
+          "form": "Hrift",
+          "note": "\"Hrist\" as stored. In the list of chapter 36 (scan p. 89). Also in kennings (scan pp. 213, 321, 322).",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Mist",
+          "note": "In the list of chapter 36 (scan p. 89). Also in kennings (scan pp. 322, 335)."
+        },
+        {
+          "form": "Skeggjoͤld",
+          "note": "In the list of chapter 36 (scan p. 89). "
+        },
+        {
+          "form": "Skoͤgul",
+          "note": "In the list of chapter 36 (scan p. 89). Also in verses and kennings."
+        },
+        {
+          "stem": "Hild",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "In the list of chapter 36 (scan p. 89). Also in kennings, where the footnotes call her a valkyrie; the name that Brynhild gives herself (scan p. 195); and King Högni's daughter in the story of the Hjadnings (scan pp. 226 to 228).",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "stem": "Thrud",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "In the list of chapter 36 (scan p. 89). Elsewhere Thor's daughter (scan pp. 143, 144, 166, 168, 222, 260).",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Geirahoͤd",
+          "note": "In the list of chapter 36 (scan p. 89). "
+        },
+        {
+          "form": "Randgrid",
+          "note": "In the list of chapter 36 (scan p. 89). "
+        },
+        {
+          "form": "Radgrid",
+          "note": "In the list of chapter 36 (scan p. 89). "
+        },
+        {
+          "form": "Reginleif",
+          "note": "In the list of chapter 36 (scan p. 89). "
+        },
+        {
+          "form": "Rota",
+          "note": "Chapter 36: she chooses the slain with Gunn and Skuld. Anderson has \"Rosta\"."
+        },
+        {
+          "form": "Bund",
+          "note": "\"Gunn\" as stored in chapter 36 (scan p. 89). Elsewhere the word for a bond.",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "tolerant": false
+        },
+        {
+          "stem": "Gunn",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "In kennings (battle, sword, raven); the footnotes: \"eine Walküre\"."
+        },
+        {
+          "stem": "Böndul",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "\"Göndul\" as stored (scan pp. 133, 218, 219, 321).",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Herja",
+          "note": "Once, in a kenning for a giantess (scan p. 157); the footnote: \"eine Walküre\"."
+        },
+        {
+          "form": "HlöPfs",
+          "note": "\"Hlökk\" as stored (scan pp. 218, 225).",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Hrund",
+          "note": "Once in a verse of the Strophenverzeichnis; the footnote (scan p. 322): \"eine Walküre\". On scan p. 262 the name of an island.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Skuld",
+          "note": "Chapter 36: \"die jüngste Norne\". Listed under norse/norns too.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "SPuld",
+          "note": "\"Skuld\" as stored in chapter 36 (scan p. 89).",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ]
+        }
+      ],
+      "ocr": {
+        "Waltüre": "Walküre",
+        "Wallüre": "Walküre",
+        "Woltüre": "Walküre",
+        "Wealtüre": "Walküre",
+        "Wealküre": "Walküre",
+        "Welküre": "Walküre",
+        "Zrift": "Hrift",
+        "HlöfPs": "HlöPfs",
+        "Stögul": "Skoͤgul",
+        "Gsndul": "Böndul",
+        "Zild": "Hild",
+        "gild": "Hild",
+        "Bunn": "Gunn",
+        "Bunns": "Gunns"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 89,
+          "how": "Found by reading the book in order, not by the name. Chapter 36: \"Dies sind die Walküren\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 113,
+          "how": "Found by reading the book in order, not by the name. Chapter 49: they come with Odin to Baldr's pyre."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 195,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 41: Sigurd wakes Brynhild."
+        }
+      ],
+      "note": "Brynhild is not recorded: the book calls her a valkyrie once (scan p. 195). Not searchable: \"Zloͤkk\", \"Heerfessel\", \"Böll\" (the translators' or the stored shapes of Hlökk, Herfjötur and Göll, scan p. 89), \"5loͤkk\" (scan p. 221), and \"Fehd'-Disen\" (scan p. 156), which the footnote explains as the valkyries.",
+      "sample": {
+        "seed": 7,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "Drawn from the sure hits. The hits to read were all looked at too: \"Hild\" is King Högni's daughter on scan pp. 226 to 228 and \"Thrud\" is Thor's daughter wherever it stands outside scan p. 89."
+      }
+    },
+    "norse/vanir": {
+      "ocr": {
+        "Awafir": "Rwafir",
+        "Awafirs": "Rwafirs"
+      },
+      "forms": [
+        {
+          "form": "Wanen",
+          "note": "The group."
+        },
+        {
+          "form": "Wanengott",
+          "kind": "epithet",
+          "note": "Njörd and Freyr (scan pp. 147, 148)."
+        },
+        {
+          "form": "Wanengötter",
+          "kind": "epithet",
+          "note": "Freyr's kin in a verse (scan p. 148)."
+        },
+        {
+          "form": "Wanenvetter",
+          "kind": "epithet",
+          "note": "Njörd and Freyr (scan pp. 147, 148)."
+        },
+        {
+          "form": "Rwafir",
+          "note": "\"Kwasir\" as stored: made from the spittle of the gods and the Wanen.",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Rwafirs",
+          "note": "\"Kwasirs\" as stored.",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Hnoß",
+          "note": "Daughter of Freyja and Od."
+        },
+        {
+          "form": "Anoß",
+          "note": "\"Hnoß\" as stored (scan p. 190).",
+          "flags": [
+            "ocr"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 79,
+          "how": "Gylfis Betörung goes through the gods one chapter each (scan pp. 76 to 89); the pages were read in full. Chapter 23: Njörd grew up in Wanenheim."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 127,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 1: the peace between the Aesir and \"dem Volk der sogenannten Wanen\"."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 147,
+          "how": "The chapter opens with the question \"Wie umschreibt man Njörd?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "note": "Njörd, Freyr and Freyja are of the Wanen and have pages of their own: their names are not listed here. \"Wanengöttin\", \"Wanendis\" and \"Wanenbraut\" are Freyja and are listed under norse/freyja. \"Wanendis\" on scan p. 87 is stored \"Wanen⸗Dis\" and is found through \"Wanen\"; so is their home \"Wanenheim\" (scan p. 79, cut at the line end).",
+      "sample": {
+        "seed": 0,
+        "drawn": 30,
+        "confirmed": 30,
+        "note": "All 30 hits were read, not a draw."
+      }
+    },
+    "norse/hod": {
+      "forms": [
+        {
+          "form": "Hoͤds",
+          "note": "The only spelling with letters (scan p. 150)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 150,
+          "how": "The chapter opens with the question \"Wie umschreibt man Wali?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "note": "The recognition reads the name mostly with digits, which the search cannot see: \"8d\" (chapter 28, scan p. 82), \"558\" and \"555\" (scan p. 111), \"H5d\" (scan p. 121), \"568\" (scan p. 147), \"5583\" (the question of Die Dichtersprache 13, scan p. 150), and \"558°\" and \"88\" in a kenning for a warrior (scan p. 246). These places were found by reading and by names.ts grep for \"5[58]\".",
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit; for the other places see the note."
+      }
+    },
+    "norse/honir": {
+      "forms": [
+        {
+          "stem": "Hönir",
+          "endings": [
+            "",
+            "s"
+          ]
+        }
+      ],
+      "ocr": {
+        "AHödnir": "Hönir",
+        "SHönirs": "Hönirs",
+        "Boͤnirs": "Hönirs"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 79,
+          "how": "Gylfis Betörung goes through the gods one chapter each (scan pp. 76 to 89); the pages were read in full. Chapter 23, on Njörd: the hostage of the gods."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 124,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 1: Odin, Loki and Hönir set out."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 150,
+          "how": "The chapter opens with the question \"Wie umschreibt man Hönir?\"; the chapters were found by a search for the question, not for the name."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 192,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 39: the otter's ransom."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 12,
+        "confirmed": 12,
+        "note": "All twelve hits were read, not a draw."
+      }
+    },
+    "norse/aegir-and-ran": {
+      "forms": [
+        {
+          "form": "Ägir",
+          "note": "He and, in verses, the sea."
+        },
+        {
+          "form": "Agirs",
+          "note": "The genitive, as stored."
+        },
+        {
+          "form": "gir",
+          "note": "\"Ägir\" as stored in the first sentence of Die Dichtersprache (\"X gir\", scan p. 124).",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Hler",
+          "note": "Another name of Ägir (scan p. 124); in the list of words for the sea stored \"ler\" (scan p. 257). The tolerant search would bring the word \"Hier\".",
+          "tolerant": false
+        },
+        {
+          "stem": "Gymir",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "Scan p. 179: \"Hier sieht man, daß Ägir und Gymir dieselbe Person sind\". On scan p. 89 the giant, father of Gerd.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Ran",
+          "note": "Ägir's wife; in one kenning any goddess (scan p. 227)."
+        },
+        {
+          "form": "Rän",
+          "note": "Ran, scan p. 259."
+        },
+        {
+          "stem": "Agirstochter",
+          "endings": [
+            ""
+          ]
+        },
+        {
+          "form": "Agirstöchter",
+          "note": "The daughters."
+        },
+        {
+          "form": "Agirtöchter",
+          "note": "The daughters."
+        },
+        {
+          "form": "Siminzgnäwe",
+          "note": "\"Himinzgnäwe\" as stored (scan p. 260), one of the nine daughters.",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Simingnäwa",
+          "note": "The same as stored in a verse (scan p. 260).",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Zimingnäwa",
+          "note": "The same as stored in a verse (scan p. 300).",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "HSimmelsberührerin",
+          "note": "The translators' word for the same daughter, as stored on scan p. 260; on scan p. 178 it is cut at the line end.",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Dufa",
+          "note": "One of the nine."
+        },
+        {
+          "form": "Blutighaar",
+          "note": "One of the nine."
+        },
+        {
+          "form": "Hefring",
+          "note": "One of the nine."
+        },
+        {
+          "form": "Hrönn",
+          "note": "One of the nine."
+        },
+        {
+          "form": "Bylgja",
+          "note": "One of the nine."
+        },
+        {
+          "form": "Dröfn",
+          "note": "One of the nine."
+        },
+        {
+          "form": "Bara",
+          "note": "One of the nine."
+        }
+      ],
+      "ocr": {
+        "Ugir": "Ägir",
+        "Ügir": "Ägir",
+        "Bymir": "Gymir",
+        "SHefring": "Hefring",
+        "Arönn": "Hrönn",
+        "Zrönn": "Hrönn"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 124,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 1: Ägir comes to Asgard."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 178,
+          "how": "The chapter opens with the question how the sea is paraphrased; found by a search for \"umschreibt man\", not for the name."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 185,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 33: the feast, Ran and her net."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 260,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 60: the names of the daughters."
+        }
+      ],
+      "note": "The translators' German words for the daughters, \"Taube\", \"Woge\", \"Welle\", \"Brecher\", \"Dünung\" and \"Brandung\" (scan pp. 178, 260), are not recorded: they are common words.",
+      "sample": {
+        "seed": 7,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "Drawn from the sure hits."
+      }
+    },
+    "norse/vidar": {
+      "forms": [
+        {
+          "stem": "Widar",
+          "endings": [
+            "",
+            "s"
+          ]
+        },
+        {
+          "form": "idar",
+          "note": "\"Widar\" as stored at the opening of chapter 29, where the initial is lost (scan p. 82).",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Wider",
+          "note": "\"Widar\" as stored on scan pp. 120 and 124. Elsewhere the word \"against\".",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "tolerant": false
+        }
+      ],
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 82,
+          "how": "Gylfis Betörung goes through the gods one chapter each (scan pp. 76 to 89); the pages were read in full. Chapter 29."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 119,
+          "how": "Found by reading the book in order, not by the name. Chapter 51: Widar kills the wolf."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 121,
+          "how": "Found by reading the book in order, not by the name. Chapter 53: Widar and Wali live."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 150,
+          "how": "The chapter opens with the question \"Wie umschreibt man Widar?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 18,
+        "confirmed": 12,
+        "note": "All 18 hits were read, not a draw. Six are the word \"against\" (scan pp. 163, 166, 169, 217, 254, 256)."
+      }
+    },
+    "norse/gefjon": {
+      "forms": [
+        {
+          "form": "Gefjon"
+        },
+        {
+          "form": "Befjon",
+          "note": "As stored in four places of the text.",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Gefjonhuͤgel",
+          "note": "Neckel's word for the Danish place-name Gefnö (scan p. 25)."
+        },
+        {
+          "form": "Gefjongruppe",
+          "note": "Neckel's word (scan p. 26)."
+        },
+        {
+          "form": "Befjongefchichte",
+          "note": "Neckel's word (scan p. 30), as stored.",
+          "flags": [
+            "ocr"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 56,
+          "how": "Found by reading the book in order, not by the name. Chapter 1: the ploughing."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 87,
+          "how": "Gylfis Betörung goes through the gods one chapter each (scan pp. 76 to 89); the pages were read in full. Chapter 35: the fourth of the goddesses."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 185,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 33: among the guests of Ägir."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 17,
+        "confirmed": 17,
+        "note": "All 17 hits were read, not a draw."
+      }
+    },
+    "norse/ull": {
+      "forms": [
+        {
+          "stem": "Ull",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "In kennings the name stands for any god (scan p. 207) or, with his ship, for the shield (scan pp. 139, 189, 215, 219)."
+        },
+        {
+          "form": "Uls",
+          "note": "\"Ulls\" as stored. The tolerant search would bring the skald \"Ulf\".",
+          "flags": [
+            "ocr"
+          ],
+          "tolerant": false
+        },
+        {
+          "form": "UN",
+          "note": "\"Ull\" as stored on scan pp. 144 and 207.",
+          "flags": [
+            "ocr"
+          ],
+          "tolerant": false
+        },
+        {
+          "form": "IL",
+          "note": "\"Ull\" as stored at the opening of chapter 31 (scan p. 82).",
+          "flags": [
+            "ocr"
+          ],
+          "tolerant": false
+        }
+      ],
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 82,
+          "how": "Gylfis Betörung goes through the gods one chapter each (scan pp. 76 to 89); the pages were read in full. Chapter 31."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 150,
+          "how": "The chapter opens with the question \"Wie umschreibt man Ull?\"; the chapters were found by a search for the question, not for the name."
+        }
+      ],
+      "note": "Not recorded: \"U\" for Ull in the list of the judges (scan p. 124) and the compound \"Ullschiff\" (the shield, scan p. 222).",
+      "sample": {
+        "seed": 0,
+        "drawn": 18,
+        "confirmed": 16,
+        "note": "All 18 hits were read, not a draw. Two are stray letters on a page without text (scan p. 5)."
+      }
+    },
+    "norse/asynjur": {
+      "forms": [
+        {
+          "form": "Asinnen",
+          "note": "The group."
+        },
+        {
+          "form": "Saga",
+          "note": "The goddess in chapter 35 (scan p. 87). Elsewhere the word saga.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "form": "Eir"
+        },
+        {
+          "stem": "Sulla",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "\"Fulla\" as stored.",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Sullg",
+          "note": "\"Fulla\" as stored (scan p. 114).",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Sjöfn"
+        },
+        {
+          "form": "Lofn"
+        },
+        {
+          "form": "Sofn",
+          "note": "\"Lofn\" as stored in a footnote (scan p. 261); the verse has \"Cofn\".",
+          "flags": [
+            "ocr"
+          ]
+        },
+        {
+          "form": "Wör"
+        },
+        {
+          "form": "Syn",
+          "note": "Also in kennings for a giantess and a woman (scan pp. 167, 214)."
+        },
+        {
+          "form": "Hlin"
+        },
+        {
+          "form": "Snotra"
+        },
+        {
+          "stem": "Gna",
+          "endings": [
+            "",
+            "s"
+          ]
+        },
+        {
+          "stem": "Sif",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "Thor's wife; in two kennings any goddess (scan pp. 213, 227)."
+        },
+        {
+          "form": "Sol",
+          "note": "The sun, the daughter of Mundilfari (scan p. 65), numbered among the goddesses (scan p. 89)."
+        },
+        {
+          "form": "Bil",
+          "note": "Taken up by the moon (scan p. 65), numbered among the goddesses (scan p. 89)."
+        },
+        {
+          "stem": "Jörd",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "Thor's mother, numbered among the goddesses (scan p. 89); also the earth."
+        },
+        {
+          "form": "Rind",
+          "note": "Wali's mother, numbered among the goddesses (scan p. 89). Also \"Kind\" (child) as stored.",
+          "flags": [
+            "ambiguous"
+          ]
+        },
+        {
+          "stem": "Nanna",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "Baldr's wife."
+        },
+        {
+          "stem": "Sigyn",
+          "endings": [
+            "",
+            "s"
+          ],
+          "note": "Loki's wife."
+        },
+        {
+          "form": "Gerd",
+          "note": "Freyr's wife; among the Asinnen at the table (scan p. 124)."
+        }
+      ],
+      "ocr": {
+        "Ajinnen": "Asinnen",
+        "Cofn": "Lofn",
+        "VNanna": "Nanna",
+        "VNannas": "Nannas",
+        "Yanna": "Nanna",
+        "Hanna": "Nanna",
+        "Jdrd": "Jörd"
+      },
+      "known": [
+        {
+          "volume": "juengere-edda",
+          "page": 87,
+          "how": "Gylfis Betörung goes through the gods one chapter each (scan pp. 76 to 89); the pages were read in full. Chapter 35: the question \"Welches sind die Asinnen?\""
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 88,
+          "how": "Gylfis Betörung goes through the gods one chapter each (scan pp. 76 to 89); the pages were read in full. Chapter 35, second page: Lofn to Gna."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 168,
+          "how": "The chapter opens with the question \"Wie umschreibt man Sif?\"; the chapters were found by a search for the question, not for the name."
+        },
+        {
+          "volume": "juengere-edda",
+          "page": 186,
+          "how": "Found by reading the book in order, not by the name. Die Dichtersprache 35: why gold is called Sif's hair."
+        }
+      ],
+      "note": "Frigg, Freyja, Gefjon, Idun and Skadi have pages of their own: their names are not listed here. \"War\", the ninth goddess (scan p. 88), is not recorded: the word \"war\" at the head of a sentence or verse.",
+      "sample": {
+        "seed": 7,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "Drawn from the sure hits."
+      }
     }
   },
   "probes": [
@@ -979,6 +1852,11 @@
       "volume": "juengere-edda",
       "page": 168,
       "result": "The page images of scan pp. 81, 149 and 168 were compared with the stored text. The book prints Frigg, Freyja, Freyrs, Frey, Njörds, Idun, Iduns, Lokis, Loki, Heimdall, Hallinskidi, Wanendis and Windlee where the stored text has Srigg, Freyja, Sreyrs, Srey, Vjoͤrds, Jdun, Jduns, Eofis, Loßi, Heimdall, HallinfPidi, Woanendis and Windlee. No other page image was looked at; the printed forms given for the other recognition errors follow from the same letter confusions."
+    },
+    {
+      "volume": "juengere-edda",
+      "page": 260,
+      "result": "Read in full for the ten new pages (the daughters of Ägir and Ran). Found: Ägir and Ran every time, and seven of the nine names. Missed: \"Droöfn\" (a misreading, once), and the names that the translators give in common words, \"Woge\" and \"Brandung\"; \"Taube\", \"Welle\" and \"Brecher\" are found through Dufa, Hrönn and Bylgja beside them. Thrud on the same page is Thor's daughter in a kenning, not the valkyrie."
     }
   ]
 }

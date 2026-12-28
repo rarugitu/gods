@@ -614,6 +614,287 @@
         "confirmed": 5,
         "note": "Only hits that need reading exist, so the sample was drawn from them (--doubtful). Confirmed as the goddess or the word; the hits do not always show which."
       }
+    },
+    "egyptian/nut": {
+      "forms": [
+        {
+          "form": "Nut",
+          "note": "The goddess; also the sky itself. \"Nu\" is the primeval water and no name of a dead person; \"the Osiris N\" is the dead person."
+        }
+      ],
+      "ocr": {
+        "Xut": "Nut"
+      },
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 187,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 59. Printed p. 113 (scan page 187): \"Oh thou Sycomore of Nut\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/geb": {
+      "forms": [
+        {
+          "form": "Seb",
+          "note": "\"Geb\" and \"Keb\" do not occur."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 205,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 69. Printed p. 131 (scan page 205): \"My father is Seb and my mother is Nut\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/shu": {
+      "forms": [
+        {
+          "form": "Shu",
+          "note": "Renouf's notes explain him as daylight."
+        },
+        {
+          "form": "Nes Shu Tefnut",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of the owner of a coffin."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 183,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 55, printed p. 109 (scan page 183): \"I am Shu, who convey breezes\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/khnum": {
+      "forms": [
+        {
+          "form": "Chnemu"
+        },
+        {
+          "form": "Chnum",
+          "note": "\"Chnumhotep\", a person, and \"Chnumeturit\", a name of Nut, are words of their own and no hits."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 4,
+        "note": "All hits were read."
+      }
+    },
+    "egyptian/khonsu": {
+      "forms": [
+        {
+          "form": "Khonsu",
+          "note": "Naville, chapter 153B."
+        },
+        {
+          "form": "Chonsu",
+          "note": "Renouf, in a note on chapter 83: he takes the word in the early copies as \"the chaser\", not as the god's name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 3,
+        "confirmed": 3,
+        "note": "All hits were read."
+      }
+    },
+    "egyptian/sobek": {
+      "forms": [
+        {
+          "form": "Sebak"
+        },
+        {
+          "form": "Sebek"
+        },
+        {
+          "form": "Crocodile god",
+          "kind": "epithet",
+          "note": "Chapter 88; Renouf's note: Sebak is not always named in the papyri."
+        },
+        {
+          "form": "Sebak aa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of the owner of a coffin."
+        },
+        {
+          "form": "Sebek aa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of the owner of a coffin."
+        },
+        {
+          "form": "Sebak em saf",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a king."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 284,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 113, pp. 186, 187. Printed p. 186 (scan page 284): \"Sebak, the Lord of the Marshes\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 24,
+        "confirmed": 17,
+        "note": "All hits were read. The 17 sure ones are the god or a line of the index about him; the 7 flagged ones are what the notes of the forms say."
+      }
+    },
+    "egyptian/atum": {
+      "forms": [
+        {
+          "form": "Tmu",
+          "note": "Also in Ra-Tmu."
+        },
+        {
+          "form": "Atmu",
+          "note": "Once in Renouf's chapter 19, once in a note; and Naville, chapter 140."
+        },
+        {
+          "form": "Turn",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "tolerant": false,
+          "note": "\"Tum\" in Naville's part, as the stored text has it (scan pages 522, 531, 538); elsewhere the verb \"turn\"."
+        },
+        {
+          "form": "Tem sepu",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A being addressed in the Negative Confession (chapter 125), not the god."
+        }
+      ],
+      "ocr": {
+        "Tniu": "Tmu",
+        "Tnni": "Tmu",
+        "I'mu": "Tmu",
+        "Tnm": "Tmu"
+      },
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 62,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 15, hymns to the setting sun. Printed p. 26 (scan page 62): \"Adoration to thee, O Tmu\"."
+        },
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 229,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 79. Printed p. 147 (scan page 229): \"Hail to thee, Tmu, Lord of Heaven\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/neith": {
+      "forms": [
+        {
+          "form": "Neith",
+          "note": "\"Net\" in this book is the word for a net, or a piece of another name, and in one note the name of the red crown; it is not listed."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 10,
+        "confirmed": 10,
+        "note": "All hits were read."
+      }
+    },
+    "egyptian/min": {
+      "forms": [
+        {
+          "form": "Amsu",
+          "note": "Renouf's reading of the name of Min. Also in \"Pa-Amsu\" (a place) and \"the Amsu-staff\"."
+        },
+        {
+          "form": "Amsi",
+          "note": "Naville, chapter 149."
+        },
+        {
+          "form": "Pa Amsu",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a place (chapter 125)."
+        },
+        {
+          "form": "Amsu staff",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a staff (chapter 130)."
+        },
+        {
+          "form": "Min",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "note": "Only in Renouf's note on scan page 368, which denies that there is a god of that name \"except as an abbreviated\" form."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 12,
+        "confirmed": 9,
+        "note": "All hits were read. The 9 sure ones are the god or a line of the index about him; the 3 flagged ones are what the notes of the forms say."
+      }
+    },
+    "egyptian/two-ladies": {
+      "forms": [
+        {
+          "form": "Uat'it",
+          "note": "Wadjet, \"the Fiery one\". Renouf also has \"the Uat' goddesses\" (Naville, chapter 172, scan page 515), a phrase that the map cannot list."
+        },
+        {
+          "form": "Nckhebit",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"(Nekhebit)\", as the stored text has it: Nekhbet, in Naville's chapter 178 (scan page 531)."
+        }
+      ],
+      "note": "The two are never named together in this book.",
+      "sample": {
+        "seed": 0,
+        "drawn": 7,
+        "confirmed": 7,
+        "note": "All hits were read."
+      }
     }
   },
   "probes": [
@@ -631,6 +912,11 @@
       "volume": "book-of-the-dead-renouf",
       "page": 542,
       "result": "Ra 2, Osiris 6, Thoth 3, one of them stored as \"Tholh\", which was added after this probe: all found."
+    },
+    {
+      "volume": "book-of-the-dead-renouf",
+      "page": 63,
+      "result": "For the gods added in phase 3: Atum 4 in the hymns to the setting sun: all found. The hymn goes on to speak to him without the name."
     }
   ]
 }

@@ -336,13 +336,256 @@
       ],
       "otherWords": [],
       "note": "Not named. The index of names has \"Saturnus, 284\" and \"Saturnalia, 284\", a page of book 2, which is outside this source."
+    },
+    "roman/faunus": {
+      "forms": [
+        {
+          "form": "Lycaean Pan",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 5: the Lupercalia honour \"Lycaean Pan, whom the Romans afterwards called Inuus\". Livy never prints the name Faunus and does not say that Pan is Faunus."
+        },
+        {
+          "form": "Inuus",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the same sentence. The book has nothing else on him."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 61,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Inuus, 20\", \"Lycaeus Pan, 20\" and \"Lupercal, 20\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both hits were read; they stand in one sentence."
+      }
+    },
+    "roman/lares-and-penates": {
+      "forms": [
+        {
+          "form": "penates",
+          "case": "initial",
+          "note": "Chapters 29 (the people of Alba leave \"their lares and penates\") and 48 (the penates of Tullia and her husband). Written small."
+        },
+        {
+          "form": "lares",
+          "case": "initial",
+          "note": "Chapter 29, once. The footnote on them stands on the facing Latin page (scan p. 144), which is not searched. \"Lars\" is a man's name."
+        },
+        {
+          "form": "household gods",
+          "kind": "epithet",
+          "note": "Chapter 1: the gods in the house of Latinus (the facing Latin: \"apud penates deos\")."
+        },
+        {
+          "form": "gods of your family",
+          "kind": "epithet",
+          "note": "Chapter 47, Tullia to Tarquinius: \"the gods of your family and your ancestors\" (the facing Latin: \"di te penates patriique\")."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 51,
+          "how": "The Latin pages of book 1 were searched for \"penat\" and \"lar\": scan p. 50 has \"apud penates deos\", and the translation faces it."
+        },
+        {
+          "volume": "livy-1",
+          "page": 145,
+          "how": "The Latin pages of book 1 were searched for \"penat\" and \"lar\": scan p. 144 has \"larem ac penates\", and the translation faces it."
+        },
+        {
+          "volume": "livy-1",
+          "page": 205,
+          "how": "The Latin pages of book 1 were searched for \"penat\" and \"lar\": scan p. 204 has \"di te penates patriique\", and the translation faces it."
+        },
+        {
+          "volume": "livy-1",
+          "page": 211,
+          "how": "The Latin pages of book 1 were searched for \"penat\" and \"lar\": scan p. 210 has \"ad penates suos virique sui\", and the translation faces it."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All five hits were read."
+      }
+    },
+    "roman/cybele": {
+      "absent": true,
+      "searched": [
+        "Cybel",
+        "Idae",
+        "Magna",
+        "Berec"
+      ],
+      "otherWords": [],
+      "note": "Not named. \"Great Mother\" and \"Mother of the gods\" were searched as phrases and do not occur; the index of names has no entry for her."
+    },
+    "roman/anna-perenna": {
+      "absent": true,
+      "searched": [
+        "Perenn",
+        "Anna"
+      ],
+      "otherWords": [
+        {
+          "word": "Annales",
+          "note": "The Latin title of Livy's and others' histories, on the title page and in the introduction."
+        },
+        {
+          "word": "Annals",
+          "note": "The histories, in the introduction."
+        }
+      ],
+      "note": "Not named. The index of names has no entry for her."
+    },
+    "roman/flora": {
+      "absent": true,
+      "searched": [
+        "Flora",
+        "Chlor"
+      ],
+      "otherWords": [
+        {
+          "word": "Floras",
+          "note": "In the introduction: a misread \"Florus\", the historian."
+        }
+      ],
+      "note": "Not named. The index of names has no entry for her."
+    },
+    "roman/quirinus": {
+      "forms": [
+        {
+          "form": "Quirinus",
+          "note": "Once in book 1: Numa appoints a flamen \"for Quirinus\" (chapter 20). Also a footnote to chapter 27, on the Salian priests of Tullus. \"Quirinal\" is only the hill and is not recorded."
+        },
+        {
+          "form": "Janus Quirinus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Not Quirinus but Janus, in the declaration of war (chapter 32). Recorded so that the hit is flagged."
+        },
+        {
+          "form": "god's son",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Of Romulus, taken up into heaven and hailed as \"a god and a god's son\" (chapter 16), and again in chapter 40. Livy does not say that he is Quirinus: other sources do. \"Romulus\" is not recorded, for it is the king on some forty pages."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 111,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Quirinus, 70, 116\"."
+        },
+        {
+          "volume": "livy-1",
+          "page": 157,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Quirinus, 70, 116\": \"Janus Quirinus\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All five hits were read: the flamen of Quirinus, the footnote on the Salian priests, Janus Quirinus, and \"god's son\" twice, of Romulus."
+      }
+    },
+    "roman/carmentis": {
+      "forms": [
+        {
+          "form": "Carmenta",
+          "note": "Chapter 7: the mother of Evander, a prophetess."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 69,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Carmenta, 28\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit was read."
+      }
+    },
+    "roman/liber": {
+      "absent": true,
+      "searched": [
+        "Liber",
+        "Bacch",
+        "Dionys"
+      ],
+      "otherWords": [
+        {
+          "word": "Liber",
+          "note": "In the introduction: the Latin word for \"book\", in the title \"Prodigiorum Liber\"."
+        },
+        {
+          "word": "Dionysius",
+          "note": "In the introduction: Dionysius of Halicarnassus, the historian."
+        }
+      ],
+      "note": "The god is not named. The index of names has no entry for him."
+    },
+    "roman/fortuna": {
+      "forms": [
+        {
+          "form": "Fortune",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter 23: \"Fortune herself supplied the means\" for the fight of the three brothers. Chance, not the goddess of a temple. \"fortune\" with a small letter (some twenty times) is luck or wealth and is not recorded. The index of names also has \"Fortuna muliebris, 350\", a page of book 2, which is outside this source."
+        }
+      ],
+      "known": [
+        {
+          "volume": "livy-1",
+          "page": 121,
+          "how": "The index of names at the end of the volume (scan pp. 483 to 487; Latin headwords, the numbers are the printed pages of the Latin text, and the translation faces it), \"Fortuna, 80\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The only hit was read."
+      }
+    },
+    "roman/aesculapius": {
+      "absent": true,
+      "searched": [
+        "Aesculap",
+        "Asclep",
+        "Esculap"
+      ],
+      "otherWords": [],
+      "note": "Not named. The index of names has no entry for him."
     }
   },
   "probes": [
     {
       "volume": "livy-1",
       "page": 111,
-      "result": "Read in full (chapter 20, Numa's priesthoods). All found: Jupiter, Mars twice, Gradivus, Vesta. Quirinus is not one of the gods of the list."
+      "result": "Read in full (chapter 20, Numa's priesthoods). All found: Jupiter, Mars twice, Gradivus, Vesta. Quirinus, who was added to the list later, is found as well."
     },
     {
       "volume": "livy-1",
@@ -353,6 +596,11 @@
       "volume": "livy-1",
       "page": 129,
       "result": "Looked up from the index (\"Mars, 88\"). Not found, and rightly: the Latin has \"aequato Marte\" for an even fight and the translation prints no name. The same on scan p. 161 (\"Mars, 120\", \"Marte incerto\")."
+    },
+    {
+      "volume": "livy-1",
+      "page": 145,
+      "result": "Read in full (chapter 29, the people leave Alba). All found: \"lares\" and \"penates\". No other god is named; \"their gods\" in the temples are on the next page and are not recorded."
     }
   ]
 }

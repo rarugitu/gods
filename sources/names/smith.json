@@ -4,7 +4,7 @@
   "languages": [
     "en"
   ],
-  "note": "English, with the names of the gods in the spelling of 1849: the Greek gods under Greek names in Latin letters (Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Dionysus, Hades, Hestia), the Roman gods under Latin or English names (Jupiter, Juno, Neptunus or Neptune, Ceres, Minerva, Diana, Mars, Venus, Vulcanus or Vulcan, Mercurius or Mercury, Vesta, Janus, Saturnus or Saturn). A dictionary: the Greek god and the Roman god have articles of their own, so each has forms of its own and nothing is shared, with one exception. Apollo has one article for both (its closing part treats the Roman worship), and roman/apollo points at greek/apollo. Ceres has no article: the headword \"CERES\" sends the reader to Demeter, whose article ends with the Roman goddess. A Roman name in the text counts for the Roman god also where a Latin poet tells a Greek story with it (\"the Medicean Venus\", \"Bacchus with horns\"); the reader of a hit decides. Every god's own article is recorded as a known passage: headword as printed, volume, scan page, where it begins and ends (stored line numbers; the left column is stored first, then the right one; the running heads of both columns are stored, the second one between the two columns). Headwords are in capitals; an apostrophe after a vowel marks the stress (\"DEME'TER\", \"JU'PITER\") and such headwords are listed as recognition errors of the plain name, so that they count as sure hits. The running heads (\"ZEUS.\", \"APOLLO.\") are hits too and mark the pages of an article. By-names are articles of their own in this dictionary (\"a surname of Zeus\") and name the god by the main name in their first line; they are not mapped, apart from Pallas and Phoebus. Greek words in Greek script are noise in the stored text and are not searched. Names that are the first half of a longer word cut at a line end (\"Hera-/cles\", \"Apollo-/dorus\", \"Ares-/tor\") are found by the search and flagged line-break: they are not mentions. Not recorded: \"Here\" (the goddess in three places, the English word in some 470), \"Jove\" alone (four places; the tolerant search would add every \"love\"), \"Liber\" (the Italian god has an article of his own in volume 2, scan pp. 790 to 791, and the word is a Latin book title in some 220 places), Cronus or Cronos (a Titan with his own article, not the Roman Saturnus).",
+  "note": "English, with the names of the gods in the spelling of 1849: the Greek gods under Greek names in Latin letters (Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Dionysus, Hades, Hestia), the Roman gods under Latin or English names (Jupiter, Juno, Neptunus or Neptune, Ceres, Minerva, Diana, Mars, Venus, Vulcanus or Vulcan, Mercurius or Mercury, Vesta, Janus, Saturnus or Saturn). A dictionary: the Greek god and the Roman god have articles of their own, so each has forms of its own and nothing is shared, with one exception. Apollo has one article for both (its closing part treats the Roman worship), and roman/apollo points at greek/apollo. Ceres has no article: the headword \"CERES\" sends the reader to Demeter, whose article ends with the Roman goddess. A Roman name in the text counts for the Roman god also where a Latin poet tells a Greek story with it (\"the Medicean Venus\", \"Bacchus with horns\"); the reader of a hit decides. Every god's own article is recorded as a known passage: headword as printed, volume, scan page, where it begins and ends (stored line numbers; the left column is stored first, then the right one; the running heads of both columns are stored, the second one between the two columns). Headwords are in capitals; an apostrophe after a vowel marks the stress (\"DEME'TER\", \"JU'PITER\") and such headwords are listed as recognition errors of the plain name, so that they count as sure hits. The running heads (\"ZEUS.\", \"APOLLO.\") are hits too and mark the pages of an article. By-names are articles of their own in this dictionary (\"a surname of Zeus\") and name the god by the main name in their first line; they are not mapped, apart from Pallas and Phoebus. Greek words in Greek script are noise in the stored text and are not searched. Names that are the first half of a longer word cut at a line end (\"Hera-/cles\", \"Apollo-/dorus\", \"Ares-/tor\") are found by the search and flagged line-break: they are not mentions. Not recorded: \"Here\" (the goddess in three places, the English word in some 470) and \"Jove\" alone (four places; the tolerant search would add every \"love\"). Added for the pages of phase 3: Cronos (or Cronus), Liber, and the groups with their members under one key.",
   "volumes": [
     {
       "id": "smith-1",
@@ -903,6 +903,1339 @@
         "confirmed": 17,
         "note": "All eighteen sure hits were read, not a draw. One is not a mention: \"Saturnus, or Saturnalia\", the title of a work (volume 2, scan p. 175). Of the flagged \"Saturn\", fourteen hits were read: four the god, ten the reference \"Macrob. Saturn.\"."
       }
+    },
+    "greek/persephone": {
+      "forms": [
+        {
+          "form": "Persephone"
+        },
+        {
+          "form": "Persephoneia"
+        },
+        {
+          "form": "Persephassa"
+        },
+        {
+          "form": "Phersephassa"
+        },
+        {
+          "form": "Persephatta"
+        },
+        {
+          "form": "Phersephatta"
+        },
+        {
+          "form": "Pherrephassa"
+        },
+        {
+          "form": "Pherephatta"
+        },
+        {
+          "form": "Phersephoneia"
+        },
+        {
+          "form": "Proserpina"
+        },
+        {
+          "form": "Proserpine"
+        },
+        {
+          "form": "Proserpinae",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Only in the Latin title of Claudian's poem, \"Raptus Proserpinae\" (volume 1, scan pp. 781 and 783)."
+        },
+        {
+          "form": "Cora",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess (\"Persephone, also called Cora\") in most places. Not the goddess: the town Cora in Latium (volume 3, scan p. 903); \"the male Cora\" is Iacchus (volume 2, scan p. 559); a damaged Latin title (volume 2, scan p. 512)."
+        },
+        {
+          "form": "Core",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in the article Demeter (volume 1, scan p. 979). Not the goddess: the daughter of King Aidoneus in the tale of Theseus (volume 1, scan p. 106; volume 3, scan p. 1112) and Core of Corinth, who is said to have drawn the first portrait (volume 1, scan p. 870)."
+        },
+        {
+          "form": "Despoena",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"The ruling goddess or the mistress\", a surname of several divinities (headword in volume 1, scan p. 1012). In Arcadia the daughter of Poseidon and Demeter, whom the book takes for Persephone (volume 1, scan p. 955, \"Despoena {i. e. Cora)\"; volume 3, scan p. 216)."
+        }
+      ],
+      "ocr": {
+        "PERSE'PHONE": "Persephone",
+        "Persephojie": "Persephone",
+        "Perskphone": "Persephone",
+        "Persbphone": "Persephone",
+        "Dcspoena": "Despoena"
+      },
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 216,
+          "how": "The god's own article, headword as printed: \"PERSE'PHONE\". It begins on this page (printed 204) in the left column, stored line 24, and ends on scan p. 217 (printed 205) in the left column, stored line 23, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "The plain name also belongs to a daughter of Minyas (volume 3, scan p. 217, no. 2). The headword \"CORE\" and the article Demeter (volume 1, scan pp. 977 to 979) hold much about the goddess. \"Proserpina\" and \"Proserpine\" are the forms for Latin authors and for works of art. \"Libera\", the Italian goddess the Romans identified with Cora, is under roman/liber."
+    },
+    "greek/cronos": {
+      "forms": [
+        {
+          "form": "Cronos"
+        },
+        {
+          "form": "Cronus"
+        },
+        {
+          "form": "Kronos",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god, in three places (volume 1, scan p. 246 twice; volume 3, scan p. 635), in a third spelling."
+        },
+        {
+          "form": "Cronidae",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Volume 3, scan p. 1335: the patronymic of the children of Cronos, not the god himself."
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 916,
+          "how": "The god's own article, headword as printed: \"CRONUS\". It stands on this page (printed 898) in the left column, stored lines 15 to 31, and is short; most of what the book says of the god is in the articles Rhea, Zeus, Titan and Uranus."
+        }
+      ],
+      "note": "The book writes \"Cronos\" and \"Cronus\" for the same god. \"CRONIDES\" and \"CRONION\" (volume 1, scan p. 915) are surnames of Zeus and are not listed. \"Cronius\" is a name of men. The Roman Saturnus has an entry of his own; volume 2, scan p. 35, writes \"Cronos (Saturn)\"."
+    },
+    "greek/gaia": {
+      "forms": [
+        {
+          "form": "Gaea"
+        },
+        {
+          "form": "Ge",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in nearly every place (\"a daughter of Uranus and Ge\"). Not the goddess: the first letters of headwords with a stress mark (\"GE'LLIUS\", \"GE'MINUS\"), a German word cut by a stray sign (\"Ge»chichte\").",
+          "tolerant": false
+        },
+        {
+          "form": "Earth",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "All fourteen places were read. The goddess in volume 1, scan pp. 85, 541 and 837, and volume 3, scan pp. 123 and 912; elsewhere the element, the world above Hades, or a misreading of the name Barth."
+        },
+        {
+          "form": "Terra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess under her Latin name in volume 2, scan pp. 209, 281, 367 and 844; elsewhere the common Latin word in titles (\"de Terra\", \"Terra Lemnia\")."
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 209,
+          "how": "The god's own article, headword as printed: \"GAEA or GE\". It begins on this page (printed 195) in the right column, stored line 97, and ends on scan p. 210 (printed 196) in the left column, stored line 25, without a signature."
+        }
+      ],
+      "note": "The tolerant search is switched off for \"Ge\", since every \"Oe\" and \"Ce\" of the damaged text would be read. \"Gaia\" is not listed: in this text it is the Roman first name Caia (Caia Caecilia, Afrania). \"Gala\" is a king of Numidia. The Roman Tellus has an article of her own (volume 3, scan pp. 1005 to 1006) and is not listed."
+    },
+    "greek/prometheus": {
+      "forms": [
+        {
+          "form": "Prometheus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan in most places; also the title of the play of Aeschylus (\"the Prometheus\", \"Prometheus Bound\") and of other plays, above all in volume 1, scan pp. 58 to 62."
+        }
+      ],
+      "ocr": {
+        "Prometlieus": "Prometheus"
+      },
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 556,
+          "how": "The god's own article, headword as printed: \"PROMETHEUS\". It begins on this page (printed 544) in the left column, stored line 29, and ends on scan p. 557 (printed 545) in the left column, stored line 51, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "The god has one name in this book. Pandora, Epimetheus, Deucalion and Iapetus have articles of their own; Iapetus is listed under greek/titans."
+    },
+    "greek/helios": {
+      "forms": [
+        {
+          "form": "Helios",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god in most places. Volume 1, scan p. 130: the title that Antony gave his son Alexander."
+        },
+        {
+          "form": "Helius",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god only in volume 2, scan p. 664, the title of a speech of Julian. Elsewhere a freedman of Claudius and other men (volume 1, scan p. 1087; volume 2, scan pp. 390 and 1179)."
+        },
+        {
+          "form": "Hyperionides",
+          "kind": "epithet",
+          "note": "A patronymic: the son of Hyperion (volume 2, scan pp. 389 and 554)."
+        },
+        {
+          "form": "Hyperionion",
+          "kind": "epithet",
+          "note": "A patronymic beside Hyperionides (volume 2, scan pp. 389 and 554)."
+        },
+        {
+          "form": "Sol",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Roman sun god in volume 2, scan pp. 390, 564 and 853. Elsewhere the abbreviated name of Solon, Solinus or Solomon.",
+          "tolerant": false
+        }
+      ],
+      "ocr": {
+        "HE'LIOS": "Helios"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 389,
+          "how": "The god's own article, headword as printed: \"HE'LIOS\". It begins on this page (printed 375) in the left column, stored line 58, and ends on scan p. 390 (printed 376) in the left column, stored line 37, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "Not listed: \"Sun\" with a capital (some 22 places: the god in the tales of Circe, Pasiphae and the Heliades, but also the sun god of Emesa, Mithras and the Persian sun). Hyperion is listed under greek/titans; Homer uses the name also for Helios himself (volume 2, scan pp. 389 and 554)."
+    },
+    "greek/thetis": {
+      "forms": [
+        {
+          "form": "Thetis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Nereid in most places. In volume 1, scan p. 1086, volume 3, scan pp. 187 and 1168, the name stands for another goddess (\"Thetis, the daughter of Oceanus\"), a confusion of the print with Tethys or Metis."
+        },
+        {
+          "form": "Neptunine",
+          "kind": "epithet",
+          "note": "A by-name from Catullus, once in her own article (volume 3, scan p. 1115)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 1115,
+          "how": "The god's own article, headword as printed: \"THETIS\". It stands on this page (printed 1103) in the left column, stored lines 3 to 69, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "\"Thetys\" is the spelling of this print for Tethys, the wife of Oceanus, in some fifteen places; it is listed under greek/titans and not here. \"Thetideion\" is the temple of Thetis (volume 3, scan p. 1115)."
+    },
+    "greek/muses": {
+      "forms": [
+        {
+          "form": "Muses"
+        },
+        {
+          "form": "Musae"
+        },
+        {
+          "form": "Muse",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "One of the nine, or \"the muse\" of a poet; with a full stop often the abbreviated word for muscles in titles of Galen (\"De Muse. Dissect.\").",
+          "tolerant": false
+        },
+        {
+          "form": "Musa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The singular in Latin, once in the article Musae (volume 2, scan p. 1139). Elsewhere Antonius Musa, the physician of Augustus, and other people."
+        },
+        {
+          "form": "Musarum",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The genitive in Latin titles and inscriptions (\"Hercules Musarum\")."
+        },
+        {
+          "form": "Camenae",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Italian nymphs whose name Latin poets give to the Muses (volume 1, scan p. 607); also under roman/carmentis."
+        },
+        {
+          "form": "Mnemonides"
+        },
+        {
+          "form": "Aganippides"
+        },
+        {
+          "form": "Libethrides"
+        },
+        {
+          "form": "Pierides",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muses, after Pieria or Pierus, or the nine daughters of Pierus who challenged them (volume 3, scan p. 378)."
+        },
+        {
+          "form": "Thespiades",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muses in lists of statues (volume 1, scan p. 814); the descendants of Thespius in volume 3, scan p. 1113."
+        },
+        {
+          "form": "Calliope"
+        },
+        {
+          "form": "Cleio"
+        },
+        {
+          "form": "Melpomene"
+        },
+        {
+          "form": "Clio"
+        },
+        {
+          "form": "Terpsichore"
+        },
+        {
+          "form": "Polyhymnia"
+        },
+        {
+          "form": "Aoede"
+        },
+        {
+          "form": "Aoide"
+        },
+        {
+          "form": "Melete"
+        },
+        {
+          "form": "Mneme"
+        },
+        {
+          "form": "Euterpe",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muse; in volume 3, scan p. 1038, a name given to the mother of Themistocles."
+        },
+        {
+          "form": "Erato",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muse in volume 2, scan pp. 1139 and 1140; elsewhere a nymph, wife of Arcas and priestess of Pan (volume 1, scan pp. 242, 276 and 467; volume 3, scan p. 119), a nurse of Dionysus (volume 2, scan p. 1232) and a queen of Armenia (volume 1, scan pp. 380 and 383)."
+        },
+        {
+          "form": "Polymnia",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muse; the headword \"POLYHYMNIA\" sends the reader to Polymnia (volume 3, scan p. 479). A mother of Eros in volume 2, scan p. 64, and of Triptolemus in volume 3, scan p. 1187."
+        },
+        {
+          "form": "Urania",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muse (volume 3, scan p. 1296, no. 1); also a daughter of Oceanus and, in about half of the places, a surname of Aphrodite."
+        },
+        {
+          "form": "Thaleia",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muse (volume 3, scan p. 1028, no. 1); also a daughter of Nereus, a daughter of Hephaestus, one of the Charites, and a work of Arius (volume 1, scan p. 364)."
+        },
+        {
+          "form": "Thalia",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muse in the headword \"THALEIA or THALIA\" (volume 3, scan p. 1028); in volume 1, scan p. 704, and volume 3, scan p. 42, one of the Charites or Graces."
+        }
+      ],
+      "ocr": {
+        "MusAE": "Musae",
+        "MusAK": "Musae",
+        "MuSAE": "Musae",
+        "MELPO'MENE": "Melpomene",
+        "URA'NIA": "Urania",
+        "CALLI'OPE": "Calliope",
+        "TERPSrCHORA": "Terpsichore",
+        "POLYHY'MNIA": "Polyhymnia",
+        "jMuses": "Muses",
+        "AIneme": "Mneme"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 1138,
+          "how": "The article of the group, headword as printed: \"MUSAE\". It begins on this page (printed 1124) in the right column, stored line 148, and ends on scan p. 1140 (printed 1126) in the right column, stored line 82, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "The nine and the three older Muses are listed here under the group. \"Musagetes\" is a surname of Apollo and of Hercules and is not listed. \"Ilissiades\" (volume 2, scan p. 583) and \"Pieris\" are further by-names, named in their own small articles."
+    },
+    "greek/leto": {
+      "forms": [
+        {
+          "form": "Leto"
+        },
+        {
+          "form": "Latona"
+        }
+      ],
+      "ocr": {
+        "LATO'NA": "Latona"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 786,
+          "how": "The god's own article, headword as printed: \"LETO\". It begins on this page (printed 772) in the right column, stored line 152, and ends on scan p. 787 (printed 773) in the left column, stored line 72, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "\"Latona\" is the form for Latin authors and in the lists of works of art."
+    },
+    "greek/eos": {
+      "forms": [
+        {
+          "form": "Eos"
+        },
+        {
+          "form": "Aurora"
+        },
+        {
+          "form": "Hemera",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"The Day\", a goddess of her own, daughter of Erebos and Night (volume 1, scan p. 246; volume 2, scan pp. 61 and 1233); the tragic poets and others identify her with Eos (volume 2, scan pp. 35 and 1041; volume 1, scan p. 685)."
+        },
+        {
+          "form": "Pallantias",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A patronymic of Aurora, daughter of the giant Pallas (volume 3, scan p. 112); also a name of Athena there."
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 35,
+          "how": "The god's own article, headword as printed: \"EOS\". It begins on this page (printed 21) in the left column, stored line 66, and ends in the right column, stored line 143, with the signature, stored \"[L. S.l\"."
+        }
+      ],
+      "note": "The tail of headwords in capitals (\"AXI'EROS\") is not a mention."
+    },
+    "greek/titans": {
+      "forms": [
+        {
+          "form": "Titans"
+        },
+        {
+          "form": "Titanides"
+        },
+        {
+          "form": "Titanomachia"
+        },
+        {
+          "form": "Titan",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "One of the race. Said also of Prometheus (volume 2, scan pp. 411 and 590; volume 3, scan pp. 556 and 557), Pallas, Astraeus, Ophion, Anytus and others who are not of the twelve; also the headword (volume 3, scan p. 1168)."
+        },
+        {
+          "form": "Oceanus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan in most places; also the river or sea that flows round the earth, a man (volume 3, scan p. 678) and a title (volume 1, scan p. 272)."
+        },
+        {
+          "form": "Coeus"
+        },
+        {
+          "form": "Creius"
+        },
+        {
+          "form": "Crius",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan; also Crius of Aegina, a statesman (volume 1, scan pp. 913 and 914)."
+        },
+        {
+          "form": "Hyperion",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan, father of Helios; in Homer also Helios himself (volume 2, scan pp. 389 and 554), and a son of Priam (volume 2, scan p. 554, no. 2)."
+        },
+        {
+          "form": "lapetus",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "The Titan. The print has \"Iapetus\"; the stored text writes a small l for the capital I in every place. Father of Buphagus in volume 1, scan p. 535, and volume 2, scan p. 566: another person."
+        },
+        {
+          "form": "Japetus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The spelling with J (volume 1, scan pp. 171, 185, 403, 424 and 825); the same Titan, or in the tale of Anchiale and Ampycus a father of the same name."
+        },
+        {
+          "form": "Theia",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan, mother of Helios, Eos and Selene; also a daughter of Oceanus, mother of the Cercopes (volume 1, scan p. 690; volume 3, scan p. 1035)."
+        },
+        {
+          "form": "Rhea",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan, wife of Cronos and mother of the gods; also under roman/cybele, since one article treats Rhea and Cybele together. Not the goddess: Rhea Silvia, mother of Romulus (volume 1, scan pp. 203 and 436; volume 2, scan pp. 32 and 583; volume 3, scan pp. 661 and 670)."
+        },
+        {
+          "form": "Rheia",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same name in another spelling (volume 2, scan p. 209; volume 3, scan pp. 1168 and 1296)."
+        },
+        {
+          "form": "Themis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan; also the wife of Capys (volume 1, scan p. 186; volume 3, scan p. 1035), a nymph, and the end of a name cut at a line (\"-themis\")."
+        },
+        {
+          "form": "Mnemosyne"
+        },
+        {
+          "form": "Phoebe",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan in volume 1, scan p. 406, volume 2, scan pp. 209 and 786, volume 3, scan pp. 355, 1168 and 1296. More often a daughter of Leucippus, wife of one of the Dioscuri; also a daughter of Tyndareus or Leda, a freedwoman of Julia, and a surname of Artemis as the moon."
+        },
+        {
+          "form": "Tethys"
+        },
+        {
+          "form": "Thetys"
+        },
+        {
+          "form": "Dione",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"A female Titan\" (volume 1, scan p. 1050), whom Apollodorus adds to the twelve (volume 3, scan p. 1168); also a nymph and other women. Most places speak of her as the mother of Aphrodite."
+        }
+      ],
+      "ocr": {
+        "lA'PETUS": "lapetus",
+        "MNEMO'SYNE": "Mnemosyne",
+        "Anemosyne": "Mnemosyne",
+        "HYPERI'ON": "Hyperion",
+        "Plyperion": "Hyperion",
+        "DIO'NE": "Dione",
+        "OCE'ANUS": "Oceanus",
+        "Oceaniis": "Oceanus",
+        "Tethj's": "Tethys",
+        "Thetj's": "Thetys",
+        "Titanomaehia": "Titanomachia"
+      },
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 1168,
+          "how": "The article of the group, headword as printed: \"TITAN\". It begins on this page (printed 1156) in the left column, stored line 41, and ends in the right column, stored line 139, with the signature \"[L. S.]\"."
+        },
+        {
+          "volume": "smith-3",
+          "page": 660,
+          "how": "The article of a member, headword \"RHEA\". It begins on this page (printed 648) in the right column, stored line 85, and ends on scan p. 661 (printed 649) in the right column, stored line 119, with the signature \"[L. S.]\"."
+        },
+        {
+          "volume": "smith-3",
+          "page": 14,
+          "how": "The article of a member, headword \"OCE'ANUS\", on this page (printed 2), from stored line 59 of the left column to line 86 of the right."
+        }
+      ],
+      "note": "The Titans without a page of their own are listed here under the group: Oceanus, Coeus, Crius, Hyperion, Iapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe, Tethys, and Dione, whom Apollodorus adds. Cronos has a page and an entry of his own and is not listed here again. \"Thetys\" is what the print has for Tethys in some fifteen places. \"Ocean\" is the sea and is not listed. Coeus has no article. Prometheus, Atlas and the other children of Titans are not members."
+    },
+    "greek/pan": {
+      "forms": [
+        {
+          "form": "Pan",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god in most places. With a full stop also the cut title of a panegyric or a book (\"Pan.\" in volume 1, scan pp. 1025 and 1059; volume 2, scan p. 865; volume 3, scan pp. 468 and 761), and the first half of a word cut at a line end.",
+          "tolerant": false
+        },
+        {
+          "form": "Panes",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The plural, volume 3, scan p. 119: several Pans, or small Pans, as companions of Dionysus.",
+          "tolerant": false
+        },
+        {
+          "form": "Aegipan",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A being of his own, or the same as Pan (volume 1, scan p. 44; volume 3, scan p. 838)."
+        },
+        {
+          "form": "Inuus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An Italian god whom the Romans identified with Pan (volume 3, scan p. 119) and with Faunus or Lupercus (volume 2, scan p. 853); also under roman/faunus."
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 118,
+          "how": "The god's own article, headword as printed: \"PAN\". It begins on this page (printed 106) in the left column, stored line 45, and ends on scan p. 119 (printed 107) in the left column, stored line 31, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "Not listed: \"Pans\", which some 875 times is a misreading of \"Paus.\" (Pausanias) and means the beings only in volume 1, scan pp. 1065 and 1066, and volume 3, scan pp. 739 and 838. By-names with small articles of their own, each \"a surname of Pan\": Aegocerus (volume 1, scan p. 45), Agreus (p. 93), Lyterius (volume 2, scan p. 887), Maenalius (p. 910), Nomius (p. 1221), Sinoeis (volume 3, scan p. 851); Lycaeus (volume 2, scan p. 857) is also a surname of Zeus."
+    },
+    "greek/hecate": {
+      "forms": [
+        {
+          "form": "Hecate",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in nearly every place; volume 2, scan p. 636, \"the island of Hecate\"."
+        },
+        {
+          "form": "Brimo",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A surname of Hecate or Persephone (volume 1, scan p. 522; volume 2, scan p. 378), given also to Rhea or Cybele (volume 2, scan p. 378; volume 3, scan p. 661)."
+        },
+        {
+          "form": "Perseis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A by-name of Hecate as daughter of Perses (volume 2, scan p. 378); elsewhere the wife of Helios and mother of Circe and Aeetes (volume 1, scan p. 42; volume 3, scan pp. 145 and 216) and the title of an epic poem (volume 1, scan p. 917)."
+        }
+      ],
+      "ocr": {
+        "HE'CATE": "Hecate",
+        "Hkcate": "Hecate"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 378,
+          "how": "The god's own article, headword as printed: \"HE'CATE\". It begins on this page (printed 364) in the left column, stored line 16, and ends in the right column, stored line 129, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "The Stoic \"Hecato\" is another word and is not matched as sure."
+    },
+    "greek/fates": {
+      "forms": [
+        {
+          "form": "Moirae"
+        },
+        {
+          "form": "Moerae"
+        },
+        {
+          "form": "Moira",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "One Fate as a person, or the word for a man's share (volume 2, scan pp. 1123 to 1125; volume 3, scan p. 197); also a daughter of Cinyras (volume 2, scan p. 1125)."
+        },
+        {
+          "form": "Fates",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddesses in volume 1, scan pp. 489 and 1103, volume 2, scan p. 1123, volume 3, scan p. 1042."
+        },
+        {
+          "form": "Parcae"
+        },
+        {
+          "form": "Clotho"
+        },
+        {
+          "form": "Atropos"
+        },
+        {
+          "form": "Lachesis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess; once a figure of speech in the life of Claudian (\"old Lachesis\", volume 1, scan p. 783)."
+        }
+      ],
+      "ocr": {
+        "MoiRAE": "Moirae",
+        "Morirae": "Moirae",
+        "A'TROPOS": "Atropos",
+        "Ciotho": "Clotho"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 1123,
+          "how": "The article of the group, headword as printed: \"MOIRA\". It begins on this page (printed 1109) in the right column, stored line 144, and ends on scan p. 1125 (printed 1111) in the left column, stored line 23, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "The three are listed here under the group; the headwords \"CLOTHO\" and \"A'TROPOS\" send the reader to Moirae. \"Moiragetes\" is a surname of Zeus and Apollo and is not listed. \"Fate\" in the singular is the power, or a title of philosophers, and is not listed; \"Aesa\" is said of the same power."
+    },
+    "greek/furies": {
+      "forms": [
+        {
+          "form": "Erinnyes"
+        },
+        {
+          "form": "Erinyes"
+        },
+        {
+          "form": "Erinnys",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "One of the goddesses, or the curse as a person; also a surname of Demeter (volume 3, scan p. 1006) and the costume of a philosopher (volume 2, scan p. 1051)."
+        },
+        {
+          "form": "Eumenides",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddesses, and as often the play of Aeschylus (volume 1, scan pp. 59 to 62; volume 3, scan pp. 205, 879 and 884)."
+        },
+        {
+          "form": "Furies"
+        },
+        {
+          "form": "furies",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddesses in volume 1, scan pp. 38, 626 and 782, or a figure of speech; in volume 3, scan p. 427, a misreading."
+        },
+        {
+          "form": "Furiae"
+        },
+        {
+          "form": "Dirae",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddesses in volume 2, scan p. 105. Elsewhere a Latin poem of that name (volume 1, scan pp. 493, 494 and 669; volume 2, scan pp. 76 and 112)."
+        },
+        {
+          "form": "Alecto"
+        },
+        {
+          "form": "Megaera"
+        },
+        {
+          "form": "Tisiphone",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in volume 2, scan p. 106, and others; a daughter of Alcmaeon in volume 1, scan p. 122, volume 2, scan p. 935, and volume 3, scan p. 1166."
+        }
+      ],
+      "ocr": {
+        "FuRiAE": "Furiae",
+        "FU'RIAE": "Furiae",
+        "Krinnyes": "Erinnyes",
+        "ErinNYES": "Erinnyes",
+        "Tisiphoue": "Tisiphone",
+        "TISI'PHONE": "Tisiphone",
+        "EUME'NIDES": "Eumenides",
+        "Eunienides": "Eumenides",
+        "Euinenides": "Eumenides"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 105,
+          "how": "The article of the group, headword as printed: \"EUME'NIDES\". It begins on this page (printed 91) in the left column, stored line 37, and ends on scan p. 106 (printed 92) in the left column, stored line 32, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "The three are listed here under the group; the headwords \"ALECTO\", \"ERINNYES\", \"FURIAE\" and \"MEGAERA\" send the reader to Eumenides. The Poenae and the Maniae (volume 2, scan p. 931) are other beings, only sometimes identified with them, and are not listed. \"ERINNES\" (volume 2, scan p. 64) is not a mention."
+    },
+    "roman/faunus": {
+      "forms": [
+        {
+          "form": "Faunus"
+        },
+        {
+          "form": "Fauna",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The sister, wife or daughter of Faunus; also a name of Bona Dea and of Maia (volume 1, scan pp. 517, 518 and 1018; volume 2, scan pp. 151, 414 and 920)."
+        },
+        {
+          "form": "Fauni",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The plural: the class of rural beings."
+        },
+        {
+          "form": "Fauns",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The plural: the class of rural beings, often of works of art."
+        },
+        {
+          "form": "Faula"
+        },
+        {
+          "form": "Fatuus"
+        },
+        {
+          "form": "Fatua"
+        },
+        {
+          "form": "Fatuellus"
+        },
+        {
+          "form": "Fatuella"
+        },
+        {
+          "form": "Lupercus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god (volume 2, scan p. 853); elsewhere a name of men (Mummius Lupercus, Sulpicius Lupercus, Lupercus of Berytus)."
+        },
+        {
+          "form": "Inuus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "An Italian god identified with Faunus or Lupercus (volume 2, scan p. 853) and with Pan (volume 3, scan p. 119); also under greek/pan."
+        },
+        {
+          "form": "Luperca"
+        },
+        {
+          "form": "Faunalia"
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 151,
+          "how": "The god's own article, headword as printed: \"FAUNUS\". It begins on this page (printed 137) in the right column, stored line 119, and ends on scan p. 152 (printed 138) in the left column, stored line 46, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "The headword before it, \"FAULA or FAUNA\", is on the same page from stored line 108, \"LUPERCUS\" in volume 2, scan p. 853. The festival of the Lupercalia and the place Lupercal are not listed. Not names of the god and not listed: Bona Dea, his sister, wife or daughter, who was herself called Fauna and Fatua (volume 1, scan pp. 517 and 518; elsewhere mostly the trial of Clodius), and the nymph Marica, by him the mother of Latinus (volume 2, scan p. 739; headword on scan p. 965, stored \"MARl'CA\")."
+    },
+    "roman/lares-and-penates": {
+      "forms": [
+        {
+          "form": "Lares"
+        },
+        {
+          "form": "Penates"
+        },
+        {
+          "form": "Laribus"
+        },
+        {
+          "form": "Larum"
+        },
+        {
+          "form": "Penatium"
+        },
+        {
+          "form": "Penatibus"
+        },
+        {
+          "form": "Lar",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The household god (volume 2, scan p. 735; volume 3, scan pp. 15, 194 and 1196). Elsewhere the Etruscan title in names of men (Lar Porsena, Lar Tolumnius, Lar Herminius)."
+        },
+        {
+          "form": "penates",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The household gods written small, or the household itself."
+        },
+        {
+          "form": "Larunda",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The mother of the Lares (volume 2, scan p. 737)."
+        },
+        {
+          "form": "Lara",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Another name of Larunda, the nymph whom Jupiter deprived of her tongue (volume 2, scan pp. 735 and 737)."
+        },
+        {
+          "form": "Muta",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Named as identical with Larunda (volume 2, scan p. 737)."
+        },
+        {
+          "form": "Tacita",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "One of the Camenae, whose worship Numa recommended (volume 2, scan p. 1227; volume 3, scan p. 979); named as identical with Larunda (volume 2, scan p. 737)."
+        },
+        {
+          "form": "Mania",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The mother of the Lares (volume 2, scan pp. 159, 928 and 930); elsewhere a woman who was satrap of Aeolis (volume 1, scan p. 1011; volume 2, scan pp. 930 and 1024) and a nickname."
+        }
+      ],
+      "ocr": {
+        "Lamm": "Larum"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 735,
+          "how": "The article of the first group, headword as printed: \"LARES\". It begins on this page (printed 721) in the right column, stored line 88, and ends on scan p. 736 (printed 722) in the left column, stored line 65, with the signature \"[L. S.]\"."
+        },
+        {
+          "volume": "smith-3",
+          "page": 194,
+          "how": "The article of the second group, headword as printed: \"PENATES\". It begins on this page (printed 182) in the right column, stored line 117, and ends on scan p. 195 (printed 183) in the right column, stored line 81, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "Two groups with one page; each has an article of its own. The mother of the Lares is listed with them. Not a name of the gods and not listed: Acca Laurentia or Larentia, a mythical woman, \"connected with the worship of the Lares\" (volume 1, scan p. 24), and her festival, the Larentalia, at which sacrifices were offered to the Lares (volume 1, scan p. 24; volume 2, scan p. 736)."
+    },
+    "roman/cybele": {
+      "forms": [
+        {
+          "form": "Cybele"
+        },
+        {
+          "form": "Cybebe"
+        },
+        {
+          "form": "Agdistis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A being of both sexes in the tale of Attis, and a name of Cybele at Pessinus; also the mountain Agdistis (volume 1, scan pp. 85 and 435)."
+        },
+        {
+          "form": "Berecyntia",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A surname of the goddess (volume 3, scan p. 661); a place in volume 1, scan p. 540. Her surname has a headword of its own, stored \"BERECY'NTHIA\" (volume 1, scan p. 500); the spelling Berecynthia stands nowhere else and is found through the reading listed under \"ocr\"."
+        },
+        {
+          "form": "Dindymene",
+          "kind": "epithet",
+          "note": "\"A surname of Cybele\", after the mountain Dindymus (volume 1, scan p. 1027; volume 3, scan p. 661)."
+        },
+        {
+          "form": "Magna Mater",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Latin title of the goddess (volume 1, scan p. 524; volume 2, scan pp. 259 and 914; volume 3, scan p. 1031)."
+        },
+        {
+          "form": "Mater Deum",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Latin, \"mother of the gods\" (volume 2, scan p. 985)."
+        },
+        {
+          "form": "mother of the gods",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in most places; not she: volume 2, scan p. 453 (the goddess of the Germans in Tacitus, headword Hertha) and volume 3, scan p. 1304 (the soul of the universe).",
+          "case": "any"
+        },
+        {
+          "form": "great mother",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess; the words also stand inside \"the great mother of the gods\".",
+          "case": "any"
+        },
+        {
+          "form": "Idaean Mother",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess after mount Ida (volume 1, scan pp. 428 and 526; volume 2, scan pp. 149, 575 and 725; volume 3, scan p. 763).",
+          "case": "any"
+        },
+        {
+          "form": "Idaea",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A surname of Cybele (volume 2, scan p. 575); elsewhere nymphs and other women."
+        },
+        {
+          "form": "Rhea",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Greek goddess, whom the article Rhea treats together with Cybele; also under greek/titans. Not the goddess: Rhea Silvia (volume 1, scan pp. 203 and 436; volume 2, scan pp. 32 and 583; volume 3, scan pp. 661 and 670)."
+        }
+      ],
+      "ocr": {
+        "CY'BELE": "Cybele",
+        "BERECY'NTHIA": "Berecyntia"
+      },
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 661,
+          "how": "No article of her own: the headword \"CY'BELE\" (volume 1, scan p. 926, stored line 105) sends the reader to Rhea. The article \"RHEA\" begins on scan p. 660 (printed 648) in the right column, stored line 85, and ends on this page (printed 649) in the right column, stored line 119, with the signature \"[L. S.]\"; stored lines 67 to 119 of this page speak of the worship at Rome, the names Cybele, Cybebe, Agdistis and others, and the works of art."
+        }
+      ],
+      "note": "\"Phrygia\" as a surname (volume 3, scan p. 370) and \"Pessinuntia\" (volume 3, scan p. 224) stand in small articles of their own and are not listed, nor is \"Great Goddess\". Not names of the goddess and not listed: Atys, also Attys, Attes or Attis, whom she loved and who was worshipped with her (headword in volume 1, scan p. 435; also scan p. 85; the name is shared with other men); the festival Megalesia (volume 3, scan p. 661; elsewhere the Megalesian games in the lives of Romans); the priests called Galli (volume 3, scan p. 661; also a genitive of Gallus)."
+    },
+    "roman/anna-perenna": {
+      "forms": [
+        {
+          "form": "Anna Perenna"
+        },
+        {
+          "form": "Perenna"
+        },
+        {
+          "form": "Anna",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess, or Dido's sister who became the goddess, only in volume 1, scan pp. 197 and 198. In some 80 other places Byzantine and other women.",
+          "tolerant": false
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 197,
+          "how": "The god's own article, headword as printed: \"ANNA PERENNA\". It begins on this page (printed 179) in the right column, stored line 140, and ends on scan p. 198 (printed 180) in the left column, stored line 32, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "All the book tells of her stands in this one article."
+    },
+    "roman/flora": {
+      "forms": [
+        {
+          "form": "Flora",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess in her own article and a few other places; elsewhere a title of books on plants (volume 1, scan pp. 244 and 1070) and a woman to whom Ptolemy the Gnostic wrote (volume 3, scan p. 580)."
+        },
+        {
+          "form": "Chloris",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Greek name with which later Romans identified Flora (volume 1, scan p. 713, no. 3; volume 2, scan p. 190); mostly other women: a daughter of Niobe (no. 1), the wife of Neleus (no. 2), the mother of Mopsus."
+        },
+        {
+          "form": "Floralia"
+        }
+      ],
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 189,
+          "how": "The god's own article, headword as printed: \"FLORA\". It begins on this page (printed 175) in the right column, stored line 149, and ends on scan p. 190 (printed 176) in the left column, stored line 13, with the signature, stored \"[L, S.]\"."
+        }
+      ],
+      "note": "A short article; the festival is described in another book of the same editor, to which the article refers. Not listed: the \"Florales Ludi\", the games founded with her temple (volume 2, scan p. 922)."
+    },
+    "roman/quirinus": {
+      "forms": [
+        {
+          "form": "Quirinus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god, that is Romulus among the gods (volume 1, scan p. 923; volume 2, scan pp. 453, 534, 587 and 739; volume 3, scan pp. 553, 650, 672 and 716), a surname of Mars (volume 2, scan pp. 975 and 976) and of Janus (volume 2, scan p. 565); also names of men (Memmius Quirinus, Sulpicius Quirinus)."
+        },
+        {
+          "form": "Hora",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The wife of Quirinus (volume 2, scan p. 453); elsewhere the Latin word for hour, or one of the Greek Horae (volume 2, scan p. 531)."
+        },
+        {
+          "form": "Quirinalia"
+        }
+      ],
+      "ocr": {
+        "QUIRI'NUS": "Quirinus",
+        "Quiriiuis": "Quirinus"
+      },
+      "known": [
+        {
+          "volume": "smith-3",
+          "page": 650,
+          "how": "The god's own article, headword as printed: \"QUIRI'NUS\". It stands on this page (printed 638) in the left column, stored lines 53 to 66, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "The story of the king is in the article Romulus (volume 3, from scan p. 670), which calls him by the plain name; \"Romulus\" is not listed. Not names of the god and not listed: Hersilia, by some writers the wife of Romulus, and Horta, the other form of her name as a goddess besides Hora (both volume 2, scan p. 453)."
+    },
+    "roman/carmentis": {
+      "forms": [
+        {
+          "form": "Carmenta"
+        },
+        {
+          "form": "Carmentis"
+        },
+        {
+          "form": "Carmentalia"
+        },
+        {
+          "form": "Nicostrate",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Greek name of the mother of Evander (volume 1, scan p. 607); elsewhere other women (volume 2, scan pp. 621 and 1214; volume 3, scan pp. 880 and 881)."
+        },
+        {
+          "form": "Nicostrata",
+          "note": "Another spelling of the Greek name of the mother of Evander (volume 2, scan p. 73)."
+        },
+        {
+          "form": "Tiburtis",
+          "note": "Her name beside Carmenta \"in Roman traditions\" (volume 2, scan p. 73)."
+        },
+        {
+          "form": "Camenae",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The group of prophetic nymphs to which the article Camenae (volume 1, scan p. 607) counts Carmenta; also under greek/muses."
+        },
+        {
+          "form": "Antevorta",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With Postvorta a companion of Carmenta, or an attribute of hers (volume 1, scan pp. 201 and 607)."
+        },
+        {
+          "form": "Postvorta",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With Antevorta a companion of Carmenta (volume 1, scan pp. 201 and 607; volume 3, scan p. 522)."
+        },
+        {
+          "form": "Postverta",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The spelling of the headword: \"properly a surname\" of Carmenta, made by poets into a companion of hers (volume 3, scan p. 522)."
+        },
+        {
+          "form": "Prorsa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same as Antevorta (volume 1, scan p. 201; volume 3, scan p. 522)."
+        },
+        {
+          "form": "Porrima",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same as Antevorta (volume 1, scan p. 201; volume 3, scan p. 522)."
+        }
+      ],
+      "ocr": {
+        "Carraenta": "Carmenta",
+        "CAME'NAE": "Camenae"
+      },
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 607,
+          "how": "No article of her own: the headword \"CARMENTA, CARMENAE, CARMENTIS\" (volume 1, scan p. 631, stored line 130) sends the reader to Camenae. The article \"CAME'NAE\" stands on this page (printed 589) in the right column, stored lines 104 to 138, and speaks of Carmenta as one of them."
+        }
+      ],
+      "note": "The gate \"Porta Carmentalis\" and the priest \"flamen Carmentalis\" (volume 2, scan p. 721) are not listed."
+    },
+    "roman/liber": {
+      "forms": [
+        {
+          "form": "Liber",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god in volume 1, scan p. 955, volume 2, scan pp. 17, 23, 285, 790 and 791, and a few others; volume 1, scan p. 162, a figure in a tale of Ammon. In some 200 other places the Latin word for book in a title.",
+          "tolerant": false
+        },
+        {
+          "form": "Libera",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess beside Liber (volume 1, scan p. 955; volume 2, scan pp. 285, 790 and 791); elsewhere the Latin word for free (\"Libera Civitas\")."
+        },
+        {
+          "form": "Liberum",
+          "note": "The accusative in two Latin quotations of Pliny (\"Liberum patrem\", volume 3, scan pp. 305 and 533).",
+          "tolerant": false
+        },
+        {
+          "form": "Liberalia"
+        }
+      ],
+      "ocr": {
+        "Ll'BERA": "Libera"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 790,
+          "how": "The god's own article, headword as printed: \"LIBER\". It begins on this page (printed 776) in the right column, stored line 122, and ends on scan p. 791 (printed 777) in the left column, stored line 10, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "The Latin poets' name for Dionysus as well as the Italian god; the article sets the two apart. The tolerant search is switched off for \"Liber\". The names Bacchus and Dionysus are listed under greek/dionysus."
+    },
+    "roman/fortuna": {
+      "forms": [
+        {
+          "form": "Fortuna",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Roman goddess and her temples; also the title of Plutarch's treatises (\"De Fortuna Romanorum\") and the common word."
+        },
+        {
+          "form": "Fortune",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess, often a statue of the Greek Tyche; in many places the common word at the head of a sentence."
+        },
+        {
+          "form": "Primigenia",
+          "kind": "epithet",
+          "note": "A surname of Fortuna, with a headword of its own (volume 3, scan p. 535); also after the name (volume 3, scan p. 1193)."
+        },
+        {
+          "form": "Tyche",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Greek goddess (volume 3, scan p. 1206), to whose article the article Fortuna refers; also a quarter of Syracuse (volume 2, scan p. 943; volume 3, scan pp. 1121 and 1152) and a daughter of Oceanus."
+        }
+      ],
+      "ocr": {
+        "FORTU'NA": "Fortuna"
+      },
+      "known": [
+        {
+          "volume": "smith-2",
+          "page": 194,
+          "how": "The god's own article, headword as printed: \"FORTU'NA\". It begins on this page (printed 180) in the right column, stored line 129, and ends on scan p. 195 (printed 181) in the left column, stored line 13, with the signature \"[L. S.]\"."
+        }
+      ],
+      "note": "By-names stand after the name and are found with it: Fors Fortuna (volume 2, scan p. 1001), Fortuna Muliebris, Praenestina (volume 3, scan p. 527), Redux (p. 654). Primigenia is listed, because its own headword stands without the name."
+    },
+    "roman/aesculapius": {
+      "forms": [
+        {
+          "form": "Aesculapius"
+        },
+        {
+          "form": "Asclepius",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's Greek name; also men (volume 1, scan p. 164, Asclepius of Tralles; volume 2, scan p. 91) and the title or person of a Hermetic dialogue (volume 1, scan p. 401; volume 2, scan p. 428)."
+        },
+        {
+          "form": "Asclepios"
+        }
+      ],
+      "ocr": {
+        "AESCULA'PIUS": "Aesculapius",
+        "ASCLE'PIUS": "Asclepius",
+        "Asclepins": "Asclepius",
+        "Asclopius": "Asclepius"
+      },
+      "known": [
+        {
+          "volume": "smith-1",
+          "page": 62,
+          "how": "The god's own article, headword as printed: \"AESCULA'PIUS\". It begins on this page (printed 44) in the right column, stored line 107, and ends on scan p. 64 (printed 46) in the right column, stored line 86, with the signature, stored \"[L. S,]\"."
+        }
+      ],
+      "note": "One article for the Greek and the Roman god, most of it about the Greek; the worship at Rome fills a small part. Hygieia, Podaleirius and Machaon have articles of their own."
     }
   },
   "probes": [
@@ -920,6 +2253,11 @@
       "volume": "smith-3",
       "page": 769,
       "result": "A page outside the gods' articles (the works of the sculptor Scopas), read in full. Every mention is marked: Vesta, Mars, Minerva, Hermes ×2, Athena, Apollo ×3, Neptune, \"Aphro-/dite\" over a line end. No miss. One sure hit is not the god: \"Janus, Cod. Bamb.\", a scholar; this led to reading every Janus hit outside the article (see the note of the form)."
+    },
+    {
+      "volume": "smith-3",
+      "page": 1168,
+      "result": "The article Titan, read in full for the pages of phase 3. Every mention by name is marked: the Titans with \"Ti-/tanomachia\" over a line end, the twelve and Dione by name (\"lapetus\" twice), Cronus ×10, Gaea ×3, Ge ×2, the Erinnyes with Alecto, Tisiphone and Megaera, Prometheus, Hecate, Latona, Helios ×2, Pan. \"Thetis, the daughter of Oceanus\" (stored line 93) is marked for Thetis and is not the Nereid. Not matched, by design: the by-name \"Ops\" and \"Mene\" for Selene."
     }
   ]
 }
